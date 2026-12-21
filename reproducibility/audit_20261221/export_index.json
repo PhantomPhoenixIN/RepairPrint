@@ -1,5 +1,5 @@
 {
-  "created_utc": "2026-12-21T16:10:30.691160+00:00",
+  "created_utc": "2026-12-21T16:45:36.418158+00:00",
   "files": [
     {
       "source": "results/master_20261221/01_audit/all.run.json",
@@ -17,13 +17,13 @@
       "source": "results/master_20261221/01_audit/autonomous_execution/publication_build_status.json",
       "release": "reproducibility/audit_20261221/01_audit/autonomous_execution/publication_build_status.json",
       "bytes": 169,
-      "sha256": "e7b059a905dd8a0203b8ffe5d53fc6d267cfbbd3791d8425cedfb53ff817b36b"
+      "sha256": "aa5891b7bcacbf7e27027d0af4ee1b86f3647c69a5bdf4422e3969903c217e7b"
     },
     {
       "source": "results/master_20261221/01_audit/autonomous_execution/status.json",
       "release": "reproducibility/audit_20261221/01_audit/autonomous_execution/status.json",
       "bytes": 2896,
-      "sha256": "ef3815b3965bc94dfe8b06330575126c028f633094a13d9e5135d1749bc15fe5"
+      "sha256": "047551c1eb808cf3a3304caff60f6fcd673181279547536c9e0042f9c2603871"
     },
     {
       "source": "results/master_20261221/01_audit/checks.complete.json",
@@ -65,13 +65,13 @@
       "source": "results/master_20261221/01_audit/controlled_prediction_replay_v2/snapshot.json",
       "release": "reproducibility/audit_20261221/01_audit/controlled_prediction_replay_v2/snapshot.json",
       "bytes": 435,
-      "sha256": "bd8a4d272732c097010035592ff27c9aa84afa3d6ebe11be416f71e5530c41b8"
+      "sha256": "269122e73eae2bf0bafc8a72d0fad610c78bdd4c4303fbdce5329e9a592b17d4"
     },
     {
       "source": "results/master_20261221/01_audit/controlled_prediction_replay_v2/verified_fits.csv",
       "release": "reproducibility/audit_20261221/01_audit/controlled_prediction_replay_v2/verified_fits.csv",
-      "bytes": 104264,
-      "sha256": "b563cbd6896c6e3ec0e718fcbc3056313bc39bc02e072a957e75c23f70f70da5"
+      "bytes": 106350,
+      "sha256": "cd6e860d06564bee73d6fed5f472c0d1b38950561f218931c0d2fa3ba08f3ddb"
     },
     {
       "source": "results/master_20261221/01_audit/environment.complete.json",
@@ -9338,6 +9338,30 @@
       "sha256": "74ba8eacecda134844500bac93e443f03ea910672ff361a3022d4ecc89da2362"
     },
     {
+      "source": "results/master_20261221/05_classification/controlled_sensitivity_finite/0.80/codenet/all/3407_qwen_decoder.json",
+      "release": "reproducibility/audit_20261221/05_classification/controlled_sensitivity_finite/0.80/codenet/all/3407_qwen_decoder.json",
+      "bytes": 4463,
+      "sha256": "95f9d26061b35046b9ddef7673d33850c7014bf7d1cd8d032e261fa132be1340"
+    },
+    {
+      "source": "results/master_20261221/05_classification/controlled_sensitivity_finite/0.80/codenet/all/3407_qwen_decoder.parquet",
+      "release": "reproducibility/audit_20261221/05_classification/controlled_sensitivity_finite/0.80/codenet/all/3407_qwen_decoder.parquet",
+      "bytes": 160872,
+      "sha256": "75f6771bde9ed9e365ab8b908a7e861387b95fd03aa6338eddf8f52de1323a2e"
+    },
+    {
+      "source": "results/master_20261221/05_classification/controlled_sensitivity_finite/0.80/codenet/all/3407_token_tfidf.json",
+      "release": "reproducibility/audit_20261221/05_classification/controlled_sensitivity_finite/0.80/codenet/all/3407_token_tfidf.json",
+      "bytes": 4467,
+      "sha256": "ed23326f60903034fe1310228cb96e9b1d23f62028166db9cbeed409fc64d956"
+    },
+    {
+      "source": "results/master_20261221/05_classification/controlled_sensitivity_finite/0.80/codenet/all/3407_token_tfidf.parquet",
+      "release": "reproducibility/audit_20261221/05_classification/controlled_sensitivity_finite/0.80/codenet/all/3407_token_tfidf.parquet",
+      "bytes": 161354,
+      "sha256": "abffca58e824eed92b8d3dd3ecc16fa6f41d928d95eda9fd596ee34708a37b52"
+    },
+    {
       "source": "results/master_20261221/05_classification/controlled_sensitivity_finite/0.80/codenet/all/42_normalized45.json",
       "release": "reproducibility/audit_20261221/05_classification/controlled_sensitivity_finite/0.80/codenet/all/42_normalized45.json",
       "bytes": 3967,
@@ -9374,6 +9398,48 @@
       "sha256": "0e17dba8ae574637b40e2f7d542cb204461db92832a24ff79704e781d406514b"
     },
     {
+      "source": "results/master_20261221/05_classification/controlled_sensitivity_finite/0.80/codenet/all/7777_normalized45.json",
+      "release": "reproducibility/audit_20261221/05_classification/controlled_sensitivity_finite/0.80/codenet/all/7777_normalized45.json",
+      "bytes": 4063,
+      "sha256": "e4ee58adde8784ffa32dc2c464c690ab2cf605272d50d0c06f8f09347f2404c2"
+    },
+    {
+      "source": "results/master_20261221/05_classification/controlled_sensitivity_finite/0.80/codenet/all/7777_normalized45.parquet",
+      "release": "reproducibility/audit_20261221/05_classification/controlled_sensitivity_finite/0.80/codenet/all/7777_normalized45.parquet",
+      "bytes": 157755,
+      "sha256": "aed21446c0c1ea0bb3fc09a80e58391339544ea58fcc9c44e8dab8d4574f4d53"
+    },
+    {
+      "source": "results/master_20261221/05_classification/controlled_sensitivity_finite/0.80/codenet/all/7777_qwen_decoder.json",
+      "release": "reproducibility/audit_20261221/05_classification/controlled_sensitivity_finite/0.80/codenet/all/7777_qwen_decoder.json",
+      "bytes": 4467,
+      "sha256": "7a8d156a744b67a4794f1939bd029e7e4f1253f4b578a439b9235c32b154db9c"
+    },
+    {
+      "source": "results/master_20261221/05_classification/controlled_sensitivity_finite/0.80/codenet/all/7777_qwen_decoder.parquet",
+      "release": "reproducibility/audit_20261221/05_classification/controlled_sensitivity_finite/0.80/codenet/all/7777_qwen_decoder.parquet",
+      "bytes": 160651,
+      "sha256": "057f3ef3ae80d44f66abb0899b8e4c2ac8d1bfc784cd408caf929ae17bef27bc"
+    },
+    {
+      "source": "results/master_20261221/05_classification/controlled_sensitivity_finite/0.80/codenet/all/7777_token_tfidf.json",
+      "release": "reproducibility/audit_20261221/05_classification/controlled_sensitivity_finite/0.80/codenet/all/7777_token_tfidf.json",
+      "bytes": 4470,
+      "sha256": "694a253ef8adde76f8653aff933247316e1f0be0fbe31d9df63adddc143f715f"
+    },
+    {
+      "source": "results/master_20261221/05_classification/controlled_sensitivity_finite/0.80/codenet/all/7777_token_tfidf.parquet",
+      "release": "reproducibility/audit_20261221/05_classification/controlled_sensitivity_finite/0.80/codenet/all/7777_token_tfidf.parquet",
+      "bytes": 161389,
+      "sha256": "783afbc6f3719f12bb66418dc65796c3c723b18d8b9a43380ff386fff4b1b103"
+    },
+    {
+      "source": "results/master_20261221/05_classification/controlled_sensitivity_finite/0.80/codenet/all/complete.json",
+      "release": "reproducibility/audit_20261221/05_classification/controlled_sensitivity_finite/0.80/codenet/all/complete.json",
+      "bytes": 1503,
+      "sha256": "e7273ff85c920ee54e42db2f28e0de1a2d0fe2ca1d9faa255d21943eedd3c877"
+    },
+    {
       "source": "results/master_20261221/05_classification/controlled_sensitivity_finite/0.80/codenet/all/configuration.json",
       "release": "reproducibility/audit_20261221/05_classification/controlled_sensitivity_finite/0.80/codenet/all/configuration.json",
       "bytes": 944,
@@ -9384,6 +9450,12 @@
       "release": "reproducibility/audit_20261221/05_classification/controlled_sensitivity_finite/0.80/codenet/all/decoder_matrix.json",
       "bytes": 212,
       "sha256": "7a406613640463620b62e51764c06118f59bb66029c111259e8764eec6a76d13"
+    },
+    {
+      "source": "results/master_20261221/05_classification/controlled_sensitivity_finite/0.80/codenet/all/per_seed.csv",
+      "release": "reproducibility/audit_20261221/05_classification/controlled_sensitivity_finite/0.80/codenet/all/per_seed.csv",
+      "bytes": 3322,
+      "sha256": "853b40f1fb3e518376ee869ecca55640c891fea483ff2944d32ea8dd41a4bfbd"
     },
     {
       "source": "results/master_20261221/05_classification/controlled_sensitivity_finite/0.80/debugbench/all/123_qwen_decoder.json",
@@ -9686,6 +9758,18 @@
       "sha256": "885e6a8665cdb5a9c6b5a3147b63953797de0cca5ecab331128b9a42271e30ae"
     },
     {
+      "source": "results/master_20261221/05_classification/controlled_sensitivity_finite/0.95/codenet/all/2026_qwen_decoder.json",
+      "release": "reproducibility/audit_20261221/05_classification/controlled_sensitivity_finite/0.95/codenet/all/2026_qwen_decoder.json",
+      "bytes": 4082,
+      "sha256": "f460587b9dced7fde92a7d7552a162e5979ba492a9807bf3810a4119bdeaffd5"
+    },
+    {
+      "source": "results/master_20261221/05_classification/controlled_sensitivity_finite/0.95/codenet/all/2026_qwen_decoder.parquet",
+      "release": "reproducibility/audit_20261221/05_classification/controlled_sensitivity_finite/0.95/codenet/all/2026_qwen_decoder.parquet",
+      "bytes": 180288,
+      "sha256": "301bd807896ac2578e98ab4c470826ff3471a90d3c05adad32fafbc2560aab4e"
+    },
+    {
       "source": "results/master_20261221/05_classification/controlled_sensitivity_finite/0.95/codenet/all/2026_token_tfidf.json",
       "release": "reproducibility/audit_20261221/05_classification/controlled_sensitivity_finite/0.95/codenet/all/2026_token_tfidf.json",
       "bytes": 4467,
@@ -9696,6 +9780,42 @@
       "release": "reproducibility/audit_20261221/05_classification/controlled_sensitivity_finite/0.95/codenet/all/2026_token_tfidf.parquet",
       "bytes": 181919,
       "sha256": "0975ab49faa8b5264ec2213928dedf8ad4f70e78c003480abdc3db617acf8710"
+    },
+    {
+      "source": "results/master_20261221/05_classification/controlled_sensitivity_finite/0.95/codenet/all/3407_normalized45.json",
+      "release": "reproducibility/audit_20261221/05_classification/controlled_sensitivity_finite/0.95/codenet/all/3407_normalized45.json",
+      "bytes": 4072,
+      "sha256": "1a5450b8e1baa23015854ea1eb65ac813036c534b777a91837dc5795ccaa023d"
+    },
+    {
+      "source": "results/master_20261221/05_classification/controlled_sensitivity_finite/0.95/codenet/all/3407_normalized45.parquet",
+      "release": "reproducibility/audit_20261221/05_classification/controlled_sensitivity_finite/0.95/codenet/all/3407_normalized45.parquet",
+      "bytes": 333743,
+      "sha256": "505a64e4d1db9e02a472881870cbc84d8bfb19274e9a5a310b2ff0592de83491"
+    },
+    {
+      "source": "results/master_20261221/05_classification/controlled_sensitivity_finite/0.95/codenet/all/3407_qwen_decoder.json",
+      "release": "reproducibility/audit_20261221/05_classification/controlled_sensitivity_finite/0.95/codenet/all/3407_qwen_decoder.json",
+      "bytes": 4090,
+      "sha256": "73a00dfd83a504a85956dac345147203bd9cb9ce10907a8c8497998fe42c3fd5"
+    },
+    {
+      "source": "results/master_20261221/05_classification/controlled_sensitivity_finite/0.95/codenet/all/3407_qwen_decoder.parquet",
+      "release": "reproducibility/audit_20261221/05_classification/controlled_sensitivity_finite/0.95/codenet/all/3407_qwen_decoder.parquet",
+      "bytes": 342545,
+      "sha256": "66030deb7c786eecc1ce5423f0d8919ce8f104e09ad0758f050ae20a900d0c39"
+    },
+    {
+      "source": "results/master_20261221/05_classification/controlled_sensitivity_finite/0.95/codenet/all/3407_token_tfidf.json",
+      "release": "reproducibility/audit_20261221/05_classification/controlled_sensitivity_finite/0.95/codenet/all/3407_token_tfidf.json",
+      "bytes": 4495,
+      "sha256": "6da077aa4366002298b6588ed3b3e259e396afcc9bbb50c9068acd8f407533c4"
+    },
+    {
+      "source": "results/master_20261221/05_classification/controlled_sensitivity_finite/0.95/codenet/all/3407_token_tfidf.parquet",
+      "release": "reproducibility/audit_20261221/05_classification/controlled_sensitivity_finite/0.95/codenet/all/3407_token_tfidf.parquet",
+      "bytes": 342650,
+      "sha256": "6ee4d8cef664cefe7b4994ed4f1bbbfe9c80241bb00a3bfb0c7740bcb8d2a866"
     },
     {
       "source": "results/master_20261221/05_classification/controlled_sensitivity_finite/0.95/codenet/all/42_normalized45.json",
@@ -9732,6 +9852,30 @@
       "release": "reproducibility/audit_20261221/05_classification/controlled_sensitivity_finite/0.95/codenet/all/42_token_tfidf.parquet",
       "bytes": 184105,
       "sha256": "20aac033cf10c17def2b115aae1114709a5331ff1e13621559803c863bffbfd8"
+    },
+    {
+      "source": "results/master_20261221/05_classification/controlled_sensitivity_finite/0.95/codenet/all/7777_normalized45.json",
+      "release": "reproducibility/audit_20261221/05_classification/controlled_sensitivity_finite/0.95/codenet/all/7777_normalized45.json",
+      "bytes": 4066,
+      "sha256": "31e6b3e239cc5e3f25ddd73cbd535d4e1b816155cae4ab3f22b33f30c3561514"
+    },
+    {
+      "source": "results/master_20261221/05_classification/controlled_sensitivity_finite/0.95/codenet/all/7777_normalized45.parquet",
+      "release": "reproducibility/audit_20261221/05_classification/controlled_sensitivity_finite/0.95/codenet/all/7777_normalized45.parquet",
+      "bytes": 180001,
+      "sha256": "32c58937c25ad7fdda3c719f886f39f530b2f0d408e772638cb8c5cf753eed23"
+    },
+    {
+      "source": "results/master_20261221/05_classification/controlled_sensitivity_finite/0.95/codenet/all/7777_token_tfidf.json",
+      "release": "reproducibility/audit_20261221/05_classification/controlled_sensitivity_finite/0.95/codenet/all/7777_token_tfidf.json",
+      "bytes": 4469,
+      "sha256": "f999436660e14e7caaedd057c7633cae5aa117927e66dc7ded1f9eeed9a0db91"
+    },
+    {
+      "source": "results/master_20261221/05_classification/controlled_sensitivity_finite/0.95/codenet/all/7777_token_tfidf.parquet",
+      "release": "reproducibility/audit_20261221/05_classification/controlled_sensitivity_finite/0.95/codenet/all/7777_token_tfidf.parquet",
+      "bytes": 183804,
+      "sha256": "994889f2d2b2fa9ede57f783a299b016f9ae2171e5dcb6bc0f7699a51de7c012"
     },
     {
       "source": "results/master_20261221/05_classification/controlled_sensitivity_finite/0.95/codenet/all/configuration.json",
@@ -18467,7 +18611,7 @@
       "source": "results/master_20261221/17_manuscript/live_embedding_section.json",
       "release": "reproducibility/audit_20261221/17_manuscript/live_embedding_section.json",
       "bytes": 422,
-      "sha256": "398ddabcfc2a8fe1e3ef96df588210b57715023cd8d11480c665a3f9ac8b5bc3"
+      "sha256": "4526c84116580726def71d1e38ae3b515e1e0a6d94a4215105ff698e11558d2c"
     },
     {
       "source": "results/master_20261221/18_reproducibility/released_metric_replay.json",
