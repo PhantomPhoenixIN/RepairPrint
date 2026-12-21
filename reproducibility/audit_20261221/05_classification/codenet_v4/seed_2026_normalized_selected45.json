@@ -1,0 +1,377 @@
+{
+  "configuration": {
+    "extractor": "v4.0-java-float-type-correction",
+    "features_sha256": "0e2bd6ffb8a4fd54d9faff78572b4491f8b9b75807341374b10b21e563dc5429",
+    "seeds": [
+      42,
+      123,
+      2026,
+      3407,
+      7777
+    ],
+    "selector": "training-only constant/correlation .90/coverage-order cap45",
+    "learner": "LogisticRegression(max_iter=600), fixed regularization",
+    "source_sha256": "8e03645eb7cd50fb6fbf19c5848ef73b094807a62665825d6c9c606ea516423e",
+    "analysis": "exploratory version propagation; no test tuning"
+  },
+  "metrics": {
+    "dataset": "codenet",
+    "extractor": "v4.0-java-float-type-correction",
+    "seed": 2026,
+    "method": "normalized_selected45",
+    "n_train": 116840,
+    "n_test": 24759,
+    "dimensions": 45,
+    "macro_f1": 0.14424393159351098,
+    "weighted_f1": 0.21975367244495264,
+    "accuracy": 0.3490447917928834,
+    "balanced_accuracy": 0.1988284884395527,
+    "macro_precision": 0.24632323240777543,
+    "macro_recall": 0.1988284884395527,
+    "mcc": 0.07572566708341347,
+    "previous_v3_macro_f1": 0.14429728989882035,
+    "changed_predictions": 1,
+    "fit_predict_seconds": 3.2634089216589928
+  },
+  "selection": [
+    {
+      "seed": 2026,
+      "method": "normalized_selected45",
+      "coordinate": "parser_error"
+    },
+    {
+      "seed": 2026,
+      "method": "normalized_selected45",
+      "coordinate": "recovery_region"
+    },
+    {
+      "seed": 2026,
+      "method": "normalized_selected45",
+      "coordinate": "missing_node"
+    },
+    {
+      "seed": 2026,
+      "method": "normalized_selected45",
+      "coordinate": "function"
+    },
+    {
+      "seed": 2026,
+      "method": "normalized_selected45",
+      "coordinate": "branch"
+    },
+    {
+      "seed": 2026,
+      "method": "normalized_selected45",
+      "coordinate": "loop"
+    },
+    {
+      "seed": 2026,
+      "method": "normalized_selected45",
+      "coordinate": "break"
+    },
+    {
+      "seed": 2026,
+      "method": "normalized_selected45",
+      "coordinate": "continue"
+    },
+    {
+      "seed": 2026,
+      "method": "normalized_selected45",
+      "coordinate": "switch"
+    },
+    {
+      "seed": 2026,
+      "method": "normalized_selected45",
+      "coordinate": "assignment"
+    },
+    {
+      "seed": 2026,
+      "method": "normalized_selected45",
+      "coordinate": "index"
+    },
+    {
+      "seed": 2026,
+      "method": "normalized_selected45",
+      "coordinate": "attribute"
+    },
+    {
+      "seed": 2026,
+      "method": "normalized_selected45",
+      "coordinate": "call"
+    },
+    {
+      "seed": 2026,
+      "method": "normalized_selected45",
+      "coordinate": "literal_number"
+    },
+    {
+      "seed": 2026,
+      "method": "normalized_selected45",
+      "coordinate": "literal_null"
+    },
+    {
+      "seed": 2026,
+      "method": "normalized_selected45",
+      "coordinate": "add"
+    },
+    {
+      "seed": 2026,
+      "method": "normalized_selected45",
+      "coordinate": "add_store"
+    },
+    {
+      "seed": 2026,
+      "method": "normalized_selected45",
+      "coordinate": "bit_and"
+    },
+    {
+      "seed": 2026,
+      "method": "normalized_selected45",
+      "coordinate": "bit_or"
+    },
+    {
+      "seed": 2026,
+      "method": "normalized_selected45",
+      "coordinate": "bit_xor"
+    },
+    {
+      "seed": 2026,
+      "method": "normalized_selected45",
+      "coordinate": "divide_store"
+    },
+    {
+      "seed": 2026,
+      "method": "normalized_selected45",
+      "coordinate": "equal"
+    },
+    {
+      "seed": 2026,
+      "method": "normalized_selected45",
+      "coordinate": "greater"
+    },
+    {
+      "seed": 2026,
+      "method": "normalized_selected45",
+      "coordinate": "greater_equal"
+    },
+    {
+      "seed": 2026,
+      "method": "normalized_selected45",
+      "coordinate": "left_shift"
+    },
+    {
+      "seed": 2026,
+      "method": "normalized_selected45",
+      "coordinate": "less"
+    },
+    {
+      "seed": 2026,
+      "method": "normalized_selected45",
+      "coordinate": "less_equal"
+    },
+    {
+      "seed": 2026,
+      "method": "normalized_selected45",
+      "coordinate": "logical_and"
+    },
+    {
+      "seed": 2026,
+      "method": "normalized_selected45",
+      "coordinate": "logical_not"
+    },
+    {
+      "seed": 2026,
+      "method": "normalized_selected45",
+      "coordinate": "logical_or"
+    },
+    {
+      "seed": 2026,
+      "method": "normalized_selected45",
+      "coordinate": "multiply"
+    },
+    {
+      "seed": 2026,
+      "method": "normalized_selected45",
+      "coordinate": "multiply_store"
+    },
+    {
+      "seed": 2026,
+      "method": "normalized_selected45",
+      "coordinate": "not_equal"
+    },
+    {
+      "seed": 2026,
+      "method": "normalized_selected45",
+      "coordinate": "remainder"
+    },
+    {
+      "seed": 2026,
+      "method": "normalized_selected45",
+      "coordinate": "right_shift"
+    },
+    {
+      "seed": 2026,
+      "method": "normalized_selected45",
+      "coordinate": "subtract"
+    },
+    {
+      "seed": 2026,
+      "method": "normalized_selected45",
+      "coordinate": "subtract_store"
+    },
+    {
+      "seed": 2026,
+      "method": "normalized_selected45",
+      "coordinate": "assignment_in_loop"
+    },
+    {
+      "seed": 2026,
+      "method": "normalized_selected45",
+      "coordinate": "return_in_loop"
+    },
+    {
+      "seed": 2026,
+      "method": "normalized_selected45",
+      "coordinate": "return_in_branch"
+    },
+    {
+      "seed": 2026,
+      "method": "normalized_selected45",
+      "coordinate": "index_in_branch"
+    },
+    {
+      "seed": 2026,
+      "method": "normalized_selected45",
+      "coordinate": "condition_operators"
+    },
+    {
+      "seed": 2026,
+      "method": "normalized_selected45",
+      "coordinate": "iteration_condition_operators"
+    },
+    {
+      "seed": 2026,
+      "method": "normalized_selected45",
+      "coordinate": "return_operators"
+    },
+    {
+      "seed": 2026,
+      "method": "normalized_selected45",
+      "coordinate": "max_loop_depth"
+    }
+  ],
+  "prediction_sha256": "f5618d5515746acab626bf9cce59b84bcc8272708281cd420c4601c09a78aefe",
+  "class_report": {
+    "seed": 2026,
+    "method": "normalized_selected45",
+    "labels": [
+      "accepted",
+      "compilation_failure",
+      "incorrect_output",
+      "memory_failure",
+      "runtime_failure",
+      "timeout"
+    ],
+    "classes": {
+      "accepted": {
+        "precision": 0.3489827856025039,
+        "recall": 0.927069723245041,
+        "f1-score": 0.5070816008316008,
+        "support": 8419.0
+      },
+      "compilation_failure": {
+        "precision": 0.37403216200119116,
+        "recall": 0.2237263982899893,
+        "f1-score": 0.2799821667409719,
+        "support": 2807.0
+      },
+      "incorrect_output": {
+        "precision": 0.3211009174311927,
+        "recall": 0.029863481228668942,
+        "f1-score": 0.0546448087431694,
+        "support": 5860.0
+      },
+      "memory_failure": {
+        "precision": 0.058823529411764705,
+        "recall": 0.0022271714922048997,
+        "f1-score": 0.004291845493562232,
+        "support": 898.0
+      },
+      "runtime_failure": {
+        "precision": 0.125,
+        "recall": 0.0005512679162072767,
+        "f1-score": 0.0010976948408342481,
+        "support": 3628.0
+      },
+      "timeout": {
+        "precision": 0.25,
+        "recall": 0.009532888465204958,
+        "f1-score": 0.018365472910927456,
+        "support": 3147.0
+      },
+      "accuracy": 0.3490447917928834,
+      "macro avg": {
+        "precision": 0.24632323240777543,
+        "recall": 0.1988284884395527,
+        "f1-score": 0.14424393159351098,
+        "support": 24759.0
+      },
+      "weighted avg": {
+        "precision": 0.2892975991067239,
+        "recall": 0.3490447917928834,
+        "f1-score": 0.21975367244495264,
+        "support": 24759.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        7805,
+        385,
+        183,
+        9,
+        4,
+        33
+      ],
+      [
+        2132,
+        628,
+        34,
+        1,
+        4,
+        8
+      ],
+      [
+        5391,
+        242,
+        175,
+        12,
+        2,
+        38
+      ],
+      [
+        829,
+        49,
+        15,
+        2,
+        1,
+        2
+      ],
+      [
+        3292,
+        261,
+        64,
+        0,
+        2,
+        9
+      ],
+      [
+        2916,
+        114,
+        74,
+        10,
+        3,
+        30
+      ]
+    ]
+  }
+}

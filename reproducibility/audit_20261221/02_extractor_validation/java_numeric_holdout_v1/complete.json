@@ -1,0 +1,23 @@
+{
+  "status": "Completed",
+  "protocol_sha256": "2823d163ae362a8ee331ea5fa0c39aa8bed07403baa6fc539915355e825b3052",
+  "source_digests": {
+    "scripts/master_java_validation.py": "2bd02775afbcb8462f010dc9c605473fc249698ce4e1cb56c541729111869cae",
+    "content/files/RepairPrintJavaOracle.java": "b97b1597cf222b25227d5c68f5b9a3cea3252bd72128a52bac73514fbab0f53f",
+    "src/repairprint/representation_v3.py": "9b0d5d6d8edb0f4df1f4cd91bef981d6435971e6f0be73fdcdcd6f287143d786",
+    "src/repairprint/representation_v3_core.py": "c82a08af94bc350a6fbf61467bed5906efe866c6af0bb7368d50ef536bef9e06",
+    "src/repairprint/representation.py": "f2a87068649135501a1906675b072e68e19da362cc8adf1f777d157ec8a5c5b5",
+    "src/repairprint/representation_v4.py": "d21cd3dd9d714402740574cff99afd00e508976a8fdc61dfbf7915dd3e74beaa"
+  },
+  "outputs": {
+    "javac_stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "selection.csv": "9658a734997d555150f9e8b51faa02c6862faa344dbb801446874421ef8594ee",
+    "javac_counts.tsv": "15d8ef96eda070a296d649045d27803533b63227bedce78fd59de9c0689a4f12",
+    "comparisons.csv": "80082b1d7ac375b8324098cf8b8e83a20404b668ec67eb9c186f739963e3e1d3",
+    "protocol_freeze_93158.hn01.json": "dd3bbe14ea2cabe568cd36287ca61aa4223e5451ddfbf9d75187b1ce0ff039c3",
+    "per_coordinate.csv": "78e43a8b49ae3c2fc15ad8d9711fce2dec6cc1a250ab7dd2eea1f9526eab8741",
+    "summary.json": "06230dbbb9fae4f2ee4cbdeafbbbb76768dd48b28ec7d11ac890dd6bf07ff560",
+    "skipped.csv": "4fd26433420e2122eb542b65d92dd3a80ac300dc48efbca3854591594ebd2cca"
+  },
+  "pbs_job_id": "93158.hn01"
+}

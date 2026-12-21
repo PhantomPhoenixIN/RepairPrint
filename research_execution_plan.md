@@ -34,3 +34,7 @@ Stop a confirmatory family when its frozen eligible population, seeds and budget
 ## Immediate executable work
 
 Read-only PBS audit 93145.hn01 inventories files, validates frozen hashes, runs existing tests, replays v1 endpoints, verifies corrected feature hashes and v2/v3 prediction metrics into a new output root. Next: resolve its errors, adjudicate manuscript inconsistencies, specify independent validation semantics, and lock external/model choices before collecting new outcomes. Do not run `revision_smoke.sh` against original output directories.
+
+## Checkpoint update
+
+The initial audit, new independent Java study, separately frozen numeric holdout, versioned v4 rebuild, primary CodeNet propagation and raw integrity audit have completed. Detailed results, exact PBS IDs and remaining work are in `RESEARCH_CONTEXT.md` and `research_audit.md`. The v4 correction is validated narrowly; it is not a final extractor authority. Eight narrow registry items are marked Completed, with 46 broader tasks still Planned; planning rows and human/external requirements are not empirical results. No unattended execution of those remaining tasks is implied.

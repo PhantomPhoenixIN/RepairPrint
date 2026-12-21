@@ -1,0 +1,46 @@
+{
+  "protocol_sha256": "2823d163ae362a8ee331ea5fa0c39aa8bed07403baa6fc539915355e825b3052",
+  "source_digests": {
+    "scripts/master_java_validation.py": "2bd02775afbcb8462f010dc9c605473fc249698ce4e1cb56c541729111869cae",
+    "content/files/RepairPrintJavaOracle.java": "b97b1597cf222b25227d5c68f5b9a3cea3252bd72128a52bac73514fbab0f53f",
+    "src/repairprint/representation_v3.py": "9b0d5d6d8edb0f4df1f4cd91bef981d6435971e6f0be73fdcdcd6f287143d786",
+    "src/repairprint/representation_v3_core.py": "c82a08af94bc350a6fbf61467bed5906efe866c6af0bb7368d50ef536bef9e06",
+    "src/repairprint/representation.py": "f2a87068649135501a1906675b072e68e19da362cc8adf1f777d157ec8a5c5b5",
+    "src/repairprint/representation_v4.py": "d21cd3dd9d714402740574cff99afd00e508976a8fdc61dfbf7915dd3e74beaa"
+  },
+  "frozen_before_sample_analysis_utc": "2026-12-21T05:21:25.027459+00:00",
+  "protocol": {
+    "protocol_id": "RepairPrint-Java-v4-numeric-independent-holdout-20261221-v1",
+    "analysis_type": "Prospective extractor count check on a separately selected holdout within the already inspected CodeNet cohort; not external confirmatory classification evidence",
+    "extractor_candidate": "v4.0-java-float-type-correction",
+    "population": "CodeNet Java sources excluding the original annotation package and all 500 first javac-study records",
+    "sample_size": 500,
+    "selection_salt": "RepairPrint-java-v4-numeric-holdout-20261221-v1",
+    "exclude_manifests": [
+      "results/master_20261221/02_extractor_validation/java_javac_v1/selection.csv"
+    ],
+    "coordinates": {
+      "literal_number": "int/long/float/double javac LiteralTree; character literals and primitive type keywords excluded. Identical numeric contract to the first javac study."
+    },
+    "oracle": "Unchanged independent RepairPrintJavaOracle using javac parse-only with -proc:none",
+    "endpoints": [
+      "program-level exact numeric count agreement",
+      "count disagreement records",
+      "parse eligibility",
+      "Wilson 95% interval with dependence limitation"
+    ],
+    "exclusions": [
+      "missing source",
+      "javac diagnostic ERROR",
+      "tree-sitter parser_error"
+    ],
+    "stopping": "Process all 500 selected records without outcome-dependent replacement; retain all disagreements",
+    "budget": {
+      "cpu_cores": 1,
+      "host_memory_gb": 8,
+      "gpu_hours": 0,
+      "wall_hours": 1
+    },
+    "scope_limit": "Tests the one numeric-literal correction, not all 70 coordinates, cross-language validity, span accuracy or population defect sensitivity. No protocol amendment after outcomes."
+  }
+}

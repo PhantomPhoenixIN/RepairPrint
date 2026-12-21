@@ -1,0 +1,11 @@
+cohort,seed,training_rows,test_rows,grouped_keys_pass,raw_source_or_fixed_overlap
+public,42,3388,768,True,0
+public,123,3417,739,True,0
+public,2026,3422,734,True,0
+public,3407,3363,793,True,0
+public,7777,3190,966,True,0
+codenet,42,116957,24642,True,0
+codenet,123,117562,24037,True,0
+codenet,2026,116840,24759,True,0
+codenet,3407,97955,43644,True,0
+codenet,7777,117309,24290,True,0

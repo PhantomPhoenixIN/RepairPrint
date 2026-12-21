@@ -1,0 +1,17 @@
+{
+  "status": "Completed",
+  "scope": "Top-level benchmark metadata only; submodules, scenario source archives and tests NOT acquired or executed",
+  "repository": "https://github.com/bugs-dot-jar/bugs-dot-jar.git",
+  "revision": "84107172868b44295d2d7a664ce0f139a48990a3",
+  "checksums": {
+    ".gitmodules": "62edb04fde977cde545495f14d62bb74ffedd67d592f26b6971a4e59fbddfcf0",
+    "README.md": "ae8962ad58ccb1ba9f3f8b5470efcb380a54de28f26aece254ea93a1aed4e73c"
+  },
+  "cached_path": "/var/tmp/pbs.93154.hn01/RepairPrint_metadata_20261221/BugsJar_metadata",
+  "project_path": "/home/swaminathanj/research_artifacts/RepairPrint/content/datasets/BugsJar_metadata",
+  "completed_utc": "2026-12-21T05:16:05.235950+00:00",
+  "pbs_job_id": "93154.hn01",
+  "wall_seconds": 1.3699300959706306,
+  "license_status": "Project/source licenses require separate per-component review; acquisition is not redistribution permission",
+  "outcome_access": "No bug source, labels or tests analyzed for external model selection"
+}

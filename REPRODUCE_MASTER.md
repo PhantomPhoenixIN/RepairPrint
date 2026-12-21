@@ -16,3 +16,15 @@ The audit checks frozen protocol digests, executes original test functions/unitt
 Do **not** use the old `scripts/revision_smoke.sh` as a read-only check: it invokes historical writers, including matrix and figure generation. Preserve old outputs and redirect/reimplement any needed reproduction first.
 
 `installed_cpu_dependencies.csv`, `requirements-cpu-observed.txt`, `environment.json`, file inventory and receipts in the new output directory document the environment actually inspected. An observed lock is not proof of cross-platform compatibility. CUDA 11.8 support, all requested libraries, compiler/build dependencies, dataset/model licenses and complete acquisition manifests need verification before a fresh-host installation is advertised.
+
+## Released prediction replay
+
+The GitHub checkpoint includes the new v4 CodeNet prediction shards and their exact seed/method metadata. With the pinned CPU dependencies, replay their primary metrics without datasets or model weights:
+
+```bash
+OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python scripts/replay_released_metrics.py
+```
+
+This verifies arithmetic and changed-prediction counts for ten fits, not training reproducibility or label validity. GPU preflight was executed on an existing shared worker; its receipt is released with software/hardware metadata. The independent Java protocol, original disagreements, numeric-only heldout results and executed driver source snapshot are preserved. The original first-study driver is in commit `7bec413`; later driver changes add run-specific cache isolation and bounded floating-point confidence intervals.
+
+The separate audit-corrected manuscript compiles from the `paper/` directory with `pdflatex main_master.tex`, `bibtex main_master`, then two further `pdflatex` passes. Required author-generated PDF figures are included. This draft remains scientifically incomplete.

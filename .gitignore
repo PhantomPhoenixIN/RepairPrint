@@ -41,3 +41,4 @@ artifacts/
 !artifacts/invalidated/v1/README.md
 !artifacts/invalidated/v1/protocol.sha256
 *.class
+*.out

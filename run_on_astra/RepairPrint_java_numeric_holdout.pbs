@@ -1,0 +1,26 @@
+#!/bin/bash
+#PBS -N RepairPrint_java_numeric_holdout
+#PBS -q cpuq
+#PBS -l select=1:ncpus=1:mem=8gb
+#PBS -l walltime=01:00:00
+#PBS -l place=free
+set -euo pipefail
+project_root=/home/swaminathanj/research_artifacts/RepairPrint
+cd "$project_root"
+export PYTHONPATH="$project_root/src"
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONUNBUFFERED=1
+next_job="$(qsub -o "$project_root/logs/master_20261221/numeric_successor_${PBS_JOBID}.out" \
+ -e "$project_root/logs/master_20261221/numeric_successor_${PBS_JOBID}.err" \
+ -W "depend=afterany:${PBS_JOBID}" "$project_root/run_on_astra/RepairPrint_java_numeric_holdout.pbs")"
+printf '%s\n' "$next_job" > "$project_root/artifacts/master_numeric_successor_${PBS_JOBID}.txt"
+interrupted=0
+trap 'interrupted=1; exit 143' TERM INT
+finish() {
+ task_exit=$?
+ if [ "$interrupted" -eq 0 ]; then qdel "$next_job" || true; fi
+ exit "$task_exit"
+}
+trap finish EXIT
+"$project_root/.venv/bin/python" "$project_root/scripts/master_java_validation.py" \
+ --protocol "$project_root/research_execution/20261221/02_extractor_validation/java_numeric_holdout_protocol_v1.json" \
+ --output "$project_root/results/master_20261221/02_extractor_validation/java_numeric_holdout_v1" --extractor v4

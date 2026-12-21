@@ -1,0 +1,15 @@
+{
+  "extractor": "v4.0-java-float-type-correction",
+  "features_sha256": "0e2bd6ffb8a4fd54d9faff78572b4491f8b9b75807341374b10b21e563dc5429",
+  "seeds": [
+    42,
+    123,
+    2026,
+    3407,
+    7777
+  ],
+  "selector": "training-only constant/correlation .90/coverage-order cap45",
+  "learner": "LogisticRegression(max_iter=600), fixed regularization",
+  "source_sha256": "8e03645eb7cd50fb6fbf19c5848ef73b094807a62665825d6c9c606ea516423e",
+  "analysis": "exploratory version propagation; no test tuning"
+}

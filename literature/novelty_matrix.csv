@@ -1,0 +1,7 @@
+method,representation_type,inference_information,explicit_characteristics,mechanism_vs_symptom,repair_actions,cross_language,prospective_retrospective,external_validation,human_llm,retrieval,interpretation_localization,uncertainty,cost
+DeepBugs,name embeddings and learned detector,source expression,selected expressions,synthetic pattern classes,none,JavaScript,prospective,pending review,pending review,no,selected expression,pending review,pending review
+BugLab,learned code model,buggy source,targeted edits,synthetic edits,yes,Python,prospective,pending review,no,no,edit site,pending review,pending review
+Defects4J Dissection,patch taxonomy,developer patch,repair patterns,patch patterns,yes,Java,retrospective,pending review,no,archive,repair sites,pending review,pending review
+Getafix,hierarchical edit patterns,source and analyzer report,edit templates,diagnostic categories,yes,Java evaluation,prospective application,pending review,no,pattern matching,repair site,pending review,pending review
+xLoc,learned code model,multilingual source,cross-language control flow,bug labels,none,Python-C,prospective,pending review,no,no,line localization,pending review,pending review
+RepairPrint (design),named source observations,setting-specific,computational probes,separate axes,retrospective,Python Java C C++,matched comparison,planned,planned,planned,source trace,planned,planned

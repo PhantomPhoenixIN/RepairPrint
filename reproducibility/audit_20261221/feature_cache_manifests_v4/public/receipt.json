@@ -1,0 +1,17 @@
+{
+  "extractor_version": "v4.0-java-float-type-correction",
+  "config": {
+    "extractor": "v4.0-java-float-type-correction",
+    "source_sha256": "5ecab0dda744f412a38ee636850e654ce3a3d1957e7ff14bdf5fe3e011f17121",
+    "previous_features_sha256": "086179e0c27a51b0a52d0d2f6854b191881398a3f2329b9f62b7fe77a38c3b95",
+    "implementation_sha256": "d21cd3dd9d714402740574cff99afd00e508976a8fdc61dfbf7915dd3e74beaa",
+    "batch_size": 512
+  },
+  "rows": 4744,
+  "changed_buggy_rows": 0,
+  "changed_delta_rows": 0,
+  "features_sha256": "086179e0c27a51b0a52d0d2f6854b191881398a3f2329b9f62b7fe77a38c3b95",
+  "status": "Completed",
+  "completed_utc": "2026-12-21T05:09:53.247535+00:00",
+  "pbs_job_id": "93151.hn01"
+}

@@ -36,7 +36,7 @@ def wilson(successes, total):
     p = successes / total
     center = (p + z*z/(2*total)) / (1+z*z/total)
     radius = z * math.sqrt(p*(1-p)/total+z*z/(4*total*total)) / (1+z*z/total)
-    return [center-radius, center+radius]
+    return [max(0.0, center-radius), min(1.0, center+radius)]
 
 
 def run_checked(argv):
@@ -49,6 +49,16 @@ def run_checked(argv):
 
 
 def main():
+    global PROTOCOL, OUT, VERSION, extract
+    cli = argparse.ArgumentParser(description=__doc__)
+    cli.add_argument("--protocol", type=Path, default=PROTOCOL)
+    cli.add_argument("--output", type=Path, default=OUT)
+    cli.add_argument("--extractor", choices=("v3", "v4"), default="v3")
+    args = cli.parse_args()
+    PROTOCOL, OUT = args.protocol.resolve(), args.output.resolve()
+    if args.extractor == "v4":
+        from repairprint.representation_v4 import VERSION as version_v4, extract as extract_v4
+        VERSION, extract = version_v4, extract_v4
     OUT.mkdir(parents=True, exist_ok=True)
     lock = (OUT / "run.lock").open("a+")
     fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
@@ -65,6 +75,8 @@ def main():
     sources = [Path(__file__), ROOT / "content/files/RepairPrintJavaOracle.java",
                ROOT / "src/repairprint/representation_v3.py", ROOT / "src/repairprint/representation_v3_core.py",
                ROOT / "src/repairprint/representation.py"]
+    if args.extractor == "v4":
+        sources.append(ROOT / "src/repairprint/representation_v4.py")
     input_digests = {str(p.relative_to(ROOT)): digest(p) for p in sources}
     marker = OUT / "complete.json"
     if marker.exists():
@@ -80,6 +92,9 @@ def main():
     save_json(freeze_path, dict(protocol_sha256=expected, source_digests=input_digests,
               frozen_before_sample_analysis_utc=datetime.now(timezone.utc).isoformat(), protocol=protocol))
     excluded = {r["sample_id"] for r in csv.DictReader((ROOT / "annotation/extractor_v2/sample_manifest.csv").open())}
+    for manifest in protocol.get("exclude_manifests", []):
+        with (ROOT / manifest).open() as handle:
+            excluded.update(row["sample_id"] for row in csv.DictReader(handle))
     k = protocol["sample_size"]
     selected = []
     for batch in pq.ParquetFile(ROOT / "data/processed/codenet/records.parquet").iter_batches(
@@ -87,14 +102,15 @@ def main():
         for row in batch.to_pylist():
             if row["dataset_id"] != "codenet" or row["language"] != "java" or not row["buggy_code"] or row["sample_id"] in excluded:
                 continue
-            rank = int.from_bytes(hashlib.sha256(("RepairPrint-java-javac-20261221-v1:" + row["sample_id"]).encode()).digest(), "big")
+            salt = protocol.get("selection_salt", "RepairPrint-java-javac-20261221-v1")
+            rank = int.from_bytes(hashlib.sha256((salt + ":" + row["sample_id"]).encode()).digest(), "big")
             item = (-rank, row["sample_id"], row["buggy_code"])
             if len(selected) < k:
                 heapq.heappush(selected, item)
             elif item > selected[0]:
                 heapq.heapreplace(selected, item)
     selected.sort(reverse=True)
-    cache = ROOT / "cache/master_20261221/java_oracle"
+    cache = ROOT / "cache/master_20261221" / OUT.name
     cache.mkdir(parents=True, exist_ok=True)
     manifest, filenames = [], []
     for index, (_, sample_id, source) in enumerate(selected):
@@ -120,7 +136,7 @@ def main():
     comparisons, skipped, program_match = [], [], []
     for record, (_, sample_id, source) in zip(manifest, selected):
         counts = oracle[record["filename"]]
-        if set(counts) != set(protocol["coordinates"]):
+        if not set(protocol["coordinates"]).issubset(counts):
             raise RuntimeError("Oracle output lacks predeclared coordinates")
         if any(error for _, error in counts.values()):
             skipped.append(dict(sample_id=sample_id, reason="javac_parse_error"))
@@ -130,7 +146,8 @@ def main():
             skipped.append(dict(sample_id=sample_id, reason="tree_sitter_parse_error"))
             continue
         matches = []
-        for coordinate, (count, _) in counts.items():
+        for coordinate in protocol["coordinates"]:
+            count, _ = counts[coordinate]
             match = observed[coordinate] == count
             matches.append(match)
             comparisons.append(dict(sample_id=sample_id, source_sha256=record["source_sha256"], coordinate=coordinate,
@@ -150,7 +167,7 @@ def main():
     save_json(OUT / "summary.json", dict(extractor=VERSION, selected=len(selected), evaluated_programs=len(program_match),
               skipped=len(skipped), comparisons=len(comparisons), matches=sum(r["match"] for r in comparisons),
               mismatches_by_coordinate=dict(Counter(r["coordinate"] for r in comparisons if not r["match"])),
-              exact_15_coordinate_vector_matches=sum(program_match),
+              checked_coordinate_count=len(protocol["coordinates"]), exact_checked_coordinate_vector_matches=sum(program_match),
               vector_agreement=sum(program_match)/len(program_match) if program_match else None,
               vector_wilson95=wilson(sum(program_match), len(program_match)),
               warning="Existing-cohort exploratory count validation; Wilson intervals assume independent programs and do not account for shared tasks. No span or full-registry validation claimed.",

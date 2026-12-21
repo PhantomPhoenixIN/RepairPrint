@@ -8,7 +8,8 @@ The journal revision is **in progress**, not submission-ready. Original unfavora
 
 ## Navigation
 
-- `paper/main.tex`: existing manuscript; version and consistency corrections pending.
+- `paper/main.tex`: preserved existing manuscript.
+- `paper/main_master.tex` / `paper/main_master.pdf`: audit-corrected draft, including the new Java count study; journal revision incomplete.
 - `src/repairprint/`: original v1, corrected v2, and candidate v3.1 extractors and analyses.
 - `configs/experiments/`: frozen v1/v2 protocols and model revision pins.
 - `experiment_registry.csv`: master task IDs, dependencies and explicit execution status.
@@ -21,3 +22,5 @@ The journal revision is **in progress**, not submission-ready. Original unfavora
 Model weights, private/restricted inputs, raw datasets and machine-local caches are excluded from Git. Dataset/model manifests must give exact versions, checksums, licensing and acquisition instructions. Their presence in a working directory does not establish redistribution permission.
 
 The project currently relies on local CPU and GPU environments. A fresh-host reproduction has not yet passed; the observed CPU lock alone is not a complete GPU installation specification.
+
+The 2026-12-21 independent javac check exposed a numeric-literal bug in v3.1. Candidate v4 removes Java primitive `float` type tokens from that coordinate; a separate holdout matched all 492 eligible numeric counts. Original versions and negative outcomes remain preserved. This narrow check does not certify full extractor validity. See `research_execution/20261221/02_extractor_validation/java_disagreement_review.md`.

@@ -1,5 +1,6 @@
 """Resumable chunked feature rebuild for the separately versioned numeric fix."""
 from datetime import datetime, timezone
+import fcntl
 import hashlib
 import json
 import logging
@@ -24,6 +25,8 @@ def run(cohort):
     old = ROOT / f"data/processed_v3/{cohort}/features.parquet"
     out = ROOT / f"data/processed_v4/{cohort}"
     out.mkdir(parents=True, exist_ok=True)
+    run_lock = (out / "run.lock").open("a+")
+    fcntl.flock(run_lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
     feature_path = out / "features.parquet"
     current_config = dict(extractor=VERSION, source_sha256=digest(source), previous_features_sha256=digest(old),
                           implementation_sha256=digest(ROOT / "src/repairprint/representation_v4.py"), batch_size=512)

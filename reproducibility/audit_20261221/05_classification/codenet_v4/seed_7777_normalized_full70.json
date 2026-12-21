@@ -1,0 +1,502 @@
+{
+  "configuration": {
+    "extractor": "v4.0-java-float-type-correction",
+    "features_sha256": "0e2bd6ffb8a4fd54d9faff78572b4491f8b9b75807341374b10b21e563dc5429",
+    "seeds": [
+      42,
+      123,
+      2026,
+      3407,
+      7777
+    ],
+    "selector": "training-only constant/correlation .90/coverage-order cap45",
+    "learner": "LogisticRegression(max_iter=600), fixed regularization",
+    "source_sha256": "8e03645eb7cd50fb6fbf19c5848ef73b094807a62665825d6c9c606ea516423e",
+    "analysis": "exploratory version propagation; no test tuning"
+  },
+  "metrics": {
+    "dataset": "codenet",
+    "extractor": "v4.0-java-float-type-correction",
+    "seed": 7777,
+    "method": "normalized_full70",
+    "n_train": 117309,
+    "n_test": 24290,
+    "dimensions": 70,
+    "macro_f1": 0.14493152363442438,
+    "weighted_f1": 0.22845957072421394,
+    "accuracy": 0.3586249485384932,
+    "balanced_accuracy": 0.19743253302223526,
+    "macro_precision": 0.23500801392740892,
+    "macro_recall": 0.19743253302223526,
+    "mcc": 0.068970002619871,
+    "previous_v3_macro_f1": 0.14487962976339394,
+    "changed_predictions": 14,
+    "fit_predict_seconds": 9.050492897629738
+  },
+  "selection": [
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "function"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "branch"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "loop"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "break"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "continue"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "switch"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "assignment"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "declaration"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "compound_assignment"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "update_expression"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "parameter"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "index"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "attribute"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "call"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "arguments"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "literal_number"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "literal_null"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "return"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "yield"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "exception_raise"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "exception_handler"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "try"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "finally"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "with"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "assert"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "add"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "add_store"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "bit_and"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "bit_or"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "bit_xor"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "c_division"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "cpp_division"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "decrement"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "divide_store"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "equal"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "greater"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "greater_equal"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "increment"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "java_division"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "left_shift"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "less"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "less_equal"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "logical_and"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "logical_not"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "logical_or"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "multiply"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "multiply_store"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "not_equal"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "python_floor_division"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "python_true_division"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "remainder"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "right_shift"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "store"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "subtract"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "subtract_store"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "index_in_loop"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "assignment_in_loop"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "compound_in_loop"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "break_in_loop"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "return_in_loop"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "return_in_branch"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "index_in_branch"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "condition_operators"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "iteration_condition_operators"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "return_operators"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "max_loop_depth"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "adjusted_iteration_extent"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "parser_error"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "recovery_region"
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "coordinate": "missing_node"
+    }
+  ],
+  "prediction_sha256": "705de6f4b33d46163e05e0a1ee07b05921814080c9cd283c5f646383cefb5d8a",
+  "class_report": {
+    "seed": 7777,
+    "method": "normalized_full70",
+    "labels": [
+      "accepted",
+      "compilation_failure",
+      "incorrect_output",
+      "memory_failure",
+      "runtime_failure",
+      "timeout"
+    ],
+    "classes": {
+      "accepted": {
+        "precision": 0.36200520476647036,
+        "recall": 0.9218695500523195,
+        "f1-score": 0.5198662470495673,
+        "support": 8601.0
+      },
+      "compilation_failure": {
+        "precision": 0.36040914560770154,
+        "recall": 0.22259383128948346,
+        "f1-score": 0.27521249712841717,
+        "support": 2691.0
+      },
+      "incorrect_output": {
+        "precision": 0.2744360902255639,
+        "recall": 0.02624955052139518,
+        "f1-score": 0.04791598293403348,
+        "support": 5562.0
+      },
+      "memory_failure": {
+        "precision": 0.07407407407407407,
+        "recall": 0.0026490066225165563,
+        "f1-score": 0.005115089514066497,
+        "support": 755.0
+      },
+      "runtime_failure": {
+        "precision": 0.11764705882352941,
+        "recall": 0.0005571030640668524,
+        "f1-score": 0.0011089548100914888,
+        "support": 3590.0
+      },
+      "timeout": {
+        "precision": 0.2214765100671141,
+        "recall": 0.010676156583629894,
+        "f1-score": 0.020370370370370372,
+        "support": 3091.0
+      },
+      "accuracy": 0.3586249485384932,
+      "macro avg": {
+        "precision": 0.23500801392740892,
+        "recall": 0.19743253302223526,
+        "f1-score": 0.14493152363442438,
+        "support": 24290.0
+      },
+      "weighted avg": {
+        "precision": 0.27882849199593124,
+        "recall": 0.3586249485384932,
+        "f1-score": 0.22845957072421394,
+        "support": 24290.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        7929,
+        449,
+        176,
+        7,
+        2,
+        38
+      ],
+      [
+        2039,
+        599,
+        34,
+        3,
+        5,
+        11
+      ],
+      [
+        5126,
+        237,
+        146,
+        6,
+        4,
+        43
+      ],
+      [
+        684,
+        34,
+        25,
+        2,
+        2,
+        8
+      ],
+      [
+        3274,
+        219,
+        78,
+        1,
+        2,
+        16
+      ],
+      [
+        2851,
+        124,
+        73,
+        8,
+        2,
+        33
+      ]
+    ]
+  }
+}

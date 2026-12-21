@@ -1,0 +1,24 @@
+{
+  "status": "Completed",
+  "raw_digest_mismatches": 0,
+  "split_checks": 10,
+  "cross_cohort_aliases": 0,
+  "components": {
+    "public": 791,
+    "codenet": 3181
+  },
+  "largest_component": {
+    "public": 84,
+    "codenet": 36405
+  },
+  "alias_crossings_by_kind": {},
+  "wall_seconds": 19.024971455335617,
+  "cpu_seconds": 19.635061999999998,
+  "peak_rss_kib": 1584440,
+  "gpu_hours": 0,
+  "generated_tokens": 0,
+  "completed_utc": "2026-12-21T05:18:34.849565+00:00",
+  "pbs_job_id": "93156.hn01",
+  "scope": "Existing raw/fixed/pair digests, recorded normalized aliases, component/native metadata and primary split checks only",
+  "open": "New CodeNet near-duplicate verification, normalized fixed-source re-extraction, author/project/trajectory equivalence and pretrained contamination are not established"
+}

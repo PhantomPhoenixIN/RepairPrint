@@ -1,0 +1,27 @@
+{
+  "extractor": "v4.0-java-float-type-correction",
+  "selected": 500,
+  "evaluated_programs": 492,
+  "skipped": 8,
+  "comparisons": 492,
+  "matches": 492,
+  "mismatches_by_coordinate": {},
+  "checked_coordinate_count": 1,
+  "exact_checked_coordinate_vector_matches": 492,
+  "vector_agreement": 1.0,
+  "vector_wilson95": [
+    0.9922526469855293,
+    1.0000000000000002
+  ],
+  "warning": "Existing-cohort exploratory count validation; Wilson intervals assume independent programs and do not account for shared tasks. No span or full-registry validation claimed.",
+  "start_utc": "2026-12-21T05:21:25.025231+00:00",
+  "end_utc": "2026-12-21T05:21:36.310305+00:00",
+  "wall_seconds": 11.285097159445286,
+  "parent_cpu_seconds": 3.556986,
+  "parent_peak_rss_kib": 234296,
+  "child_resource_attribution": "not measured separately; do not interpret parent RSS as combined peak",
+  "gpu_hours": 0,
+  "processed_examples": 500,
+  "generated_tokens": 0,
+  "protocol_sha256": "2823d163ae362a8ee331ea5fa0c39aa8bed07403baa6fc539915355e825b3052"
+}

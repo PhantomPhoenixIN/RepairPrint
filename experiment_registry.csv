@@ -4,7 +4,7 @@ AUD02,01_audit,Reproduce frozen and corrected reported endpoints from per-instan
 AUD03,01_audit,"Adjudicate every manuscript claim, table, caption and included appendix",Planned,AUD02,CPU/research review,,,,not_assumed
 EXT01,02_extractor_validation,Specify all 70 coordinate count/span/NA/recovery semantics before new validation,Planned,AUD01,CPU/research review,,,,not_assumed
 EXT02,02_extractor_validation,Complete 12-case applicability grid for every supported feature-language combination,Planned,EXT01,CPU,,,,not_assumed
-EXT03,02_extractor_validation,Independent parser checks on hundreds of real sources per supported language; malformed sources separately,Running,EXT01,CPU,Java 15-coordinate study completed on 482 programs (93149); other languages/full registry remain open,,,not_assumed
+EXT03,02_extractor_validation,Independent parser checks on hundreds of real sources per supported language; malformed sources separately,Planned,EXT01,CPU,Java 15-coordinate study completed on 482 programs (93149); other languages/full registry remain open,,Narrow substudy complete; broader required family remains unexecuted,not_assumed
 EXT04,02_extractor_validation,Prepare blinded annotation package; genuine expert annotation and adjudication if available,Planned,EXT01,external human requirement,,,,not_assumed
 EXT05,02_extractor_validation,Freeze final authoritative extractor only after validation; rebuild affected caches and compare versions,Planned,EXT02;EXT03,CPU,,,,not_assumed
 DAT01,03_data_integrity,"Verify provenance, exact versions, licenses, transformations and native label semantics",Planned,AUD01,CPU/web,,,,not_assumed
@@ -40,10 +40,16 @@ STA01,14_statistics,Timestamp/hash analysis protocol; mark old populations explo
 STA02,14_statistics,"Paired group inference, seed decomposition, family-wise multiplicity, effect sizes and limits",Planned,CLS04;RET02;APR02,CPU,,,,not_assumed
 QUAL01,15_qualitative_analysis,"Complete original 180-case coding with evidence, inclusion rules and uncertainty",Planned,AUD03,research review,,,,not_assumed
 QUAL02,15_qualitative_analysis,Independent expert coding/agreement only if real annotators available,Planned,QUAL01,external human requirement,,,,not_assumed
-EFF01,16_efficiency,Resource instrumented pilots and hardware preflight inside actual allocations,Running,AUD01,CPU/GPU,Shared worker 93054 GPU preflight completed; experiment-specific pilots remain,,,not_assumed
+EFF01,16_efficiency,Resource instrumented pilots and hardware preflight inside actual allocations,Planned,AUD01,CPU/GPU,Shared worker 93054 GPU preflight completed; experiment-specific pilots remain,,Narrow substudy complete; broader required family remains unexecuted,not_assumed
 EFF02,16_efficiency,Matched repeated extraction/training/embedding/retrieval/generation cost studies,Planned,EFF01;REP03,CPU/GPU,,,,not_assumed
 MAN01,17_manuscript,Restructure journal manuscript around observability and conditional downstream utility,Planned,AUD03;STA02;QUAL01,research review,,,,not_assumed
 MAN02,17_manuscript,"Verify bibliography/novelty, all numerical claims, generated figures and independent critique",Planned,MAN01,CPU/web/research review,,,,not_assumed
 REC01,18_reproducibility,"Portable pinned CPU/GPU environments, compilers, licenses, models and dataset acquisition manifests",Planned,DAT01,CPU/web,,,,not_assumed
 REC02,18_reproducibility,"Detached scheduler, resume interruption tests, shared GPU pool and two-hour controller integration",Planned,AUD01,CPU/GPU,,,,not_assumed
 REC03,18_reproducibility,Clean-room reproduction and GitHub release of redistributable artifacts,Planned,REC01;MAN02,CPU/GPU,,,,not_assumed
+EXT03_JAVA001,02_extractor_validation,Independent javac 15-coordinate check on 500 selected Java sources,Completed,,CPU,results/master_20261221/02_extractor_validation/java_javac_v1/complete.json,0,Narrow scope only; parent acceptance gate remains open,fresh_execution
+EXT03_NUMERIC001,02_extractor_validation,Separately selected numeric-only v4 Java holdout,Completed,,CPU,results/master_20261221/02_extractor_validation/java_numeric_holdout_v1/complete.json,0,Narrow scope only; parent acceptance gate remains open,fresh_execution
+EXT05_V4_CACHE,02_extractor_validation,Versioned v4 narrow numeric correction and full cache rebuild,Completed,,CPU,results/master_20261221/02_extractor_validation/v4_rebuild_receipt.json,0,Narrow scope only; parent acceptance gate remains open,fresh_execution
+CLS01_V4_PRIMARY,05_classification,Five-seed CodeNet selected/full primary propagation and exact buckets,Completed,,CPU,results/master_20261221/05_classification/codenet_v4/receipt.json,0,Narrow scope only; parent acceptance gate remains open,fresh_execution
+DAT02_DIGEST,03_data_integrity,"Raw/fixed/pair digest, recorded alias, component and primary split audit",Completed,,CPU,results/master_20261221/03_data_integrity/record_audit/summary.json,0,Narrow scope only; parent acceptance gate remains open,fresh_execution
+REAL02_METADATA,10_real_world_validation,ManyBugs and Bugs.jar top-level metadata acquisition only,Completed,,CPU,results/master_20261221/03_data_integrity/BugsJar_metadata.json,0,Narrow scope only; parent acceptance gate remains open,fresh_execution

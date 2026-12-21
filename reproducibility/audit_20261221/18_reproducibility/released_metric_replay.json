@@ -1,0 +1,87 @@
+{
+  "status": "Completed",
+  "checked_fits": 10,
+  "checks": [
+    {
+      "seed": 42,
+      "method": "normalized_selected45",
+      "rows": 24642,
+      "macro_f1": 0.14403832284458867,
+      "previous_v3_macro_f1": 0.14404605725688033,
+      "changed_predictions": 2
+    },
+    {
+      "seed": 42,
+      "method": "normalized_full70",
+      "rows": 24642,
+      "macro_f1": 0.14578783910508092,
+      "previous_v3_macro_f1": 0.14581824079287112,
+      "changed_predictions": 14
+    },
+    {
+      "seed": 123,
+      "method": "normalized_selected45",
+      "rows": 24037,
+      "macro_f1": 0.1402203318767517,
+      "previous_v3_macro_f1": 0.14022779486903614,
+      "changed_predictions": 4
+    },
+    {
+      "seed": 123,
+      "method": "normalized_full70",
+      "rows": 24037,
+      "macro_f1": 0.14177419186416024,
+      "previous_v3_macro_f1": 0.1422752446596021,
+      "changed_predictions": 36
+    },
+    {
+      "seed": 2026,
+      "method": "normalized_selected45",
+      "rows": 24759,
+      "macro_f1": 0.144243931593511,
+      "previous_v3_macro_f1": 0.14429728989882035,
+      "changed_predictions": 1
+    },
+    {
+      "seed": 2026,
+      "method": "normalized_full70",
+      "rows": 24759,
+      "macro_f1": 0.14753569696835894,
+      "previous_v3_macro_f1": 0.14752633575049634,
+      "changed_predictions": 25
+    },
+    {
+      "seed": 3407,
+      "method": "normalized_selected45",
+      "rows": 43644,
+      "macro_f1": 0.14456976387381512,
+      "previous_v3_macro_f1": 0.1446164447912763,
+      "changed_predictions": 6
+    },
+    {
+      "seed": 3407,
+      "method": "normalized_full70",
+      "rows": 43644,
+      "macro_f1": 0.14858672037313228,
+      "previous_v3_macro_f1": 0.14869385045485312,
+      "changed_predictions": 42
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_selected45",
+      "rows": 24290,
+      "macro_f1": 0.14338337503531393,
+      "previous_v3_macro_f1": 0.1435085890526975,
+      "changed_predictions": 4
+    },
+    {
+      "seed": 7777,
+      "method": "normalized_full70",
+      "rows": 24290,
+      "macro_f1": 0.14493152363442438,
+      "previous_v3_macro_f1": 0.14487962976339394,
+      "changed_predictions": 14
+    }
+  ],
+  "scope": "Arithmetic replay from released task predictions; not model retraining or scientific label validation"
+}

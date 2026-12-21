@@ -1,0 +1,11 @@
+{
+  "status": "Completed",
+  "wall_seconds": 757.1625892221928,
+  "cpu_seconds": 741.7369640000001,
+  "peak_host_rss_kib": 385088,
+  "gpu_hours": 0,
+  "generated_tokens": 0,
+  "extractor": "v4.0-java-float-type-correction",
+  "pbs_job_id": "93151.hn01",
+  "limitation": "Feature rebuild only; downstream propagation remains required"
+}

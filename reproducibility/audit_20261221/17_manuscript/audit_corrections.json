@@ -1,0 +1,12 @@
+{
+  "original_source_sha256": "450a59380f42a5d816772818e2b613a813b464d60eaa80356dba88ec9385c59f",
+  "revised_source_sha256": "07955e087d88844c3375878b564391441633252bc39e34e934598b13f6c6cac6",
+  "changes": [
+    "New source/PDF stem; original manuscript unchanged",
+    "Explicit historical extractor provenance",
+    "Consistent half-up multilingual table rounding",
+    "Stale Lang-6 trigger statement corrected from recorded v3 evidence",
+    "Submission-incomplete status retained"
+  ],
+  "remaining": "All scientific acceptance gates and full atomic claim audit remain open"
+}

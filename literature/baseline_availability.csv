@@ -1,0 +1,11 @@
+method,source,observed_availability,execution
+DeepBugs,https://github.com/michaelpradel/DeepBugs,official repository verified,pending JavaScript support
+BugLab,https://github.com/microsoft/neurips21-self-supervised-bug-detection-and-repair,official repository verified,pending
+Defects4J Dissection,https://github.com/program-repair/defects4j-dissection,official repository verified,pending
+Codeflaws,https://github.com/codeflaws/codeflaws,official repository verified,pending
+HumanEvalFix,https://github.com/bigcode-project/octopack,official repository verified,data acquisition
+DebugBench,https://aclanthology.org/2024.findings-acl.247/,primary paper verified,data acquisition
+Getafix,https://arxiv.org/abs/1902.06111,primary paper verified,pending
+FixMiner,https://arxiv.org/abs/1810.01791,primary paper verified,pending
+CCBERT,https://arxiv.org/abs/2309.15474,primary paper verified,pending
+xLoc,https://chapering.github.io/pubs/fse24haoran.pdf,author manuscript verified,pending

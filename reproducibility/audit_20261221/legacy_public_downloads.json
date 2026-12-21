@@ -1,0 +1,22 @@
+{
+  "humanevalpack-python.parquet": {
+    "url": "https://huggingface.co/datasets/bigcode/humanevalpack/resolve/1a9ac0260531f178a2c5b35790c8ce2d76b6555a/python/test/0000.parquet",
+    "revision": "1a9ac0260531f178a2c5b35790c8ce2d76b6555a",
+    "sha256": "ed5f15d789156e21222bfcd556c425a39042355c84ae1e8b058abd6a3d7f8075"
+  },
+  "humanevalpack-java.parquet": {
+    "url": "https://huggingface.co/datasets/bigcode/humanevalpack/resolve/1a9ac0260531f178a2c5b35790c8ce2d76b6555a/java/test/0000.parquet",
+    "revision": "1a9ac0260531f178a2c5b35790c8ce2d76b6555a",
+    "sha256": "0be942d715894e3b350149f1cde6593e95eda495aa4bd1750f09428c0b3e3e9c"
+  },
+  "humanevalpack-cpp.parquet": {
+    "url": "https://huggingface.co/datasets/bigcode/humanevalpack/resolve/1a9ac0260531f178a2c5b35790c8ce2d76b6555a/cpp/test/0000.parquet",
+    "revision": "1a9ac0260531f178a2c5b35790c8ce2d76b6555a",
+    "sha256": "fd2eed15063bf883952fb3b0a23a372eeaa9b9e58932a496667a0c2595145779"
+  },
+  "DebugBench-default.parquet": {
+    "url": "https://huggingface.co/datasets/Rtian/DebugBench/resolve/9806535e4bc7f6b64caf672ab7104861e419c726/default/test/0000.parquet",
+    "revision": "9806535e4bc7f6b64caf672ab7104861e419c726",
+    "sha256": "23afe16496e7a17c8c8f0be38f65d69805197629ea78e1474c80238af7270e66"
+  }
+}

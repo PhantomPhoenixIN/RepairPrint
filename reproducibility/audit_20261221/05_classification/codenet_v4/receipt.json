@@ -1,0 +1,29 @@
+{
+  "status": "Completed",
+  "configuration": {
+    "extractor": "v4.0-java-float-type-correction",
+    "features_sha256": "0e2bd6ffb8a4fd54d9faff78572b4491f8b9b75807341374b10b21e563dc5429",
+    "seeds": [
+      42,
+      123,
+      2026,
+      3407,
+      7777
+    ],
+    "selector": "training-only constant/correlation .90/coverage-order cap45",
+    "learner": "LogisticRegression(max_iter=600), fixed regularization",
+    "source_sha256": "8e03645eb7cd50fb6fbf19c5848ef73b094807a62665825d6c9c606ea516423e",
+    "analysis": "exploratory version propagation; no test tuning"
+  },
+  "fits": 10,
+  "eligible_rows": 141599,
+  "started_utc": "2026-12-21T05:22:22.268931+00:00",
+  "completed_utc": "2026-12-21T05:24:28.596964+00:00",
+  "wall_seconds": 126.32805851846933,
+  "cpu_seconds": 126.332307,
+  "peak_host_rss_kib": 2517336,
+  "gpu_hours": 0,
+  "generated_tokens": 0,
+  "pbs_job_id": "93153.hn01",
+  "limitations": "Narrow fixed-learner propagation only; broader version-dependent secondary controls and transfer remain open"
+}

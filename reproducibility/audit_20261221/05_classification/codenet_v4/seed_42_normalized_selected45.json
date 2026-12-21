@@ -1,0 +1,377 @@
+{
+  "configuration": {
+    "extractor": "v4.0-java-float-type-correction",
+    "features_sha256": "0e2bd6ffb8a4fd54d9faff78572b4491f8b9b75807341374b10b21e563dc5429",
+    "seeds": [
+      42,
+      123,
+      2026,
+      3407,
+      7777
+    ],
+    "selector": "training-only constant/correlation .90/coverage-order cap45",
+    "learner": "LogisticRegression(max_iter=600), fixed regularization",
+    "source_sha256": "8e03645eb7cd50fb6fbf19c5848ef73b094807a62665825d6c9c606ea516423e",
+    "analysis": "exploratory version propagation; no test tuning"
+  },
+  "metrics": {
+    "dataset": "codenet",
+    "extractor": "v4.0-java-float-type-correction",
+    "seed": 42,
+    "method": "normalized_selected45",
+    "n_train": 116957,
+    "n_test": 24642,
+    "dimensions": 45,
+    "macro_f1": 0.1440383228445887,
+    "weighted_f1": 0.22508053910074016,
+    "accuracy": 0.35601818034250465,
+    "balanced_accuracy": 0.1984259889897244,
+    "macro_precision": 0.20404733710492606,
+    "macro_recall": 0.1984259889897244,
+    "mcc": 0.0773152821166001,
+    "previous_v3_macro_f1": 0.14404605725688033,
+    "changed_predictions": 2,
+    "fit_predict_seconds": 3.339774787425995
+  },
+  "selection": [
+    {
+      "seed": 42,
+      "method": "normalized_selected45",
+      "coordinate": "parser_error"
+    },
+    {
+      "seed": 42,
+      "method": "normalized_selected45",
+      "coordinate": "recovery_region"
+    },
+    {
+      "seed": 42,
+      "method": "normalized_selected45",
+      "coordinate": "missing_node"
+    },
+    {
+      "seed": 42,
+      "method": "normalized_selected45",
+      "coordinate": "function"
+    },
+    {
+      "seed": 42,
+      "method": "normalized_selected45",
+      "coordinate": "branch"
+    },
+    {
+      "seed": 42,
+      "method": "normalized_selected45",
+      "coordinate": "loop"
+    },
+    {
+      "seed": 42,
+      "method": "normalized_selected45",
+      "coordinate": "break"
+    },
+    {
+      "seed": 42,
+      "method": "normalized_selected45",
+      "coordinate": "continue"
+    },
+    {
+      "seed": 42,
+      "method": "normalized_selected45",
+      "coordinate": "switch"
+    },
+    {
+      "seed": 42,
+      "method": "normalized_selected45",
+      "coordinate": "assignment"
+    },
+    {
+      "seed": 42,
+      "method": "normalized_selected45",
+      "coordinate": "index"
+    },
+    {
+      "seed": 42,
+      "method": "normalized_selected45",
+      "coordinate": "attribute"
+    },
+    {
+      "seed": 42,
+      "method": "normalized_selected45",
+      "coordinate": "call"
+    },
+    {
+      "seed": 42,
+      "method": "normalized_selected45",
+      "coordinate": "literal_number"
+    },
+    {
+      "seed": 42,
+      "method": "normalized_selected45",
+      "coordinate": "literal_null"
+    },
+    {
+      "seed": 42,
+      "method": "normalized_selected45",
+      "coordinate": "add"
+    },
+    {
+      "seed": 42,
+      "method": "normalized_selected45",
+      "coordinate": "add_store"
+    },
+    {
+      "seed": 42,
+      "method": "normalized_selected45",
+      "coordinate": "bit_and"
+    },
+    {
+      "seed": 42,
+      "method": "normalized_selected45",
+      "coordinate": "bit_or"
+    },
+    {
+      "seed": 42,
+      "method": "normalized_selected45",
+      "coordinate": "bit_xor"
+    },
+    {
+      "seed": 42,
+      "method": "normalized_selected45",
+      "coordinate": "divide_store"
+    },
+    {
+      "seed": 42,
+      "method": "normalized_selected45",
+      "coordinate": "equal"
+    },
+    {
+      "seed": 42,
+      "method": "normalized_selected45",
+      "coordinate": "greater"
+    },
+    {
+      "seed": 42,
+      "method": "normalized_selected45",
+      "coordinate": "greater_equal"
+    },
+    {
+      "seed": 42,
+      "method": "normalized_selected45",
+      "coordinate": "left_shift"
+    },
+    {
+      "seed": 42,
+      "method": "normalized_selected45",
+      "coordinate": "less"
+    },
+    {
+      "seed": 42,
+      "method": "normalized_selected45",
+      "coordinate": "less_equal"
+    },
+    {
+      "seed": 42,
+      "method": "normalized_selected45",
+      "coordinate": "logical_and"
+    },
+    {
+      "seed": 42,
+      "method": "normalized_selected45",
+      "coordinate": "logical_not"
+    },
+    {
+      "seed": 42,
+      "method": "normalized_selected45",
+      "coordinate": "logical_or"
+    },
+    {
+      "seed": 42,
+      "method": "normalized_selected45",
+      "coordinate": "multiply"
+    },
+    {
+      "seed": 42,
+      "method": "normalized_selected45",
+      "coordinate": "multiply_store"
+    },
+    {
+      "seed": 42,
+      "method": "normalized_selected45",
+      "coordinate": "not_equal"
+    },
+    {
+      "seed": 42,
+      "method": "normalized_selected45",
+      "coordinate": "remainder"
+    },
+    {
+      "seed": 42,
+      "method": "normalized_selected45",
+      "coordinate": "right_shift"
+    },
+    {
+      "seed": 42,
+      "method": "normalized_selected45",
+      "coordinate": "subtract"
+    },
+    {
+      "seed": 42,
+      "method": "normalized_selected45",
+      "coordinate": "subtract_store"
+    },
+    {
+      "seed": 42,
+      "method": "normalized_selected45",
+      "coordinate": "assignment_in_loop"
+    },
+    {
+      "seed": 42,
+      "method": "normalized_selected45",
+      "coordinate": "return_in_loop"
+    },
+    {
+      "seed": 42,
+      "method": "normalized_selected45",
+      "coordinate": "return_in_branch"
+    },
+    {
+      "seed": 42,
+      "method": "normalized_selected45",
+      "coordinate": "index_in_branch"
+    },
+    {
+      "seed": 42,
+      "method": "normalized_selected45",
+      "coordinate": "condition_operators"
+    },
+    {
+      "seed": 42,
+      "method": "normalized_selected45",
+      "coordinate": "iteration_condition_operators"
+    },
+    {
+      "seed": 42,
+      "method": "normalized_selected45",
+      "coordinate": "return_operators"
+    },
+    {
+      "seed": 42,
+      "method": "normalized_selected45",
+      "coordinate": "max_loop_depth"
+    }
+  ],
+  "prediction_sha256": "2f993db6f0f8f935aa3940b332cadde6856762ba3ac0741e323362e613ffcd6f",
+  "class_report": {
+    "seed": 42,
+    "method": "normalized_selected45",
+    "labels": [
+      "accepted",
+      "compilation_failure",
+      "incorrect_output",
+      "memory_failure",
+      "runtime_failure",
+      "timeout"
+    ],
+    "classes": {
+      "accepted": {
+        "precision": 0.35858313079485105,
+        "recall": 0.930506890913338,
+        "f1-score": 0.5176738141650422,
+        "support": 8562.0
+      },
+      "compilation_failure": {
+        "precision": 0.36988737403675165,
+        "recall": 0.22333571939871152,
+        "f1-score": 0.27850926132559695,
+        "support": 2794.0
+      },
+      "incorrect_output": {
+        "precision": 0.29766536964980544,
+        "recall": 0.026109215017064848,
+        "f1-score": 0.048007530593034205,
+        "support": 5860.0
+      },
+      "memory_failure": {
+        "precision": 0.05,
+        "recall": 0.0012738853503184713,
+        "f1-score": 0.002484472049689441,
+        "support": 785.0
+      },
+      "runtime_failure": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 3640.0
+      },
+      "timeout": {
+        "precision": 0.14814814814814814,
+        "recall": 0.009330223258913695,
+        "f1-score": 0.01755485893416928,
+        "support": 3001.0
+      },
+      "accuracy": 0.35601818034250465,
+      "macro avg": {
+        "precision": 0.20404733710492606,
+        "recall": 0.1984259889897244,
+        "f1-score": 0.1440383228445887,
+        "support": 24642.0
+      },
+      "weighted avg": {
+        "precision": 0.25695218519863045,
+        "recall": 0.35601818034250465,
+        "f1-score": 0.22508053910074016,
+        "support": 24642.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        7967,
+        374,
+        144,
+        4,
+        4,
+        69
+      ],
+      [
+        2105,
+        624,
+        45,
+        0,
+        4,
+        16
+      ],
+      [
+        5363,
+        279,
+        153,
+        11,
+        4,
+        50
+      ],
+      [
+        717,
+        37,
+        21,
+        1,
+        1,
+        8
+      ],
+      [
+        3276,
+        269,
+        76,
+        1,
+        0,
+        18
+      ],
+      [
+        2790,
+        104,
+        75,
+        3,
+        1,
+        28
+      ]
+    ]
+  }
+}

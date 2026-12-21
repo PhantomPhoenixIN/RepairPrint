@@ -22,3 +22,7 @@
 | K18 | Full pre-change file/data content validation incomplete | Inventory all files; hash large artifacts in scheduled bounded stages | Audit running |
 | K19 | Current CPU requirements omit broader requested libraries | Capture working environment; official compatibility verification before proposed installation | Open |
 | K20 | Acceptance cannot be inferred from receipt existence | Validate artifacts, metrics, input digests, exit status and scientific scope separately | Required throughout |
+| K21 | Java float primitive type counted as numeric literal through shared Python node name | Separately versioned v4 correction, independent holdout, cache rebuild and downstream impact | Narrow fix/holdout/caches/primary CodeNet complete; full authority/secondary transfer pending |
+| K22 | Independent Java branch/assignment/try contracts disagree with frozen grammar coverage | Preserve raw disagreements, specify intended semantics, test separately held-out examples | Open; do not redefine contracts to manufacture agreement |
+| K23 | New Java driver initially reused temporary sample filenames across studies | Isolate future caches by run; preserve both selected-source sets and verify hashes | Fixed; both 500-source caches verified against frozen records; outcomes unchanged |
+| K24 | Largest existing CodeNet/LLMBugFix component contains 36,405 records and 529 problems | Report component and split composition; include appropriate grouping sensitivity | Quantified; sensitivity remains open |
