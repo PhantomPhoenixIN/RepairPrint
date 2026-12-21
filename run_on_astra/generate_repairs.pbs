@@ -1,0 +1,11 @@
+#!/bin/bash
+#PBS -N rpg_generate
+#PBS -q gpuq
+#PBS -l select=1:ncpus=4:ngpus=1:mem=28gb
+#PBS -l walltime=96:00:00
+set -uo pipefail
+cd /home/swaminathanj/research_artifacts/RepairPrint || exit 1
+export REPAIRPRINT_PBS_GPU_COUNT=1 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1
+export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 TOKENIZERS_PARALLELISM=false
+export PYTHONPATH="$PWD/../DeltaCode/src"
+exec .venv/bin/python scripts/repair_single_gpu.py

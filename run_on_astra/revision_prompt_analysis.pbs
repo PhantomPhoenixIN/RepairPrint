@@ -1,0 +1,9 @@
+#!/bin/bash
+#PBS -N rp_v2_prompt_stats
+#PBS -q cpuq
+#PBS -l select=1:ncpus=1:mem=4gb
+#PBS -l walltime=01:00:00
+#PBS -j oe
+set -euo pipefail
+cd /home/swaminathanj/research_artifacts/RepairPrint
+.venv/bin/python scripts/revision_prompt_analysis.py

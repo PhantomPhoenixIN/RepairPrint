@@ -1,0 +1,13 @@
+{
+  "stage": "version_replay",
+  "status": "Completed",
+  "script_sha256": "81d9ff2d5a45c030bd574f2b885c57f08bc38120ca010de8c9a6bead4996c65f",
+  "outputs": {
+    "v3_source_receipt_verification.csv": "05f114ad22305131cd23926f63c536dc8cc41c064bdad689ddba2b322a01a36f",
+    "versioned_classification_replay.csv": "9de844faf19c55462f716f782bd04815db7e9b8225e1b90f12c80d15fc10c8dd",
+    "extractor_candidate.json": "a7403676655100685b4359511bf5c05ebd6f2dad74c0ccfe35807bab3a5cee2d",
+    "feature_cache_verification.csv": "2a212ff09eb1c592d66cabffdc007f730efe2c1083e59c4446dbb6de5ac59224"
+  },
+  "completed_utc": "2026-12-21T05:01:10.089286+00:00",
+  "pbs_job_id": "93145.hn01"
+}

@@ -1,0 +1,11 @@
+#!/bin/bash
+#PBS -N rp_v2_prompt_grade
+#PBS -q cpuq
+#PBS -l select=1:ncpus=6:mem=16gb
+#PBS -l walltime=12:00:00
+#PBS -j oe
+set -euo pipefail
+cd /home/swaminathanj/research_artifacts/RepairPrint
+export PYTHONPATH="$PWD/src" NCPUS=6 REPAIRPRINT_PROMPT_ABLATION=1
+export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+.venv/bin/python -m repairprint.repair_score

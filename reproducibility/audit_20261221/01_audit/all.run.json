@@ -1,0 +1,13 @@
+{
+  "status": "Completed",
+  "started_utc": "2026-12-21T04:59:04.957476+00:00",
+  "ended_utc": "2026-12-21T05:01:10.093572+00:00",
+  "wall_seconds": 125.13611265271902,
+  "cpu_seconds": 31.259631,
+  "peak_host_rss_kib": 254136,
+  "gpu_hours": 0,
+  "generated_tokens": 0,
+  "precision": "CPU arithmetic; no model inference",
+  "script_sha256": "81d9ff2d5a45c030bd574f2b885c57f08bc38120ca010de8c9a6bead4996c65f",
+  "pbs_job_id": "93145.hn01"
+}

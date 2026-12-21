@@ -1,0 +1,32 @@
+{
+  "created_utc": "2026-12-21T05:02:06.907903+00:00",
+  "files": [
+    "paper/appendix_content.tex",
+    "paper/main.tex",
+    "paper/revision_collision_table.tex",
+    "paper/revision_controls_table.tex",
+    "paper/revision_finetuned_codenet_table.tex",
+    "paper/revision_nonlinear_table.tex",
+    "paper/revision_prompt_table.tex",
+    "paper/revision_qualitative.tex",
+    "paper/revision_repair_table.tex",
+    "paper/revision_second_generator_table.tex",
+    "paper/revision_theory.tex"
+  ],
+  "units": 435,
+  "verified_claims": 0,
+  "coverage": "All included TeX paragraph/table-row units; not yet a completed atomic sentence-level scientific audit",
+  "source_hashes": {
+    "paper/appendix_content.tex": "cdecea0b86ed8d5d952b30985367e6048c3cd061e6089f3d9f32449632914c5b",
+    "paper/main.tex": "450a59380f42a5d816772818e2b613a813b464d60eaa80356dba88ec9385c59f",
+    "paper/revision_collision_table.tex": "3eafa82f27abef84ffdb29f287a99197733d49979783758e176bd226b91d2e8e",
+    "paper/revision_controls_table.tex": "e84c2ce72842d2d65194e125889dcc251420184745fca8ef974c3cb1900e87b8",
+    "paper/revision_finetuned_codenet_table.tex": "a0dd7b3da05e3f33249dfad8bc7f4a55fac848d1a7f703dd56c8c663e3bdee41",
+    "paper/revision_nonlinear_table.tex": "d11896178b290a6675f24d23cd9cf3b215a3531f72a10fefe59a3508dc500384",
+    "paper/revision_prompt_table.tex": "777f9dad201a6b0009b96817dc31bfb1aa6c37953548ad28453e4c0a795bf1a8",
+    "paper/revision_qualitative.tex": "eec7906103ae0837cd036baf3ecf7f837837bd148f44058c6e470a51212d9a77",
+    "paper/revision_repair_table.tex": "7ab8eb89b28a327f0beedba913612c2f268cbe0a96a221526be49f2abd58a030",
+    "paper/revision_second_generator_table.tex": "a389d0f1fda9e49a3b6792f98817b05090542116ad2819af9e597fdc96c6e9c7",
+    "paper/revision_theory.tex": "2b127db09ab382f8dfbb3650a75dfcf5e1ab32efdbbd3f81fe3b4544cf930123"
+  }
+}

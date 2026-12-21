@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering\scriptsize
+\setlength{\tabcolsep}{4pt}
+\caption{Exploratory Python prompt-content ablation on 164 paired tasks, five candidates each, under the same Qwen generator and isolated tests. Prompt tokens are means. The neutral text is within one token of the pair prompt per task.}
+\label{tab:revision-prompt}
+\begin{tabular}{lrrr}
+\toprule Prompt arm & Input tokens & pass@1 & pass@5 \\
+\midrule
+No example & 236 & 0.539 & 0.634 \\
+Neutral matched length & 473 & 0.551 & 0.640 \\
+Retrieved buggy/fixed pair & 472 & 0.409 & 0.530 \\
+Retrieved buggy source & 348 & 0.323 & 0.488 \\
+Retrieved fixed source & 362 & 0.391 & 0.549 \\
+Retrieved diff & 384 & 0.162 & 0.232 \\
+Retrieved observations & 319 & 0.551 & 0.652 \\
+\bottomrule
+\end{tabular}
+\end{table}

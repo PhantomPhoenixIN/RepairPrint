@@ -1,0 +1,12 @@
+#!/bin/bash
+#PBS -N rp_v2_ft_codebert
+#PBS -q gpuq
+#PBS -l select=1:ncpus=4:ngpus=1:mem=40gb
+#PBS -l walltime=24:00:00
+#PBS -j oe
+set -euo pipefail
+cd /home/swaminathanj/research_artifacts/RepairPrint
+export PYTHONPATH="$PWD/src:$PWD/../DeltaCode/src"
+export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1
+export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 TOKENIZERS_PARALLELISM=false
+/home/swaminathanj/research_artifacts/NameSem/env/bin/python scripts/revision_finetune_codebert.py

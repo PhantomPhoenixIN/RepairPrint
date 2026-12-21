@@ -1,0 +1,19 @@
+{
+  "status": "observed environments captured; fresh-host validation pending",
+  "cpu": {"python": "3.11.0", "observed_environment": ".venv", "lock": "requirements-lock.txt"},
+  "gpu": {
+    "python": "3.10.9",
+    "observed_environment": "/home/swaminathanj/research_artifacts/NameSem/env",
+    "torch": "2.5.1+cu118",
+    "torchvision": "0.20.1+cu118",
+    "torchaudio": "2.5.1+cu118",
+    "transformers": "4.46.3",
+    "huggingface_hub": "0.28.1",
+    "torch_install_source": "https://download.pytorch.org/whl/cu118",
+    "official_compatibility_source": "https://pytorch.org/get-started/previous-versions/",
+    "actual_allocation_preflight": "shared PBS job 93054.hn01, gpu02, selected visible device 1, A100-PCIE-40GB, CUDA health check passed"
+  },
+  "missing_in_existing_gpu_environment": ["datasets", "accelerate", "statsmodels", "seaborn"],
+  "policy": "No working environment was modified. Proposed additions require official Python/PyTorch compatibility verification and a new environment. Historical local file:// requirements are provenance only, not a portable installer.",
+  "compilers": {"javac": "OpenJDK 1.8.0_352; tools.jar must be explicitly added for Compiler Tree API", "clang": "not found on interactive PATH; independent C/C++ parser validation remains open"}
+}

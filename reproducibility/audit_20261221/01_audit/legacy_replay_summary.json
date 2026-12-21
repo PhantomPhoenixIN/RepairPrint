@@ -1,0 +1,5 @@
+{
+  "replayed_values": 32,
+  "max_absolute_difference": 1.1102230246251565e-16,
+  "scope": "Frozen v1 normalized/TF-IDF classification, query-level retrieval, task-level repair arithmetic only"
+}

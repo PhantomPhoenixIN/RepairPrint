@@ -1,0 +1,3 @@
+# Preserve byte-for-byte CSV/TSV artifacts, including their recorded CRLF endings.
+*.csv -text whitespace=cr-at-eol
+*.tsv -text whitespace=cr-at-eol

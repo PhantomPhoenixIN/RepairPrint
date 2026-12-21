@@ -1,0 +1,13 @@
+#!/bin/bash
+#PBS -N rp_v2_repair_corrected
+#PBS -q gpuq
+#PBS -l select=1:ncpus=4:ngpus=1:mem=40gb
+#PBS -l walltime=12:00:00
+#PBS -j oe
+set -euo pipefail
+cd /home/swaminathanj/research_artifacts/RepairPrint
+export REPAIRPRINT_PBS_GPU_COUNT=1 REPAIRPRINT_SHARD=0
+export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1
+export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 TOKENIZERS_PARALLELISM=false
+export PYTHONPATH="$PWD/../DeltaCode/src"
+.venv/bin/python scripts/revision_repair_gpu_corrected.py

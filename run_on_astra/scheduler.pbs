@@ -1,0 +1,8 @@
+#!/bin/bash
+#PBS -N rp_scheduler
+#PBS -q cpuq
+#PBS -l select=1:ncpus=1:mem=1gb
+#PBS -l walltime=96:00:00
+set -euo pipefail
+cd /home/swaminathanj/research_artifacts/RepairPrint
+exec .venv/bin/python -u scripts/scheduler.py

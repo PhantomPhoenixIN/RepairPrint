@@ -1,0 +1,81 @@
+\subsection{Exact observation equivalence and its limit}
+We distinguish source $s$ (the supplied character sequence), parsed structure
+$T_\ell(s)$ (which may contain recovery nodes), and semantics
+$\mathcal B_\ell(s)$ (the program's input-dependent behavior under
+an environment). A task specification $q$ defines intended obligations that
+need not be inferable from $s$. A behavioral witness is an input and observed
+output or failure exposing a discrepancy between an obligation and an
+implementation. A symptom is that observation; a defect location is a source
+region implicated by evidence; a mechanism is an explanatory relation between
+the implementation and obligation; and a repair action is a change intended to
+restore an obligation. Historical corrections provide paired sources
+$(s_{\rm buggy},s_{\rm fixed})$, whereas source-only inference receives only
+$s_{\rm buggy}$. Hence patch deltas belong to a distinct retrospective evidence
+setting, not a feature of the source-only model. This also separates the
+present study of one supplied source from change-centered analyses such as
+DeltaCode.
+
+For a proposed transformation $\tau$, exact representation invariance means
+$\phi_\ell(\tau(s))=\phi_\ell(s)$; semantic preservation additionally
+requires $\mathcal B_\ell(\tau(s))=\mathcal B_\ell(s)$
+over the declared input domain. Neither property implies the other. Defect
+sensitivity for a verified defect-inducing transformation means that the
+representation changes when the transformed source fails a previously passing
+behavioral test. A collision is exact representation equality between distinct
+sources; conditional label ambiguity refers to more than one observed native
+label within a representation bucket. Cross-language correspondence means that
+named coordinates measure analogous source constructs under independently
+checked mappings; it does not assert semantic equivalence across languages.
+Predictive sufficiency for a target $Y$ would require
+$P(Y\mid s,q)=P(Y\mid\phi_\ell(s),q)$ under a specified population, a much
+stronger property than observed predictive accuracy. Exact equality of vectors
+can therefore expose information loss, but alone cannot identify the missing
+mechanism. Retrieval relevance and downstream repair utility are separate
+relations: a neighbor may share a label yet supply an inapplicable repair.
+
+Let $\mathcal S_\ell$ be the sources accepted for language $\ell$ and
+$\phi_\ell:\mathcal S_\ell\rightarrow(\mathbb N_0\cup\{\mathrm{NA}\})^{70}$
+the deterministic extractor. For sources whose coordinates use the same named
+ontology, define $s_i\sim_\phi s_j$ precisely when
+$\phi_{\ell_i}(s_i)=\phi_{\ell_j}(s_j)$. Equality of vectors is reflexive,
+symmetric, and transitive, so this is an equivalence relation on the union of
+the supported source domains. It establishes equality of recorded observations,
+not equivalence of semantics, intended behavior, defect mechanism, or repair.
+Missingness is part of the vector: an unsupported coordinate is not a measured
+zero.
+
+\textbf{Proposition 1 (indistinguishability).} For any deterministic classifier
+$h(z)$, if $s_i\sim_\phi s_j$, then
+$h(\phi_{\ell_i}(s_i))=h(\phi_{\ell_j}(s_j))$.
+The proof is substitution of equal arguments into a function. Thus no choice
+of downstream learner can separate two differently labeled sources in the same
+exact vector bucket without adding information. A randomized classifier can
+vary predictions within a bucket, but cannot condition that variation on which
+member of the bucket was supplied.
+
+For a labeled finite sample of size $N$, partition instances into exact-vector
+buckets $b$, with $n_{b,y}$ members carrying label $y$. The best deterministic
+training-set assignment per bucket chooses a majority label and has accuracy
+\begin{equation}
+ A^*_{\mathrm{sample}}=\frac{1}{N}\sum_b\max_y n_{b,y},\qquad
+ E^*_{\mathrm{sample}}=1-A^*_{\mathrm{sample}}.
+\end{equation}
+This is an empirical oracle computed after viewing all labels. It is neither
+an unbiased estimate of population Bayes accuracy nor a bound on held-out
+macro-$\fone$. Repeated tasks and label imbalance can substantially affect it.
+Table~\ref{tab:revision-collisions} reports this descriptive limit for the
+original 70 coordinates and the 45 coordinates selected on the first grouped
+training split. The latter is a diagnostic of that split's representation,
+not a universal fixed feature set.
+
+\input{revision_collision_table}
+
+Counts discard information by construction. In Python, the trusted constructed
+pair \texttt{return x+1} and \texttt{return x+2} has the same counted syntax
+but different outputs at $x=0$. Likewise \texttt{return x-y} and
+\texttt{return y-x} exchange operand roles without changing operator counts;
+at $(x,y)=(2,1)$ their outputs differ. These counterexamples are executable
+in the accompanying witness script and are identified as constructed examples,
+not benchmark records. The exact-vector equality is verified against the
+extractor. Such examples establish a representational limit; they do not
+establish the frequency of that failure in the deployment population.

@@ -1,0 +1,32 @@
+#!/bin/bash
+#PBS -N RepairPrint_audit
+#PBS -q cpuq
+#PBS -l select=1:ncpus=1:mem=8gb
+#PBS -l walltime=96:00:00
+#PBS -l place=free
+
+set -euo pipefail
+project_root=/home/swaminathanj/research_artifacts/RepairPrint
+cd "$project_root"
+mkdir -p logs/master_20261221
+export PYTHONPATH="$project_root/src"
+export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1
+export PYTHONUNBUFFERED=1
+audit_output="$project_root/results/master_20261221/01_audit"
+# The program validates existing stage outputs before skipping them.
+# A queued successor recovers interrupted stages after PBS wall-time termination.
+next_job="$(qsub -o "$project_root/logs/master_20261221/successor_from_${PBS_JOBID}.out" \
+  -e "$project_root/logs/master_20261221/successor_from_${PBS_JOBID}.err" \
+  -W "depend=afterany:${PBS_JOBID}" "$project_root/run_on_astra/RepairPrint_master_audit.pbs")"
+printf '%s\n' "$next_job" > "$project_root/artifacts/master_audit_successor_${PBS_JOBID}.txt"
+interrupted=0
+trap 'interrupted=1; exit 143' TERM INT
+finish() {
+  task_exit=$?
+  if [ "$interrupted" -eq 0 ]; then
+    qdel "$next_job" || true
+  fi
+  exit "$task_exit"
+}
+trap finish EXIT
+"$project_root/.venv/bin/python" "$project_root/scripts/master_research_audit.py" --output "$audit_output"

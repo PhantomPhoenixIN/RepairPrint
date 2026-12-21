@@ -1,0 +1,16 @@
+A separate five-seed CodeBERT fine-tuning check on the same grouped CodeNet status holdouts selects its checkpoint on group-disjoint development data. Its mean test macro-$\fone$ is 0.270 (standard deviation 0.018), compared with 0.197 for the frozen CodeBERT linear probe and 0.241 for token TF-IDF. Table~\ref{tab:finetuned-codenet} shows each seed. This fixed three-epoch, one-learning-rate result changes the learner and representation together and does not establish the best achievable fine-tuned status classifier.
+
+\begin{table}[t]
+\centering\small
+\caption{Fine-tuned CodeBERT on grouped CodeNet status prediction. Epoch selection uses a group-disjoint development split within each training partition.}
+\begin{tabular}{rrrr}
+\toprule Seed & Test rows & Chosen epoch & Macro-$\fone$\\\midrule
+42 & 24,642 & 3 & 0.272\\
+123 & 24,037 & 3 & 0.295\\
+2026 & 24,759 & 3 & 0.275\\
+3407 & 43,644 & 3 & 0.257\\
+7777 & 24,290 & 3 & 0.250\\
+\bottomrule
+\end{tabular}
+\label{tab:finetuned-codenet}
+\end{table}

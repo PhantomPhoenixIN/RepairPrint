@@ -1,0 +1,13 @@
+#!/bin/bash
+#PBS -N rp_v2_ft_report
+#PBS -q cpuq
+#PBS -l select=1:ncpus=2:mem=8gb
+#PBS -l walltime=01:00:00
+#PBS -j oe
+set -euo pipefail
+cd /home/swaminathanj/research_artifacts/RepairPrint
+.venv/bin/python scripts/revision_finetune_codenet_report.py
+.venv/bin/python scripts/revision_audit.py
+cd paper
+pdflatex -interaction=nonstopmode -halt-on-error main.tex >/tmp/repairprint_finetuned_codenet_tex.log
+pdflatex -interaction=nonstopmode -halt-on-error main.tex >/tmp/repairprint_finetuned_codenet_tex.log

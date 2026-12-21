@@ -1,0 +1,9 @@
+#!/bin/bash
+#PBS -N rp_eval_cn
+#PBS -q cpuq
+#PBS -l select=1:ncpus=2:mem=24gb
+#PBS -l walltime=08:00:00
+set -euo pipefail
+cd /home/swaminathanj/research_artifacts/RepairPrint
+export PYTHONPATH="$PWD/src"
+exec .venv/bin/python -m repairprint.pipeline --stage experiments --cohort codenet

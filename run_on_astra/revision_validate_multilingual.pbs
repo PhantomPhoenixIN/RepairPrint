@@ -1,0 +1,11 @@
+#!/bin/bash
+#PBS -N rp_v2_validate
+#PBS -q cpuq
+#PBS -l select=1:ncpus=4:mem=12gb
+#PBS -l walltime=06:00:00
+#PBS -j oe
+set -euo pipefail
+cd /home/swaminathanj/research_artifacts/RepairPrint
+export PYTHONPATH=src
+export OMP_NUM_THREADS=1
+.venv/bin/python scripts/revision_validate_multilingual.py

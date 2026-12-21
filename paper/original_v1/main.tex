@@ -1,0 +1,312 @@
+\documentclass[10pt,twocolumn]{article}
+\usepackage[margin=0.72in]{geometry}
+\setlength{\columnsep}{0.22in}
+\emergencystretch=1em
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype}
+\usepackage{amsmath,amssymb,booktabs,array,graphicx,longtable}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[hidelinks]{hyperref}
+\usepackage{url}
+\usepackage{enumitem}
+\setlist[itemize]{leftmargin=*,nosep}
+\setlist[enumerate]{leftmargin=*,nosep}
+\newcommand{\RP}{\textsc{RepairPrint}}
+\newcommand{\fone}{\mathrm{F}_{1}}
+\title{RepairPrint: What Source-Only Defect Observations Can and Cannot Support Across Diagnosis, Retrieval, and Repair}
+\author{Manuscript draft for author review\\\small Author names and affiliations to be supplied before submission}
+\date{8 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Defect descriptions often mix observed failures, suspected mechanisms, and repair actions. We study an explicit, language-normalized vocabulary of 70 source observations, selected to at most 45 features using training data alone, across three evidence settings: buggy source, buggy source with a historical correction, and test-executed generated repairs. The evaluation uses task-grouped partitions of 4,156 DebugBench instances and 141,599 Project CodeNet submissions; 109,930 additional LLM-generated samples support a separate, provenance-qualified comparison. On five grouped DebugBench holdouts, the source-only representation reaches mean macro-F1 0.343 for published injection categories versus 0.249 for token TF-IDF. On CodeNet execution-status labels it reaches 0.143 versus 0.241, showing that the advantage does not transport to a different target. Cross-language retrieval yields mean reciprocal rank 0.310 on DebugBench native subtypes and 0.562 on held-out QuixBugs task counterparts; token TF-IDF reaches 0.214 and 0.859, respectively. In a matched 164-task Python HumanEvalFix experiment, normalized retrieval obtains estimated pass@1 0.409, below no-retrieval generation at 0.539. The paired difference is -0.130 (95\% task bootstrap interval [-0.187,-0.073]). These results support source observations as a traceable measurement instrument for some label sets, while showing that neither interpretability nor favorable classification and retrieval scores guarantee repair gains. We report collision and validation limits explicitly and do not interpret benchmark categories as confirmed defect causes.
+\end{abstract}
+\noindent\textbf{Index terms:} software defects, source representation, interpretable analysis, cross-language retrieval, automated program repair, evaluation validity.
+
+\section{Introduction}
+Defects can be described at several levels. A compiler failure is an observed symptom; a missing boundary check is a possible mechanism; inserting a guard is a repair action. These statements have different evidence requirements. A programmer can count loops and operators in source code without knowing which behavior is wrong. A patch provides a directional change, but does not alone show why the original failed. Tests can establish outcomes for sampled inputs, while still leaving untested behavior unresolved. Conflating these levels makes a defect vocabulary appear more diagnostic than its evidence permits.
+
+Recent work on code models, fault localization, and automated program repair has improved the available computational methods \citep{csllm_survey,artifact_repair,hierarchical_localization,apr_survey}. Yet comparisons of explicit source properties across diagnosis, archive retrieval, and actual repair outcomes remain less common. A representation may predict a published bug category because the benchmark's injection process leaves recognizable syntax, then fail to predict a runtime symptom or help a repair model. This paper tests that possibility directly.
+
+\RP{} is a named vector of parser-extracted source observations. Its coordinates count or flag structural, operator, context, and validity properties. The vector is not a semantic proof, a bug label, or a localization oracle. We ask what it can measure under a strict source-only boundary and how its utility changes when a historical correction or executable test evidence becomes available. We compare it with priors, source length, token TF-IDF, raw AST node counts, specification text, and four frozen code encoders under matched partitions.
+
+The analysis uses published injection categories in DebugBench \citep{debugbench}, CodeNet submission status rather than inferred causes \citep{codenet}, task-paired QuixBugs retrieval, and executable HumanEvalFix tests from HumanEvalPack \citep{octopack}. The construction of these sources differs. DebugBench's categories are properties of the benchmark's bug injection; CodeNet statuses record observed outcomes of submissions; HumanEvalFix contains controlled buggy/canonical pairs. We preserve these native meanings throughout.
+
+Our main findings have two directions. The explicit source vector outperforms token TF-IDF for DebugBench's broad injection categories, with a first-split paired macro-F1 difference of 0.071 (95\% interval 0.039--0.109). The relationship reverses for CodeNet outcomes: the corresponding difference is -0.092 (interval -0.101 to -0.084). A historical patch-derived delta improves retrospective classification, but is unavailable for prospective diagnosis. More decisively, the same explicit vector does not improve downstream repair over a no-retrieval prompt in the evaluated Python setting.
+
+This paper contributes (i) a provenance-aware formulation separating symptoms, observations, mechanisms, and actions; (ii) a reproducible, interpretable source representation with explicit unsupported and missing values; (iii) task-grouped comparisons across source-only classification, cross-language retrieval, and executed repair; and (iv) a negative repair result and a documented observability boundary. Our emphasis is on measured utility, including cases where an attractive intermediate metric does not lead to the intended downstream outcome.
+
+The design avoids a pooled score. A published injection category, an execution status, a retrieved counterpart, and a passing generated repair are different endpoints. Pooling them would obscure whether a representation captured a program property, a benchmark artifact, or task-specific behavior. Each question therefore specifies its population, legal input information, native target, and control. Figure~\ref{fig:boundary} sketches the information flow; its arrows mark possible uses of recorded information, not a claim that each stage improves the next.
+
+\begin{figure*}[t]
+\centering
+\fbox{\begin{minipage}{0.94\textwidth}\centering\small
+\begin{tabular}{p{0.20\textwidth}p{0.21\textwidth}p{0.21\textwidth}p{0.21\textwidth}}
+\textbf{Buggy source} & \textbf{Named observations} & \textbf{Historical/archival context} & \textbf{Executed candidate}\\
+Program and language $\ell$ & $\phi_\ell(s)$: counts, validity, traces & Specification, retrieved pair, or $\Delta$ when available & Five generated samples checked against local tests\\
+\emph{Before diagnosis} & \emph{Source-only classification} & \emph{Retrospective or retrieval setting} & \emph{Behavioral endpoint}
+\end{tabular}
+\end{minipage}}
+\caption{Information boundaries evaluated by \RP{}. A historical correction is excluded from source-only diagnosis. Test outcomes evaluate candidates and are not fed back into the fixed generation comparison.}
+\label{fig:boundary}
+\end{figure*}
+
+\section{Related Work}
+\subsection{Defect representations and code models}
+Source-based defect prediction has used syntax, semantic graphs, external knowledge, and combinations of conventional metrics. Contextual syntax and semantic graph fusion \citep{context_syntax}, multiview hypergraphs \citep{hypergraph}, external-knowledge features \citep{semantic_features}, and feature fusion \citep{fusion} show the range of learned representations. A recent AST/CFG comparison studies representation and extraction tradeoffs directly \citep{ast_cfg}. These methods commonly predict defect-prone units or labels at a project level. \RP{} instead records named properties of individual supplied programs and evaluates their relationship to multiple native label types. Its dimensions are inspectable but intentionally weaker than semantic graphs or execution.
+
+CodeT5, GraphCodeBERT, and UniXcoder are relevant pretrained comparators \citep{codet5,graphcodebert,unixcoder}. A recent probing study cautions that code-model syntax and semantics capacities should be tested rather than assumed \citep{code_probing}. We therefore freeze each encoder and train the same linear classifier on its vector; this controls the downstream learner while preserving differences in representation. The experiment does not claim a comparison with fine-tuned encoders or current large code models.
+
+\subsection{Bug characterization and repair evidence}
+Empirical studies of bugs in LLM-generated code \citep{llm_bugs,generated_repos} and deep-learning frameworks \citep{dl_framework_bugs} illustrate that origin and ecosystem affect observed defect distributions. Rust fix-pattern studies \citep{rust_patterns} characterize change histories, whereas review studies of automated security patches \citep{patch_review} show that producing a candidate and having it accepted by reviewers are separate questions. We therefore keep provenance and stage of evidence visible. Published injection categories, observed execution statuses, and historical changes are not interchangeable root-cause annotations.
+
+Recent repair literature includes broad surveys \citep{apr_survey}, quality assessments of generated patches \citep{apr_quality,patch_assessment}, test-generation support \citep{llm_tests,itert}, history-augmented repair \citep{hafix}, and domain-specific repair for variability bugs \citep{variability_repair}. Automated bug reproduction \citep{bug_reproduction} and explainable debugging \citep{explainable_debug} further emphasize that a patch should be judged against evidence stronger than a plausible textual explanation. Our repair endpoint is test execution under a fixed candidate budget. It is not developer acceptance, exhaustive functional correctness, or a replacement for independent tests.
+
+\subsection{Retrieval, multilingual work, and evaluation}
+Cross-language clone studies \citep{crosslang_clone,clone_review} examine correspondence between programs in different languages. xLoc concerns bugs at multilingual interaction boundaries \citep{xloc}; our retrieval study concerns analogous tasks or native subtypes in separate implementations. Prompt-based multi-retrieval and retrieval-augmented coding assistants \citep{multiretrieval,coding_assistant} motivate an empirical test of whether a retrieved example helps a generator. A code-similarity metric such as CrystalBLEU \citep{crystalbleu} has a different information boundary from source-only defect classification. LLM-based evaluators such as CodeJudge \citep{codejudge} supply another inference regime but are outside our matched linear-probe comparison. Recent work on fault localization, including open-source LLMs and test-free methods \citep{flexfl,testfree_localization}, also addresses a different endpoint: locating a fault rather than identifying a published injection category or ranking cross-language archives.
+
+Validity is a first-class research object \citep{validity}. A benchmark's category can be repeatable without being a causal explanation. We specify the label source, task split, test eligibility, and unsupported claims before comparing scores.
+
+Table~\ref{tab:prior} separates the closest research strands by evidence and endpoint. It is a design comparison, not a performance leaderboard. Learned graph and code-model methods can use richer representations, while test-supported repair and LLM judgment answer different questions from a linear probe on buggy source. Naming coordinates makes them inspectable, but does not by itself make them faithful or causal.
+
+\begin{table*}[t]
+\centering\small
+\caption{Selected work by evidence and endpoint. The rows describe settings, not comparative performance.}
+\begin{tabular}{p{0.28\textwidth}p{0.31\textwidth}p{0.31\textwidth}}
+\toprule Strand and examples & Principal evidence available & Typical endpoint\\\midrule
+Deep code representation \citep{context_syntax,hypergraph,code_probing} & Source syntax, graphs, or pretrained embeddings & Defect labels or downstream code tasks\\
+Cross-language similarity \citep{crosslang_clone,xloc,clone_review} & Parallel or interacting multilingual code & Clone correspondence or bug localization\\
+Retrieval-assisted generation \citep{coding_assistant,multiretrieval} & Query plus code/document archive & Generated code or completion quality\\
+Repair and validation \citep{apr_quality,patch_assessment,llm_tests} & Patches, tests, histories, or execution & Patch assessment or repair success\\
+\RP{} (this study) & Stage-specific source, optional historical change, and held-out tests & Native category/status association, retrieval ranking, and matched repair outcome\\\bottomrule
+\end{tabular}
+\label{tab:prior}
+\end{table*}
+
+\section{Problem Formulation and Evidence Boundary}
+Let $s$ be a supplied program in language $\ell$, $q$ its task context when available, and $y$ a native outcome or benchmark label. An extractor $\phi_\ell$ maps source to $p$ named observations:
+\begin{equation}
+ z=\phi_\ell(s)\in(\mathbb{N}_0\cup\{\mathrm{NA}\})^p.
+\end{equation}
+The common coordinate names describe comparable questions, such as whether a branch or index operation occurs. They do not assert that one counted occurrence has the same semantics in every language. NA means the grammar does not support a coordinate in that language or extraction after a parse error is deliberately withheld. Parser validity coordinates remain available after parse recovery.
+
+We distinguish four evidence settings. \emph{Static} prediction uses only $z$ computed on buggy source. \emph{Contextual} prediction can add a published task specification. \emph{Retrospective} analysis can compute $\Delta=\phi_\ell(s_{\mathrm{fixed}})-\phi_\ell(s_{\mathrm{buggy}})$ from an available historical correction. \emph{Behavioral} evaluation executes a candidate against a finite suite. These settings should not be ranked as a universal ladder: extra information can be noisy, unavailable, or irrelevant to the target.
+
+An observation is evidence for a target only through an empirical association under the stated population. For classification we measure held-out macro-$\fone$. For retrieval we use mean reciprocal rank (MRR) and average precision over queries with a relevant gallery item. For repair we use the finite-sample estimator
+\begin{equation}
+ \widehat{\mathrm{pass@}k}=1-\frac{\binom{n-c}{k}}{\binom{n}{k}},
+\end{equation}
+where $n=5$ generated candidates and $c$ pass the local test suite. The estimator is about sampled candidates and this suite; it is not a probability of full program correctness.
+
+The ontology separates symptom, obligation, mechanism, repair action, and scope. In the current dataset, symptoms and published injection categories have usable labels. Mechanism and obligation labels mostly do not have independent adjudication. Consequently, classifier results are about the actual category or outcome field and never a validated mechanism diagnosis. The ontology's explicit UNKNOWN and NOT\_APPLICABLE states prevent absence of a label from being equated with evidence of absence.
+
+This distinction defines an identifiability limit. If $\phi(s_i)=\phi(s_j)$ while their observed labels differ, any deterministic model $g(\phi(s))$ must predict the same label for both. The disagreement reveals information absent from the vector; it does not prove either label wrong. An omitted input-dependent branch, type relation, library contract, or environmental condition could explain the difference. We count mixed-label vector buckets as an empirical diagnostic of this limit. Because buckets can contain related programs, their number is not an estimate of Bayes error in a new population.
+
+Each native target also changes the interpretation of its metric. Macro-$\fone$ gives each category equal weight despite frequency imbalance. Reciprocal rank asks when a relevant archive item first appears, without testing whether its fix applies. Estimated pass@1 averages candidate outcomes for a fixed sampler and finite suite. These distinctions prevent a single ``RepairPrint accuracy'' from being reported across the paper.
+
+\section{Research Questions}
+The frozen protocol defines eight questions, which we retain as the manuscript structure. \textbf{RQ1} asks whether hand-authored fixtures recover intended source properties. \textbf{RQ2} asks whether source observations classify published DebugBench injection categories. \textbf{RQ3} asks what task specifications and historical changes add under matched partitions. \textbf{RQ4} examines descriptive differences between human CodeNet submissions and locally supplied LLMBugFix samples within available strata. \textbf{RQ5} tests cross-language retrieval on held-out QuixBugs counterparts and DebugBench native subtypes. \textbf{RQ6} tests CodeNet status prediction under task and language holdouts. \textbf{RQ7} asks whether matched retrieval strategies change test-executed repair. \textbf{RQ8} measures vector collisions and coverage. These are distinct endpoints. A positive answer to one does not logically imply a positive answer to another.
+
+\section{Experimental Design}
+\subsection{Cohorts and provenance}
+The public processed cohort has 4,744 rows: 4,170 DebugBench rows before category filtering, 492 HumanEvalFix rows across Python, Java, and C++, and 82 QuixBugs programs across Python and Java. The primary DebugBench analysis retains 4,156 rows after eligibility and duplicate-category controls. The CodeNet/LLMBugFix processed cohort has 251,529 rows. CodeNet contributes 141,599 labeled submissions to the primary execution-status analysis; 109,930 LLMBugFix rows are kept for a separately qualified observed-status study. The CodeNet subset is sampled under a 150,000 target cap. These counts describe processed records, not independent tasks or independent bugs.
+
+CodeNet's labels are submission outcomes: accepted, compilation failure, incorrect output, memory failure, runtime failure, and timeout. The local LLMBugFix file shares task identifiers and statuses, but its judge provenance remains pending. The phrase ``LLM-generated'' describes source origin, not a causal defect mechanism. DebugBench categories and subtypes are published injection labels; their observable signatures may reflect how bugs were inserted. HumanEvalFix provides buggy/canonical pairs and test code. QuixBugs is used for task-counterpart retrieval, not as an independently adjudicated mechanism corpus.
+
+The DebugBench category distribution is uneven: 2,141 multiple-error, 759 syntax-error, 675 reference-error, and 581 logic-error records, with 14 exact-source ambiguities excluded from the primary target. The CodeNet status distribution is also uneven: 48,117 accepted, 33,214 incorrect-output, 21,483 runtime-failure, 18,060 timeout, 16,256 compilation-failure, and 4,469 memory-failure rows. We therefore use macro-$\fone$ rather than accuracy as the primary classification endpoint. Class labels are never remapped into the ontology's mechanism field. In particular, an ``incorrect output'' status does not determine whether the cause was a boundary error, operator, initialization, or algorithm choice.
+
+Data construction retains source URL, dataset version, original record identifier, language, task identifier, source and fixed-source hashes, label source, and repair availability where supplied. HumanEvalFix and DebugBench are pinned to downloaded dataset revisions and SHA-256 checksums. For CodeNet, the archive stores the original submission status and, when unambiguous, a consecutive later accepted submission by the same author and language. A later acceptance is a historical relation, not evidence that only one defect was changed. The LLMBugFix records have no canonical fix in this cohort. These provenance distinctions determine which downstream analyses are legal.
+
+\begin{table*}[t]
+\centering\small
+\caption{Analyzed populations and valid interpretation. Counts are records after the described filtering, not independent defects.}
+\begin{tabular}{p{0.17\textwidth}p{0.14\textwidth} p{0.20\textwidth} p{0.37\textwidth}}
+\toprule
+Population & Records & Native target & Supported claim\\\midrule
+DebugBench classification & 4,156 & Four published injection categories & Association with the benchmark's category construction; no confirmed root cause.\\
+CodeNet classification & 141,599 & Six submission statuses & Prediction of observed submission outcome under the archive's judge and task population.\\
+HumanEvalFix repair & 164 & Python test outcome & Matched, finite-suite repair performance for eligible Python tasks.\\
+QuixBugs retrieval & 82 total; 80 evaluable & Task counterpart & Ranking of different-language implementations of the same named task.\\
+DebugBench retrieval & 752 queries; 741 evaluable & Native subtype & Ranking by subtype equality against a task-disjoint archive.\\\bottomrule
+\end{tabular}
+\label{tab:cohorts}
+\end{table*}
+
+\subsection{Representation and controls}
+Tree-sitter front ends traverse Python, Java, C, and C++ sources. The 70-coordinate registry includes organization (functions, branches, loops), state changes, accesses and calls, output, exception handling, operators, context-specific operator counts, loop nesting and adjusted iteration extent, and parser validity. A trace option retains byte ranges for observed sites. For each source, token sequences, identifier-normalized tokens, raw AST node counts, and coarse length controls are also saved. The static vector counts source constructs; it does not infer whether any one occurrence is faulty.
+
+The registry is deliberately heterogeneous. Thirty coordinates record operator types, including comparison, Boolean, arithmetic, bitwise, and language-specific division forms. Twelve record context, such as indexing inside a loop, returning inside a branch, operators in conditions, or maximum loop depth. Organization and access have six coordinates each; handling has six, state five, validity three, and output two. Coordinate names are fixed across languages, but an unsupported construct is missing rather than a zero. For example, Python's floor division and Java's integer division are recorded in distinct coordinates because the same glyph does not guarantee identical behavior. A source parse error leaves validity observations accessible while other coordinates are withheld to avoid treating recovery-tree counts as reliable code structure.
+
+The fixture suite makes one intended equivalence concrete: a Python \texttt{range(len(xs)-1)} loop and a C-like \texttt{i<n-1} loop both expose repetition, an index access, and an adjusted iteration extent. The extractor does not claim their iterations are equivalent for all inputs. It only asks whether the relevant syntactic forms are present. Identifier normalization assigns local aliases to identifier tokens, allowing a renaming check without treating two different programs as semantically identical. Optional byte-range traces enable a reviewer to inspect where a coordinate was observed, but no fault-location ground truth is generated from those traces.
+
+Feature selection is performed on each training partition: remove constant coordinates, then avoid pairs with absolute Pearson correlation at least 0.90, rank by observed training coverage and fixed registry order, and keep at most 45. Median imputation and standardization are fitted on training data only. The same selected coordinates are used for retrospective deltas. Baselines are a class-prior predictor, three surface dimensions, token TF-IDF, raw AST node counts, the full 70-coordinate vector, static plus raw nodes, and static plus specification text. All primary classifiers use fixed-regularization logistic regression. Four frozen encoders (CodeBERT, GraphCodeBERT, UniXcoder, CodeT5) are evaluated at 256 and 512 token contexts with the same linear learner; they receive source code but no test outcomes.
+
+\subsection{Partitions and uncertainty}
+Five seeded, task-component-grouped holdouts reserve approximately 20\% of components for testing. Components link task identifiers and exact or normalized source/fixed aliases; the public cohort additionally links near-duplicate normalized token sets. For the first seed, language-exclusion diagnostics train on other languages within the training partition and test on one language within the held-out partition. A split audit rejects overlap in sample, problem, component, source, normalized source, or pair hashes. Vocabulary, scaling, and feature selection are recomputed inside each training split.
+
+Public near-duplicate linkage uses sets of five-token shingles and a Jaccard threshold of 0.90, producing 3,651 linked pairs within DebugBench in this processed cohort. CodeNet additionally uses its supplied identical-problem clusters. Connected components determine the split group, so a chain of source aliases stays in one partition. The public and CodeNet processed cohorts contain 791 and 3,181 task components, respectively, before restricting to a particular endpoint. Grouping aims to make held-out rows less similar to training rows; it cannot remove every shared algorithmic template or pretrained-model exposure. The split audit checks explicit keys and hashes, not semantic equivalence.
+
+The predefined classification contrasts use 2,000 paired task-component bootstrap resamples on seed 42. Their intervals condition on fitted models and the sampled holdout; they are not uncertainty over all possible model fits or datasets. Subsequent analyses and exploratory contrasts should be read accordingly. Calibration and selective-risk summaries use held-out predictions, but no calibrated deployment threshold is established.
+
+The frozen configuration fixes seeds 42, 123, 2026, 3407, and 7777, the 45-coordinate cap, a 0.90 correlation threshold, and 2,000 bootstrap draws. Every model in a seed uses the same eligible rows and grouped test set, so the paired contrasts are well-defined. The prior control exposes imbalance; the surface control tests length cues; raw AST counts test grammar-specific structure; token TF-IDF is a high-dimensional lexical alternative. We do not tune regularization against the test partitions. Individual holdout rows remain available for inspection instead of presenting only aggregate means.
+
+\subsection{Retrieval and executed repair}
+For DebugBench retrieval, the archive contains training-task programs and queries come from held-out tasks; relevance is native subtype equality, and candidates must use another language. For QuixBugs, the gallery consists of different-language versions, and relevance is equality of held-out task identifier. The fitted normalization for QuixBugs uses DebugBench records disjoint from QuixBugs task components. No label-dependent gallery tuning is performed. Queries without a relevant item are counted separately and omitted from ranking averages.
+
+Repair generation uses Qwen2.5-Coder-1.5B-Instruct at a pinned revision, with one retrieved example where applicable, five samples per method, temperature 0.2, top-$p$ 0.95, at most 512 output tokens, and a fixed per-task seed. Six methods are compared: no example, random example, lexical retrieval, neural retrieval, normalized-vector retrieval, and a neural-plus-normalized hybrid. The archive is drawn from deduplicated DebugBench buggy/corrected pairs, restricted to a different language and excluding task and source aliases. Before inference, a separate sandbox reruns canonical and buggy HumanEvalFix programs. Only tasks where the canonical passes and the buggy version fails are eligible. All generated candidates are executed in a networkless Bubblewrap sandbox with the same tests and resources.
+
+The validation run found 164 eligible Python tasks. Canonical Java and C++ solutions failed at the compilation stage under the available sandbox: a Java runtime initialization error and a C++ process-creation error were reproduced during inspection. These infrastructure failures preclude a multi-language repair claim. They do not show that the canonical source is wrong. The repair tables below are restricted to Python.
+
+The execution environment clears inherited variables, denies network access, binds only required runtime paths, uses an unprivileged user, and applies time, memory, file size, and process limits. A preflight checks isolation before grading. All methods use the same scorer. Cached per-task grades include a SHA-256 digest of their candidate file, so changed generation output cannot silently reuse a prior grade. Task-component resampling preserves the paired repair population. These controls support the within-environment Python comparison while keeping the Java/C++ incompatibility visible.
+
+\section{RQ1: Recoverable source properties}
+The executable fixture suite contains four parallel loop-and-index examples, one per supported language, plus a malformed Python source and a near-duplicate check. For each valid example, the extractor returns one loop, one index inside a loop, one return, one addition assignment, and one adjusted iteration extent. Renaming identifiers preserves the counts and normalized token sequence; removing the boundary adjustment reduces the corresponding delta by one. A malformed Python declaration raises the parser-error flag while ordinary source coordinates are withheld. All three fixture tests pass. This is a narrow extractor sanity check, not broad validation of 70 probes or semantic equivalence across languages. In particular, no independent annotation study establishes that every coordinate captures the intended construct in real programs.
+
+\section{RQ2: Published injection categories}
+Table~\ref{tab:classification} gives five-seed means. On DebugBench, the selected source vector reaches macro-$\fone$ 0.343 versus 0.249 for token TF-IDF, 0.168 for a prior, and 0.296 for raw AST counts. The first-split paired difference versus TF-IDF is 0.071 (95\% interval 0.039--0.109; 117 task components). The full vector reaches 0.341, so the 45-feature cap does not account for the source vector's advantage in this population. Frozen encoder values at 512 tokens range from 0.282 to 0.327, below the explicit vector in the matched linear-probe setup. This is a statement about the frozen vectors, supplied context length, and learner, not all neural models.
+
+The nominal category names include ``logic error,'' ``multiple error,'' ``reference error,'' and ``syntax error.'' The strongest individual mutual-information estimate in the first training split is parser error, followed by call, attribute, recovery region, and numeric-literal counts. A coefficient for one coordinate is conditional on the other selected coordinates, so it cannot identify a causal bug site. Removing the validity family reduces mean macro-$\fone$ from 0.343 to 0.317; removing context reduces it to 0.327. Since injection and parsing can be related, these ablations also highlight a benchmark-construction concern.
+
+The five-seed standard deviation of the normalized DebugBench score is 0.022, compared with 0.008 for token TF-IDF. The first-split paired interval is more relevant than comparing these deviations, since both methods face the same held-out task components. A parser-error flag may accurately classify a syntax injection without explaining where or why the intended computation failed. We describe this result as category discrimination under source-only observation, not validated localization or mechanism diagnosis.
+
+\begin{table}[t]
+\centering\small
+\caption{Five-seed grouped macro-F1 means. Same native target and split are used within each cohort.}
+\begin{tabular}{lrr}
+\toprule Method & DebugBench & CodeNet\\\midrule
+Prior & 0.168 & 0.085\\
+Surface & 0.169 & 0.085\\
+Token TF-IDF & 0.249 & \textbf{0.241}\\
+Raw AST & 0.296 & 0.129\\
+Normalized (45 max.) & \textbf{0.343} & 0.143\\
+Normalized full (70) & 0.341 & 0.146\\
+GraphCodeBERT, 512 & 0.310 & 0.208\\
+CodeBERT, 512 & 0.327 & 0.197\\
+UniXcoder, 512 & 0.301 & 0.200\\
+CodeT5, 512 & 0.282 & 0.201\\\bottomrule
+\end{tabular}
+\label{tab:classification}
+\end{table}
+
+\section{RQ3: Added context and retrospective change}
+Adding raw AST counts to the selected vector yields mean macro-$\fone$ 0.364 on DebugBench; adding specification text yields 0.366. Both are exploratory same-population comparisons. The patch-derived delta alone reaches 0.405. On the first split its paired improvement over the static vector is 0.101 (95\% interval 0.055--0.143). This retrospective signal is not a prospective diagnostic feature: it requires a known fixed version. It shows that patch availability changes the information setting and that reported ``diagnosis'' results must declare whether they use pre-fix or post-fix information.
+
+The secondary HumanEvalFix analysis, using its native published bug categories, yields five-seed within-cohort macro-$\fone$ between 0.176 and 0.225. That small controlled corpus does not validate transfer of DebugBench injection categories. A k-means diagnostic on the first DebugBench split has adjusted Rand index 0.026 and normalized mutual information 0.012, indicating little unsupervised agreement with those labels. These findings temper a reading of the supervised classifier as discovering natural defect clusters.
+
+The retrospective gain changes what the system can be used for. A corrected source can reveal added, removed, or changed counts after a repair is already known, which may aid patch description or archive organization. It cannot guide a developer who has only buggy source unless another method first supplies a candidate correction. Specification text is likewise legitimate only when reliable task context exists. The static-plus-specification model is an information comparison, not evidence that the source extractor alone recovered more semantics.
+
+\section{RQ4: CodeNet and LLM-generated source}
+We compare CodeNet human submissions with locally supplied LLMBugFix samples only within overlapping problem, language, and observed-status strata. The mean LLMBugFix-minus-CodeNet differences are -0.097 for parser-error incidence (95\% problem-bootstrap interval -0.105 to -0.089), -4.201 for branch counts, -3.549 for loop counts, -12.997 for index counts, and -12.743 for call counts. These are descriptive source-count differences, not evidence that one origin is less buggy. Length, task solution style, sampling, and judge provenance can all affect them.
+
+Cross-origin status prediction is limited. Training on CodeNet failures and testing on LLMBugFix failures yields macro-$\fone$ 0.249; the reverse direction yields 0.192. Leaving out the DeepSeekCoder generator yields 0.433, and leaving out Qwen2.5-Coder yields 0.340, under the corresponding group/task filters. These four runs use distinct target populations and should not be compared as a single benchmark ranking. The local LLMBugFix status judge has not been independently reconciled with CodeNet's judge, so the results describe recorded outcomes rather than source-origin effects.
+
+Matched strata control three recorded variables, not all conditions that shape source. Human submissions can include partial attempts and repeated revisions; model outputs come from another generation process. A lower branch or call count can reflect length, a different algorithm, or missing functionality. Problem-level bootstrap resampling avoids treating every submission as an independent problem, but the analysis remains observational. No claim that one origin produces a specific defect mechanism follows from these counts.
+
+\section{RQ5: Cross-language archive retrieval}
+Table~\ref{tab:retrieval} reports MRR on evaluable queries. On DebugBench subtype equality, normalized vectors rank above random and token TF-IDF (0.310 vs. 0.249 and 0.214). The task-disjoint archive has 741 evaluable queries of 752; 11 have no relevant cross-language item. On QuixBugs task counterparts, token TF-IDF is substantially stronger (0.859) than the normalized vector (0.562); 80 of 82 queries have a relevant counterpart. The reversal is informative: subtype matching rewards a different resemblance than same-task implementation matching. Neither gallery endpoint proves that the retrieved program has a transferable repair.
+
+Relevance density matters. A DebugBench archive item can match a subtype while implementing an unrelated task, so subtype agreement does not imply the same concrete obligation. QuixBugs relevance instead asks for the same algorithm across languages, making recognizable tokens and identifiers potentially useful. MRR omits zero-relevant queries, which are reported in Table~\ref{tab:cohorts}. These are complementary stress tests rather than interchangeable measurements of one universal cross-language retrieval capability.
+
+\begin{table}[t]
+\centering\scriptsize
+\caption{Cross-language retrieval MRR. Queries with no relevant gallery item are reported but omitted from MRR.}
+\begin{tabular}{@{}lrrr@{}}
+\toprule Dataset & Normalized & TF-IDF & Random\\\midrule
+DebugBench subtype & \textbf{0.310} & 0.214 & 0.249\\
+QuixBugs counterpart & 0.562 & \textbf{0.859} & 0.105\\\bottomrule
+\end{tabular}
+\label{tab:retrieval}
+\end{table}
+
+\section{RQ6: CodeNet observed outcomes}
+On 141,599 CodeNet submissions, selected normalized observations attain mean grouped macro-$\fone$ 0.143, compared with 0.241 for token TF-IDF and 0.208 for the best 512-token frozen encoder in Table~\ref{tab:classification}. The first-split paired normalized-minus-TF-IDF difference is -0.092 (95\% interval -0.101 to -0.084; 637 task components). The model therefore does not provide a broadly competitive source-only status predictor in this corpus. The lower values also show why success on an injected-category endpoint cannot be treated as evidence of mechanism diagnosis.
+
+Removing the feature cap does not close the gap: all 70 normalized coordinates yield mean macro-$\fone$ 0.146. GraphCodeBERT is the strongest tested 512-token frozen encoder here at 0.208, still below the lexical control under the common linear learner. The source representations nevertheless carry information beyond the prior (0.085). An accepted outcome is difficult to infer from counts alone because structurally similar programs can differ on a decisive input invisible to the extractor.
+
+Language exclusion is heterogeneous. On the first split, normalized macro-$\fone$ is 0.128 on held-out C, 0.143 on C++, 0.131 on Java, and 0.098 on Python. TF-IDF is 0.228 on C and only 0.048, 0.040, and 0.030 on the other three, respectively. A different imbalance and vocabulary fit apply to each exclusion, and these diagnostics should not be interpreted as universal cross-language generalization. The endpoint is the archive's execution status, which can reflect input choice, runtime environment, and task-specific judging.
+
+\section{RQ7: Test-executed repair}
+Table~\ref{tab:repair} is the decisive downstream test. Each of the 164 eligible Python queries has five candidates per method and the same executable suite. No-retrieval generation has estimated pass@1 0.539; normalized retrieval has 0.409. The task-paired normalized-minus-no-retrieval difference is -0.130 (95\% bootstrap interval -0.187 to -0.073). Against lexical retrieval the normalized difference is 0.039 (interval -0.009 to 0.088); against neural retrieval it is 0.030 (interval -0.017 to 0.076). Those latter intervals include zero. At pass@5, no retrieval reaches 0.634 and normalized retrieval 0.530. Under this model, prompt construction, cross-language archive, candidate budget, and test suite, retrieval from the explicit vector does not produce an improvement over the no-example control.
+
+The raw candidate outcomes support the same reading. Of 820 candidates per arm, 442 pass for no retrieval, 335 for normalized retrieval, 334 for random retrieval, 303 for lexical retrieval, 310 for neural retrieval, and 324 for hybrid retrieval. Most failures are test failures rather than compilation failures. The gap therefore cannot be attributed solely to retrieved examples producing syntactically invalid files. Example placement, cross-task interference, and prompt-budget consumption are plausible explanations, but the present experiment does not isolate them. A controlled prompt ablation and candidate-level error review would be needed to identify a mechanism.
+
+\begin{table}[t]
+\centering\small
+\caption{Matched Python HumanEvalFix repair results, 164 queries and five candidates per method.}
+\begin{tabular}{lrrr}
+\toprule Method & First sample & pass@1 & pass@5\\\midrule
+No example & 0.549 & \textbf{0.539} & \textbf{0.634}\\
+Random & 0.402 & 0.407 & 0.488\\
+Lexical & 0.335 & 0.370 & 0.463\\
+Neural & 0.390 & 0.378 & 0.494\\
+Normalized & 0.415 & 0.409 & 0.530\\
+Hybrid & 0.402 & 0.395 & 0.518\\\bottomrule
+\end{tabular}
+\label{tab:repair}
+\end{table}
+
+\section{RQ8: Coverage and collisions}
+The source registry contains 70 named coordinates, but only up to 45 are retained for primary linear probes. Unsupported or parse-dependent values are represented as missing, not as zero. In the labeled DebugBench subset, 271 distinct complete-vector buckets contain more than one native category. In CodeNet, 2,705 buckets contain more than one execution status. A collision means these rows are indistinguishable to that vector, regardless of any classifier using only the vector. It does not prove the programs are behaviorally equivalent or that the labels are erroneous. The large CodeNet collision count is compatible with limited source observability of judge outcomes and is a practical warning against treating a source count profile as a full defect fingerprint.
+
+Coverage is conditional on language and parse status. A coordinate unsupported in one grammar is NA; a supported coordinate not observed is zero. Collapsing both to zero would falsely assert absence of an unmeasured construct. The primary learner uses training-only median imputation and retains parser-validity flags, making the matrix usable without restoring information lost by a parse failure. The full registry and per-split selected-coordinate logs let later studies extend the extractor or change the feature budget without silently redefining the present instrument.
+
+\subsection{Reliability diagnostics across questions}
+Calibration and selective classification are secondary checks on the first DebugBench holdout, not a deployable decision rule. For normalized predictions, the confidence bin centered near 0.8 contains 39 cases with mean confidence 0.825 and observed accuracy 0.692. The bin near 0.9 contains only five cases, so its observed accuracy of 0.400 is highly uncertain. On the same 768-row split, selecting roughly half of the highest-confidence predictions reduces observed error from 0.495 at full coverage to 0.307 at 0.5 coverage. A threshold chosen after seeing that test curve would be optimistic. Any operational abstention threshold must be selected on a separate validation population and checked again after domain shift.
+
+The missing-feature experiments separate retraining with fewer coordinates from deployment with unexpectedly missing observations. Across the first three seeds, retraining after removing 40\% of selected coordinates yields mean macro-$\fone$ 0.318; holding the trained model fixed while masking 40\% at inference yields 0.270. At 80\% removal the corresponding means are 0.213 and 0.174. The masks are randomized selected features, not realistic parser-failure patterns, but they expose an important deployment distinction: a model trained for a reduced observation set can adapt, while an unchanged model receives an out-of-distribution pattern of missingness. Parser validity should therefore accompany predictions, and extraction failures should be monitored as a distinct condition.
+
+Training-size subsamples are non-monotonic on this benchmark. Across three seeds, using 1\% of available training task components yields mean macro-$\fone$ 0.311, 5\% yields 0.354, and the full subset yields 0.328 in that secondary experiment. These values cannot be read as evidence that less data generally improves the method. Group composition and category frequencies change with the subset; feature selection also changes. Their value is diagnostic: category performance is sensitive to which task components are present. A future study seeking learning-curve conclusions should repeat the subsampling with nested draws and uncertainty estimates.
+
+\begin{table}[t]
+\centering\small
+\caption{Secondary DebugBench diagnostics, three-seed means unless noted. Missingness experiments are exploratory.}
+\begin{tabular}{lr}
+\toprule Protocol & Macro-F1\\\midrule
+Full selected-vector training subset & 0.328\\
+Retrain after 40\% random feature removal & 0.318\\
+Mask 40\% at inference only & 0.270\\
+Retrain after 80\% random feature removal & 0.213\\
+Mask 80\% at inference only & 0.174\\\bottomrule
+\end{tabular}
+\label{tab:missing}
+\end{table}
+
+\section{Discussion and Implications}
+\subsection{What the representation measures}
+The results distinguish three questions often compressed into a single ``representation quality'' claim. First, the source vector carries associations with a benchmark's injection categories. Second, it can rank some different-language archive items by subtype. Third, it may or may not help a generator solve a test-executed repair. The first two are measurements of intermediate endpoints; the third is an intervention under a particular prompt and model. Our experiment answers the third negatively against the no-example baseline.
+
+The category-to-status reversal is expected under a change of target. DebugBench categories encode an insertion process and may leave overt syntactic signals such as parser errors. CodeNet statuses arise from program behavior or compilation in its judging environment. A branch count can be predictive of a construction category without telling whether a branch is correct for a given task. The retrospective delta has more information because a correction is already available. It should be used for patch characterization or archive indexing, not reported as pre-repair diagnosis.
+
+The cross-language retrieval reversal similarly separates native subtype similarity from task correspondence. A subtype can be shared by unrelated problems; a task counterpart can look lexically similar while its defect category differs. A relevant item by either definition may be a poor repair demonstration. The repair prompt also uses one example only; a better example selector, a different model, or multiple examples could change the result. The current evidence supports a conditional negative result, not a universal claim that retrieval harms repair.
+
+The collisions reveal a related boundary. Two vectors can agree on all 70 counts while the corresponding programs receive different observed statuses. A local trace is still useful for inspecting why a count was recorded, but it cannot recover an omitted data-flow relation or the inputs used by a judge. Explicitness therefore helps auditability without turning syntactic presence into a behavioral guarantee. For scientific reporting, the name of a feature should be read as a question posed to the source, not as a validated explanation of a failing test.
+
+\subsection{Guidance for empirical comparisons}
+For users of an interpretable fingerprint, the practical role is to expose which source properties were observed and which were unavailable. Coordinate names and optional byte traces permit inspection. They do not certify a mechanism, prove functional correctness, or justify automatic patch acceptance. A deployment decision would need calibrated probabilities under its target population, explicit abstention rules, stronger test evidence, and human review. Recent work on generated patch quality and review \citep{apr_quality,patch_review} reinforces why those endpoints should remain separate.
+
+The matched controls suggest a reporting template for future defect-representation work. An evaluation should identify the target's provenance and unit of independence, provide a source-only prior and lexical control, state whether a patch or task specification is available, include a fixed-learner representation comparison, and test any proposed downstream action against its own control. A ranking advantage alone does not justify a repair claim. Conversely, a negative repair result does not erase the scientific value of an interpretable source measurement for corpus characterization. These questions have different costs and uses.
+
+\subsection{Evidence required for broader claims}
+The frozen protocol explicitly leaves the full claims associated with H1, H3, H6, H8, and H9 dependent on additional independent evidence. For extractor validity, a larger stratified fixture set and blind human annotation of real source spans would test coordinate precision and cross-language correspondence. For mechanism claims, annotators would need access to behavioral witnesses and repair histories, separate the symptom from the hypothesized cause, and report disagreement. For external transfer, an independently acquired corpus with adjudicated labels and a verified judge would be required. For cross-language repair, the canonical Java and C++ harnesses must first pass an environment preflight, after which a genuinely matched multilingual repair comparison could be run. These are proposed validation studies, not results smuggled into the present paper. The manuscript's conclusions are intentionally bounded so they do not depend on those unperformed studies.
+
+\section{Threats to Validity}
+\textbf{Construct validity.} Tree-sitter node categories are syntax proxies. The four-language fixture exercises only a small subset of the registry; grammar coverage, parser recovery, macro expansion, type information, control and data flow, and task intent are not validated exhaustively. Count equality is weaker than semantic equivalence. Parser errors may encode benchmark injection artifacts. Our label names are retained from upstream sources, so ``logic error'' is not independently confirmed as a causal mechanism.
+
+\textbf{Internal validity.} Task-component and hash grouping, training-only transformations, and a paired repair budget reduce common leakage channels. They do not rule out all benchmark memorization, shared templates, or pretrained-model exposure. The public corpus uses near-duplicate linking; CodeNet uses supplied duplicate clusters and exact/normalized aliases, with no public-style near-duplicate pass. The repair archive comes from a benchmark that may overlap with model pretraining. Its role is limited to a controlled comparison of retrieval methods in this environment.
+
+\textbf{Statistical validity.} Five holdouts are not five independent datasets. Reported bootstrap intervals resample task components on a single fitted split and omit model-fitting variability. Feature-family ablations, individual mutual-information values, and some secondary comparisons are exploratory. Macro-$\fone$ on rare status classes can be unstable under language exclusion. A confidence interval crossing zero means the observed data do not distinguish the two compared methods at the stated interval procedure; it does not establish equivalence.
+
+\textbf{External validity.} CodeNet programming-contest submissions, controlled benchmark injections, and locally generated samples are not representative of all production defects. LLMBugFix judge provenance is unresolved. Python-only repair resulted from Java and C++ sandbox failures, not from a design intended to cover only Python. The finite HumanEvalFix suite cannot establish correctness beyond tested cases. The paper does not evaluate repository-scale, multi-file repair, tool-using agents, or developer acceptance.
+
+\section{Reproducibility}
+The predeclared analysis protocol, ontology, and representation implementation are hashed in \texttt{artifacts/initial\_protocol.sha256}. Dataset download manifests, processed-cohort receipts, task split files, encoder job receipts, generation shard receipts, and result tables are stored under the project tree. The generator revision, seed, sampling parameters, prompt limits, archive restrictions, and sandbox logic are in \texttt{configs/experiments/repair.json}, \texttt{content/files/generate\_repairs.py}, and \texttt{src/repairprint/sandbox.py}. The extractor fixture suite passes three tests. An output receipt is evidence that a stage completed, not an independent audit of its scientific interpretation. Reproduction also requires the upstream archives and local runtimes named in the manifests; the current C++/Java repair sandbox behavior is an explicit environment limitation.
+
+\section{Conclusion}
+An explicit source-only defect representation can be useful without being a defect oracle. In this study it improves classification of DebugBench's published injection categories relative to token TF-IDF, but loses on CodeNet execution statuses and does not improve test-executed Python repair over a no-retrieval prompt. Historical corrections add retrospective information, while vector collisions and parser limitations expose source-only ambiguity. The contribution is a traceable set of observations and matched evidence boundaries across endpoints, including a negative downstream result. Broader claims about human root causes, general cross-language repair, and deployment utility require independently verified labels and additional executions.
+
+\bibliographystyle{unsrtnat}
+\bibliography{references}
+\onecolumn
+\input{appendix_content}
+\end{document}

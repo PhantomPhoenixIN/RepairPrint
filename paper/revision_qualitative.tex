@@ -1,0 +1,87 @@
+\section{Qualitative Analysis of Representation Limits}
+The revision's qualitative sample contains 180 traceable cases selected with
+seed 20261208 across classification disagreements, exact-vector collisions,
+retrieval rank reversals, and paired repair outcomes. The identifiers were
+frozen before source interpretation. The analysis remains exploratory because
+the aggregate v1 results were already known; no independent human annotation
+is claimed. The full sampling protocol and original-source checksums accompany
+the artifact.
+
+One CodeNet exact-vector collision occurs within a single Python task.
+Submission \texttt{s257623894} has archived status \emph{timeout}, while
+\texttt{s068934410} has \emph{runtime failure}. They differ only by a trailing
+semicolon inside a string multiplied by the query count and then passed to
+\texttt{exec}. The extractor records the same 70 coordinates for both because
+it does not inspect the commands generated at run time. This source difference
+could affect how adjacent repetitions are separated; the archived judge inputs
+are unavailable, so we do not attribute the exact status difference to it.
+
+A second same-task CodeNet pair, \texttt{s240048660} (accepted) and
+\texttt{s167915187} (incorrect output), differs only in a local declaration
+of \texttt{weight} as \texttt{int64} versus \texttt{int}. Their vectors are
+identical. This shows a missing type distinction; overflow is a plausible,
+unverified explanation for the outcome contrast. Finally, two DebugBench C++
+variants of the same task, \texttt{debugbench/107} and \texttt{debugbench/723},
+share a vector despite distinct injected edits and published categories.
+Those categories are injection metadata, not independently verified causes.
+
+The external Defects4J Lang-6 pair gives a more direct developer-defect
+example. Its patch changes \texttt{codePointAt(input, pt)} to
+\texttt{codePointAt(input, pos)} within a loop. The full buggy and fixed Java
+files have the same 70-coordinate vector and no parser error. The changed
+argument expresses a data dependency and variable role that a call count
+cannot retain. Defects4J documents the buggy and fixed revisions; its trigger
+test has not been locally rerun in this revision.
+
+These archived pairs illustrate how a mixed-label bucket can arise without
+establishing that the vector is wrong for its stated purpose: it faithfully
+records its chosen counts. The executable constructed pairs in the artifact
+isolate literal-value and operand-role loss under controlled tests.
+
+\subsection{Where category predictions disagree}
+The sampled seed-42 DebugBench contrasts show that neither representation
+dominates every source edit. In C++ \texttt{debugbench/1192}, the buggy
+exponentiation loop uses \texttt{n=1} where its recorded correction uses
+\texttt{n>>=1}. RepairPrint predicts the published \emph{logic error}
+category, while token TF-IDF predicts \emph{multiple error}. The former's
+maximum class probability is only 0.471; this does not establish that it
+identified the nonterminating assignment. A Java senior-age example,
+\texttt{debugbench/2099}, similarly flips \texttt{a<60} to \texttt{a>60};
+the vector predicts the native logic category, but its maximum probability
+is 0.289.
+
+The opposite contrast appears in C++ \texttt{debugbench/37}: the buggy
+factorial recursion calls \texttt{fact(n+1)} rather than
+\texttt{fact(n-1)}. TF-IDF predicts the native logic category, whereas
+RepairPrint predicts \emph{reference error}; the vector counts operators but
+does not preserve their argument roles. In \texttt{debugbench/328}, the
+required C++ search method is entirely within a block comment. The remaining
+class parses successfully, so the vector has no parser-error signal and
+predicts \emph{reference error}; TF-IDF predicts the published
+\emph{syntax error} category. This is a task-obligation failure despite a
+valid parse, and the injection label is not an independently adjudicated
+parser diagnosis. Full source pairs, extracted values, and the prediction
+records are available in the qualitative artifact.
+
+\subsection{When a retrieved example changes repair outcomes}
+The frozen qualitative sample includes five cases in each of four paired
+Python repair strata: no-example-only success, retrieval-only success, some
+success in both arms, and failure in both arms. For \texttt{Python/99}, the
+target requires rounding half-integers away from zero. All five no-example
+candidates pass after changing the rounding expressions, whereas all five
+RepairPrint-conditioned candidates fail and the first leaves the buggy
+expressions unchanged. The retrieved demonstration is a Java string-rotation
+fix. The two prompts use 309 and 669 tokens; neither approaches the
+1,536-token target-context cap. This is observed candidate behavior, not an
+inference about the generator's attention.
+
+The reverse contrast occurs for \texttt{Python/40}: its buggy three-sum loop
+skips index 0. All five no-example candidates fail after substituting an
+unsorted two-pointer algorithm. All five retrieved candidates pass; the first
+retains nested loops and starts at index 0. The retrieved C++ example includes
+a loop-bound correction, alongside other edits. It may offer a transferable
+boundary pattern, but the candidate trace alone cannot establish causal use
+of that example. Both-success and both-failure sampled cases are retained in
+the artifact. The aggregate length-matched prompt study above makes simple
+context exhaustion an inadequate general explanation in Python, but deeper
+test-level review and verified mechanism-relevance controls remain necessary.

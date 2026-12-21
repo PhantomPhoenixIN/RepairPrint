@@ -1,0 +1,16 @@
+{
+  "model_repository": "deepseek-ai/deepseek-coder-6.7b-instruct",
+  "model_revision": "e5d64addd26a6a1db0f9b863abf6ee3141936807",
+  "generation_seed": 3407,
+  "candidate_count": 5,
+  "temperature": 0.2,
+  "top_p": 0.95,
+  "max_output_tokens": 512,
+  "max_query_tokens": 1536,
+  "max_example_tokens": 768,
+  "retrieved_examples": 1,
+  "methods": ["none", "random", "lexical", "neural", "normalized", "hybrid"],
+  "archive": "DebugBench deduplicated known source pairs",
+  "relevance": "functional held-out test evidence",
+  "query_eligibility": "official canonical solution passes and known buggy version fails independent rerun"
+}

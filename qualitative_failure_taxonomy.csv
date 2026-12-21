@@ -1,0 +1,13 @@
+case_id,source,primary_code,secondary_code,evidence,mechanism_status,selection
+qual/collision/codenet/codenet/s257623894/codenet/s068934410,CodeNet,literal_loss,data_flow_loss,One semicolon inside multiplied exec string; identical vectors; different archived statuses,unverified_archive_outcome_link,seeded_collision_sample
+qual/collision/codenet/codenet/s240048660/codenet/s167915187,CodeNet,type_loss,unknown,int64 versus int local weight; identical vectors; different archived statuses,overflow_hypothesis_unverified,seeded_collision_sample
+qual/collision/debugbench/debugbench/107/debugbench/723,DebugBench,variable_role_loss,label_ambiguity,Distinct injected edits and categories within one task; identical vectors,published_injection_labels_only,seeded_collision_sample
+external/Defects4J/Lang/6,Defects4J,variable_role_loss,data_flow_loss,codePointAt argument pt versus pos; identical full-file vectors,documented_bug_fix_tests_not_rerun,purposive_after_external_analysis
+qual/repair/humanevalfix/Python/99,HumanEvalFix,retrieval_mismatch,generation_limit,No-example candidates correct rounding; retrieved candidates retain error; unrelated Java example,local_tests_executed,seeded_repair_sample
+qual/repair/humanevalfix/Python/40,HumanEvalFix,generation_limit,,No-example candidates substitute faulty unsorted two-pointer scan; retrieved candidates correct loop start,local_tests_executed,seeded_repair_sample
+qual/repair/humanevalfix/Python/146,HumanEvalFix,,,Both arms correct erroneous digit set in some or all candidates,local_tests_executed,seeded_repair_sample
+qual/repair/humanevalfix/Python/113,HumanEvalFix,unknown,,All reviewed candidates fail; test-level cause remains unresolved,local_tests_executed,seeded_repair_sample
+qual/debugbench/debugbench/1192,DebugBench,task_semantics_loss,,Source vector correct for native category but does not identify nontermination; TF-IDF predicts multiple error,published_injection_label_only,seeded_classification_sample
+qual/debugbench/debugbench/2099,DebugBench,operator_role_loss,,Less-than versus greater-than age test; vector correct at low confidence and lexical wrong,published_injection_label_only,seeded_classification_sample
+qual/debugbench/debugbench/37,DebugBench,operand_role_loss,algorithmic_context_loss,Fact(n+1) versus fact(n-1); lexical correct and vector wrong,published_injection_label_only,seeded_classification_sample
+qual/debugbench/debugbench/328,DebugBench,task_obligation_loss,label_ambiguity,Entire required method inside comment; valid parse but externally missing method,published_injection_label_only,seeded_classification_sample

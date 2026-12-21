@@ -1,0 +1,59 @@
+{
+  "protocol_sha256": "91a6573d43a244ec9dfbfa427295284f2f29ebcb4cf0434c4136cd35c2db6533",
+  "source_digests": {
+    "scripts/master_java_validation.py": "05db610efff5f01be0472ee6c3e36fe539b9a3345863a9cc0af1bdfdd3288854",
+    "content/files/RepairPrintJavaOracle.java": "b97b1597cf222b25227d5c68f5b9a3cea3252bd72128a52bac73514fbab0f53f",
+    "src/repairprint/representation_v3.py": "9b0d5d6d8edb0f4df1f4cd91bef981d6435971e6f0be73fdcdcd6f287143d786",
+    "src/repairprint/representation_v3_core.py": "c82a08af94bc350a6fbf61467bed5906efe866c6af0bb7368d50ef536bef9e06",
+    "src/repairprint/representation.py": "f2a87068649135501a1906675b072e68e19da362cc8adf1f777d157ec8a5c5b5"
+  },
+  "frozen_before_sample_analysis_utc": "2026-12-21T05:06:08.152856+00:00",
+  "protocol": {
+    "protocol_id": "RepairPrint-Java-independent-counts-20261221-v1",
+    "analysis_type": "prospectively specified validation on an existing inspected cohort; exploratory, not an untouched external confirmation",
+    "extractor_candidate": "v3.1-overlap-fstring-and-walrus-correction",
+    "population": "CodeNet Java source records excluding the previous extractor annotation package",
+    "sample_size": 500,
+    "selection": "lowest SHA-256 ranks of RepairPrint-java-javac-20261221-v1:sample_id; selection before parsing; preserve all exclusions",
+    "oracle": "OpenJDK javac Compiler Tree API; parse only with -proc:none; no compilation, annotation processing or execution of sampled programs",
+    "coordinates": {
+      "function": "explicit MethodTree declarations, including explicit constructors; parsing does not synthesize default constructors",
+      "branch": "IfTree plus ConditionalExpressionTree; discrepancy with a narrower grammar mapping must remain visible",
+      "loop": "ForLoopTree, EnhancedForLoopTree, WhileLoopTree and DoWhileLoopTree",
+      "break": "BreakTree",
+      "continue": "ContinueTree",
+      "assignment": "AssignmentTree only; compound assignments excluded",
+      "index": "ArrayAccessTree",
+      "call": "MethodInvocationTree excluding explicit this()/super() constructor invocations; object creation excluded",
+      "return": "ReturnTree",
+      "exception_raise": "ThrowTree",
+      "exception_handler": "CatchTree",
+      "try": "TryTree",
+      "assert": "AssertTree",
+      "literal_null": "null LiteralTree",
+      "literal_number": "int/long/float/double LiteralTree; characters excluded"
+    },
+    "endpoints": [
+      "per-coordinate count agreement",
+      "full 15-coordinate vector agreement",
+      "program-level parse eligibility",
+      "per-coordinate Wilson 95% intervals"
+    ],
+    "independence": "javac does not use tree-sitter; the authored contract is frozen before selected-source outcomes are examined",
+    "span_scope": "count-only study; no span precision/recall claim",
+    "exclusions": [
+      "missing source",
+      "javac parse diagnostic ERROR",
+      "tree-sitter parser_error"
+    ],
+    "no_post_hoc_redefinition": true,
+    "stopping": "all selected 500 records processed; no outcome-dependent replacement or early stop",
+    "budget": {
+      "cpu_cores": 1,
+      "host_memory_gb": 8,
+      "gpu_hours": 0,
+      "maximum_wall_hours": 1
+    },
+    "follow_up": "Retain disagreements, classify definition mismatch versus implementation defect, then evaluate corrections on a separately frozen sample. Do not amend this protocol in place."
+  }
+}

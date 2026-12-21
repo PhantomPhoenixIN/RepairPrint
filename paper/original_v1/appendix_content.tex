@@ -1,0 +1,165 @@
+\section*{Appendix A. Data and analysis scope}
+The main paper interprets source observations under native benchmark labels. This appendix records the registry and selected tabular outputs; it does not extend the claims or introduce new tests.
+\subsection*{A.1 Processed source counts}
+\begin{longtable}{lll}
+\toprule Dataset & Language & Records\\\midrule
+\endfirsthead
+\toprule Dataset & Language & Records\\\midrule
+\endhead
+debugbench & cpp & 1415\\
+debugbench & java & 1387\\
+debugbench & python & 1368\\
+humanevalfix & cpp & 164\\
+humanevalfix & java & 164\\
+humanevalfix & python & 164\\
+quixbugs & java & 40\\
+quixbugs & python & 42\\
+codenet & c & 23949\\
+codenet & cpp & 69843\\
+codenet & java & 26185\\
+codenet & python & 21622\\
+llmbugfix & cpp & 44153\\
+llmbugfix & java & 35448\\
+llmbugfix & python & 30329\\
+\bottomrule
+\end{longtable}
+\section*{B. Source observation registry}
+The 70 coordinates are source counts or parser-validity flags. Languages listed here indicate syntactic support in the extractor, not validated semantic equivalence. An unsupported coordinate is missing, while a supported coordinate absent from a valid parse is zero. The primary linear model retains at most 45 coordinates selected on each training partition.
+\begin{longtable}{p{0.32\textwidth}p{0.18\textwidth}p{0.40\textwidth}}
+\toprule Coordinate & Family & Supported languages\\\midrule
+\endfirsthead
+\toprule Coordinate & Family & Supported languages\\\midrule
+\endhead
+function & organization & c, cpp, java, python\\
+branch & organization & c, cpp, java, python\\
+loop & organization & c, cpp, java, python\\
+break & organization & c, cpp, java, python\\
+continue & organization & c, cpp, java, python\\
+switch & organization & c, cpp, java, python\\
+assignment & state & c, cpp, java, python\\
+declaration & state & c, cpp, java\\
+compound\_assignment & state & python\\
+update\_expression & state & c, cpp, java\\
+parameter & state & c, cpp, java\\
+index & access & c, cpp, java, python\\
+attribute & access & c, cpp, java, python\\
+call & access & c, cpp, java, python\\
+arguments & access & c, cpp, java, python\\
+literal\_number & access & c, cpp, java, python\\
+literal\_null & access & c, cpp, java, python\\
+return & output & c, cpp, java, python\\
+yield & output & python\\
+exception\_raise & handling & cpp, java, python\\
+exception\_handler & handling & cpp, java, python\\
+try & handling & cpp, java, python\\
+finally & handling & java, python\\
+with & handling & python\\
+assert & handling & java, python\\
+add & operator & c, cpp, java, python\\
+add\_store & operator & c, cpp, java, python\\
+bit\_and & operator & c, cpp, java, python\\
+bit\_or & operator & c, cpp, java, python\\
+bit\_xor & operator & c, cpp, java, python\\
+c\_division & operator & c\\
+cpp\_division & operator & cpp\\
+decrement & operator & c, cpp, java\\
+divide\_store & operator & c, cpp, java, python\\
+equal & operator & c, cpp, java, python\\
+greater & operator & c, cpp, java, python\\
+greater\_equal & operator & c, cpp, java, python\\
+increment & operator & c, cpp, java\\
+java\_division & operator & java\\
+left\_shift & operator & c, cpp, java, python\\
+less & operator & c, cpp, java, python\\
+less\_equal & operator & c, cpp, java, python\\
+logical\_and & operator & c, cpp, java, python\\
+logical\_not & operator & c, cpp, java, python\\
+logical\_or & operator & c, cpp, java, python\\
+multiply & operator & c, cpp, java, python\\
+multiply\_store & operator & c, cpp, java, python\\
+not\_equal & operator & c, cpp, java, python\\
+python\_floor\_division & operator & python\\
+python\_true\_division & operator & python\\
+remainder & operator & c, cpp, java, python\\
+right\_shift & operator & c, cpp, java, python\\
+store & operator & c, cpp, java, python\\
+subtract & operator & c, cpp, java, python\\
+subtract\_store & operator & c, cpp, java, python\\
+index\_in\_loop & context & c, cpp, java, python\\
+assignment\_in\_loop & context & c, cpp, java, python\\
+compound\_in\_loop & context & python\\
+break\_in\_loop & context & c, cpp, java, python\\
+return\_in\_loop & context & c, cpp, java, python\\
+return\_in\_branch & context & c, cpp, java, python\\
+index\_in\_branch & context & c, cpp, java, python\\
+condition\_operators & context & c, cpp, java, python\\
+iteration\_condition\_operators & context & c, cpp, java, python\\
+return\_operators & context & c, cpp, java, python\\
+max\_loop\_depth & context & c, cpp, java, python\\
+adjusted\_iteration\_extent & context & c, cpp, java, python\\
+parser\_error & validity & c, cpp, java, python\\
+recovery\_region & validity & c, cpp, java, python\\
+missing\_node & validity & c, cpp, java, python\\
+\bottomrule
+\end{longtable}
+\section*{C. Grouped classification results}
+The following rows are the five predeclared task-component holdouts, with the same eligible population for normalized and lexical models within each cohort. Values are macro-F1.
+\begin{longtable}{lrrrr}
+\toprule Cohort & Seed & Test rows & Normalized & TF-IDF\\\midrule
+\endfirsthead
+\toprule Cohort & Seed & Test rows & Normalized & TF-IDF\\\midrule
+\endhead
+debugbench & 42 & 768 & 0.323 & 0.251\\
+debugbench & 123 & 739 & 0.323 & 0.240\\
+debugbench & 2026 & 734 & 0.339 & 0.253\\
+debugbench & 3407 & 793 & 0.363 & 0.243\\
+debugbench & 7777 & 966 & 0.369 & 0.260\\
+codenet & 42 & 24642 & 0.144 & 0.236\\
+codenet & 123 & 24037 & 0.140 & 0.236\\
+codenet & 2026 & 24759 & 0.144 & 0.243\\
+codenet & 3407 & 43644 & 0.145 & 0.241\\
+codenet & 7777 & 24290 & 0.143 & 0.249\\
+\bottomrule
+\end{longtable}
+\section*{D. Frozen encoder comparisons}
+All encoder rows use frozen embeddings followed by the same fixed logistic-regression learner. The table gives five-seed grouped mean macro-F1 at each context length. It does not evaluate fine-tuning.
+\begin{longtable}{llrr}
+\toprule Cohort & Encoder & Tokens & Macro-F1\\\midrule
+\endfirsthead
+\toprule Cohort & Encoder & Tokens & Macro-F1\\\midrule
+\endhead
+public & graphcodebert & 256 & 0.306\\
+public & graphcodebert & 512 & 0.310\\
+public & unixcoder & 256 & 0.279\\
+public & unixcoder & 512 & 0.301\\
+public & codet5 & 256 & 0.267\\
+public & codet5 & 512 & 0.282\\
+public & codebert & 256 & 0.291\\
+public & codebert & 512 & 0.327\\
+codenet & graphcodebert & 256 & 0.201\\
+codenet & graphcodebert & 512 & 0.208\\
+codenet & unixcoder & 256 & 0.192\\
+codenet & unixcoder & 512 & 0.200\\
+codenet & codet5 & 256 & 0.191\\
+codenet & codet5 & 512 & 0.200\\
+codenet & codebert & 256 & 0.193\\
+codenet & codebert & 512 & 0.197\\
+\bottomrule
+\end{longtable}
+\section*{E. Repair generation and validation}
+The generator is Qwen2.5-Coder-1.5B-Instruct at pinned revision 2e1fd397ee46e1388853d2af2c993145b0f1098a. Each query has five samples per method, temperature 0.2, top-p 0.95, one retrieved example when applicable, and a maximum of 512 output tokens. The evaluation contains 164 eligible Python tasks; Java and C++ canonical programs failed local sandbox compilation validation.
+\begin{longtable}{lrrrr}
+\toprule Method & Passed & Test failure & Compile failure & Timeout\\\midrule
+\endfirsthead
+\toprule Method & Passed & Test failure & Compile failure & Timeout\\\midrule
+\endhead
+none & 442 & 368 & 0 & 10\\
+random & 334 & 470 & 5 & 11\\
+lexical & 303 & 500 & 12 & 5\\
+neural & 310 & 499 & 1 & 10\\
+normalized & 335 & 476 & 3 & 6\\
+hybrid & 324 & 485 & 5 & 6\\
+\bottomrule
+\end{longtable}
+\section*{F. Reference audit}
+The main bibliography contains 39 cited works, of which 31 are journal articles. All publication years are 2021--2026. DOI-backed entries were checked against Crossref publication metadata; the three conference entries without a DOI in this bibliography were checked against their official publication pages.

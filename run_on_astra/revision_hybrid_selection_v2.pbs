@@ -1,0 +1,11 @@
+#!/bin/bash
+#PBS -N rp_v2_hybrid_selection
+#PBS -q cpuq
+#PBS -l select=1:ncpus=4:mem=16gb
+#PBS -l walltime=08:00:00
+#PBS -j oe
+set -euo pipefail
+cd /home/swaminathanj/research_artifacts/RepairPrint
+export PYTHONPATH="$PWD/src" OMP_NUM_THREADS=4 MKL_NUM_THREADS=4 OPENBLAS_NUM_THREADS=4
+export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1
+/home/swaminathanj/research_artifacts/NameSem/env/bin/python scripts/revision_hybrid_selection_v2.py

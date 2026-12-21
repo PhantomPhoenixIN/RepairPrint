@@ -1,0 +1,15 @@
+{
+  "files": 33490,
+  "bytes": 9836274389,
+  "content_hashed": 31109,
+  "source_files_parsed": 104,
+  "receipts": 75,
+  "errors": 0,
+  "excluded_directories": [
+    ".git",
+    ".venv",
+    "__pycache__",
+    "master_revision_backups"
+  ],
+  "limitation": "Static inventory is not a complete semantic review; large-file content checks remain pending"
+}

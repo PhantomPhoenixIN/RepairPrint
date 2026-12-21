@@ -1,0 +1,12 @@
+{
+  "stage": "environment",
+  "status": "Completed",
+  "script_sha256": "81d9ff2d5a45c030bd574f2b885c57f08bc38120ca010de8c9a6bead4996c65f",
+  "outputs": {
+    "requirements-cpu-observed.txt": "1ef95c1cc258b5d2200b141836e2c7ad736d22f957cd2a2f77efec4bd7c0b2db",
+    "installed_cpu_dependencies.csv": "98565b729eb9d8b92b9ee9feb86eb58ca76d02d747e4ba7f063419d15d38d1b7",
+    "environment.json": "237927881df348353942b3bbf78a7248e81e9ec7da34e810c68833ab3fb5180e"
+  },
+  "completed_utc": "2026-12-21T04:59:05.834775+00:00",
+  "pbs_job_id": "93145.hn01"
+}

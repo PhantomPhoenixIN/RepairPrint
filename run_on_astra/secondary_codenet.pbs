@@ -1,0 +1,9 @@
+#!/bin/bash
+#PBS -N rp_secondary_codenet
+#PBS -q cpuq
+#PBS -l select=1:ncpus=4:mem=20gb
+#PBS -l walltime=04:00:00
+set -euo pipefail
+cd /home/swaminathanj/research_artifacts/RepairPrint
+export PYTHONPATH="$PWD/src" NCPUS=4 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+exec .venv/bin/python -m repairprint.secondary codenet

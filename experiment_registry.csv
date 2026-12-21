@@ -1,0 +1,49 @@
+experiment_id,family,objective,status,dependencies,resource,evidence,exit_status,blocker,legacy_evidence_status
+AUD01,01_audit,Preserve baseline; inventory all files and receipts; inspect Git history,Completed,,CPU,"results/master_20261221/01_audit/; PBS 93145.hn01; narrow audit/replay scope, no claim of all-study reproduction",0,,not_assumed
+AUD02,01_audit,Reproduce frozen and corrected reported endpoints from per-instance outputs,Completed,AUD01,CPU,"results/master_20261221/01_audit/; PBS 93145.hn01; narrow audit/replay scope, no claim of all-study reproduction",0,,not_assumed
+AUD03,01_audit,"Adjudicate every manuscript claim, table, caption and included appendix",Planned,AUD02,CPU/research review,,,,not_assumed
+EXT01,02_extractor_validation,Specify all 70 coordinate count/span/NA/recovery semantics before new validation,Planned,AUD01,CPU/research review,,,,not_assumed
+EXT02,02_extractor_validation,Complete 12-case applicability grid for every supported feature-language combination,Planned,EXT01,CPU,,,,not_assumed
+EXT03,02_extractor_validation,Independent parser checks on hundreds of real sources per supported language; malformed sources separately,Running,EXT01,CPU,Java 15-coordinate study completed on 482 programs (93149); other languages/full registry remain open,,,not_assumed
+EXT04,02_extractor_validation,Prepare blinded annotation package; genuine expert annotation and adjudication if available,Planned,EXT01,external human requirement,,,,not_assumed
+EXT05,02_extractor_validation,Freeze final authoritative extractor only after validation; rebuild affected caches and compare versions,Planned,EXT02;EXT03,CPU,,,,not_assumed
+DAT01,03_data_integrity,"Verify provenance, exact versions, licenses, transformations and native label semantics",Planned,AUD01,CPU/web,,,,not_assumed
+DAT02,03_data_integrity,Audit exact/fixed/pair/normalized/task/description/project/trajectory/cross-dataset aliases,Planned,DAT01,CPU,,,,not_assumed
+DAT03,03_data_integrity,Scalable CodeNet near-duplicate verification and predeclared threshold sensitivity,Planned,DAT02,CPU,,,,not_assumed
+DAT04,03_data_integrity,Publish connected-component statistics and immutable leakage-audited split manifests,Planned,DAT03,CPU,,,,not_assumed
+REP01,04_representation_baselines,"Implement and validate lexical, character, AST n-gram, complexity, control/data-flow controls",Planned,EXT05;DAT04,CPU,,,,not_assumed
+REP02,04_representation_baselines,Verify existing pretrained embeddings and choose stronger public model before test access,Planned,DAT01,GPU,,,,not_assumed
+REP03,04_representation_baselines,Fixed learner/dimension/data/hyperparameter/compute and full-capacity comparison protocols,Planned,REP01;REP02,CPU/GPU,,,,not_assumed
+CLS01,05_classification,Five grouped seeds with common development budgets across five learner families,Planned,REP03,CPU/GPU,,,,not_assumed
+CLS02,05_classification,DebugBench parsable/syntax-excluded/logic/subtype/single-multiple/length/language controls,Planned,CLS01,CPU,,,,not_assumed
+CLS03,05_classification,CodeNet all-status/failure-only/binary/category/language/metadata strata,Planned,CLS01,CPU,,,,not_assumed
+CLS04,05_classification,Full per-class metrics/confusions and separate initialization versus split variation,Planned,CLS01,CPU,,,,not_assumed
+TRA01,06_transferability,Native-target language/task/origin transfer with five grouped seeds,Planned,DAT04;CLS01,CPU/GPU,,,,not_assumed
+TRA02,06_transferability,"External target eligibility, temporal exposure and untouched holdout declaration",Planned,DAT01,CPU/web,,,,not_assumed
+RET01,07_retrieval,"Replay query-level MRR/AP/recall, relevance densities and zero-relevant populations",Planned,AUD02,CPU,,,,not_assumed
+RET02,07_retrieval,Repeat retrieval under final extractor with versioned selections and native endpoints,Planned,EXT05;DAT04,CPU/GPU,,,,not_assumed
+APR01,08_program_repair,"Verify candidate/grade digests, sandbox eligibility, model revisions and precision",Planned,AUD01,CPU/GPU,,,,not_assumed
+APR02,08_program_repair,Replication across additional feasible model/language combinations and matched prompt forms,Planned,APR01;EXT05,GPU/CPU sandbox,,,,not_assumed
+APR03,08_program_repair,Test classification/retrieval association with repair utility without target leakage,Planned,RET02;APR02,CPU,,,,not_assumed
+ORA01,09_oracle_retrieval,Declare oracle mechanism/action/behavior relevance and construction rules before generation,Planned,DAT01;APR01,research review,,,,not_assumed
+ORA02,09_oracle_retrieval,Oracle versus retrieved/random/no-example/length-matched repair and distractor controls,Planned,ORA01,GPU/CPU sandbox,,,,not_assumed
+REAL01,10_real_world_validation,"Verify BugsInPy/Defects4J source pairs, historical triggers and build adaptations",Planned,DAT01,CPU sandbox,,,,not_assumed
+REAL02,10_real_world_validation,Verify and acquire suitable C/C++ developer defects plus additional patch corpus,Planned,TRA02,CPU/web,,,,not_assumed
+REAL03,10_real_world_validation,Broader project sensitivity and full historical-suite reproduction where feasible,Planned,REAL01;REAL02;EXT05,CPU sandbox,,,,not_assumed
+COL01,11_collision_analysis,"Final-version exact full/selected-vector buckets, entropy and sample oracle",Planned,EXT05;DAT04,CPU,,,,not_assumed
+COL02,11_collision_analysis,Review real collision witnesses and preserve unknown causal mechanisms,Planned,COL01,CPU/research review,,,,not_assumed
+INF01,12_information_loss,Formalize discarded information and source/specification/patch/behavior/feedback boundaries,Planned,EXT01,research review,,,,not_assumed
+INF02,12_information_loss,Compare extra evidence in separately named extensions without redefining original 70,Planned,INF01;EXT05,CPU/GPU,,,,not_assumed
+ROB01,13_robustness,Broader executed preserving transformations and defect-inducing families across four languages,Planned,EXT01,CPU sandbox,,,,not_assumed
+ROB02,13_robustness,"Finite-domain/property witnesses, invariance/sensitivity rates and grouped uncertainty",Planned,ROB01,CPU sandbox,,,,not_assumed
+STA01,14_statistics,Timestamp/hash analysis protocol; mark old populations exploratory; reserve untouched external data,Planned,AUD01;DAT01,research review,,,,not_assumed
+STA02,14_statistics,"Paired group inference, seed decomposition, family-wise multiplicity, effect sizes and limits",Planned,CLS04;RET02;APR02,CPU,,,,not_assumed
+QUAL01,15_qualitative_analysis,"Complete original 180-case coding with evidence, inclusion rules and uncertainty",Planned,AUD03,research review,,,,not_assumed
+QUAL02,15_qualitative_analysis,Independent expert coding/agreement only if real annotators available,Planned,QUAL01,external human requirement,,,,not_assumed
+EFF01,16_efficiency,Resource instrumented pilots and hardware preflight inside actual allocations,Running,AUD01,CPU/GPU,Shared worker 93054 GPU preflight completed; experiment-specific pilots remain,,,not_assumed
+EFF02,16_efficiency,Matched repeated extraction/training/embedding/retrieval/generation cost studies,Planned,EFF01;REP03,CPU/GPU,,,,not_assumed
+MAN01,17_manuscript,Restructure journal manuscript around observability and conditional downstream utility,Planned,AUD03;STA02;QUAL01,research review,,,,not_assumed
+MAN02,17_manuscript,"Verify bibliography/novelty, all numerical claims, generated figures and independent critique",Planned,MAN01,CPU/web/research review,,,,not_assumed
+REC01,18_reproducibility,"Portable pinned CPU/GPU environments, compilers, licenses, models and dataset acquisition manifests",Planned,DAT01,CPU/web,,,,not_assumed
+REC02,18_reproducibility,"Detached scheduler, resume interruption tests, shared GPU pool and two-hour controller integration",Planned,AUD01,CPU/GPU,,,,not_assumed
+REC03,18_reproducibility,Clean-room reproduction and GitHub release of redistributable artifacts,Planned,REC01;MAN02,CPU/GPU,,,,not_assumed

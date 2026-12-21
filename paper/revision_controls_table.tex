@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering\small
+\caption{Exploratory DebugBench controls on the five original grouped splits. Values are mean macro-$F_1$ (seed standard deviation). The raw-AST 45-coordinate control uses training-only variance selection and is not a fully isolated normalization comparison.}
+\label{tab:revision-controls}
+\begin{tabular}{lr}
+\toprule Representation & Macro-$F_1$ \\
+\midrule
+Normalized selected 45 & 0.343 (0.022) \\
+Normalized full 70 & 0.341 (0.017) \\
+Common-language coordinates & 0.340 (0.015) \\
+Without validity & 0.331 (0.020) \\
+Without operators & 0.340 (0.021) \\
+Validity only & 0.284 (0.012) \\
+Missingness only & 0.269 (0.014) \\
+Language only & 0.168 (0.005) \\
+Raw AST, variance 45 & 0.215 (0.019) \\
+\bottomrule
+\end{tabular}
+\end{table}

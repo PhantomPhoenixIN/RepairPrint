@@ -1,0 +1,9 @@
+#!/bin/bash
+#PBS -N rp_v2_hybrid_reconcile
+#PBS -q cpuq
+#PBS -l select=1:ncpus=1:mem=8gb
+#PBS -l walltime=00:30:00
+#PBS -j oe
+set -euo pipefail
+cd /home/swaminathanj/research_artifacts/RepairPrint
+.venv/bin/python scripts/revision_hybrid_gpu_reconcile.py

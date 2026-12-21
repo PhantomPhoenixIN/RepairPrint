@@ -1,0 +1,37 @@
+{
+  "candidate_version": "v3.1-overlap-fstring-and-walrus-correction",
+  "authority_status": "candidate_pending_independent_validation",
+  "dimensions": 70,
+  "frozen_v1_preserved": true,
+  "sources": [
+    {
+      "cohort": "public",
+      "source": "representation_v3_core.py",
+      "expected": "c82a08af94bc350a6fbf61467bed5906efe866c6af0bb7368d50ef536bef9e06",
+      "actual": "c82a08af94bc350a6fbf61467bed5906efe866c6af0bb7368d50ef536bef9e06",
+      "match": true
+    },
+    {
+      "cohort": "public",
+      "source": "representation_v3.py",
+      "expected": "9b0d5d6d8edb0f4df1f4cd91bef981d6435971e6f0be73fdcdcd6f287143d786",
+      "actual": "9b0d5d6d8edb0f4df1f4cd91bef981d6435971e6f0be73fdcdcd6f287143d786",
+      "match": true
+    },
+    {
+      "cohort": "codenet",
+      "source": "representation_v3_core.py",
+      "expected": "c82a08af94bc350a6fbf61467bed5906efe866c6af0bb7368d50ef536bef9e06",
+      "actual": "c82a08af94bc350a6fbf61467bed5906efe866c6af0bb7368d50ef536bef9e06",
+      "match": true
+    },
+    {
+      "cohort": "codenet",
+      "source": "representation_v3.py",
+      "expected": "9b0d5d6d8edb0f4df1f4cd91bef981d6435971e6f0be73fdcdcd6f287143d786",
+      "actual": "9b0d5d6d8edb0f4df1f4cd91bef981d6435971e6f0be73fdcdcd6f287143d786",
+      "match": true
+    }
+  ],
+  "limitation": "Do not declare v3.1 final until count/span/recovery validation gates pass"
+}

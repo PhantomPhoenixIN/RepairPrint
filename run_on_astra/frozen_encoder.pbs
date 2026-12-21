@@ -1,0 +1,21 @@
+#!/bin/bash
+#PBS -N rp_frozen
+#PBS -q gpuq
+#PBS -l select=1:ncpus=4:ngpus=2:mem=20gb
+#PBS -l place=exclhost
+#PBS -l walltime=24:00:00
+set -uo pipefail
+cd /home/swaminathanj/research_artifacts/RepairPrint || exit 1
+export REPAIRPRINT_PBS_GPU_COUNT=2 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1
+export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 TOKENIZERS_PARALLELISM=false
+python="${REPAIRPRINT_GPU_PYTHON:-/home/swaminathanj/research_artifacts/NameSem/env/bin/python}"
+printf '%s\n' "$PBS_JOBID" "$PBS_NODEFILE" "${CUDA_VISIBLE_DEVICES:-unset}" "${PBS_GPUFILE:-unset}"
+nvidia-smi -L || exit 1
+"$python" content/files/frozen_encoder.py "$RP_ENCODER" "$RP_COHORT" 256 0 > "logs/$RP_COHORT.$RP_ENCODER.256.$PBS_JOBID.log" 2>&1 &
+first=$!
+"$python" content/files/frozen_encoder.py "$RP_ENCODER" "$RP_COHORT" 512 1 > "logs/$RP_COHORT.$RP_ENCODER.512.$PBS_JOBID.log" 2>&1 &
+second=$!
+status=0
+wait "$first" || status=1
+wait "$second" || status=1
+exit "$status"

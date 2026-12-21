@@ -1,0 +1,31 @@
+{
+  "extractor": "v3.1-overlap-fstring-and-walrus-correction",
+  "selected": 500,
+  "evaluated_programs": 482,
+  "skipped": 18,
+  "comparisons": 7230,
+  "matches": 6838,
+  "mismatches_by_coordinate": {
+    "branch": 123,
+    "assignment": 250,
+    "try": 15,
+    "literal_number": 4
+  },
+  "exact_15_coordinate_vector_matches": 184,
+  "vector_agreement": 0.3817427385892116,
+  "vector_wilson95": [
+    0.3394689454588918,
+    0.42588660843575193
+  ],
+  "warning": "Existing-cohort exploratory count validation; Wilson intervals assume independent programs and do not account for shared tasks. No span or full-registry validation claimed.",
+  "start_utc": "2026-12-21T05:06:08.150907+00:00",
+  "end_utc": "2026-12-21T05:06:20.140160+00:00",
+  "wall_seconds": 11.989275842905045,
+  "parent_cpu_seconds": 3.601375,
+  "parent_peak_rss_kib": 236420,
+  "child_resource_attribution": "not measured separately; do not interpret parent RSS as combined peak",
+  "gpu_hours": 0,
+  "processed_examples": 500,
+  "generated_tokens": 0,
+  "protocol_sha256": "91a6573d43a244ec9dfbfa427295284f2f29ebcb4cf0434c4136cd35c2db6533"
+}

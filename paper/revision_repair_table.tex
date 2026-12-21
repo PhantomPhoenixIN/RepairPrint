@@ -1,0 +1,23 @@
+\begin{table}[t]
+\centering\small
+\caption{Revision v2 test-executed Java/C++ repair with the same five candidates per method. Canonical eligibility is 154/164 Java and 160/164 C++ tasks. Success means passing the available suite.}
+\label{tab:revision-multilingual-repair}
+\begin{tabular}{llrrr}
+\toprule Language & Method & First & pass@1 & pass@5 \\
+\midrule
+C++ & none & 0.325 & 0.334 & 0.500 \\
+C++ & random & 0.250 & 0.254 & 0.344 \\
+C++ & lexical & 0.231 & 0.237 & 0.319 \\
+C++ & neural & 0.281 & 0.270 & 0.356 \\
+C++ & normalized & 0.244 & 0.242 & 0.319 \\
+C++ & hybrid & 0.244 & 0.258 & 0.344 \\
+\midrule
+Java & none & 0.494 & 0.518 & 0.636 \\
+Java & random & 0.416 & 0.401 & 0.494 \\
+Java & lexical & 0.364 & 0.369 & 0.481 \\
+Java & neural & 0.448 & 0.430 & 0.506 \\
+Java & normalized & 0.422 & 0.432 & 0.545 \\
+Java & hybrid & 0.435 & 0.445 & 0.545 \\
+\bottomrule
+\end{tabular}
+\end{table}

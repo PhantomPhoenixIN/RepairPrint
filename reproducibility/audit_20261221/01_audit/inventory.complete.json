@@ -1,0 +1,14 @@
+{
+  "stage": "inventory",
+  "status": "Completed",
+  "script_sha256": "81d9ff2d5a45c030bd574f2b885c57f08bc38120ca010de8c9a6bead4996c65f",
+  "outputs": {
+    "source_static_inventory.csv": "28733e5021c69bc16dac2be97bbc4662832ea6b9defee246c3c6fd4db3e76b17",
+    "inventory_summary.json": "560462618d4a55d923bf202c88e1897b853b949bc24740613a401634f8678de8",
+    "inventory_errors.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "file_inventory.csv": "14710f7c84b6ead890296fcb914c6caa084feef2ea8add9bdda1b3e3bc3bf9a6",
+    "receipt_inventory.csv": "b06876158854c0885b66e979916ee1159588aae8694bdba0c726feba141b2c71"
+  },
+  "completed_utc": "2026-12-21T05:00:57.745391+00:00",
+  "pbs_job_id": "93145.hn01"
+}

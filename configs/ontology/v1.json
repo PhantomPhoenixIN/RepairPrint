@@ -1,0 +1,9 @@
+{
+  "version": "v1",
+  "symptom": ["compilation_failure", "runtime_failure", "incorrect_output", "timeout", "memory_failure", "accepted"],
+  "obligation": ["syntax", "type", "predicate", "boundary", "iteration", "termination", "computation", "initialization", "state_update", "data_dependency", "access", "api", "input", "output", "resource", "exception", "algorithm"],
+  "mechanism": ["wrong_operator", "wrong_operand", "wrong_constant", "wrong_comparison", "missing_condition", "wrong_connector", "off_by_one", "missing_iteration", "wrong_initialization", "missing_state_update", "wrong_dependency", "wrong_identifier", "wrong_argument", "wrong_api", "missing_exception_handling", "wrong_return", "missing_computation", "wrong_algorithm", "interacting_defects"],
+  "repair_action": ["insert", "delete", "replace", "move", "expand_boundary", "restrict_boundary", "modify_predicate", "correct_initialization", "replace_dependency", "modify_state_update", "add_guard", "replace_api", "modify_return"],
+  "scope": ["expression", "statement", "block", "function", "class", "interprocedural", "multifile"],
+  "annotation_states": ["PRESENT", "ABSENT", "UNKNOWN", "NOT_APPLICABLE"]
+}

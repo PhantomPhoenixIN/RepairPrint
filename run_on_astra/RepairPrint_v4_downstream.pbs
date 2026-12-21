@@ -1,0 +1,24 @@
+#!/bin/bash
+#PBS -N RepairPrint_v4_downstream
+#PBS -q cpuq
+#PBS -l select=1:ncpus=1:mem=8gb
+#PBS -l walltime=96:00:00
+#PBS -l place=free
+set -euo pipefail
+project_root=/home/swaminathanj/research_artifacts/RepairPrint
+cd "$project_root"
+export PYTHONPATH="$project_root/src"
+export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 PYTHONUNBUFFERED=1
+next_job="$(qsub -o "$project_root/logs/master_20261221/downstream_successor_${PBS_JOBID}.out" \
+ -e "$project_root/logs/master_20261221/downstream_successor_${PBS_JOBID}.err" \
+ -W "depend=afterany:${PBS_JOBID}" "$project_root/run_on_astra/RepairPrint_v4_downstream.pbs")"
+printf '%s\n' "$next_job" > "$project_root/artifacts/master_downstream_successor_${PBS_JOBID}.txt"
+interrupted=0
+trap 'interrupted=1; exit 143' TERM INT
+finish() {
+ task_exit=$?
+ if [ "$interrupted" -eq 0 ]; then qdel "$next_job" || true; fi
+ exit "$task_exit"
+}
+trap finish EXIT
+"$project_root/.venv/bin/python" "$project_root/scripts/master_v4_downstream.py"

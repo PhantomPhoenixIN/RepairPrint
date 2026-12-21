@@ -1,0 +1,10 @@
+{
+  "version": "repairprint-v1",
+  "seeds": [42, 123, 2026, 3407, 7777],
+  "bootstrap_replicates": 2000,
+  "codenet_target_cap": 150000,
+  "maximum_features": 45,
+  "correlation_threshold": 0.90,
+  "maximum_project_gpus": 2,
+  "gpu_job_walltime": "24:00:00"
+}

@@ -1,0 +1,22 @@
+{
+  "main.tex": {
+    "sha256": "8216178d914de7a5fa8f54e2495a3f3ea30dc11f0c359e137894d703034b1aa5",
+    "bytes": 54118
+  },
+  "main.pdf": {
+    "sha256": "56517269d1a8b427c56704a50b8bc9ad05eb146e633e273ddaca6826aec0085b",
+    "bytes": 451060
+  },
+  "references.bib": {
+    "sha256": "baf92a3af21ba80eb72826d50b7eda57168e2be29bfd7d63906f529a57e4fafc",
+    "bytes": 14293
+  },
+  "appendix_content.tex": {
+    "sha256": "790869d04e1bc6e66f05404634366a1ad378b539fbfc4dedee95bee490a25e4f",
+    "bytes": 7699
+  },
+  "results_summary.md": {
+    "sha256": "ede3d5349ecf020cc9f45415488a26d1dfbf16e2f9de19e327f47efef4ed2837",
+    "bytes": 3173
+  }
+}
