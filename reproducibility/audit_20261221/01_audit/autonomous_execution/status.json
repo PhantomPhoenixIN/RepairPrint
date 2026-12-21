@@ -1,6 +1,6 @@
 {
   "status": "Running",
-  "updated_utc": "2026-12-21T14:57:36.027817+00:00",
+  "updated_utc": "2026-12-21T15:32:12.954366+00:00",
   "jobs": {
     "93178.hn01": {
       "name": "RepairPrint_worker",
@@ -8,7 +8,7 @@
       "queue": "gpuq",
       "cpus": 4,
       "gpus": 1,
-      "walltime_used": "07:39:55"
+      "walltime_used": "08:14:02"
     },
     "93179.hn01": {
       "name": "RepairPrint_worker",
@@ -24,7 +24,7 @@
       "queue": "cpuq",
       "cpus": 1,
       "gpus": null,
-      "walltime_used": "04:25:35"
+      "walltime_used": "05:00:00"
     },
     "93245.hn01": {
       "name": "RepairPrint_research_supervisor",
@@ -32,7 +32,7 @@
       "queue": "cpuq",
       "cpus": 1,
       "gpus": null,
-      "walltime_used": "04:24:53"
+      "walltime_used": "04:58:59"
     },
     "93274.hn01": {
       "name": "RepairPrint_checkpoint",
@@ -58,32 +58,32 @@
       "gpus": null,
       "walltime_used": null
     },
-    "93279.hn01": {
-      "name": "RepairPrint_native_failure",
+    "93303.hn01": {
+      "name": "RepairPrint_group_codenet_080",
       "state": "R",
       "queue": "cpuq",
       "cpus": 2,
       "gpus": null,
-      "walltime_used": "03:13:16"
+      "walltime_used": "00:29:39"
     },
-    "93280.hn01": {
-      "name": "RepairPrint_subset_finite",
+    "93304.hn01": {
+      "name": "RepairPrint_group_finite",
       "state": "H",
       "queue": "cpuq",
       "cpus": 2,
       "gpus": null,
       "walltime_used": null
     },
-    "93283.hn01": {
-      "name": "RepairPrint_native_binary",
+    "93305.hn01": {
+      "name": "RepairPrint_group_codenet_095",
       "state": "R",
       "queue": "cpuq",
       "cpus": 2,
       "gpus": null,
-      "walltime_used": "01:37:07"
+      "walltime_used": "00:20:22"
     },
-    "93284.hn01": {
-      "name": "RepairPrint_subset_finite",
+    "93306.hn01": {
+      "name": "RepairPrint_group_finite",
       "state": "H",
       "queue": "cpuq",
       "cpus": 2,
@@ -101,7 +101,7 @@
     "cuda_test": true,
     "torch": "2.5.1+cu118",
     "torch_cuda": "11.8",
-    "heartbeat_utc": "2026-12-21T14:58:20.645244+00:00",
+    "heartbeat_utc": "2026-12-21T15:33:00.233782+00:00",
     "task_id": null
   },
   "failed_gpu_tasks": [],

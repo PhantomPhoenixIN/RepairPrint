@@ -1,0 +1,169 @@
+{
+  "configuration": {
+    "cohort": "codenet",
+    "subset": "failure_only",
+    "methods": [
+      "prior",
+      "surface",
+      "language",
+      "validity",
+      "missingness",
+      "normalized45",
+      "normalized70",
+      "token_tfidf",
+      "char_tfidf",
+      "raw_ast",
+      "qwen_decoder"
+    ],
+    "seeds": [
+      42,
+      123,
+      2026,
+      3407,
+      7777
+    ],
+    "C_trials": [
+      0.01,
+      0.1,
+      1.0,
+      10.0
+    ],
+    "embedding_cache": "qwen_decoder_512_v2",
+    "embedding_receipt_sha256": "03853b8d7bb8509a49e806cb2ec5c6c65ff8a7b4c56f9625fdd55611cee2564a",
+    "learner": "logistic regression max_iter600; equal four-C grouped-development budget",
+    "extractor": "v4.0-java-float-type-correction",
+    "selection": "macro-F1 on grouped inner development; ties favor first trial",
+    "source_sha256": "8ecfaa3255f5dafee8bf2add6c5d4501f23fdae3b964639d74af6dfadf2f5d10",
+    "analysis": "exploratory original grouped partitions; near-duplicate sensitivity remains separate"
+  },
+  "metrics": {
+    "dataset": "codenet",
+    "subset": "failure_only",
+    "seed": 7777,
+    "method": "raw_ast",
+    "n_train": 77604,
+    "n_test": 15878,
+    "dimensions": 336,
+    "selected_C": 1.0,
+    "macro_f1": 0.17107149375063743,
+    "weighted_f1": 0.24692194851869284,
+    "accuracy": 0.37309484821765965,
+    "balanced_accuracy": 0.22712471380110782,
+    "mcc": 0.08332348765980228,
+    "macro_precision": 0.353087754964226,
+    "macro_recall": 0.22712471380110782,
+    "fit_select_predict_seconds": 102.87982708215714,
+    "fit_warning_count": 1
+  },
+  "development_trials": [
+    {
+      "C": 0.01,
+      "development_macro_f1": 0.17149511542717036
+    },
+    {
+      "C": 0.1,
+      "development_macro_f1": 0.16927053522825367
+    },
+    {
+      "C": 1.0,
+      "development_macro_f1": 0.17708556055785965
+    },
+    {
+      "C": 10.0,
+      "development_macro_f1": 0.17173620206043388
+    }
+  ],
+  "prediction_sha256": "4545412d61ec556b6be3e3b764788ba40c56f84d22cda865adf72c1460fb5534",
+  "classes": {
+    "compilation_failure": {
+      "precision": 0.6070686070686071,
+      "recall": 0.1092814371257485,
+      "f1-score": 0.18522042499207103,
+      "support": 2672.0
+    },
+    "incorrect_output": {
+      "precision": 0.36924650528469144,
+      "recall": 0.9505002632964719,
+      "f1-score": 0.5318730969452903,
+      "support": 5697.0
+    },
+    "memory_failure": {
+      "precision": 0.16666666666666666,
+      "recall": 0.015536723163841809,
+      "f1-score": 0.028423772609819122,
+      "support": 708.0
+    },
+    "runtime_failure": {
+      "precision": 0.3644859813084112,
+      "recall": 0.03188879803761243,
+      "f1-score": 0.058646616541353384,
+      "support": 3669.0
+    },
+    "timeout": {
+      "precision": 0.2579710144927536,
+      "recall": 0.028416347381864625,
+      "f1-score": 0.05119355766465344,
+      "support": 3132.0
+    },
+    "accuracy": 0.37309484821765965,
+    "macro avg": {
+      "precision": 0.353087754964226,
+      "recall": 0.22712471380110782,
+      "f1-score": 0.17107149375063743,
+      "support": 15878.0
+    },
+    "weighted avg": {
+      "precision": 0.3771853471158881,
+      "recall": 0.37309484821765965,
+      "f1-score": 0.24692194851869284,
+      "support": 15878.0
+    }
+  },
+  "labels": [
+    "compilation_failure",
+    "incorrect_output",
+    "memory_failure",
+    "runtime_failure",
+    "timeout"
+  ],
+  "confusion_matrix": [
+    [
+      292,
+      2283,
+      18,
+      31,
+      48
+    ],
+    [
+      74,
+      5415,
+      17,
+      78,
+      113
+    ],
+    [
+      11,
+      645,
+      11,
+      19,
+      22
+    ],
+    [
+      60,
+      3411,
+      8,
+      117,
+      73
+    ],
+    [
+      44,
+      2911,
+      12,
+      76,
+      89
+    ]
+  ],
+  "warnings": [
+    "lbfgs failed to converge (status=1):\nSTOP: TOTAL NO. OF ITERATIONS REACHED LIMIT.\n\nIncrease the number of iterations (max_iter) or scale the data as shown in:\n    https://scikit-learn.org/stable/modules/preprocessing.html\nPlease also refer to the documentation for alternative solver options:\n    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression"
+  ]
+}

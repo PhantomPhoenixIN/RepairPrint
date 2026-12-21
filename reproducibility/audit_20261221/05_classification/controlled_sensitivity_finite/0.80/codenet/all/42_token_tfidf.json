@@ -1,0 +1,183 @@
+{
+  "configuration": {
+    "cohort": "codenet",
+    "subset": "all",
+    "threshold": "0.80",
+    "components_sha256": "db62a9b4df0cc46167ba71a45403f41ef758e52f9cd22352a2dd011d7ccff2e8",
+    "methods": [
+      "normalized45",
+      "token_tfidf",
+      "qwen_decoder"
+    ],
+    "seeds": [
+      42,
+      123,
+      2026,
+      3407,
+      7777
+    ],
+    "C_trials": [
+      0.01,
+      0.1,
+      1.0,
+      10.0
+    ],
+    "embedding_cache": "qwen_decoder_512_v2",
+    "embedding_receipt_sha256": "03853b8d7bb8509a49e806cb2ec5c6c65ff8a7b4c56f9625fdd55611cee2564a",
+    "learner": "logistic regression max_iter600; equal four-C grouped-development budget",
+    "extractor": "v4.0-java-float-type-correction",
+    "selection": "macro-F1 on grouped inner development; ties favor first trial",
+    "source_sha256": "d880ded4f0efc49d65a9363d374892465bf65eeef31da8152e1abd6f8cc5a449",
+    "analysis": "exploratory LSH-augmented grouped sensitivity; thresholds fixed before results; approximate candidate recall limitation"
+  },
+  "metrics": {
+    "dataset": "codenet",
+    "subset": "all",
+    "seed": 42,
+    "method": "token_tfidf",
+    "n_train": 120941,
+    "n_test": 20658,
+    "dimensions": 30000,
+    "selected_C": 10.0,
+    "macro_f1": 0.2581718473046073,
+    "weighted_f1": 0.3263712978221037,
+    "accuracy": 0.34930777422790205,
+    "balanced_accuracy": 0.2532451231662737,
+    "mcc": 0.1212014954635837,
+    "macro_precision": 0.2826626954082901,
+    "macro_recall": 0.2532451231662737,
+    "fit_select_predict_seconds": 231.82366360723972,
+    "fit_warning_count": 1
+  },
+  "development_trials": [
+    {
+      "C": 0.01,
+      "development_macro_f1": 0.088771014816118
+    },
+    {
+      "C": 0.1,
+      "development_macro_f1": 0.1673164054203866
+    },
+    {
+      "C": 1.0,
+      "development_macro_f1": 0.2419177136857841
+    },
+    {
+      "C": 10.0,
+      "development_macro_f1": 0.25923755282261995
+    }
+  ],
+  "prediction_sha256": "0e17dba8ae574637b40e2f7d542cb204461db92832a24ff79704e781d406514b",
+  "classes": {
+    "accepted": {
+      "precision": 0.4237304134415707,
+      "recall": 0.6208852005532504,
+      "f1-score": 0.5037028725314183,
+      "support": 7230.0
+    },
+    "compilation_failure": {
+      "precision": 0.3551575046324892,
+      "recall": 0.24635818337617824,
+      "f1-score": 0.29091828990640023,
+      "support": 2334.0
+    },
+    "incorrect_output": {
+      "precision": 0.2684628337743565,
+      "recall": 0.23110374818803064,
+      "f1-score": 0.24838637881148454,
+      "support": 4829.0
+    },
+    "memory_failure": {
+      "precision": 0.15202702702702703,
+      "recall": 0.0680786686838124,
+      "f1-score": 0.09404388714733543,
+      "support": 661.0
+    },
+    "runtime_failure": {
+      "precision": 0.27459839357429716,
+      "recall": 0.1803494889548302,
+      "f1-score": 0.21771144278606966,
+      "support": 3033.0
+    },
+    "timeout": {
+      "precision": 0.222,
+      "recall": 0.17269544924154026,
+      "f1-score": 0.19426821264493546,
+      "support": 2571.0
+    },
+    "accuracy": 0.34930777422790205,
+    "macro avg": {
+      "precision": 0.2826626954082901,
+      "recall": 0.2532451231662737,
+      "f1-score": 0.2581718473046073,
+      "support": 20658.0
+    },
+    "weighted avg": {
+      "precision": 0.32399188313809957,
+      "recall": 0.34930777422790205,
+      "f1-score": 0.3263712978221037,
+      "support": 20658.0
+    }
+  },
+  "labels": [
+    "accepted",
+    "compilation_failure",
+    "incorrect_output",
+    "memory_failure",
+    "runtime_failure",
+    "timeout"
+  ],
+  "confusion_matrix": [
+    [
+      4489,
+      329,
+      1320,
+      65,
+      490,
+      537
+    ],
+    [
+      884,
+      575,
+      452,
+      38,
+      180,
+      205
+    ],
+    [
+      2431,
+      321,
+      1116,
+      48,
+      475,
+      438
+    ],
+    [
+      310,
+      54,
+      126,
+      45,
+      55,
+      71
+    ],
+    [
+      1337,
+      179,
+      615,
+      50,
+      547,
+      305
+    ],
+    [
+      1143,
+      161,
+      528,
+      50,
+      245,
+      444
+    ]
+  ],
+  "warnings": [
+    "lbfgs failed to converge (status=1):\nSTOP: TOTAL NO. OF ITERATIONS REACHED LIMIT.\n\nIncrease the number of iterations (max_iter) or scale the data as shown in:\n    https://scikit-learn.org/stable/modules/preprocessing.html\nPlease also refer to the documentation for alternative solver options:\n    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression"
+  ]
+}
