@@ -1,0 +1,60 @@
+{
+  "status": "Completed",
+  "configuration": {
+    "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+    "revision": "2e1fd397ee46e1388853d2af2c993145b0f1098a",
+    "pooling": "attention-mask-weighted last-hidden-state mean, L2 normalization",
+    "precision": "float16 model / float32 pooling",
+    "context_limits": [
+      256,
+      512
+    ],
+    "programs_per_language": 2,
+    "languages": [
+      "python",
+      "java",
+      "c",
+      "cpp"
+    ],
+    "seed": 3407,
+    "purpose": "readiness/measurement only; no target labels or classifier scores",
+    "script_sha256": "4e907cd53a53118b4490990aa201c3d8c2273dc432090edfc423ccc9cf46f9dc"
+  },
+  "outputs": {
+    "sample_00_context_512.json": "43e75719f04b8f6c4eab6738abe558025f91fe5613ae96c9ee10f51a6bd85452",
+    "sample_03_context_256.npy": "8d06e364095e5264320e88b77c34d22bbce186441b6a3d6868cb595ad356ff8d",
+    "sample_06_context_256.npy": "8d06e364095e5264320e88b77c34d22bbce186441b6a3d6868cb595ad356ff8d",
+    "sample_05_context_512.json": "b04bb9a349bd24c2ff700ce102439211bd64aa7d8e83f77cc1091cc87dee3e97",
+    "configuration.json": "e3921f62988a0b1636fbcf128c30d398c61cd95f38dc2b01bb16f3f58dc9fcaf",
+    "sample_06_context_512.json": "1c47f1438433f017a88eb5f643ed8032a94443a6b13c5ba9994076e2589e5c95",
+    "sample_07_context_512.npy": "8d06e364095e5264320e88b77c34d22bbce186441b6a3d6868cb595ad356ff8d",
+    "sample_04_context_256.npy": "8d06e364095e5264320e88b77c34d22bbce186441b6a3d6868cb595ad356ff8d",
+    "sample_01_context_512.json": "3450fae7f5750b96353c3e0f507afab784d38bb09c99a713beb491110deb117f",
+    "sample_00_context_256.npy": "8d06e364095e5264320e88b77c34d22bbce186441b6a3d6868cb595ad356ff8d",
+    "sample_04_context_256.json": "13ad06d3ad446f4211fc6da8bae4fc99672b89c896019a70d1233d7c0f18065a",
+    "sample_05_context_256.npy": "8d06e364095e5264320e88b77c34d22bbce186441b6a3d6868cb595ad356ff8d",
+    "sample_05_context_256.json": "b4303d1a789c892abcd03d7abbd09787a3472487f0e92b5fe031eef01d77221a",
+    "sample_06_context_256.json": "0972a8f17e28922f368f02dfa5fed0e0c98835efebb9351f74e6ad5216f68413",
+    "sample_00_context_256.json": "e5f176088b98f28322d0cc679d0bbbcc491491eea6f1e1b6ed03da8780ede4d4",
+    "sample_01_context_512.npy": "8d06e364095e5264320e88b77c34d22bbce186441b6a3d6868cb595ad356ff8d",
+    "sample_06_context_512.npy": "8d06e364095e5264320e88b77c34d22bbce186441b6a3d6868cb595ad356ff8d",
+    "sample_07_context_256.json": "858eccf5534eb5e80591cac70a5f78d850e98df0e196f3d590d86167babb8ccb",
+    "sample_05_context_512.npy": "8d06e364095e5264320e88b77c34d22bbce186441b6a3d6868cb595ad356ff8d",
+    "sample_02_context_512.npy": "8d06e364095e5264320e88b77c34d22bbce186441b6a3d6868cb595ad356ff8d",
+    "sample_01_context_256.json": "50881c1fc2201bba7c3a075fdad88c026c4a4a3361b6ff55f1d5d6d8465ec8a1",
+    "sample_03_context_256.json": "919e12401c2e02440fc2c1ff500386622874977d949de3b1e6276044efdd5296",
+    "sample_02_context_512.json": "dfacd137aca52ffff7a6d1f60d0eea7e77c23f13946f24a2b27199be327ac1e6",
+    "sample_03_context_512.npy": "8d06e364095e5264320e88b77c34d22bbce186441b6a3d6868cb595ad356ff8d",
+    "sample_01_context_256.npy": "8d06e364095e5264320e88b77c34d22bbce186441b6a3d6868cb595ad356ff8d",
+    "sample_07_context_256.npy": "8d06e364095e5264320e88b77c34d22bbce186441b6a3d6868cb595ad356ff8d",
+    "sample_03_context_512.json": "cd1f7ced58635205b84d44a62ed0c64a6e08e51b53e0a5eeebe2fbb48293e1a7",
+    "sample_02_context_256.json": "ff7cad98eb989279106680077ee16e958cd582e1086abc5d5bad51c9f54d4a61",
+    "sample_02_context_256.npy": "8d06e364095e5264320e88b77c34d22bbce186441b6a3d6868cb595ad356ff8d",
+    "sample_04_context_512.npy": "8d06e364095e5264320e88b77c34d22bbce186441b6a3d6868cb595ad356ff8d",
+    "sample_07_context_512.json": "ab67dd0b9cedfb87460723833d4378b91b113c9fb25dd5b1d81171d6f7e17d8b",
+    "sample_00_context_512.npy": "8d06e364095e5264320e88b77c34d22bbce186441b6a3d6868cb595ad356ff8d",
+    "measurements.json": "8138982f14c6ab8e38d707f3199c251b12371ad61523b7b5e59ee6f2cd29d9e8",
+    "sample_04_context_512.json": "81dea0ec64ec822c0c0bec67ccfcb92fab5ebba7cb2441955e99af5dec116e81"
+  },
+  "pbs_job_id": "93163.hn01"
+}

@@ -1,0 +1,24 @@
+#!/bin/bash
+#PBS -N RepairPrint_decoder_pilot
+#PBS -q gpuq
+#PBS -l select=1:ncpus=2:ngpus=1:mem=24gb
+#PBS -l walltime=01:00:00
+#PBS -l place=free
+set -euo pipefail
+project_root=/home/swaminathanj/research_artifacts/RepairPrint
+cd "$project_root"
+export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 TOKENIZERS_PARALLELISM=false PYTHONUNBUFFERED=1
+export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1
+next_job="$(qsub -o "$project_root/logs/master_20261221/decoder_successor_${PBS_JOBID}.out" \
+ -e "$project_root/logs/master_20261221/decoder_successor_${PBS_JOBID}.err" \
+ -W "depend=afterany:${PBS_JOBID}" "$project_root/run_on_astra/RepairPrint_decoder_pilot.pbs")"
+printf '%s\n' "$next_job" > "$project_root/artifacts/master_decoder_successor_${PBS_JOBID}.txt"
+interrupted=0
+trap 'interrupted=1; exit 143' TERM INT
+finish() {
+ task_exit=$?
+ if [ "$interrupted" -eq 0 ]; then qdel "$next_job" || true; fi
+ exit "$task_exit"
+}
+trap finish EXIT
+/home/swaminathanj/research_artifacts/NameSem/env/bin/python "$project_root/content/files/RepairPrint_decoder_pilot.py"

@@ -1,0 +1,10 @@
+{
+  "sample_id": "codenet/s963399284",
+  "language": "c",
+  "source_sha256": "2192049093bd602f41ebc217c97fb65c88829c8b82ce5d70cd80907f62101dcc",
+  "max_context": 256,
+  "input_tokens": 256,
+  "dimensions": 1536,
+  "inference_seconds": 0.025916047394275665,
+  "embedding_sha256": "8d06e364095e5264320e88b77c34d22bbce186441b6a3d6868cb595ad356ff8d"
+}

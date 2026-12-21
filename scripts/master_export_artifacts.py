@@ -26,7 +26,7 @@ def main():
     exported, skipped = [], []
     base = ROOT / "results/master_20261221"
     for path in sorted(base.rglob("*")):
-        if not path.is_file() or path.suffix not in {".json", ".csv", ".tsv", ".txt", ".parquet"}:
+        if not path.is_file() or path.suffix not in {".json", ".csv", ".tsv", ".txt", ".parquet", ".npy"}:
             continue
         # Individual author/timestamp distributions stay local until source licensing
         # and data release review; derived task predictions carry no source programs.

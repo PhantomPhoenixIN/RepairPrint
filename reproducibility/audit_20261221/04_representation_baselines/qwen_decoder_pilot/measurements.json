@@ -1,0 +1,200 @@
+{
+  "configuration": {
+    "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+    "revision": "2e1fd397ee46e1388853d2af2c993145b0f1098a",
+    "pooling": "attention-mask-weighted last-hidden-state mean, L2 normalization",
+    "precision": "float16 model / float32 pooling",
+    "context_limits": [
+      256,
+      512
+    ],
+    "programs_per_language": 2,
+    "languages": [
+      "python",
+      "java",
+      "c",
+      "cpp"
+    ],
+    "seed": 3407,
+    "purpose": "readiness/measurement only; no target labels or classifier scores",
+    "script_sha256": "4e907cd53a53118b4490990aa201c3d8c2273dc432090edfc423ccc9cf46f9dc"
+  },
+  "records": [
+    {
+      "sample_id": "codenet/s766175725",
+      "language": "cpp",
+      "source_sha256": "4900487f1f579d65f52333a9f88d089e9660ea116f0872892165adcbc112bccd",
+      "max_context": 256,
+      "input_tokens": 256,
+      "dimensions": 1536,
+      "inference_seconds": 7.370478488504887,
+      "embedding_sha256": "8d06e364095e5264320e88b77c34d22bbce186441b6a3d6868cb595ad356ff8d"
+    },
+    {
+      "sample_id": "codenet/s766175725",
+      "language": "cpp",
+      "source_sha256": "4900487f1f579d65f52333a9f88d089e9660ea116f0872892165adcbc112bccd",
+      "max_context": 512,
+      "input_tokens": 512,
+      "dimensions": 1536,
+      "inference_seconds": 0.12469279766082764,
+      "embedding_sha256": "8d06e364095e5264320e88b77c34d22bbce186441b6a3d6868cb595ad356ff8d"
+    },
+    {
+      "sample_id": "codenet/s125362103",
+      "language": "cpp",
+      "source_sha256": "3631b0ebaa4f24cfbfccad947f4744cd2780a22bcbeb73d8139946844394247c",
+      "max_context": 256,
+      "input_tokens": 256,
+      "dimensions": 1536,
+      "inference_seconds": 0.026680536568164825,
+      "embedding_sha256": "8d06e364095e5264320e88b77c34d22bbce186441b6a3d6868cb595ad356ff8d"
+    },
+    {
+      "sample_id": "codenet/s125362103",
+      "language": "cpp",
+      "source_sha256": "3631b0ebaa4f24cfbfccad947f4744cd2780a22bcbeb73d8139946844394247c",
+      "max_context": 512,
+      "input_tokens": 512,
+      "dimensions": 1536,
+      "inference_seconds": 0.05914393812417984,
+      "embedding_sha256": "8d06e364095e5264320e88b77c34d22bbce186441b6a3d6868cb595ad356ff8d"
+    },
+    {
+      "sample_id": "codenet/s687790272",
+      "language": "java",
+      "source_sha256": "b3d4fbbcd621e42028c9e6ed4144a4849400b8df1cacbf29d65fea1b17a77d70",
+      "max_context": 256,
+      "input_tokens": 256,
+      "dimensions": 1536,
+      "inference_seconds": 0.02661609649658203,
+      "embedding_sha256": "8d06e364095e5264320e88b77c34d22bbce186441b6a3d6868cb595ad356ff8d"
+    },
+    {
+      "sample_id": "codenet/s687790272",
+      "language": "java",
+      "source_sha256": "b3d4fbbcd621e42028c9e6ed4144a4849400b8df1cacbf29d65fea1b17a77d70",
+      "max_context": 512,
+      "input_tokens": 266,
+      "dimensions": 1536,
+      "inference_seconds": 0.05770549923181534,
+      "embedding_sha256": "8d06e364095e5264320e88b77c34d22bbce186441b6a3d6868cb595ad356ff8d"
+    },
+    {
+      "sample_id": "codenet/s023700404",
+      "language": "java",
+      "source_sha256": "8a34090a6c4b3f5ab335364cb4d25edfccc9fbfd5b555be286edd2ac146b2017",
+      "max_context": 256,
+      "input_tokens": 256,
+      "dimensions": 1536,
+      "inference_seconds": 0.025189392268657684,
+      "embedding_sha256": "8d06e364095e5264320e88b77c34d22bbce186441b6a3d6868cb595ad356ff8d"
+    },
+    {
+      "sample_id": "codenet/s023700404",
+      "language": "java",
+      "source_sha256": "8a34090a6c4b3f5ab335364cb4d25edfccc9fbfd5b555be286edd2ac146b2017",
+      "max_context": 512,
+      "input_tokens": 512,
+      "dimensions": 1536,
+      "inference_seconds": 0.05282454192638397,
+      "embedding_sha256": "8d06e364095e5264320e88b77c34d22bbce186441b6a3d6868cb595ad356ff8d"
+    },
+    {
+      "sample_id": "codenet/s398806233",
+      "language": "python",
+      "source_sha256": "7308dbc50d0e0bcde5144ff6848d7e1918a92df3630c8502cfc2dc7c64b5b948",
+      "max_context": 256,
+      "input_tokens": 256,
+      "dimensions": 1536,
+      "inference_seconds": 0.025954239070415497,
+      "embedding_sha256": "8d06e364095e5264320e88b77c34d22bbce186441b6a3d6868cb595ad356ff8d"
+    },
+    {
+      "sample_id": "codenet/s398806233",
+      "language": "python",
+      "source_sha256": "7308dbc50d0e0bcde5144ff6848d7e1918a92df3630c8502cfc2dc7c64b5b948",
+      "max_context": 512,
+      "input_tokens": 512,
+      "dimensions": 1536,
+      "inference_seconds": 0.0501953586935997,
+      "embedding_sha256": "8d06e364095e5264320e88b77c34d22bbce186441b6a3d6868cb595ad356ff8d"
+    },
+    {
+      "sample_id": "codenet/s963399284",
+      "language": "c",
+      "source_sha256": "2192049093bd602f41ebc217c97fb65c88829c8b82ce5d70cd80907f62101dcc",
+      "max_context": 256,
+      "input_tokens": 256,
+      "dimensions": 1536,
+      "inference_seconds": 0.025916047394275665,
+      "embedding_sha256": "8d06e364095e5264320e88b77c34d22bbce186441b6a3d6868cb595ad356ff8d"
+    },
+    {
+      "sample_id": "codenet/s963399284",
+      "language": "c",
+      "source_sha256": "2192049093bd602f41ebc217c97fb65c88829c8b82ce5d70cd80907f62101dcc",
+      "max_context": 512,
+      "input_tokens": 430,
+      "dimensions": 1536,
+      "inference_seconds": 0.07432100176811218,
+      "embedding_sha256": "8d06e364095e5264320e88b77c34d22bbce186441b6a3d6868cb595ad356ff8d"
+    },
+    {
+      "sample_id": "codenet/s060665111",
+      "language": "c",
+      "source_sha256": "eb320993797859b206bf638f8c848c7718ef66126f60ace6217443edb76a837c",
+      "max_context": 256,
+      "input_tokens": 256,
+      "dimensions": 1536,
+      "inference_seconds": 0.025760211050510406,
+      "embedding_sha256": "8d06e364095e5264320e88b77c34d22bbce186441b6a3d6868cb595ad356ff8d"
+    },
+    {
+      "sample_id": "codenet/s060665111",
+      "language": "c",
+      "source_sha256": "eb320993797859b206bf638f8c848c7718ef66126f60ace6217443edb76a837c",
+      "max_context": 512,
+      "input_tokens": 428,
+      "dimensions": 1536,
+      "inference_seconds": 0.05275881290435791,
+      "embedding_sha256": "8d06e364095e5264320e88b77c34d22bbce186441b6a3d6868cb595ad356ff8d"
+    },
+    {
+      "sample_id": "codenet/s346737518",
+      "language": "python",
+      "source_sha256": "bd6fcfd61cb0cd08c3f70cfa9434c0bf445fc139378cf4b892be00bf9f6456db",
+      "max_context": 256,
+      "input_tokens": 92,
+      "dimensions": 1536,
+      "inference_seconds": 0.028852351009845734,
+      "embedding_sha256": "8d06e364095e5264320e88b77c34d22bbce186441b6a3d6868cb595ad356ff8d"
+    },
+    {
+      "sample_id": "codenet/s346737518",
+      "language": "python",
+      "source_sha256": "bd6fcfd61cb0cd08c3f70cfa9434c0bf445fc139378cf4b892be00bf9f6456db",
+      "max_context": 512,
+      "input_tokens": 92,
+      "dimensions": 1536,
+      "inference_seconds": 0.044743165373802185,
+      "embedding_sha256": "8d06e364095e5264320e88b77c34d22bbce186441b6a3d6868cb595ad356ff8d"
+    }
+  ],
+  "model_load_seconds": 56.26990880817175,
+  "wall_seconds": 65.1964588239789,
+  "start_utc": "2026-12-21T05:34:20.803062+00:00",
+  "end_utc": "2026-12-21T05:35:25.999522+00:00",
+  "peak_gpu_allocated_bytes": 3150372352,
+  "peak_gpu_reserved_bytes": 3336568832,
+  "peak_host_rss_kib": 6556876,
+  "cpu_seconds": 14.845317000000001,
+  "processed_examples": 8,
+  "embedding_batches": 16,
+  "generated_tokens": 0,
+  "selected_device_uuid": "GPU-40383ce7-d106-d09c-f809-8c319dd9a6fb",
+  "pbs_job_id": "93163.hn01",
+  "torch": "2.5.1+cu118",
+  "torch_cuda": "11.8",
+  "limitation": "Ordered eight-program operational pilot; not representative throughput or baseline effectiveness"
+}

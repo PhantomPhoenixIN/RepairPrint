@@ -1,0 +1,20 @@
+{
+  "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+  "revision": "2e1fd397ee46e1388853d2af2c993145b0f1098a",
+  "pooling": "attention-mask-weighted last-hidden-state mean, L2 normalization",
+  "precision": "float16 model / float32 pooling",
+  "context_limits": [
+    256,
+    512
+  ],
+  "programs_per_language": 2,
+  "languages": [
+    "python",
+    "java",
+    "c",
+    "cpp"
+  ],
+  "seed": 3407,
+  "purpose": "readiness/measurement only; no target labels or classifier scores",
+  "script_sha256": "4e907cd53a53118b4490990aa201c3d8c2273dc432090edfc423ccc9cf46f9dc"
+}

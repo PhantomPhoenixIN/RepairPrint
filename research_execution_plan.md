@@ -38,3 +38,5 @@ Read-only PBS audit 93145.hn01 inventories files, validates frozen hashes, runs 
 ## Checkpoint update
 
 The initial audit, new independent Java study, separately frozen numeric holdout, versioned v4 rebuild, primary CodeNet propagation and raw integrity audit have completed. Detailed results, exact PBS IDs and remaining work are in `RESEARCH_CONTEXT.md` and `research_audit.md`. The v4 correction is validated narrowly; it is not a final extractor authority. Eight narrow registry items are marked Completed, with 46 broader tasks still Planned; planning rows and human/external requirements are not empirical results. No unattended execution of those remaining tasks is implied.
+
+Following the user's explicit correction to queue GPUs proactively, decoder pilot 93163 completed and full source-embedding job 93165 is running with a 96-hour allocation and held successor. CPU monitor 93167 validates completion and publishes derived receipts to GitHub. This is source representation preparation, not a completed efficacy comparison. The shared two-worker pool remains untouched; the finite independent GPU study is tracked separately.
