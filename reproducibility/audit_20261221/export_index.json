@@ -1,5 +1,5 @@
 {
-  "created_utc": "2026-12-21T05:39:46.800439+00:00",
+  "created_utc": "2026-12-21T06:27:10.385106+00:00",
   "files": [
     {
       "source": "results/master_20261221/01_audit/all.run.json",
@@ -300,6 +300,12 @@
       "release": "reproducibility/audit_20261221/03_data_integrity/record_audit/summary.json",
       "bytes": 815,
       "sha256": "9f306133fa098e6e0f6d22bdd5631e2a19072bedf5e60d316267bc03d48857c6"
+    },
+    {
+      "source": "results/master_20261221/04_representation_baselines/qwen_decoder_full_receipt.json",
+      "release": "reproducibility/audit_20261221/04_representation_baselines/qwen_decoder_full_receipt.json",
+      "bytes": 164695,
+      "sha256": "ed5741ef9d29f29ba7624eb024acafe707371f02f619f42ac5a36aaeb19d9b1e"
     },
     {
       "source": "results/master_20261221/04_representation_baselines/qwen_decoder_pilot/complete.json",

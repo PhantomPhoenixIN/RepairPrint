@@ -1,0 +1,4560 @@
+{
+  "status": "Completed",
+  "configuration": {
+    "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+    "revision": "2e1fd397ee46e1388853d2af2c993145b0f1098a",
+    "context": 512,
+    "pooling": "attention-mask weighted mean last hidden state then L2 normalization",
+    "precision": "float16 inference / float32 pooling",
+    "initial_batch_size": 16,
+    "minimum_batch_size": 1,
+    "shard_rows": 512,
+    "seed": 3407,
+    "source_only": true,
+    "implementation_sha256": "e58abcc6124a7029ba69975f2268c29e7203471a0145b37bb8903c51bee0d44f",
+    "device_helper_sha256": "4e907cd53a53118b4490990aa201c3d8c2273dc432090edfc423ccc9cf46f9dc",
+    "cohorts": [
+      "public",
+      "codenet"
+    ],
+    "pilot": "results/master_20261221/04_representation_baselines/qwen_decoder_pilot/complete.json"
+  },
+  "rows": 256273,
+  "tokens": 75267027,
+  "newly_processed_rows": 256273,
+  "new_input_tokens": 75267027,
+  "shard_manifests": [
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/public/000000.parquet",
+      "rows": 512,
+      "tokens": 114558,
+      "sha256": "ee67a68829d47c390beca32803b575c4af25a91cddaa19b0ce96b3a0251698cb",
+      "inference_seconds": 14.06006857007742,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/public/000001.parquet",
+      "rows": 512,
+      "tokens": 119156,
+      "sha256": "0bffe794e1aad4374070f31ecdde3765071cbfaf5196c82e1f979f2dd5be2f92",
+      "inference_seconds": 6.269967250525951,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/public/000002.parquet",
+      "rows": 512,
+      "tokens": 112134,
+      "sha256": "50b49779ab12bbeda6c388753d0adc34d9d82efb0468cb70b98db2f1c5cc97e9",
+      "inference_seconds": 5.988443486392498,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/public/000003.parquet",
+      "rows": 512,
+      "tokens": 105522,
+      "sha256": "9539996543398b1ae617f4123602abbe391e08565096856faf228fbbd0ea4f73",
+      "inference_seconds": 5.712262161076069,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/public/000004.parquet",
+      "rows": 512,
+      "tokens": 97111,
+      "sha256": "790dcaff205604aee8ac309eefcd4a0a374c757eefacd162c6527e54c6073348",
+      "inference_seconds": 5.280188329517841,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/public/000005.parquet",
+      "rows": 512,
+      "tokens": 90444,
+      "sha256": "bcfbe8e1cf6d6a9ef5a2e902371886b9e20d2ae5a218f00eb28724bc069e257e",
+      "inference_seconds": 5.441929750144482,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/public/000006.parquet",
+      "rows": 512,
+      "tokens": 92352,
+      "sha256": "80d6ff65f5002835fd8acf1652fc7aa10494dc982528e630bf9fdf2235312c22",
+      "inference_seconds": 5.012597493827343,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/public/000007.parquet",
+      "rows": 512,
+      "tokens": 87669,
+      "sha256": "0df205ef6f736d445ab4308a7f526a09bc512719556715e590d9755f15416feb",
+      "inference_seconds": 5.01044088602066,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/public/000008.parquet",
+      "rows": 512,
+      "tokens": 56017,
+      "sha256": "157e78fbeb64c13ee3927c298288b80359c6daaf382d6ab88d2ae697be750ecb",
+      "inference_seconds": 3.286066211760044,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/public/000009.parquet",
+      "rows": 136,
+      "tokens": 21181,
+      "sha256": "a9d82e842cb579abc64773ba7567b3d036bc1378782b88af57b25e9763e502bb",
+      "inference_seconds": 1.1058938428759575,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000000.parquet",
+      "rows": 512,
+      "tokens": 188203,
+      "sha256": "9a6cbb386b7fae853dc4514056b5d27aab3152ffe4b657c3f5d5320f9d402c93",
+      "inference_seconds": 6.45838637650013,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000001.parquet",
+      "rows": 512,
+      "tokens": 163836,
+      "sha256": "b9289972f373a74d5563593615d2a27a770fa1cc9f005a084dc055c07944244c",
+      "inference_seconds": 6.304474622011185,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000002.parquet",
+      "rows": 512,
+      "tokens": 172406,
+      "sha256": "a09c6949b94f4fc434a55a0f60220f65bde17c639307e8cadb5d678990ebfbc1",
+      "inference_seconds": 6.590848796069622,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000003.parquet",
+      "rows": 512,
+      "tokens": 210266,
+      "sha256": "978367dce8aace293853b17358197fe06b207a9fe2587b9b9566d5f59b7ac5b3",
+      "inference_seconds": 6.6164747551083565,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000004.parquet",
+      "rows": 512,
+      "tokens": 185299,
+      "sha256": "98658b122a87840cf966b6c2a383409200f2873c8c9fa20bf83d47d75f36800b",
+      "inference_seconds": 6.823256216943264,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000005.parquet",
+      "rows": 512,
+      "tokens": 160959,
+      "sha256": "32328b4311fcb0d518acd659a10129eedfbd469f9a1e97ccddce66390a0c23b8",
+      "inference_seconds": 6.036699123680592,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000006.parquet",
+      "rows": 512,
+      "tokens": 158205,
+      "sha256": "8fb275537de6ca3bb59aa16e2d5057442e4d0168a14a7615c845612182e4504c",
+      "inference_seconds": 6.6433034762740135,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000007.parquet",
+      "rows": 512,
+      "tokens": 163201,
+      "sha256": "3a7fe093d1227c7968e7065753c0b14ec896b12ac95da03181385044c7603362",
+      "inference_seconds": 6.015954151749611,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000008.parquet",
+      "rows": 512,
+      "tokens": 193484,
+      "sha256": "452b521ac56aa263fb095d68af4478cf01da7833b068417b8774f53eb08968cd",
+      "inference_seconds": 6.734032779932022,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000009.parquet",
+      "rows": 512,
+      "tokens": 182767,
+      "sha256": "5f16cceb362daacec6d66dcbb1fd1129a08bb4d7ed89dc8768d698c4aeb18deb",
+      "inference_seconds": 6.9514806270599365,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000010.parquet",
+      "rows": 512,
+      "tokens": 203551,
+      "sha256": "26a0a6f07a8f7b6d9944113d91e65fb3ea2d3103462e1397632f67f536e6c16a",
+      "inference_seconds": 6.68938160687685,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000011.parquet",
+      "rows": 512,
+      "tokens": 180022,
+      "sha256": "6d7fd6cb6e462f4208e152768ce518240e1d4035243f3df2295d470c90f5ee65",
+      "inference_seconds": 6.8235423266887665,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000012.parquet",
+      "rows": 512,
+      "tokens": 181280,
+      "sha256": "797dc36e698dbab2b4f6c43e5afe1b5d7d9cff176e66e6971e526387a2a98f6e",
+      "inference_seconds": 6.595369793474674,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000013.parquet",
+      "rows": 512,
+      "tokens": 163107,
+      "sha256": "0a0c5c3091741da5a5e572d7017938152c20adca7e627a1025ded25ebb57545e",
+      "inference_seconds": 6.4983837977051735,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000014.parquet",
+      "rows": 512,
+      "tokens": 158786,
+      "sha256": "84ac040fe88f34b324a2d6ee5ca8d661b1e1405e2995fcfd9456ccd1bbcda837",
+      "inference_seconds": 6.511521965265274,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000015.parquet",
+      "rows": 512,
+      "tokens": 185634,
+      "sha256": "c880b63b423c747b18f182e782e4a9d5967cc06b4664590188f50f1509fca50f",
+      "inference_seconds": 6.541169531643391,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000016.parquet",
+      "rows": 512,
+      "tokens": 169152,
+      "sha256": "e1754745ecca7f8dd33ba0e7f5880b02e0c30258bfbfc92f84c53276aa484e4b",
+      "inference_seconds": 6.506208546459675,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000017.parquet",
+      "rows": 512,
+      "tokens": 217136,
+      "sha256": "eda8d4ef67dbebc1876b4f2d462178e70b85697e57743404c3f1d132b28cd0bc",
+      "inference_seconds": 7.012867279350758,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000018.parquet",
+      "rows": 512,
+      "tokens": 139831,
+      "sha256": "3899ded2c4376e04d9933a4369f665e23e5dd81aafde25fbcdd0f0b8f8973143",
+      "inference_seconds": 6.102655589580536,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000019.parquet",
+      "rows": 512,
+      "tokens": 149144,
+      "sha256": "56fc522e54aa69ffd9660d286858ee0ab98392a63a7968b86aae06cc98268cd6",
+      "inference_seconds": 6.0404501259326935,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000020.parquet",
+      "rows": 512,
+      "tokens": 206011,
+      "sha256": "98b93d9932719b94861985a9e33eaecd9f2c7a3b961de2ccc520bda4fa344525",
+      "inference_seconds": 6.820240169763565,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000021.parquet",
+      "rows": 512,
+      "tokens": 179021,
+      "sha256": "384d19cf1155705ff739f8266cb29a878777e76898ff5aa12f1ecdf4407b1502",
+      "inference_seconds": 6.6117890775203705,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000022.parquet",
+      "rows": 512,
+      "tokens": 167425,
+      "sha256": "a82e8b3203d8784d079a4784034db23d313dde4a1effbd444ea763c1e957392f",
+      "inference_seconds": 6.460639208555222,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000023.parquet",
+      "rows": 512,
+      "tokens": 154604,
+      "sha256": "6338c3ac1e518d8fb045b7310a8ffb96c5398819fc420a0e9e21952ba94363b0",
+      "inference_seconds": 6.243317097425461,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000024.parquet",
+      "rows": 512,
+      "tokens": 177598,
+      "sha256": "f0d498e2086d8260e3197a38f2ed24fd02785e1564328a995b32fd6856991162",
+      "inference_seconds": 6.624403774738312,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000025.parquet",
+      "rows": 512,
+      "tokens": 184955,
+      "sha256": "499c0f2e579468d891227f91213bd63d6e469e158a8f879e8371f2e78dd1ed27",
+      "inference_seconds": 6.654182888567448,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000026.parquet",
+      "rows": 512,
+      "tokens": 193472,
+      "sha256": "253c10bb0ac268c161b17b90331fb5b060b5861f30d5772805975bb1fe39eb8a",
+      "inference_seconds": 6.670518808066845,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000027.parquet",
+      "rows": 512,
+      "tokens": 178557,
+      "sha256": "237660630e9a3dfbb159eb5c2e2fd1a48df83a26a666d37f4a9a6ccf44b2c2ee",
+      "inference_seconds": 6.610211744904518,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000028.parquet",
+      "rows": 512,
+      "tokens": 191866,
+      "sha256": "c3c349c1cf9c77dd4ba29f7ab5def37da5d1b45c1d90672c0400341addc3478e",
+      "inference_seconds": 6.7784925401210785,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000029.parquet",
+      "rows": 512,
+      "tokens": 166561,
+      "sha256": "414eff790c105a768877be4a16d89b3dcd7c8bc9a60878ad96d8478e02d35f2d",
+      "inference_seconds": 6.520059145987034,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000030.parquet",
+      "rows": 512,
+      "tokens": 189256,
+      "sha256": "699f951979ea9abc213799104ad33f72697a27d8635e99f5d0e4f263625443ef",
+      "inference_seconds": 6.634189151227474,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000031.parquet",
+      "rows": 512,
+      "tokens": 203521,
+      "sha256": "a3669034e3e52234b201db2ec15af57a6995be4945576c3c3ed51bb47a62e938",
+      "inference_seconds": 6.948976315557957,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000032.parquet",
+      "rows": 512,
+      "tokens": 150221,
+      "sha256": "242db1b9151532ea558957e2891f9c19f1139d4a1e19f137e852d2697ae38422",
+      "inference_seconds": 6.281650900840759,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000033.parquet",
+      "rows": 512,
+      "tokens": 184657,
+      "sha256": "6fea673eebf05625b05423a077a35c218f7f997199247b8e4cc759a1e51ae10e",
+      "inference_seconds": 6.656546138226986,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000034.parquet",
+      "rows": 512,
+      "tokens": 151155,
+      "sha256": "872a1f292741915aaa4bc73ae37934ef9c336629df586048fbe61a62cc9cf4be",
+      "inference_seconds": 6.155354768037796,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000035.parquet",
+      "rows": 512,
+      "tokens": 218394,
+      "sha256": "24069bdf60eb2c6cd2303d322eb72f65c7079474915e55204d5cb667536db0b5",
+      "inference_seconds": 6.82417543977499,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000036.parquet",
+      "rows": 512,
+      "tokens": 189474,
+      "sha256": "705003aac93dc262957d5c1b3c1e2036d9cfd2f773af15aa4aa3218a3b8e3c1c",
+      "inference_seconds": 6.622125707566738,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000037.parquet",
+      "rows": 512,
+      "tokens": 192155,
+      "sha256": "9b6048806c9ce9e02dbe25df35327a54c812f9bf637de5e75b45ca1bcc3af3b2",
+      "inference_seconds": 6.626495763659477,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000038.parquet",
+      "rows": 512,
+      "tokens": 182493,
+      "sha256": "bed5d832f58585e9bdfac1823de1b878ade330fee3c9018787a99af0a0ef5893",
+      "inference_seconds": 6.507631920278072,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000039.parquet",
+      "rows": 512,
+      "tokens": 209093,
+      "sha256": "5017e7857d7522c21b9b6acc116fd24c8bcf6fe74b9caa976d12d1345bcf128c",
+      "inference_seconds": 6.951516695320606,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000040.parquet",
+      "rows": 512,
+      "tokens": 135048,
+      "sha256": "5d083f98fa05907137ab5c1b3e8e7ab121d559bc84c794e69cf6189acdda836b",
+      "inference_seconds": 5.897628024220467,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000041.parquet",
+      "rows": 512,
+      "tokens": 190347,
+      "sha256": "c33bab9d97eb775f6d67803779b3a541bd4b9de7ce1924390a9ec80459ab578b",
+      "inference_seconds": 6.6807244420051575,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000042.parquet",
+      "rows": 512,
+      "tokens": 168260,
+      "sha256": "226f1864e70fef8d96a9c6abe78c507b46b524409f23746700e8df6de54aeb30",
+      "inference_seconds": 6.188065953552723,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000043.parquet",
+      "rows": 512,
+      "tokens": 180827,
+      "sha256": "4170803f19297b8f5962c4da66aebc9966918cfa7bdaf426984ac5f5654c436a",
+      "inference_seconds": 6.777489200234413,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000044.parquet",
+      "rows": 512,
+      "tokens": 191941,
+      "sha256": "44fb2aa0800a3f58a10a07d1f4be770c31c69c6390b002f9acd8039a0ea9a171",
+      "inference_seconds": 6.722081229090691,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000045.parquet",
+      "rows": 512,
+      "tokens": 201524,
+      "sha256": "0774320a066cea01e3acc906ace86c60ed7c0931c790b4383d690ede02595eda",
+      "inference_seconds": 6.6714010164141655,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000046.parquet",
+      "rows": 512,
+      "tokens": 182442,
+      "sha256": "5722c21f57dd99af57de9a5b9d9ebf4f8498ca12ed2280fb00207e74f4548c34",
+      "inference_seconds": 6.681091122329235,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000047.parquet",
+      "rows": 512,
+      "tokens": 175444,
+      "sha256": "a474da7872240996faf6fbae5f320aead673acde68b6b0e58225172a83402526",
+      "inference_seconds": 6.587700858712196,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000048.parquet",
+      "rows": 512,
+      "tokens": 187692,
+      "sha256": "97975e09b628324267c1f1a5ba03cf20adc4181f9feea75548555f1d569c0869",
+      "inference_seconds": 6.737776309251785,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000049.parquet",
+      "rows": 512,
+      "tokens": 181911,
+      "sha256": "427ff7e14d585675ce043d7cc7dc16834d59d9e086835353357776bdd3758e86",
+      "inference_seconds": 6.670237712562084,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000050.parquet",
+      "rows": 512,
+      "tokens": 169076,
+      "sha256": "a340303f78f9306fa0c3b9021440ffa702d6817e120d4502f779452a46a09fed",
+      "inference_seconds": 6.585810966789722,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000051.parquet",
+      "rows": 512,
+      "tokens": 177813,
+      "sha256": "4c40ea10eafda7175fb6b48b13d4fe6a8f36ccdfb6e435dc2cb333e9833b08b3",
+      "inference_seconds": 6.6841737031936646,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000052.parquet",
+      "rows": 512,
+      "tokens": 192321,
+      "sha256": "4de6c6dc0015fa886d9df97db0077a8c7349c3361eaa89cfc099a5d3610bbe0e",
+      "inference_seconds": 6.841580532491207,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000053.parquet",
+      "rows": 512,
+      "tokens": 187707,
+      "sha256": "10404a53da3ebede1fecb4b01b7aa0e352bf754ddd7e189690af48d37d46a531",
+      "inference_seconds": 6.572826273739338,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000054.parquet",
+      "rows": 512,
+      "tokens": 202477,
+      "sha256": "a17845b1d428b8607a04d6a344ac5996a45e1cb9014236de6d95513872b1a934",
+      "inference_seconds": 6.757739581167698,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000055.parquet",
+      "rows": 512,
+      "tokens": 176852,
+      "sha256": "4c9e8e1281934e428ff3fb7320ae45df84bfc4d51917172d07564dec1b63486c",
+      "inference_seconds": 6.679509952664375,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000056.parquet",
+      "rows": 512,
+      "tokens": 189931,
+      "sha256": "d0217b691750924e4ace95e8abd1d294f18fcb66b4f345d0407a1721f8bfd2df",
+      "inference_seconds": 6.9273998364806175,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000057.parquet",
+      "rows": 512,
+      "tokens": 198656,
+      "sha256": "e6a0f0feaa896b020a5e1fbdd0418347dca16754862c5854f7311e8555967155",
+      "inference_seconds": 6.93186154961586,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000058.parquet",
+      "rows": 512,
+      "tokens": 187991,
+      "sha256": "ae22b0125663a20a7a35eb90e71248918d73dead85c0785c8295f3f7901ef0c5",
+      "inference_seconds": 6.759573169052601,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000059.parquet",
+      "rows": 512,
+      "tokens": 200466,
+      "sha256": "e0afdf301e836473d18f79b169df8208e2b2ee5af01fc5735c88f381b12842b4",
+      "inference_seconds": 6.865928612649441,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000060.parquet",
+      "rows": 512,
+      "tokens": 173263,
+      "sha256": "d9a721ecadb9c65b5b76ccf617a8bf9177f31f220e6d48f4d7f63aaf1e8c33ca",
+      "inference_seconds": 6.60614300519228,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000061.parquet",
+      "rows": 512,
+      "tokens": 212755,
+      "sha256": "f2386cee06e050154503ca8caeae0aac25b4017f03f12e16810f0a216d5b0b01",
+      "inference_seconds": 6.918005250394344,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000062.parquet",
+      "rows": 512,
+      "tokens": 142832,
+      "sha256": "e6c62e570c9dc7ef32803118387499a6d19e32ab861490ad272743b3c29737eb",
+      "inference_seconds": 6.124021232128143,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000063.parquet",
+      "rows": 512,
+      "tokens": 175035,
+      "sha256": "bff23159e04b550b4d3c777be9c4bb0cc97ff236af4c377269a90228e958ee7f",
+      "inference_seconds": 6.548853799700737,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000064.parquet",
+      "rows": 512,
+      "tokens": 177261,
+      "sha256": "76be95cd6fd764869f976b30f673edbd1ee39d1ded048b2a5cc4f44a3b32d54a",
+      "inference_seconds": 6.7709086909890175,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000065.parquet",
+      "rows": 512,
+      "tokens": 177708,
+      "sha256": "4135066365909c73c0682c89b875632945ef64402e3f000f8a451df1e4939420",
+      "inference_seconds": 6.665990896522999,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000066.parquet",
+      "rows": 512,
+      "tokens": 164301,
+      "sha256": "1fe7e66e0abce9fff51bdc7aaaa9271c7c420cfc508de95a1d8af1db2740e406",
+      "inference_seconds": 6.355852924287319,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000067.parquet",
+      "rows": 512,
+      "tokens": 205151,
+      "sha256": "4d8dc50224237d9863141d41604701a3d1491f70a08a6f0614facb2a041b5857",
+      "inference_seconds": 6.8303027376532555,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000068.parquet",
+      "rows": 512,
+      "tokens": 178371,
+      "sha256": "833a1d8fa79431ea96eb6f18e8ede2cef118eb57efa5fe9939dfdb96446ef146",
+      "inference_seconds": 6.6053431853652,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000069.parquet",
+      "rows": 512,
+      "tokens": 151957,
+      "sha256": "796081035b04d4070e94992a204ac16907786be4abf23e8f074cd6b92a506aed",
+      "inference_seconds": 6.50996607542038,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000070.parquet",
+      "rows": 512,
+      "tokens": 159023,
+      "sha256": "3ce9a6fde78ebaa30bcce3ca791133f813b52bce2606822e7e6489dc48ab004d",
+      "inference_seconds": 6.1662420481443405,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000071.parquet",
+      "rows": 512,
+      "tokens": 201493,
+      "sha256": "3f03dd8f3a53f38e6e2b93122443a93f6629270b00d867f0aba427a4d379b8c7",
+      "inference_seconds": 6.899510979652405,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000072.parquet",
+      "rows": 512,
+      "tokens": 191385,
+      "sha256": "4b609dd1217d7aa4150e3a305178a3ef9bd966a6df3eba2f3de2d86233a377d3",
+      "inference_seconds": 6.858770176768303,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000073.parquet",
+      "rows": 512,
+      "tokens": 149755,
+      "sha256": "dec4a28c6161ce938ae8d0ab153b2c83379106a0bb02abcd3907e22e4aae3eb5",
+      "inference_seconds": 6.294178478419781,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000074.parquet",
+      "rows": 512,
+      "tokens": 186593,
+      "sha256": "4ad4622898fc761fa685e33b74769d13a7e829f2d698abe9a76645b72e8339c3",
+      "inference_seconds": 6.648277409374714,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000075.parquet",
+      "rows": 512,
+      "tokens": 165980,
+      "sha256": "92a12461e56f8474668a7a9e169acf8ccc41f39a864612d089e6136c0021efd2",
+      "inference_seconds": 6.348666153848171,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000076.parquet",
+      "rows": 512,
+      "tokens": 174540,
+      "sha256": "bebfab54337fd365bf03b6c7629412deac97cf9b10656b86e6fbb2d704b16d9c",
+      "inference_seconds": 6.731694109737873,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000077.parquet",
+      "rows": 512,
+      "tokens": 170561,
+      "sha256": "b41ab2657171b9d2ddcf6424a54c43e5361229adb82068d00a1a23d5dd401786",
+      "inference_seconds": 6.307563789188862,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000078.parquet",
+      "rows": 512,
+      "tokens": 166276,
+      "sha256": "875f1b7025f6c96e54cf615fae43f3b85f36f1396066bf6d5b8f95bc6a0123ba",
+      "inference_seconds": 6.744804538786411,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000079.parquet",
+      "rows": 512,
+      "tokens": 198734,
+      "sha256": "54cde4586a4ada4d4707939282b282b4558354e8e905efec5899594c93ec8d4f",
+      "inference_seconds": 6.81003288179636,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000080.parquet",
+      "rows": 512,
+      "tokens": 162656,
+      "sha256": "742f0b3e0fcc8a1b79cf54ed3754f9e9c632ea9a252cfa2335b941c6225d8a7f",
+      "inference_seconds": 6.497976556420326,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000081.parquet",
+      "rows": 512,
+      "tokens": 185127,
+      "sha256": "95fda732ab284dd13d0f0cca626ff274382c6c81c71dd0584583a14d70bb29e7",
+      "inference_seconds": 6.800458580255508,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000082.parquet",
+      "rows": 512,
+      "tokens": 154769,
+      "sha256": "bf220a40c18d0897d42574c5a8968eb7e42ae6de10dc5989924f514f840ada36",
+      "inference_seconds": 6.568573333323002,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000083.parquet",
+      "rows": 512,
+      "tokens": 147207,
+      "sha256": "ac79f174927514514ccb5fd93b6b7c5a77567d735e23ead7b54ada333f333f47",
+      "inference_seconds": 6.175385318696499,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000084.parquet",
+      "rows": 512,
+      "tokens": 174002,
+      "sha256": "466fdbddcefd22ea7a37d8e8458d3d77073d2d26c9951d06bfe1286c78016887",
+      "inference_seconds": 6.484688013792038,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000085.parquet",
+      "rows": 512,
+      "tokens": 215465,
+      "sha256": "69f5df5d48bab41f80b1880ff022ff3ac9f005ebfb16786ff03a0e6a3dcf4b6c",
+      "inference_seconds": 7.007749363780022,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000086.parquet",
+      "rows": 512,
+      "tokens": 182243,
+      "sha256": "12ab757357d27b7f82718db7f71a8a66707533fdcb90d0526256a40df1a953b9",
+      "inference_seconds": 6.811026968061924,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000087.parquet",
+      "rows": 512,
+      "tokens": 179276,
+      "sha256": "6f83792486d314eef5172ca4469acbaf03d4483917cfb3349e174ebe88bfeae0",
+      "inference_seconds": 6.670100428164005,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000088.parquet",
+      "rows": 512,
+      "tokens": 165191,
+      "sha256": "76905ec4d585fa5a15c1fa0e62d7bbfd9b2c60a4a3b4ad82a2fc6ae7baefa0e3",
+      "inference_seconds": 6.360951833426952,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000089.parquet",
+      "rows": 512,
+      "tokens": 198705,
+      "sha256": "4323b8e2a8fbc28a16fb5e81f8aec1fc75bcb2c3f70a6ca659a6a747467b7a17",
+      "inference_seconds": 6.857035540044308,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000090.parquet",
+      "rows": 512,
+      "tokens": 183123,
+      "sha256": "753195e0ce98c9e33beee04db8d1730a5e17cbc28d05e9b01a2bf08834bb7329",
+      "inference_seconds": 6.568661600351334,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000091.parquet",
+      "rows": 512,
+      "tokens": 189960,
+      "sha256": "ce3cc63cc00f5e12af7a49bde108f597eef12c954cafdd8810547771a17ae824",
+      "inference_seconds": 6.6882558688521385,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000092.parquet",
+      "rows": 512,
+      "tokens": 191958,
+      "sha256": "b1811d9ce67741af7dd4813540f9b1efbe34359f0172251ec18942e2b0043c53",
+      "inference_seconds": 6.993665039539337,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000093.parquet",
+      "rows": 512,
+      "tokens": 183449,
+      "sha256": "69f067ce610ab73cf59d7f8b85a75ce267c2928baa469108fa57c3f4eab5ab86",
+      "inference_seconds": 6.592617779970169,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000094.parquet",
+      "rows": 512,
+      "tokens": 159474,
+      "sha256": "d973fa869f61ca6ba93239e60b94b29a3aa484e93bbd3cf5ff503b0c70fcda86",
+      "inference_seconds": 6.392752759158611,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000095.parquet",
+      "rows": 512,
+      "tokens": 166268,
+      "sha256": "b66a2cc5ec3b91836042b4c36d9f03c8ad555cbea235ef116f13bd6823d60269",
+      "inference_seconds": 6.7653688788414,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000096.parquet",
+      "rows": 512,
+      "tokens": 155222,
+      "sha256": "9b044596acd4ac71dfd202c18edb932f2c6060f6df4d5ccfec54a994446d6d66",
+      "inference_seconds": 6.395649030804634,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000097.parquet",
+      "rows": 512,
+      "tokens": 210155,
+      "sha256": "fd4e530c5632d3b802a5fba796f7ae82434c2455594b17e2f55b522a15218a2e",
+      "inference_seconds": 7.013229429721832,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000098.parquet",
+      "rows": 512,
+      "tokens": 187915,
+      "sha256": "5f6ec53a1ae979f15b3caa51719c3ce13270c7d2e9b2986dd5aac0ff78456984",
+      "inference_seconds": 6.506238058209419,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000099.parquet",
+      "rows": 512,
+      "tokens": 174179,
+      "sha256": "123cffa56c3321a0e21dbe3c90508bd82cdf567623f49ae20b1f23e771b948cb",
+      "inference_seconds": 6.685858741402626,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000100.parquet",
+      "rows": 512,
+      "tokens": 178277,
+      "sha256": "24caefbfe25ae4ffdf7e126bd9f7e0e0c78817b32f5480a7dedfcc1b709af67b",
+      "inference_seconds": 6.776609316468239,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000101.parquet",
+      "rows": 512,
+      "tokens": 217849,
+      "sha256": "2fee4bbbe214f095711e977d33c08c50ec2083813351fee778fb17517f2f6384",
+      "inference_seconds": 7.027502134442329,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000102.parquet",
+      "rows": 512,
+      "tokens": 192706,
+      "sha256": "d8570cb42cb5f4371e2cef7239e811ccef13b1c4be7afe9c414d2000ab497981",
+      "inference_seconds": 6.653956279158592,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000103.parquet",
+      "rows": 512,
+      "tokens": 184359,
+      "sha256": "676358c1de719c3491a653963dc3d076be43f41dcfa138b657f0214a4298b82e",
+      "inference_seconds": 6.80155923217535,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000104.parquet",
+      "rows": 512,
+      "tokens": 215041,
+      "sha256": "1ccf9a23f21cf7488bf50d74ca0ca371de39f0172b5c2ed08f132f179468725b",
+      "inference_seconds": 6.952743284404278,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000105.parquet",
+      "rows": 512,
+      "tokens": 189650,
+      "sha256": "b00b8a4613498f9c147af52a666dcdcae138c0532d372082d7d162fcd1e9115b",
+      "inference_seconds": 6.699656017124653,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000106.parquet",
+      "rows": 512,
+      "tokens": 191283,
+      "sha256": "744e6e9f9ab8bae8b95fb6da5a8796382cc4f2461b2fa9a1de30b41c3e46d4c2",
+      "inference_seconds": 6.549632027745247,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000107.parquet",
+      "rows": 512,
+      "tokens": 189891,
+      "sha256": "e3517ecdae5d6221c69918ff4d0b3c059928e643d96d3ef6e1409aac10dd4ce7",
+      "inference_seconds": 6.698277235031128,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000108.parquet",
+      "rows": 512,
+      "tokens": 173468,
+      "sha256": "7ca9300a320baf90043d045c6c4c36779600ed7bd08221a84182840986b25039",
+      "inference_seconds": 6.487827427685261,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000109.parquet",
+      "rows": 512,
+      "tokens": 171071,
+      "sha256": "7c87e455b3e663b4c888acec4b79dfacf0111193e745081a8ebf3693b5370a3a",
+      "inference_seconds": 6.323389500379562,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000110.parquet",
+      "rows": 512,
+      "tokens": 202383,
+      "sha256": "6fb2ebb34a7e04fe52e694370510847d9c9c1c4f523154ad13fe6446914dafd8",
+      "inference_seconds": 6.744499243795872,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000111.parquet",
+      "rows": 512,
+      "tokens": 167043,
+      "sha256": "f6123606333df2fea90ba5422a2bf4d29e3139ffc5902f77d092b6b2938f3cd7",
+      "inference_seconds": 6.400183022022247,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000112.parquet",
+      "rows": 512,
+      "tokens": 193695,
+      "sha256": "77769b924ae0f29c1ee7f659b31331c2c8f031a499a990e028fd5022793900f9",
+      "inference_seconds": 6.712214037775993,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000113.parquet",
+      "rows": 512,
+      "tokens": 159822,
+      "sha256": "14c92c5fe11ad9d7ebfd5fe852b13c5053a049a9c435a6cdcb2f3e0f8df0770b",
+      "inference_seconds": 6.6831896007061005,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000114.parquet",
+      "rows": 512,
+      "tokens": 154234,
+      "sha256": "93e3cd63f18c254072f7769eb47398dc3fe0885a8116a06a6cd9473d58012d6b",
+      "inference_seconds": 6.388362318277359,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000115.parquet",
+      "rows": 512,
+      "tokens": 173844,
+      "sha256": "e24d6d0b5a9cb251e2ed6e22150df956680c44bf2a3517f0c2f446d3c5b9e80c",
+      "inference_seconds": 6.787321098148823,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000116.parquet",
+      "rows": 512,
+      "tokens": 195130,
+      "sha256": "01500a70225af635a49c3b3f0e069d6ffe00afb6bcd92b32c3317c7d46b510be",
+      "inference_seconds": 6.72181761264801,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000117.parquet",
+      "rows": 512,
+      "tokens": 180395,
+      "sha256": "264c73bac53fd14138de705a97d50234ee63a55b0baba86f2f5c645461874c0e",
+      "inference_seconds": 6.705846481025219,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000118.parquet",
+      "rows": 512,
+      "tokens": 170286,
+      "sha256": "bffb9cbaffb64877f7f561fa10ff8da975d3dfc9825cbaba27acb982eef5c635",
+      "inference_seconds": 6.523634009063244,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000119.parquet",
+      "rows": 512,
+      "tokens": 154859,
+      "sha256": "b11093e35a72766feb585cedcf4230231cde6f834f7685df47112bb9e566d5b6",
+      "inference_seconds": 6.1645514369010925,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000120.parquet",
+      "rows": 512,
+      "tokens": 172108,
+      "sha256": "fdb536dde1ea2c72a8014808d24b2da7804e65387989614c22d12518414ebe3b",
+      "inference_seconds": 6.710061699151993,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000121.parquet",
+      "rows": 512,
+      "tokens": 175539,
+      "sha256": "e7c4d99b8eae3b838a4a2bb3924c6ae64c19fdcf94712763b8ac1394795bc53f",
+      "inference_seconds": 6.46600167453289,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000122.parquet",
+      "rows": 512,
+      "tokens": 158443,
+      "sha256": "80334c98dc6d62298d664490cbe7141b612e95c908a5927a1d6eab7cafc95d33",
+      "inference_seconds": 6.772770501673222,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000123.parquet",
+      "rows": 512,
+      "tokens": 191693,
+      "sha256": "6266ddac98536ec77c8ab0a16a0a0c707ce8014de9b3123a826ec6a6426c4737",
+      "inference_seconds": 6.612978994846344,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000124.parquet",
+      "rows": 512,
+      "tokens": 184110,
+      "sha256": "76f1ae253b066e1d7b7ac263fcc7d788605be3876445e39f9aa284b3251c5747",
+      "inference_seconds": 6.526404447853565,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000125.parquet",
+      "rows": 512,
+      "tokens": 183357,
+      "sha256": "60fce2d5fd366d2035954a9841f2570078e030ea3df4d52082451488f5147027",
+      "inference_seconds": 6.585811041295528,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000126.parquet",
+      "rows": 512,
+      "tokens": 203005,
+      "sha256": "02ad8bcc966ddab4b6874dec29b913f8a5395a640c8497cccc1678fdb4857c90",
+      "inference_seconds": 6.947847127914429,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000127.parquet",
+      "rows": 512,
+      "tokens": 179073,
+      "sha256": "eb7b41ba5aee53abdb91fffcc24d110930a0b5a3fef9f9ee7e8673284fb509ad",
+      "inference_seconds": 6.452733896672726,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000128.parquet",
+      "rows": 512,
+      "tokens": 194990,
+      "sha256": "2b2570ce04213988d076176bfdf255cc4134e6836e60b4b4474a2216bebea3fe",
+      "inference_seconds": 6.793691091239452,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000129.parquet",
+      "rows": 512,
+      "tokens": 205839,
+      "sha256": "528b0a64909e70ed2b444d3745737dd10083f5c38fbf8ffe14fc7bf75f5e18b8",
+      "inference_seconds": 6.911776982247829,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000130.parquet",
+      "rows": 512,
+      "tokens": 189658,
+      "sha256": "249cd08d39a7b8666ea4c1c63b8c9f288313b1a1b006f15ef08ced9088332172",
+      "inference_seconds": 6.717083267867565,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000131.parquet",
+      "rows": 512,
+      "tokens": 217587,
+      "sha256": "7778cd73a0833b46ad256a43da532af07c2b3f6c0ba0093c0a7a66b79cb60d90",
+      "inference_seconds": 6.8761821910738945,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000132.parquet",
+      "rows": 512,
+      "tokens": 170508,
+      "sha256": "d517dd7d9af253aec46f5a80b5378ad787cc83a057cb9e227aa279a4fbfede2d",
+      "inference_seconds": 6.656092427670956,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000133.parquet",
+      "rows": 512,
+      "tokens": 184041,
+      "sha256": "ee4580d9da7f05a847eb54af97f93398b0576d93c160a2c126769ec1cfb2d238",
+      "inference_seconds": 6.631363667547703,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000134.parquet",
+      "rows": 512,
+      "tokens": 176743,
+      "sha256": "c15a0f550efc6dc4de00f4f089040111772e0eb1da9aeb920f5c42bd04d5d3b2",
+      "inference_seconds": 6.602373518049717,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000135.parquet",
+      "rows": 512,
+      "tokens": 235939,
+      "sha256": "18dbc03005a28d991774efde16f2376dbbb2606c895c3f0bb88e8d0a49ae82a8",
+      "inference_seconds": 7.1094870418310165,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000136.parquet",
+      "rows": 512,
+      "tokens": 184036,
+      "sha256": "1a5aa09401d4991a48bf36eed5b64db3764422ed3b454535173cbffd270a8e91",
+      "inference_seconds": 6.622389078140259,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000137.parquet",
+      "rows": 512,
+      "tokens": 165759,
+      "sha256": "1ccd468174748f9563cfec1fd31d8bfd3ab5a13e26558fe17c474f22d5a154f8",
+      "inference_seconds": 6.403897412121296,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000138.parquet",
+      "rows": 512,
+      "tokens": 163941,
+      "sha256": "ab04f977f7947004a92fa975eaa14c41a3fb38f6c227241a19eb92dc6d6aeb9d",
+      "inference_seconds": 6.399508774280548,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000139.parquet",
+      "rows": 512,
+      "tokens": 195468,
+      "sha256": "08a9bcc661febac680ec86172ea6b0f720557350f951ef8b54c976b32db243b5",
+      "inference_seconds": 6.808769218623638,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000140.parquet",
+      "rows": 512,
+      "tokens": 178613,
+      "sha256": "aded94ebbd4856fca23b3b34129751fc8bb27e431897b317f523b4f976370c80",
+      "inference_seconds": 6.443827196955681,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000141.parquet",
+      "rows": 512,
+      "tokens": 181574,
+      "sha256": "ec8a7867768755c7a9179f06df85e1652cb4ef496b73024a7d3785997a598a4b",
+      "inference_seconds": 6.297797664999962,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000142.parquet",
+      "rows": 512,
+      "tokens": 168910,
+      "sha256": "c2af2133791cabf0ee50fe448d8951d0f6babe9ec82e799a7fd1fe4b767999f4",
+      "inference_seconds": 6.547396577894688,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000143.parquet",
+      "rows": 512,
+      "tokens": 210070,
+      "sha256": "5319306486f56b5bd7c2961be059897f0b96c4c6493ad75c20d17f0353409092",
+      "inference_seconds": 6.8266793340444565,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000144.parquet",
+      "rows": 512,
+      "tokens": 156981,
+      "sha256": "efe9041834e80db6d1cb11807a73c88f47bed572353a8c94fe8db302bee65acd",
+      "inference_seconds": 6.557161085307598,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000145.parquet",
+      "rows": 512,
+      "tokens": 182357,
+      "sha256": "0c9a9018bc47c7089441ff2f1a62a050a99c7a1685f38a0546e07cfb8ff5b64d",
+      "inference_seconds": 6.859506323933601,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000146.parquet",
+      "rows": 512,
+      "tokens": 153198,
+      "sha256": "b29dac8a4e9fa251ee7c0635cf86505e287320d062a6ddc6d76af32a43c03141",
+      "inference_seconds": 6.3886323273181915,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000147.parquet",
+      "rows": 512,
+      "tokens": 186505,
+      "sha256": "7731d4ecd39f82fbc12053e0ef785d80a38a74fd35f163134c06e14a379f7d81",
+      "inference_seconds": 6.793200582265854,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000148.parquet",
+      "rows": 512,
+      "tokens": 197689,
+      "sha256": "c82fa632e659b1f480724f489c109ec885d0c5161e1623caf669091cabbec2b1",
+      "inference_seconds": 6.835701435804367,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000149.parquet",
+      "rows": 512,
+      "tokens": 164900,
+      "sha256": "dbd376b479e4dd9b84bc4d9d1d9c4f41a613f2303cedcb4596c16520365e324e",
+      "inference_seconds": 6.460914671421051,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000150.parquet",
+      "rows": 512,
+      "tokens": 180297,
+      "sha256": "33efe9811306d571688de064b00ad25262853b0996769b4fd9444db50b582735",
+      "inference_seconds": 6.188107863068581,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000151.parquet",
+      "rows": 512,
+      "tokens": 210977,
+      "sha256": "7a54c557f2cbc26a1910ea908561d85c6e15ff2d4887600950a0c8210b8c8006",
+      "inference_seconds": 6.803291395306587,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000152.parquet",
+      "rows": 512,
+      "tokens": 163916,
+      "sha256": "64604aa34bd4d6c19ad26a4409f0e89304abaa544f1804751913c59f7b159469",
+      "inference_seconds": 6.488423213362694,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000153.parquet",
+      "rows": 512,
+      "tokens": 199325,
+      "sha256": "7054fd9715ba124d2da0a17a4e6f5881860c661e4b70123ce7848940312f2820",
+      "inference_seconds": 6.730803653597832,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000154.parquet",
+      "rows": 512,
+      "tokens": 156229,
+      "sha256": "a37cb92ec88c04d4ada2bad5b5dc631ddb7b35197f85ab79eabe1fe54336ddf7",
+      "inference_seconds": 6.406730763614178,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000155.parquet",
+      "rows": 512,
+      "tokens": 199556,
+      "sha256": "87273d76af3cebbb1fba5734ad3edf7531c29187e49243742e4ac714323a4248",
+      "inference_seconds": 6.738713748753071,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000156.parquet",
+      "rows": 512,
+      "tokens": 197184,
+      "sha256": "b17ff6d6a6b954637f9decd32649125539ff4644c49737a0e8ec1cecbc4ae95d",
+      "inference_seconds": 6.835696674883366,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000157.parquet",
+      "rows": 512,
+      "tokens": 230800,
+      "sha256": "5b947188c99b5d96d2df6bfbd6dd4b390a7d8b4fc8bda9ae9deb7ffdee3f1fd3",
+      "inference_seconds": 7.109912037849426,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000158.parquet",
+      "rows": 512,
+      "tokens": 201346,
+      "sha256": "3b0d0651763fc361b8eecced8b7b936dbe7f1b39876e0da9315e9d00663d353d",
+      "inference_seconds": 6.692675985395908,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000159.parquet",
+      "rows": 512,
+      "tokens": 181379,
+      "sha256": "24adf1f6db7728fc7f63d8785968f85036c829a156b7b58b7ea20d17742b293a",
+      "inference_seconds": 6.7035583183169365,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000160.parquet",
+      "rows": 512,
+      "tokens": 210956,
+      "sha256": "5d72287329ad515448500e036c47bd99c46c9fd19b28197b720be9d49d49cb43",
+      "inference_seconds": 6.916269063949585,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000161.parquet",
+      "rows": 512,
+      "tokens": 171765,
+      "sha256": "1d1660cd5a864345fec357eef1de84d806b35b1866154ffe37ccee89cc738d2b",
+      "inference_seconds": 6.330015957355499,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000162.parquet",
+      "rows": 512,
+      "tokens": 167575,
+      "sha256": "6269e00f856d592a7d4ab3b7cf6b513824ad03318ca9a7e55fc1b210e200005f",
+      "inference_seconds": 6.393504291772842,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000163.parquet",
+      "rows": 512,
+      "tokens": 180462,
+      "sha256": "f9f2cf7f12220e0954fa186a9623d1ecd5ae8769f9d191b4332386383c19215e",
+      "inference_seconds": 6.807917729020119,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000164.parquet",
+      "rows": 512,
+      "tokens": 183134,
+      "sha256": "e4f5e83d442d9207c62d142b981f079a8517062e39ba5e32d1c1a9b575910dd7",
+      "inference_seconds": 6.796225555241108,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000165.parquet",
+      "rows": 512,
+      "tokens": 199247,
+      "sha256": "ef3f84b3d0738a8023d4c3516dbd84497e5b1ae6a13e558537982520a867f07f",
+      "inference_seconds": 6.960765711963177,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000166.parquet",
+      "rows": 512,
+      "tokens": 203131,
+      "sha256": "37598d46b12bed24073517b37c230e2d31fd9c0a010776d0d1765ca8efd6905c",
+      "inference_seconds": 6.9119561314582825,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000167.parquet",
+      "rows": 512,
+      "tokens": 159025,
+      "sha256": "d9e9b20bb309b8c42ea4dc96f30504c9fd615891ee31f8aaf8fee4d25656d630",
+      "inference_seconds": 6.422022923827171,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000168.parquet",
+      "rows": 512,
+      "tokens": 138173,
+      "sha256": "007c29d3270280f8519b3de48cbd49bdecf402799ae70de9d48b1d0d4ac77a64",
+      "inference_seconds": 5.7040970697999,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000169.parquet",
+      "rows": 512,
+      "tokens": 183978,
+      "sha256": "1f8aec4bc10cdb601e4e7ae709875f7d031ae4d9b593c272764fc5d5d6efa27a",
+      "inference_seconds": 7.060487449169159,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000170.parquet",
+      "rows": 512,
+      "tokens": 197114,
+      "sha256": "662cad3c5dbe72463f4ecefaf643745084fd9291844a4ff76069b5cedc7a63a9",
+      "inference_seconds": 6.7471489906311035,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000171.parquet",
+      "rows": 512,
+      "tokens": 194106,
+      "sha256": "62f5dff1036f0956a5db85bf4b210c9192891e9fb8b03f34802a34ecc3a86e8f",
+      "inference_seconds": 6.629178285598755,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000172.parquet",
+      "rows": 512,
+      "tokens": 205401,
+      "sha256": "50dc9e4732cc1882f805b2b5b555a329172bb92c4019a42ce60cf21906ba6905",
+      "inference_seconds": 6.88648621737957,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000173.parquet",
+      "rows": 512,
+      "tokens": 196877,
+      "sha256": "2ac3e17e2963b22059103c32c879e1e5d9eef23ca9003704ab0d7cf86f11439c",
+      "inference_seconds": 6.765941321849823,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000174.parquet",
+      "rows": 512,
+      "tokens": 189463,
+      "sha256": "ba4701f3c200afb96136a25ad3a877e31fd3da0889bc84bf9efa3f67d2820747",
+      "inference_seconds": 6.758160784840584,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000175.parquet",
+      "rows": 512,
+      "tokens": 182583,
+      "sha256": "f859e145f5bf4083025c1ca2b2c21f039b9c8eb5464688f4916d084d057418e7",
+      "inference_seconds": 6.4831562936306,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000176.parquet",
+      "rows": 512,
+      "tokens": 161968,
+      "sha256": "f1aab63f0ec6b8c3a3685ca33965f74842b92872ddc66c5b0fd6190a283963a0",
+      "inference_seconds": 6.494997814297676,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000177.parquet",
+      "rows": 512,
+      "tokens": 178496,
+      "sha256": "c17468714ad8f16372970190c56ad45e997fa96036fcd4f9aa64e6f9a5c212f6",
+      "inference_seconds": 6.654674179852009,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000178.parquet",
+      "rows": 512,
+      "tokens": 198672,
+      "sha256": "2c3b4ce7ad0625914a0b1e3598c563eca30270ae839fbe0b6f6d86831d17af2a",
+      "inference_seconds": 6.697749435901642,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000179.parquet",
+      "rows": 512,
+      "tokens": 167617,
+      "sha256": "7cfcc7e15e967bdfdbaa4da829965e02509c3cb6f2e06fee50fc4c72eef269ed",
+      "inference_seconds": 6.357612140476704,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000180.parquet",
+      "rows": 512,
+      "tokens": 174087,
+      "sha256": "0cc522966155243f7d7d2193f24c4c481687065bf8d2ecf7ede94080511e821b",
+      "inference_seconds": 6.237019836902618,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000181.parquet",
+      "rows": 512,
+      "tokens": 196564,
+      "sha256": "e7411ab3313eee5db481e8a9511ed797b3bdab8725c8d0a5235b314c2a83466a",
+      "inference_seconds": 6.778409816324711,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000182.parquet",
+      "rows": 512,
+      "tokens": 172052,
+      "sha256": "a28db819cb227c073df5aaf77d026d8b1716de7b59b69c4b4332ff7623cb90bd",
+      "inference_seconds": 6.649683021008968,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000183.parquet",
+      "rows": 512,
+      "tokens": 179304,
+      "sha256": "7f42dd650f2869341e350fdcf04154cdb22d0a01cfb6ddb6cefcffa8193475d5",
+      "inference_seconds": 6.601434588432312,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000184.parquet",
+      "rows": 512,
+      "tokens": 182321,
+      "sha256": "10605aa535c934cc2ef731fc4ede84117ac589afc5e3a6dd6699ffe064afde5f",
+      "inference_seconds": 6.777276054024696,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000185.parquet",
+      "rows": 512,
+      "tokens": 152685,
+      "sha256": "4805008a80a65d6807ca0e1dce5cd7360a2644bf3017907e2ec905d22dfc379c",
+      "inference_seconds": 6.638696052134037,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000186.parquet",
+      "rows": 512,
+      "tokens": 189367,
+      "sha256": "46e0a073cc7a75fe8de90fdd034f800d8afc659d831bfe41e44afc8629134462",
+      "inference_seconds": 6.797714032232761,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000187.parquet",
+      "rows": 512,
+      "tokens": 215806,
+      "sha256": "1d15b9a8168ec0054cf636ef594c589ca56a52138ff324722c617772e6e2b81c",
+      "inference_seconds": 7.11693213135004,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000188.parquet",
+      "rows": 512,
+      "tokens": 178457,
+      "sha256": "e49cd76be7b9ee87c11ece845b8041b38108a3ab966a929fb4af8e24781fecab",
+      "inference_seconds": 6.621326610445976,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000189.parquet",
+      "rows": 512,
+      "tokens": 207971,
+      "sha256": "8da539811578beed29779c3615b15fdabeca34e9afa92ac362094fdcac8e47eb",
+      "inference_seconds": 6.89846970140934,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000190.parquet",
+      "rows": 512,
+      "tokens": 146251,
+      "sha256": "d032adf3b6875829b1dba0409a20408404cff80a9ae91ff1bc2f02809f49924f",
+      "inference_seconds": 5.652408540248871,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000191.parquet",
+      "rows": 512,
+      "tokens": 212570,
+      "sha256": "85b3d3b8268efd117bb3079ba273bcd57b6f6c3550dbd2c12e37d06a64b7a51b",
+      "inference_seconds": 6.852329261600971,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000192.parquet",
+      "rows": 512,
+      "tokens": 199567,
+      "sha256": "527fc0816a5baaaed5ac000bb38cd5fbae3c5da1be5913761c0b83e51265d434",
+      "inference_seconds": 6.693874873220921,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000193.parquet",
+      "rows": 512,
+      "tokens": 173426,
+      "sha256": "e8a98c3736fdc1dceffe94837a2988f29b249d2b6ae91cd7560920f0160672e7",
+      "inference_seconds": 6.7466927245259285,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000194.parquet",
+      "rows": 512,
+      "tokens": 191997,
+      "sha256": "6f617b4f1a91cc68c15a7eac60f63ea0477f84faa1b29bd7b5181798921734f9",
+      "inference_seconds": 6.841245174407959,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000195.parquet",
+      "rows": 512,
+      "tokens": 175088,
+      "sha256": "97bfc4e31350492535f09a895183605bad1e5d80bdecb8e562d3c2edb0b9a86c",
+      "inference_seconds": 6.674049198627472,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000196.parquet",
+      "rows": 512,
+      "tokens": 190616,
+      "sha256": "14ada2a08515985cfa267b396efa2d1d7a7e6576ac3cc35aca8fd5a67a5fa360",
+      "inference_seconds": 6.800537668168545,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000197.parquet",
+      "rows": 512,
+      "tokens": 177911,
+      "sha256": "6d739d7989ac16217d6871e23cbbb45cf55cd034ecd7480507b8ac8299f01e28",
+      "inference_seconds": 6.928869858384132,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000198.parquet",
+      "rows": 512,
+      "tokens": 142257,
+      "sha256": "936d14312ffdaac52fe9159c6f8458cec258a36e1f829f290ea6acf3c4b9d838",
+      "inference_seconds": 5.87578359246254,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000199.parquet",
+      "rows": 512,
+      "tokens": 180039,
+      "sha256": "669e9aa16b777ee4fdd09c2434af25f9494236fcdbb7735ffc9d7d28c3ea7c8f",
+      "inference_seconds": 6.798685163259506,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000200.parquet",
+      "rows": 512,
+      "tokens": 214186,
+      "sha256": "d39f144382a2c18f055d35481dbcae565eaab910a458f85892dd0d3dcf1d0310",
+      "inference_seconds": 6.859053440392017,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000201.parquet",
+      "rows": 512,
+      "tokens": 164576,
+      "sha256": "9700bce8d718c69d729ed18529d94487a02ad5045496de45219759084e0c21a8",
+      "inference_seconds": 6.327141657471657,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000202.parquet",
+      "rows": 512,
+      "tokens": 184943,
+      "sha256": "89dd7fc0fe037e4522ac5cd071ae7646d9acb8a35e90221404061bc7a0d6e502",
+      "inference_seconds": 6.6590684205293655,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000203.parquet",
+      "rows": 512,
+      "tokens": 181631,
+      "sha256": "b19d85a2269f1fdc51a8004f047eca861193e2adcc924b9b27f85a0248170899",
+      "inference_seconds": 6.608202621340752,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000204.parquet",
+      "rows": 512,
+      "tokens": 183479,
+      "sha256": "f6b55f3deff1f18cd2e8d16a4bb31a8d6def940c80fb84dcba5fd58e1c67794f",
+      "inference_seconds": 6.5094718635082245,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000205.parquet",
+      "rows": 512,
+      "tokens": 177198,
+      "sha256": "9fa2ffd2fbbda7421aa0afefc62ab9041a2d1a6120435a2450a4b354766c4cda",
+      "inference_seconds": 6.764017976820469,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000206.parquet",
+      "rows": 512,
+      "tokens": 146490,
+      "sha256": "290bc3f6460b51b2a1b09668b268221535efe7e1d15cb82689f019227339ccb0",
+      "inference_seconds": 6.315931677818298,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000207.parquet",
+      "rows": 512,
+      "tokens": 188983,
+      "sha256": "46179148abe4a8d8db34f75b2c2d1b9ffb81a474119a958b4189750f62e35b94",
+      "inference_seconds": 6.67136075347662,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000208.parquet",
+      "rows": 512,
+      "tokens": 179213,
+      "sha256": "14baecd75c6cc32d3c6aad1324b671278b28f7a3b13997a392ea11c4616729dd",
+      "inference_seconds": 6.5847538113594055,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000209.parquet",
+      "rows": 512,
+      "tokens": 187549,
+      "sha256": "0d5679eb1f8c3efcd7c96511cdcad389ed723c1e7804a078b95c3a3fbf9f13bf",
+      "inference_seconds": 6.69367665797472,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000210.parquet",
+      "rows": 512,
+      "tokens": 194298,
+      "sha256": "329bc933db2db7449e5c2a62fcecdb09c422e2e7166be7d07808206f4cd0c6c3",
+      "inference_seconds": 6.911197289824486,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000211.parquet",
+      "rows": 512,
+      "tokens": 179758,
+      "sha256": "0fd3e699d3c7f953dfc1d309f259e63c3c23d323464476046a0e32de3864865a",
+      "inference_seconds": 6.564924471080303,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000212.parquet",
+      "rows": 512,
+      "tokens": 215239,
+      "sha256": "38530e2800c2a3517df17447e2413308af2159b3f7c2b031f66ca4dddf940a4a",
+      "inference_seconds": 6.926821798086166,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000213.parquet",
+      "rows": 512,
+      "tokens": 135638,
+      "sha256": "d8812d449fcf10ef784bc870fa969423fafd72e8032c71d22e788c1e34be526b",
+      "inference_seconds": 6.03965612500906,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000214.parquet",
+      "rows": 512,
+      "tokens": 179264,
+      "sha256": "9546b2365c332b9e324829e68de252c60cfec15afa762d3003806b78ab96f366",
+      "inference_seconds": 6.42756824195385,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000215.parquet",
+      "rows": 512,
+      "tokens": 160857,
+      "sha256": "e91482bc461e021206bfc8434416ba07e17971311c8b65edcd5ce41a71fe2ad3",
+      "inference_seconds": 6.474284954369068,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000216.parquet",
+      "rows": 512,
+      "tokens": 169726,
+      "sha256": "a880bc37b2126a189768a38ff09da61bff9db55bef3dfab4f949ba9085776f67",
+      "inference_seconds": 6.7222463339567184,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000217.parquet",
+      "rows": 512,
+      "tokens": 175927,
+      "sha256": "bfe100bc214d1b2f215eec25163da0f861c3fe656f935bf0398c6f1613484dfd",
+      "inference_seconds": 6.867650821805,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000218.parquet",
+      "rows": 512,
+      "tokens": 165167,
+      "sha256": "79c36778e28e2075283717dfd4819ef8ea6c8f299b89a935240df31bfc763500",
+      "inference_seconds": 6.521442204713821,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000219.parquet",
+      "rows": 512,
+      "tokens": 169449,
+      "sha256": "1a7819fcaa5d26d7ffc6c944807fd27a0bb19671fed90aead7050d9199ef8ff4",
+      "inference_seconds": 6.6647965013980865,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000220.parquet",
+      "rows": 512,
+      "tokens": 166476,
+      "sha256": "7a34082d164de6b27746c5949289e5c05b0e01e2e23e062c8a482e2dda63c4c6",
+      "inference_seconds": 6.401084154844284,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000221.parquet",
+      "rows": 512,
+      "tokens": 166054,
+      "sha256": "e0b20fce4480571137b94466cce18f0de213631c51ec0ead46512c6e5dc41092",
+      "inference_seconds": 6.111831434071064,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000222.parquet",
+      "rows": 512,
+      "tokens": 194513,
+      "sha256": "1387ce5f1432698a39c00fef74a0563a25780762c0491b6b1b6668fdd0953de2",
+      "inference_seconds": 6.811617724597454,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000223.parquet",
+      "rows": 512,
+      "tokens": 191895,
+      "sha256": "68eb1db5193cc19e8180924f13726d82d17a87ce43d1030e12ff68ca503f4644",
+      "inference_seconds": 6.809509977698326,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000224.parquet",
+      "rows": 512,
+      "tokens": 173733,
+      "sha256": "411457e87bc62bb317642092049366df77f409546ed87ca862fc0c1b8bc41f8e",
+      "inference_seconds": 6.266690641641617,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000225.parquet",
+      "rows": 512,
+      "tokens": 149433,
+      "sha256": "1325e39c19ee553aa455183f2c98187f5bbe88749411f035a46ac864a371dd39",
+      "inference_seconds": 6.166778646409512,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000226.parquet",
+      "rows": 512,
+      "tokens": 183588,
+      "sha256": "5772e128ebc749fb1d61169de7fb9314f789bf02cda3d6f8d2c939057a21dc1b",
+      "inference_seconds": 6.520367495715618,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000227.parquet",
+      "rows": 512,
+      "tokens": 186007,
+      "sha256": "07e6981ca7f2ca79192bfec41eea9d110bc10d120784cd46bf9506b4975a5557",
+      "inference_seconds": 6.668807044625282,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000228.parquet",
+      "rows": 512,
+      "tokens": 161019,
+      "sha256": "1c28cc726e8d46a9e2b03c536b8193f81633a41faf3e3d8675034bd046c2878d",
+      "inference_seconds": 6.471729822456837,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000229.parquet",
+      "rows": 512,
+      "tokens": 189035,
+      "sha256": "07effeb0b5d75a0798d6c8e8ca6edb0bf0e062f8dbf122bd932298c1933ba91a",
+      "inference_seconds": 6.738092087209225,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000230.parquet",
+      "rows": 512,
+      "tokens": 190042,
+      "sha256": "c8b97f532d81216c9d2f91f22dec0bb3a74111c0899694718f8b1ec0b2b7135e",
+      "inference_seconds": 6.87397874891758,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000231.parquet",
+      "rows": 512,
+      "tokens": 198084,
+      "sha256": "c2976d61dde960539e2fa19e28159b7affbc1da963c22f8deba61e7c07713cad",
+      "inference_seconds": 6.984286040067673,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000232.parquet",
+      "rows": 512,
+      "tokens": 182989,
+      "sha256": "83d4557f30bac7de4086bcd7acd41d76caeda2c09c0b4ddf23d991c6717f7b61",
+      "inference_seconds": 6.781058609485626,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000233.parquet",
+      "rows": 512,
+      "tokens": 147836,
+      "sha256": "16c967690e582e114b876ad21b94a7cd84547d7268e234ad1fd297eb29a0ce8a",
+      "inference_seconds": 6.276249915361404,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000234.parquet",
+      "rows": 512,
+      "tokens": 190385,
+      "sha256": "dc9e8d854efd07fc78e70cfe04b109db0c892aa82a547ea388cbfcf5e6c4ba39",
+      "inference_seconds": 6.626945190131664,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000235.parquet",
+      "rows": 512,
+      "tokens": 209988,
+      "sha256": "352983c479d94b10ef388cf6418d081136b85d3bb3a173f21647ef28d9900c59",
+      "inference_seconds": 6.857062600553036,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000236.parquet",
+      "rows": 512,
+      "tokens": 199545,
+      "sha256": "bb079a39a72488d894c7297b942e02464ba92d1439e95a3270520b9bbee9a8b3",
+      "inference_seconds": 6.853419326245785,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000237.parquet",
+      "rows": 512,
+      "tokens": 187254,
+      "sha256": "19f090ef7f1dfa8fddbbaafbdc510935471ab06d944fb8e22a8fac59c1a7c073",
+      "inference_seconds": 6.7374511659145355,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000238.parquet",
+      "rows": 512,
+      "tokens": 186981,
+      "sha256": "3dba46c35932c411dd1068885e9ec4caa33bf92c674b9e1aeaf7017ae48a1888",
+      "inference_seconds": 6.721335016191006,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000239.parquet",
+      "rows": 512,
+      "tokens": 199436,
+      "sha256": "7ce6bf4e3c3f9ff9f7a64ed7b9d59369a424dc771c57286bf1198016bdf1e988",
+      "inference_seconds": 6.843607664108276,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000240.parquet",
+      "rows": 512,
+      "tokens": 186316,
+      "sha256": "2024bca30bf0eaf66656d328016c5bdee779eb31cfdc88178625a6623a265617",
+      "inference_seconds": 6.769751474261284,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000241.parquet",
+      "rows": 512,
+      "tokens": 197457,
+      "sha256": "edb41bf9413de5cd92118cfebaf11e013d5879c73fc83fff81b63c5ac9f55095",
+      "inference_seconds": 6.92943025380373,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000242.parquet",
+      "rows": 512,
+      "tokens": 156450,
+      "sha256": "a2d7bd28a535bc1ea0a9a1a09d73b4fb3aac8a4f6c94f7f95651c0756c8d70b4",
+      "inference_seconds": 6.523492552340031,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000243.parquet",
+      "rows": 512,
+      "tokens": 176281,
+      "sha256": "e3080f8a15f9a517cb5309ffb678994510b08487ab21141d4b9c1513bec04cae",
+      "inference_seconds": 6.6493471041321754,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000244.parquet",
+      "rows": 512,
+      "tokens": 186259,
+      "sha256": "30031dfba3d4b3ac36196de7ecbb5a51034cd8733285910167ce87fb1a2128cd",
+      "inference_seconds": 6.408576160669327,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000245.parquet",
+      "rows": 512,
+      "tokens": 182190,
+      "sha256": "0b8c6291ba8752ed1003d26ad3d1cdd8c0dc344d2c14608b7830c402e0379ff4",
+      "inference_seconds": 6.818330496549606,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000246.parquet",
+      "rows": 512,
+      "tokens": 176235,
+      "sha256": "08d87993ce3477fb9c7618b14cd47f95e635717ae1eba2917f281d6115e92c35",
+      "inference_seconds": 6.672939330339432,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000247.parquet",
+      "rows": 512,
+      "tokens": 214045,
+      "sha256": "1b1109a2b967a6bc69e349515f88089d4682544345904fb7e8ee042603f97d60",
+      "inference_seconds": 6.824893847107887,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000248.parquet",
+      "rows": 512,
+      "tokens": 145225,
+      "sha256": "193273ea35e4613ea476eee58256c238c3a08640105d01aaefd056a4b12e20b3",
+      "inference_seconds": 6.353201054036617,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000249.parquet",
+      "rows": 512,
+      "tokens": 191302,
+      "sha256": "4f8e4704f313f36eb0cb9b8ff9c695f11a41f1426241e5c13a44991b876c5c89",
+      "inference_seconds": 6.546303406357765,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000250.parquet",
+      "rows": 512,
+      "tokens": 163159,
+      "sha256": "e6432205820a8e182f4bffc41a0d3fdea4c5f7db86a7fdf3e07eed70d32c611c",
+      "inference_seconds": 6.3210186287760735,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000251.parquet",
+      "rows": 512,
+      "tokens": 205930,
+      "sha256": "7a69a2ff40f490b0b650716bd7d1e2ae082184f757cc342475dcf07df5815495",
+      "inference_seconds": 6.8268401101231575,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000252.parquet",
+      "rows": 512,
+      "tokens": 168845,
+      "sha256": "cfd88d049765ba32830953eff3658525684b07b4be6a571785ccaba7a0b2b69c",
+      "inference_seconds": 6.67807250469923,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000253.parquet",
+      "rows": 512,
+      "tokens": 143119,
+      "sha256": "792bbe0b965173005d32677e0e5153135e5104d3c0c5546044f6868f224838f8",
+      "inference_seconds": 6.407725155353546,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000254.parquet",
+      "rows": 512,
+      "tokens": 168082,
+      "sha256": "0f9d8432184dddabba9a166e454742ed48b99cd26f122d33937b34d77bab0a9b",
+      "inference_seconds": 6.503170862793922,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000255.parquet",
+      "rows": 512,
+      "tokens": 179997,
+      "sha256": "d2c789918997aaa56de8b136cb20857fef870ceaa5d0e1a453cf994f578d2dad",
+      "inference_seconds": 6.771152131259441,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000256.parquet",
+      "rows": 512,
+      "tokens": 172264,
+      "sha256": "60bbb4c8fe6a1d5f3f10c55d055f5d8c8c922db1f1ef3d2b667950851a53cac9",
+      "inference_seconds": 6.591052398085594,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000257.parquet",
+      "rows": 512,
+      "tokens": 193789,
+      "sha256": "e0f0909d60dcb1d26aa187a39be9cb23502fc7e6f4484807bfebedda4507e5a8",
+      "inference_seconds": 6.772391937673092,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000258.parquet",
+      "rows": 512,
+      "tokens": 192402,
+      "sha256": "00cdef679b1e2f79ed60075c178a8bd0adbaaa671d20b78658608436fe7e1b87",
+      "inference_seconds": 6.776497311890125,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000259.parquet",
+      "rows": 512,
+      "tokens": 148808,
+      "sha256": "b6f8fd703ec1c895f9e6c4547cc5e4e1138d6f8e7f106f3d68b6857ee94c4e1f",
+      "inference_seconds": 6.247484363615513,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000260.parquet",
+      "rows": 512,
+      "tokens": 193250,
+      "sha256": "ed9bc2cc62085006563b2b763c95d04cfc1db3fcae1d12b9becff92c91d96f3a",
+      "inference_seconds": 6.725831866264343,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000261.parquet",
+      "rows": 512,
+      "tokens": 199140,
+      "sha256": "afec5d60d2aa3ecb473d2723e3a8766756fb048c08a70c02cd88776e4d034036",
+      "inference_seconds": 7.011200457811356,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000262.parquet",
+      "rows": 512,
+      "tokens": 181628,
+      "sha256": "bf445257427ad7013d5899ca24e8c818fb10ab191c637b392e37470acea3c77a",
+      "inference_seconds": 6.723283417522907,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000263.parquet",
+      "rows": 512,
+      "tokens": 141914,
+      "sha256": "fd28741a5d2dd971e0de0aca2633afc87613087c0ebda562d6f0f0b716c3e1c9",
+      "inference_seconds": 6.363271668553352,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000264.parquet",
+      "rows": 512,
+      "tokens": 191498,
+      "sha256": "cf31888fdc6aebd6046dbfa08733a0480c93e5c6d9b1dcce37e26852a15cba12",
+      "inference_seconds": 6.724484518170357,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000265.parquet",
+      "rows": 512,
+      "tokens": 197597,
+      "sha256": "07f1134629e9b86de0c8ce46f08ebfb01f463d61561f451e222fe231f94535c3",
+      "inference_seconds": 6.828799195587635,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000266.parquet",
+      "rows": 512,
+      "tokens": 184242,
+      "sha256": "a07e90e7ae27911d4acb0551f0fa6679d1abb2ae3dfbe1ffdfb1e80a355615d1",
+      "inference_seconds": 6.532515317201614,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000267.parquet",
+      "rows": 512,
+      "tokens": 180072,
+      "sha256": "e46455ee68da5f6ea00d6e54321565d7d9e74d9d8878a6ff1131783e5dd73515",
+      "inference_seconds": 6.885623827576637,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000268.parquet",
+      "rows": 512,
+      "tokens": 203129,
+      "sha256": "9718ccf586faafce4bba339c30c6a95f1691cfa25f40ce3754b6984345c09b00",
+      "inference_seconds": 6.953087225556374,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000269.parquet",
+      "rows": 512,
+      "tokens": 213340,
+      "sha256": "681e390684343d4357eda6addade6cf0990e4fa75fb8593979a7af49ab7c058d",
+      "inference_seconds": 7.05156496912241,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000270.parquet",
+      "rows": 512,
+      "tokens": 198214,
+      "sha256": "140029774e3270a19258c4ccac15ecfe0cd615726e9800bf16bbc50f5124b457",
+      "inference_seconds": 6.587565191090107,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000271.parquet",
+      "rows": 512,
+      "tokens": 167920,
+      "sha256": "420b95962e5fa673bc3d99bbaa2e96d10c334766090672778040a6db0503d3ad",
+      "inference_seconds": 6.375105686485767,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000272.parquet",
+      "rows": 512,
+      "tokens": 194638,
+      "sha256": "6fb4ce575f7878a52c39b51e3f9db0b9fc0ae5114d1eccae1cec878afe412dcd",
+      "inference_seconds": 6.93712242692709,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000273.parquet",
+      "rows": 512,
+      "tokens": 156876,
+      "sha256": "332d6135724c1735e66a9f04cb23053a3625b8b3f1af4924b6065e513fd7be77",
+      "inference_seconds": 6.370373442769051,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000274.parquet",
+      "rows": 512,
+      "tokens": 164101,
+      "sha256": "151ee4c52505512d357b4710fae5a5d17b90a2e00fb5f93a8d13b1d567877ee2",
+      "inference_seconds": 6.540013790130615,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000275.parquet",
+      "rows": 512,
+      "tokens": 170904,
+      "sha256": "76edeb0a17a17a769876761eb1004f22d5718c924ddc0cf0a50407b5e2c1f9f5",
+      "inference_seconds": 6.782435663044453,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000276.parquet",
+      "rows": 512,
+      "tokens": 153054,
+      "sha256": "841ef271ffb60a41de7a4cac148bee021c7bfe238373f6e32ec088a66b18ef93",
+      "inference_seconds": 5.590216845273972,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000277.parquet",
+      "rows": 512,
+      "tokens": 101268,
+      "sha256": "5c17dec2b2baf05a2b27ab317edfd42b2de61704702b6623934f69cecb630066",
+      "inference_seconds": 4.390345394611359,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000278.parquet",
+      "rows": 512,
+      "tokens": 108156,
+      "sha256": "3023a024154f2f0510dc287ff6b7a491cad03c01160ea32557bebd465661ef28",
+      "inference_seconds": 4.876333303749561,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000279.parquet",
+      "rows": 512,
+      "tokens": 115790,
+      "sha256": "8f9d1f2cb0d0bfc7c65fd7c6e99bc6a658d5e0acbe43b39c67ef795ed4a8ef8c",
+      "inference_seconds": 5.146921128034592,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000280.parquet",
+      "rows": 512,
+      "tokens": 110576,
+      "sha256": "5db9c6f82e584b3d93a6d004eae79029bd073ba550cc44a399351144b1926dbd",
+      "inference_seconds": 4.962655611336231,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000281.parquet",
+      "rows": 512,
+      "tokens": 126573,
+      "sha256": "dc6f8629592a8fbd75063dd1de2f039db79c3ca45b0c3ef85221fc2236dc346c",
+      "inference_seconds": 5.593628726899624,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000282.parquet",
+      "rows": 512,
+      "tokens": 126682,
+      "sha256": "8ced708b07315c33d228cd5f59557b4aa80b919c259ecb427ff5c98c82215f04",
+      "inference_seconds": 5.707551717758179,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000283.parquet",
+      "rows": 512,
+      "tokens": 129292,
+      "sha256": "0b4f96adbf3e8605f8a88fb62fe4375dbf0a1a8916ebb252a10c100fcda0767d",
+      "inference_seconds": 5.67034313082695,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000284.parquet",
+      "rows": 512,
+      "tokens": 126763,
+      "sha256": "0d876bd51a8b72bbd13c8cddf6d90e12369062f1063e075c495cf70fa11ab831",
+      "inference_seconds": 5.746507205069065,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000285.parquet",
+      "rows": 512,
+      "tokens": 126624,
+      "sha256": "6e2a8541654b02f03894af9aa5be644e5eb87eb29de5223bd4b7562f1a637ef2",
+      "inference_seconds": 5.776949927210808,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000286.parquet",
+      "rows": 512,
+      "tokens": 102582,
+      "sha256": "188eca0c8840b35bbf1618927d13d17a7cb917f1577436b8b05fba0655dd8085",
+      "inference_seconds": 5.400579333305359,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000287.parquet",
+      "rows": 512,
+      "tokens": 96170,
+      "sha256": "12bc3ecb8c4934703d70543060f60b8ce3cf7e70417cc7a78c7ce35b1a5ae761",
+      "inference_seconds": 4.942628130316734,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000288.parquet",
+      "rows": 512,
+      "tokens": 104165,
+      "sha256": "a9010d6e7a7c390e94ed071a59e931a8be339b6221830724952edff26f4097bb",
+      "inference_seconds": 5.101692505180836,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000289.parquet",
+      "rows": 512,
+      "tokens": 118381,
+      "sha256": "6fcb633fb4b24ae7fdd5f57f0d7880fc9adae36a29f412bb4aea9f91cc2f2eb0",
+      "inference_seconds": 5.464286811649799,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000290.parquet",
+      "rows": 512,
+      "tokens": 103392,
+      "sha256": "508d1a8c69aaf6f0ac286efc0f88e2e4e8d31d90b23dd6b4233e432d361d7327",
+      "inference_seconds": 4.992105968296528,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000291.parquet",
+      "rows": 512,
+      "tokens": 104454,
+      "sha256": "92ec78b604f7cfad42607e29f10e121c5068e01801a5ec0d4fdbaba5cec640f8",
+      "inference_seconds": 5.220335498452187,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000292.parquet",
+      "rows": 512,
+      "tokens": 79196,
+      "sha256": "8ca0b7d4ebcffe7ecd9db299ed01e9bf5033fdac7d2e0c49d887e1bc8e993aea",
+      "inference_seconds": 4.866303935647011,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000293.parquet",
+      "rows": 512,
+      "tokens": 95311,
+      "sha256": "048a65773c4e073eed0cdfd068de73b3ca72c7d26bc60a7efabe1bec1c8f01c4",
+      "inference_seconds": 5.270927548408508,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000294.parquet",
+      "rows": 512,
+      "tokens": 106208,
+      "sha256": "b4b317d9dae78e90f513b3d7a49439642e68ed0b2b7613de57f3fd971de36de8",
+      "inference_seconds": 5.15189715474844,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000295.parquet",
+      "rows": 512,
+      "tokens": 120108,
+      "sha256": "d09133e0650b7171a1b69b96c5ef99f3de5a3da1ed706795351564ac51ae41cc",
+      "inference_seconds": 5.690807305276394,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000296.parquet",
+      "rows": 512,
+      "tokens": 128220,
+      "sha256": "13b0e8a1a71798a464a98b3c1b04f01bcd44d0f6c774e6df8a3267b5c0db2c90",
+      "inference_seconds": 5.8582436963915825,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000297.parquet",
+      "rows": 512,
+      "tokens": 136209,
+      "sha256": "34505038220e213ccfbd8c6e62af61bc0b7291fed4f2f4be8a69c52851024009",
+      "inference_seconds": 6.081138350069523,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000298.parquet",
+      "rows": 512,
+      "tokens": 135024,
+      "sha256": "4cb086a75cbf5353dc5e75e3298eb82e429473a0214288e79bf00f5a73d4d8a0",
+      "inference_seconds": 6.04643527418375,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000299.parquet",
+      "rows": 512,
+      "tokens": 140227,
+      "sha256": "f87b7c8333bc48b55e320688b7ee3989aded329f3037f1758610b3e153d6a0a9",
+      "inference_seconds": 6.332676291465759,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000300.parquet",
+      "rows": 512,
+      "tokens": 125151,
+      "sha256": "a296a26ba1108ded8b8281d0f0054a3d627cac6a149ea9d045b597bb20d20354",
+      "inference_seconds": 5.994506843388081,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000301.parquet",
+      "rows": 512,
+      "tokens": 140598,
+      "sha256": "b5cb26097f4005dad207925757bb132fc6f5bd1a8165fa53e0374c0a0a1787cf",
+      "inference_seconds": 6.364895537495613,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000302.parquet",
+      "rows": 512,
+      "tokens": 140204,
+      "sha256": "3362d58afe8d37b95369af109b0c0cbc1a1f387b7fef39f25065fbafe217af9b",
+      "inference_seconds": 6.165535733103752,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000303.parquet",
+      "rows": 512,
+      "tokens": 132259,
+      "sha256": "0c44caef44f9ddac7352db71641e21ccc2170a5c37157560f789a47477a77682",
+      "inference_seconds": 5.70756122469902,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000304.parquet",
+      "rows": 512,
+      "tokens": 138630,
+      "sha256": "196e1bcd963c8720db9146872a06bece561d92078d77553ac8061035f57ae1fb",
+      "inference_seconds": 6.300906829535961,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000305.parquet",
+      "rows": 512,
+      "tokens": 130637,
+      "sha256": "9e28fa3bd8788bfa27af6f4e4892567dbbd7ac12eff32198d29e53a27f28b685",
+      "inference_seconds": 6.052276752889156,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000306.parquet",
+      "rows": 512,
+      "tokens": 132398,
+      "sha256": "fcef88b71b12e4d34907cffe49af4e7927472a6673fd39376d399321f40a0802",
+      "inference_seconds": 6.315184876322746,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000307.parquet",
+      "rows": 512,
+      "tokens": 122983,
+      "sha256": "05bb2124f00518a556371fdd62b39b1914554b40f148af12019f439d4957a8e5",
+      "inference_seconds": 5.913868322968483,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000308.parquet",
+      "rows": 512,
+      "tokens": 134746,
+      "sha256": "5c870de0a143fd1aded4863fbac468fcf09b59e977fcf2957de5a4e5c98188a8",
+      "inference_seconds": 6.042202472686768,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000309.parquet",
+      "rows": 512,
+      "tokens": 131823,
+      "sha256": "33681e8c0de49e4aee6d66b6001df8cfec18348d977cac032dfff0a2249ece37",
+      "inference_seconds": 5.95161709934473,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000310.parquet",
+      "rows": 512,
+      "tokens": 116874,
+      "sha256": "890ba4b14d39e2ff8caf0b6ffdba98984e484cbf503f0d479a37a5a095710175",
+      "inference_seconds": 5.7838928028941154,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000311.parquet",
+      "rows": 512,
+      "tokens": 132172,
+      "sha256": "03bed1568dccd715e6f81d4cab9de9754109b141cd3c5811d41aa96c8d3240bd",
+      "inference_seconds": 6.023315407335758,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000312.parquet",
+      "rows": 512,
+      "tokens": 128992,
+      "sha256": "d73731d6863f289aa293dbdccefc07e0996e8072a96604fd3215499ec27d20ab",
+      "inference_seconds": 6.218514159321785,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000313.parquet",
+      "rows": 512,
+      "tokens": 138475,
+      "sha256": "b565b44bdb47ce54a68eaa997814290178588512f273067f6b214c101f0148ce",
+      "inference_seconds": 5.925567261874676,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000314.parquet",
+      "rows": 512,
+      "tokens": 120483,
+      "sha256": "6bae4fb534f5cfa9e26d1cc19b801c087f303cf04d4e808ff4e5fd337c118e86",
+      "inference_seconds": 5.553391434252262,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000315.parquet",
+      "rows": 512,
+      "tokens": 124871,
+      "sha256": "0b0ee2ff0449fa7e07c5f277f91b2ecc4dbf536cedf62dfc886eb75ca7c636b8",
+      "inference_seconds": 5.604859031736851,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000316.parquet",
+      "rows": 512,
+      "tokens": 131827,
+      "sha256": "3f94de9bb4ddb92a80c7fa78164bc8f9dd7f76b8281a1ad9aa712cdf4a534d7d",
+      "inference_seconds": 5.60368849337101,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000317.parquet",
+      "rows": 512,
+      "tokens": 122072,
+      "sha256": "aa625285242792a39ff8caf1de79c82bbfa49b40aef084829038718096eb380f",
+      "inference_seconds": 5.142501175403595,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000318.parquet",
+      "rows": 512,
+      "tokens": 157427,
+      "sha256": "ad37aaee4b51375c66df36b9334d2549af5ceb24f018d2e063eb80d11869018a",
+      "inference_seconds": 6.365436337888241,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000319.parquet",
+      "rows": 512,
+      "tokens": 122161,
+      "sha256": "46cdec8d7642695c079c21b1d43565318200b28777d4435bf5fa8a053b331428",
+      "inference_seconds": 5.405777737498283,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000320.parquet",
+      "rows": 512,
+      "tokens": 140911,
+      "sha256": "8b77a726b9c69c13aeefd7a4ef6e691e4cf71869462876038dc199c38991a295",
+      "inference_seconds": 5.7169543877244,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000321.parquet",
+      "rows": 512,
+      "tokens": 87120,
+      "sha256": "75f0db79e7b002bc5d9f9516a59c7569604adf4cbb4fa5dea6ec628838926cca",
+      "inference_seconds": 3.6314262375235558,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000322.parquet",
+      "rows": 512,
+      "tokens": 93295,
+      "sha256": "0aee67118d3622d3089c84aa6c844aaea6e0eaecfffbcdc2a6a489a61746e70a",
+      "inference_seconds": 4.369240418076515,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000323.parquet",
+      "rows": 512,
+      "tokens": 100248,
+      "sha256": "911f8debadca03d84da3102df6f54b2642f0988ed99516953b9c31aa9567c362",
+      "inference_seconds": 4.550323620438576,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000324.parquet",
+      "rows": 512,
+      "tokens": 97677,
+      "sha256": "7c7dd1734a78c2c174f8ba2608a806f43695fbb37e0e946893316b383636f610",
+      "inference_seconds": 4.470668077468872,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000325.parquet",
+      "rows": 512,
+      "tokens": 121090,
+      "sha256": "8cba63b22c80bff6827068e2212562193cf01f48fb1e6a792a2daa987298d03b",
+      "inference_seconds": 5.3849131390452385,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000326.parquet",
+      "rows": 512,
+      "tokens": 106027,
+      "sha256": "8cac1eac7e5d3aa0dc1fb9bd4bbcb44e4a5cd7af84743e2f3fa849b4f1eea105",
+      "inference_seconds": 4.664384730160236,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000327.parquet",
+      "rows": 512,
+      "tokens": 107713,
+      "sha256": "7950322b8fa40f36b2ffb0672ef627d6e2844079dca959dff591d59c991dd27b",
+      "inference_seconds": 4.736245974898338,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000328.parquet",
+      "rows": 512,
+      "tokens": 100406,
+      "sha256": "ccc1048559ea4bd51a24df12d30934c3b3c79709053755b5cbdd6cf265a35a9a",
+      "inference_seconds": 4.419305928051472,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000329.parquet",
+      "rows": 512,
+      "tokens": 115363,
+      "sha256": "af00806d571fff1a24a589ed10773730f3f393b4fe968639dda98b7bf4894d9c",
+      "inference_seconds": 5.375555634498596,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000330.parquet",
+      "rows": 512,
+      "tokens": 105269,
+      "sha256": "7e1c0234b3a652f31bf507873ec2394edf8c88e6df4d9c1736ad70a2cc51e971",
+      "inference_seconds": 4.574625611305237,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000331.parquet",
+      "rows": 512,
+      "tokens": 98048,
+      "sha256": "ebd2c65f61848b4de29e170941f3885b378c6a0dd5355989f46887df258d8f1e",
+      "inference_seconds": 4.2994768768548965,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000332.parquet",
+      "rows": 512,
+      "tokens": 115162,
+      "sha256": "6e50dd414b247144fc444c8817f1cdf1ff5b59049c4d4f9f6816ed748548e063",
+      "inference_seconds": 4.918449304997921,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000333.parquet",
+      "rows": 512,
+      "tokens": 112272,
+      "sha256": "9900c5bb106bb93005bca640090d9c69637f3519def75094586a7ef554378297",
+      "inference_seconds": 5.021084934473038,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000334.parquet",
+      "rows": 512,
+      "tokens": 92146,
+      "sha256": "3327226fc7c18c73874f4a7e8839a5116f83ab19d67f03bb3b03f75a27454e83",
+      "inference_seconds": 4.032683931291103,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000335.parquet",
+      "rows": 512,
+      "tokens": 103488,
+      "sha256": "c195638303e0c5cc31b7cd091da63f65c7bcfb86262e8066dee014f47d6055df",
+      "inference_seconds": 4.836572855710983,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000336.parquet",
+      "rows": 512,
+      "tokens": 107009,
+      "sha256": "bbe572085d1a4a5a47c1ab5543cd5a79c286efa0711aa04d5bf14d057f9c7674",
+      "inference_seconds": 4.570271164178848,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000337.parquet",
+      "rows": 512,
+      "tokens": 99261,
+      "sha256": "ad31efa3540bb0f592d59bf15687e8125603c8cf0c2b18ea42f584966b727477",
+      "inference_seconds": 4.414667405188084,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000338.parquet",
+      "rows": 512,
+      "tokens": 118273,
+      "sha256": "89881cc9299b39ca6380ef4ed04c63fea85164d75b89a5356f79294194a076cf",
+      "inference_seconds": 5.330394208431244,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000339.parquet",
+      "rows": 512,
+      "tokens": 101732,
+      "sha256": "8a3ee817ea94f076ceb315c51da60858f890bd35e2ad05a410e2de0dae3ef86a",
+      "inference_seconds": 4.577219195663929,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000340.parquet",
+      "rows": 512,
+      "tokens": 106142,
+      "sha256": "ef6e144924eaa6c48fdda0c3f934e00b4b62b1f2227740095c3812f5cc60396a",
+      "inference_seconds": 4.574834808707237,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000341.parquet",
+      "rows": 512,
+      "tokens": 103342,
+      "sha256": "8bd5402cf4f1b44158f2208a432f357dce4cb0599e3e322bd1aff56e2bb18105",
+      "inference_seconds": 4.440649971365929,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000342.parquet",
+      "rows": 512,
+      "tokens": 105325,
+      "sha256": "8e27bd5b79293053cff2affeebd5098a8e887c6e00cdbe54d927e1d4c5ef2630",
+      "inference_seconds": 4.580568477511406,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000343.parquet",
+      "rows": 512,
+      "tokens": 106509,
+      "sha256": "564d16c5f4617a8a6961afe4c36519358c05797136bd220fd70c029e703beb76",
+      "inference_seconds": 4.688577398657799,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000344.parquet",
+      "rows": 512,
+      "tokens": 111612,
+      "sha256": "c3c9b8076b1cbc6e2bf38622d98751d0770b9b2ef4b029fda38471284df55ac6",
+      "inference_seconds": 5.093382641673088,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000345.parquet",
+      "rows": 512,
+      "tokens": 110088,
+      "sha256": "3b268347632dab8c8c6bdf7ea0589f50045ab3b0fba740d28ecb095aac812880",
+      "inference_seconds": 5.033272609114647,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000346.parquet",
+      "rows": 512,
+      "tokens": 116869,
+      "sha256": "dfebad737570fcee1393fa38352a68b9c07225c369a8fdc4f362ad12a2cda32d",
+      "inference_seconds": 5.029579147696495,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000347.parquet",
+      "rows": 512,
+      "tokens": 96952,
+      "sha256": "5d54bf45310682d521f9fc9ccb39e68eb8ffeda47e983e55465588c09f4284b2",
+      "inference_seconds": 4.284853428602219,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000348.parquet",
+      "rows": 512,
+      "tokens": 110754,
+      "sha256": "f0fcc65d6ef5eb67679151b91fce02806fcb253166a1f36599de5bfb5c3baa78",
+      "inference_seconds": 5.0007617473602295,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000349.parquet",
+      "rows": 512,
+      "tokens": 114830,
+      "sha256": "3a84b30108e27bc853fdabc0e516d37cc31d4f31954a92702b544ae548898a31",
+      "inference_seconds": 5.206332251429558,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000350.parquet",
+      "rows": 512,
+      "tokens": 117614,
+      "sha256": "c1dd2d24ddebf7cbfe82d11cfca5a42a0652db8daa85fd95ff0bdd6d931a1de4",
+      "inference_seconds": 4.982951030135155,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000351.parquet",
+      "rows": 512,
+      "tokens": 122002,
+      "sha256": "82508445b4f8a0b8c47859063048362dbe6e141b6e580c6843375ca489bc27ee",
+      "inference_seconds": 5.2169822826981544,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000352.parquet",
+      "rows": 512,
+      "tokens": 109754,
+      "sha256": "84be81278b03e7ab833c0a1b0ffbe4d356403fde08b624f57c1a3136d17f8fca",
+      "inference_seconds": 5.406778424978256,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000353.parquet",
+      "rows": 512,
+      "tokens": 108919,
+      "sha256": "21ec447e58bbe12bc7758c5d0068d2d6a0e0c0a8deb3861ae39e36398634f64f",
+      "inference_seconds": 4.7567039132118225,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000354.parquet",
+      "rows": 512,
+      "tokens": 119411,
+      "sha256": "f7a4711abb78ad577cdc0bb944e103682813019043e1d8e78b1468b5ad65658a",
+      "inference_seconds": 5.274881824851036,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000355.parquet",
+      "rows": 512,
+      "tokens": 118327,
+      "sha256": "90f721ccea0fcddc2978b4f9b9e68a2502648e35db70b1edfa707563b7423cb5",
+      "inference_seconds": 5.396234907209873,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000356.parquet",
+      "rows": 512,
+      "tokens": 100432,
+      "sha256": "fd2815039f2bef211c071ee6eb4155d7d3b58ff0bcb468773bdb2cc57ed1f4f1",
+      "inference_seconds": 4.570549055933952,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000357.parquet",
+      "rows": 512,
+      "tokens": 95299,
+      "sha256": "5af81579f608cef011c718e5c90c0f7538f5b0767e87d452381a45789cdd1574",
+      "inference_seconds": 4.38775560259819,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000358.parquet",
+      "rows": 512,
+      "tokens": 109981,
+      "sha256": "0f20f81f79f5089d8e0a17c6f8ad5cf26f4b8648d2dfbdb1ec5ce492d2f4b419",
+      "inference_seconds": 4.811083823442459,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000359.parquet",
+      "rows": 512,
+      "tokens": 104425,
+      "sha256": "4b87b7ec4efe0b8629da51fc4aae79b7812d29a2cc091358832b84231f187e0b",
+      "inference_seconds": 4.673130236566067,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000360.parquet",
+      "rows": 512,
+      "tokens": 110955,
+      "sha256": "fc265ee8bc86e8ccd023eb9e62939c9402d2ba634fd7798e5efa69de07de7acf",
+      "inference_seconds": 5.295680925250053,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000361.parquet",
+      "rows": 512,
+      "tokens": 115330,
+      "sha256": "e80999fe308da9ebde5363770c9d6a346ba638ccd02d34121cf7ca7525e22e33",
+      "inference_seconds": 5.273877538740635,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000362.parquet",
+      "rows": 512,
+      "tokens": 113889,
+      "sha256": "e94a9a7615a0c2fc991bd8b29a30985e81fe043d6069b551d219227affd1796b",
+      "inference_seconds": 5.13441464304924,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000363.parquet",
+      "rows": 512,
+      "tokens": 124237,
+      "sha256": "e74e245aae9263d3a39b5e96db5c7a4944e6518d3bc0aaf8fcfa1fa206dc351a",
+      "inference_seconds": 5.547656342387199,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000364.parquet",
+      "rows": 512,
+      "tokens": 108068,
+      "sha256": "c7970c4c09abf53d7c05dfc8348cca5d44e652e711dd6345caf03d07ed46129d",
+      "inference_seconds": 5.048593491315842,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000365.parquet",
+      "rows": 512,
+      "tokens": 102279,
+      "sha256": "1ca567bb0a61ca3467916ec170cf3f0e8ca62c05ffa17fe409abbf9136960a97",
+      "inference_seconds": 4.528703555464745,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000366.parquet",
+      "rows": 512,
+      "tokens": 112651,
+      "sha256": "5580576135f64f030fd32b6dfdc40bff4332d7f8e540acb31a0e003a2dd6d65a",
+      "inference_seconds": 5.23890895396471,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000367.parquet",
+      "rows": 512,
+      "tokens": 102728,
+      "sha256": "633a16302cf59999473d4bf1a5a6225a0eb534756a874c0460cc277686d76506",
+      "inference_seconds": 4.71454194188118,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000368.parquet",
+      "rows": 512,
+      "tokens": 110298,
+      "sha256": "f4efd83de1bd17c1af523323854c793b3f8f36f02b03f1da2ec50bc7e97c1681",
+      "inference_seconds": 4.951725400984287,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000369.parquet",
+      "rows": 512,
+      "tokens": 112810,
+      "sha256": "b0d5bbb3ea2b43eaf8bc08c4e7587e5461eb425e7c8bd70b2c290d1aca532fd0",
+      "inference_seconds": 4.955006688833237,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000370.parquet",
+      "rows": 512,
+      "tokens": 114591,
+      "sha256": "7de6788ca0dc103c08ffc37f86ba6175c287c8c4c28f25338b83688559dfbd37",
+      "inference_seconds": 5.058422587811947,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000371.parquet",
+      "rows": 512,
+      "tokens": 104900,
+      "sha256": "928b706fa81d6b733b39ba765acfaa72c9c6d639f31af4a0a5b587970ce7f39a",
+      "inference_seconds": 4.494577929377556,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000372.parquet",
+      "rows": 512,
+      "tokens": 108106,
+      "sha256": "d695a38e5f94ec2b8df22461d95e1c4866d5a0f7b515f896225984c402dabef6",
+      "inference_seconds": 5.259189248085022,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000373.parquet",
+      "rows": 512,
+      "tokens": 113427,
+      "sha256": "74efc8cac7b9c45fcec5d787a470fd80495b806eb0957995222ec37bca1471c7",
+      "inference_seconds": 5.119275100529194,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000374.parquet",
+      "rows": 512,
+      "tokens": 110521,
+      "sha256": "5c8e8c40380eabfa49c2fcedd8fd9906014eff647bef65f09924a41ae22e9219",
+      "inference_seconds": 4.979096159338951,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000375.parquet",
+      "rows": 512,
+      "tokens": 113266,
+      "sha256": "cd572be068113d095bc6de8caa33d0209c23a82f1c5dcbf3021a38c5b02813e4",
+      "inference_seconds": 4.840619184076786,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000376.parquet",
+      "rows": 512,
+      "tokens": 120563,
+      "sha256": "057927b5d5224462708ff4d2d0fcf182e8b1ecaf60b0d827a159567c5883202b",
+      "inference_seconds": 5.400028802454472,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000377.parquet",
+      "rows": 512,
+      "tokens": 105611,
+      "sha256": "c87c255a5573ed653ad3658241eec1b6ddf6f5f46bbfb4ed7f5aba58b1862f25",
+      "inference_seconds": 4.908362522721291,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000378.parquet",
+      "rows": 512,
+      "tokens": 106820,
+      "sha256": "63a7dddcc233e0435ce8f3d3dd3ce6852689839973baeccfeea6998527faf1ac",
+      "inference_seconds": 4.9758546352386475,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000379.parquet",
+      "rows": 512,
+      "tokens": 108844,
+      "sha256": "b4a9d440d2f8b73dfc302b3f17d2e1ddbc25e0b9085fba0be631f10f0dd69a25",
+      "inference_seconds": 4.867230921983719,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000380.parquet",
+      "rows": 512,
+      "tokens": 116975,
+      "sha256": "5c12df7dc6edfe3e67a9fd7e346a95c206f10c9d78da95421a326e51719686d2",
+      "inference_seconds": 5.278141289949417,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000381.parquet",
+      "rows": 512,
+      "tokens": 121670,
+      "sha256": "2939df954e5bb631c65ff6505d6d2c527f097d1e6d406e6c40ded7fbe12bf552",
+      "inference_seconds": 5.262063942849636,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000382.parquet",
+      "rows": 512,
+      "tokens": 113713,
+      "sha256": "6346b406a9c4c71c4d0f66401d68dcacf62c0e41a7a523cda4bc60685c1acfe9",
+      "inference_seconds": 5.122603453695774,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000383.parquet",
+      "rows": 512,
+      "tokens": 117778,
+      "sha256": "20f37dd40b111ecbc90ede7620dc053044fdbbf7e63bcd0f6cfa9cc5ee893b27",
+      "inference_seconds": 5.423614673316479,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000384.parquet",
+      "rows": 512,
+      "tokens": 108895,
+      "sha256": "b3f27898334b9821f8b6da443062d75a24df86c3d2f32f2c4ec6a33ecd54de38",
+      "inference_seconds": 4.915835611522198,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000385.parquet",
+      "rows": 512,
+      "tokens": 120770,
+      "sha256": "4e2823cc98e8267443534eac80d90a610ac806d7023c938bc8b49893dba03205",
+      "inference_seconds": 5.484593860805035,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000386.parquet",
+      "rows": 512,
+      "tokens": 105030,
+      "sha256": "50355e51c61dc40057bc147de09daa6cea8f176eefb43e735531dbeeaeb52900",
+      "inference_seconds": 4.76348739117384,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000387.parquet",
+      "rows": 512,
+      "tokens": 109703,
+      "sha256": "fbeae9bed6bb6d558dd71c8ccd5d9b430e22f924bb034e7907d154b568dcab26",
+      "inference_seconds": 4.905811242759228,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000388.parquet",
+      "rows": 512,
+      "tokens": 87506,
+      "sha256": "718118fcf2f2ced2869c8dde97764bd768caf211ad656e4085ec35ea25c8ec76",
+      "inference_seconds": 3.6831627637147903,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000389.parquet",
+      "rows": 512,
+      "tokens": 102633,
+      "sha256": "88fb07b20361402348aae73829293a3bf2f7140e700ce00291e49f9bff0a4bb3",
+      "inference_seconds": 4.599628575146198,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000390.parquet",
+      "rows": 512,
+      "tokens": 109005,
+      "sha256": "3f939dd750c1abf37070334b9f98e16f22933546c07d7bf9ff6b72d512724c29",
+      "inference_seconds": 4.576804473996162,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000391.parquet",
+      "rows": 512,
+      "tokens": 105156,
+      "sha256": "fc22197729b640ad732353503c9e54f835ac162ea76deb6e57f3cd0f942b1702",
+      "inference_seconds": 4.543327562510967,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000392.parquet",
+      "rows": 512,
+      "tokens": 115951,
+      "sha256": "258073afbfe0b4fe7e748c63e877ed812c83fc1a2712b9f11b143ecaa637deac",
+      "inference_seconds": 4.820343762636185,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000393.parquet",
+      "rows": 512,
+      "tokens": 118525,
+      "sha256": "2e04cc9a1afb890b38d130608f38a85fc990332d3fbf5fcaef66f1cc19b674bb",
+      "inference_seconds": 5.352215498685837,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000394.parquet",
+      "rows": 512,
+      "tokens": 124776,
+      "sha256": "0a044b15f4c626aabb61f0d6d3e24531fdd16fce1f5471eb4e7dec100a06c7b1",
+      "inference_seconds": 5.510116085410118,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000395.parquet",
+      "rows": 512,
+      "tokens": 124117,
+      "sha256": "a60d12584d425a981140dcb4023bd0b7e753c94dbd96d8386ad794d6ae4cfd8a",
+      "inference_seconds": 5.3137102499604225,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000396.parquet",
+      "rows": 512,
+      "tokens": 127212,
+      "sha256": "dd6c41d1b3069332597f4abbb7c7fedf8bca4db3c39cf8a873cea5dce1a8585a",
+      "inference_seconds": 5.472273729741573,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000397.parquet",
+      "rows": 512,
+      "tokens": 112918,
+      "sha256": "790f435e46048d3f7ae6ba50c1b03c5b0b262ed6ce9e966742248a0c82e3c192",
+      "inference_seconds": 5.362548932433128,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000398.parquet",
+      "rows": 512,
+      "tokens": 101056,
+      "sha256": "e49b159fca747e782a70805ce20315fb12c035abe4cae0f07ed39355ac224937",
+      "inference_seconds": 5.043788604438305,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000399.parquet",
+      "rows": 512,
+      "tokens": 109160,
+      "sha256": "b4fe0c3698041471792620c89f57f84a250eeb306070369e151877062c3a56a0",
+      "inference_seconds": 5.065574079751968,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000400.parquet",
+      "rows": 512,
+      "tokens": 108744,
+      "sha256": "86956adf5a3ac5b065eb45c0c019d2c378245c50efec902698f6612409281f0b",
+      "inference_seconds": 4.759514808654785,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000401.parquet",
+      "rows": 512,
+      "tokens": 95378,
+      "sha256": "793f6c4ec9633c1a156d23b82558f5dd2935a37d04fd807627a60e2d50d4c819",
+      "inference_seconds": 4.51664275676012,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000402.parquet",
+      "rows": 512,
+      "tokens": 107641,
+      "sha256": "d4bff94f2f8c42c49f82a57bbcfa649d3b06d753be6dd247ee25831f11836276",
+      "inference_seconds": 4.943960584700108,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000403.parquet",
+      "rows": 512,
+      "tokens": 102228,
+      "sha256": "62b71d16ac554fc056bbbc5efbbe1c65ab897f067c5f729c5f16ede14b4df63a",
+      "inference_seconds": 5.013277716934681,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000404.parquet",
+      "rows": 512,
+      "tokens": 99845,
+      "sha256": "19ac84355c418f9d8f5e5366f57e875dabfd0b0347a7676c1a357e57258fe6e8",
+      "inference_seconds": 5.110901460051537,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000405.parquet",
+      "rows": 512,
+      "tokens": 120914,
+      "sha256": "79e1f2027ed393d010fefba27bda7db6966b0135b1f342559586ad8f704aca41",
+      "inference_seconds": 5.2714869529008865,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000406.parquet",
+      "rows": 512,
+      "tokens": 126492,
+      "sha256": "c1214fb32522a1e26ee218e289cef3185043086d7d6a71895426209c9003c02e",
+      "inference_seconds": 5.403127126395702,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000407.parquet",
+      "rows": 512,
+      "tokens": 131337,
+      "sha256": "4ccd04bd6e496c647bf3dae7ca8533f0c26c100ae37ce83af775119af390ef30",
+      "inference_seconds": 5.8058779165148735,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000408.parquet",
+      "rows": 512,
+      "tokens": 135718,
+      "sha256": "4acacf2dd27f006499b6e85a3d98cf43a6f1cd04c83417d39f93bb1757e34d2c",
+      "inference_seconds": 5.984311856329441,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000409.parquet",
+      "rows": 512,
+      "tokens": 129842,
+      "sha256": "1f3c0bd41e03f839536dbcf00e02b70a025717282f78384878a4432c83411f60",
+      "inference_seconds": 5.733842104673386,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000410.parquet",
+      "rows": 512,
+      "tokens": 136049,
+      "sha256": "052fe5572c63b793cfe0c14e0261c26ab5503b15c2d9ba2f849b88b7643326e9",
+      "inference_seconds": 6.0083152577281,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000411.parquet",
+      "rows": 512,
+      "tokens": 141003,
+      "sha256": "ed77fc3324b95568bca10fb32aae498d94bf2b1a20eb5afc0711023afedf5281",
+      "inference_seconds": 6.16341257840395,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000412.parquet",
+      "rows": 512,
+      "tokens": 141330,
+      "sha256": "9a957a7c9ab24bc3321486c97013c4c585038dedefe0a7ea9f40361731e0fc6d",
+      "inference_seconds": 5.998399764299393,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000413.parquet",
+      "rows": 512,
+      "tokens": 137276,
+      "sha256": "e1c472b2e018498632b0d353d921e773d8f40980b80ed061e89fa01ec30302bc",
+      "inference_seconds": 5.893197283148766,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000414.parquet",
+      "rows": 512,
+      "tokens": 133461,
+      "sha256": "fa4d5190289399d3f40938469a14812c90202a6602fdce402e3713f8017ed719",
+      "inference_seconds": 5.844266794621944,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000415.parquet",
+      "rows": 512,
+      "tokens": 136285,
+      "sha256": "5c08c80ea6dcb3c92461a1a9121bd378f187dea0a4200e7918845317aa9453de",
+      "inference_seconds": 5.937583312392235,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000416.parquet",
+      "rows": 512,
+      "tokens": 139558,
+      "sha256": "a5580c26e682cc0218d81c4ace9eccbb71a8349c81c4d93e6d28abe921d780ba",
+      "inference_seconds": 6.077723942697048,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000417.parquet",
+      "rows": 512,
+      "tokens": 128096,
+      "sha256": "3d8853623d74292d98374a776612d2736eddf83f8c9f1a192a68fea917cd69bd",
+      "inference_seconds": 5.887352839112282,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000418.parquet",
+      "rows": 512,
+      "tokens": 136820,
+      "sha256": "c10dff856cdbebdd2582a867b1b8cb8adc77f0a2d137388a586a8ddabc91c3c5",
+      "inference_seconds": 5.9753178507089615,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000419.parquet",
+      "rows": 512,
+      "tokens": 128120,
+      "sha256": "58b4b69b4c3e4ee25c1b0042cf31908fd243270f5a4b67df2f9ca66db4c011c1",
+      "inference_seconds": 5.832506254315376,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000420.parquet",
+      "rows": 512,
+      "tokens": 130709,
+      "sha256": "cdb1a8596c71af35d1d63c42644deedb332427767c9c1c9ba40b5caf34143ae6",
+      "inference_seconds": 5.844626769423485,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000421.parquet",
+      "rows": 512,
+      "tokens": 132775,
+      "sha256": "55a5f45b8cb01b1094255ebc4df1b885e4d5e86b211d6c8dca5ca6efaaa227ca",
+      "inference_seconds": 5.788910277187824,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000422.parquet",
+      "rows": 512,
+      "tokens": 126630,
+      "sha256": "cc2f6c4858f6d92397d0451983b60bbf03e2fa1720978046ffdc72c039876a16",
+      "inference_seconds": 5.689960017800331,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000423.parquet",
+      "rows": 512,
+      "tokens": 117914,
+      "sha256": "84db7bb85e6b06b4920ce9ecb8f5b8dadf56d9e85b5b480fdc47c599d7117ca2",
+      "inference_seconds": 5.401362091302872,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000424.parquet",
+      "rows": 512,
+      "tokens": 122053,
+      "sha256": "131bf11084f1b2c35d1d867f5235837e09945678bf0909b02115f32c6a2df366",
+      "inference_seconds": 5.25357262045145,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000425.parquet",
+      "rows": 512,
+      "tokens": 125408,
+      "sha256": "434a208168792e6506fc2acc62328e4f0a5c20b632cc8ace199fd12b7ed8b0ee",
+      "inference_seconds": 5.247841127216816,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000426.parquet",
+      "rows": 512,
+      "tokens": 113913,
+      "sha256": "11acddbb19d02e2be589465249b621e5604740ea823e54e72638ee5bfaf40e36",
+      "inference_seconds": 4.7409877851605415,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000427.parquet",
+      "rows": 512,
+      "tokens": 129281,
+      "sha256": "a87d473a9f696d0c4e6bfcfa2faf2b9e10b56057a2da50cd50ac230869b51809",
+      "inference_seconds": 5.425879247486591,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000428.parquet",
+      "rows": 512,
+      "tokens": 127067,
+      "sha256": "ac49387a0dda53f42a23492824b5ac078cc2996e7d2e86f9a6f8481d4b1e7e9f",
+      "inference_seconds": 5.203222118318081,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000429.parquet",
+      "rows": 512,
+      "tokens": 122309,
+      "sha256": "a98420d24a4a4b916c30e9e88e884f58a9400b43bae20c568a8b4d8bb526df49",
+      "inference_seconds": 4.895317621529102,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000430.parquet",
+      "rows": 512,
+      "tokens": 73992,
+      "sha256": "8bf92e53aaf7a8247c84e47dae92ea76f8370e8701ff1bcca94b2f356b67568e",
+      "inference_seconds": 3.1342168748378754,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000431.parquet",
+      "rows": 512,
+      "tokens": 92515,
+      "sha256": "6e0cd67d433b499f4af8f66d24db4c891bb2e06fcb51abb2d70c9bf0bb76460e",
+      "inference_seconds": 4.266393192112446,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000432.parquet",
+      "rows": 512,
+      "tokens": 87086,
+      "sha256": "c1e14a8696125b721eb84bc5517dac0b610beedb322dfbfc9316f23ae5886094",
+      "inference_seconds": 3.752448447048664,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000433.parquet",
+      "rows": 512,
+      "tokens": 107966,
+      "sha256": "808fecbe40ecf750c6d4c803f3face8830829ba0e958bde6b5347b36db15b168",
+      "inference_seconds": 4.91495954990387,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000434.parquet",
+      "rows": 512,
+      "tokens": 110237,
+      "sha256": "fc616cd2882f1ba210442696cda342fc1f408f7c16441b34f28f49b1120f11f3",
+      "inference_seconds": 4.694719918072224,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000435.parquet",
+      "rows": 512,
+      "tokens": 94596,
+      "sha256": "82840872563d7d804e100081e1d71b84d8369e0ae61c286d172428303bc734fe",
+      "inference_seconds": 4.244938962161541,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000436.parquet",
+      "rows": 512,
+      "tokens": 103225,
+      "sha256": "2e916f5e1c015f4011eb611ae139036392f2c522b8f9b3c35aa94bca5438fc1a",
+      "inference_seconds": 4.850806459784508,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000437.parquet",
+      "rows": 512,
+      "tokens": 98944,
+      "sha256": "a7bae1692c27048762f7b5fdf6ce90aa454775687d724fbd1215d4319f68de89",
+      "inference_seconds": 4.729937940835953,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000438.parquet",
+      "rows": 512,
+      "tokens": 106347,
+      "sha256": "f6fb044fa707717a802dcdb95d957f1113ca5a1e3480f045f779eab5f4b99278",
+      "inference_seconds": 4.810944229364395,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000439.parquet",
+      "rows": 512,
+      "tokens": 90708,
+      "sha256": "e6399e03af803f6a57debbde45d7efd0d4039cb7375be4875aead5ad3f00be24",
+      "inference_seconds": 3.78343103826046,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000440.parquet",
+      "rows": 512,
+      "tokens": 112091,
+      "sha256": "76d7db562633a1e0717fef3fb792e64c478d0afd359b84deb6ef36907e5d6082",
+      "inference_seconds": 4.985022068023682,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000441.parquet",
+      "rows": 512,
+      "tokens": 112654,
+      "sha256": "37043316b63c24c786e0b7e0a9c22265488dd7dd9bb430a0abad4a752946b6ba",
+      "inference_seconds": 5.371745355427265,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000442.parquet",
+      "rows": 512,
+      "tokens": 85081,
+      "sha256": "b4d001ebcc810a06738c1bf40354268720374f5bd586ecc95176ae6b9dbc413c",
+      "inference_seconds": 4.115845412015915,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000443.parquet",
+      "rows": 512,
+      "tokens": 108480,
+      "sha256": "cbc580e75359c43a9795f3d8375f75098d3af3ae6ae00a0556f8b7a9dd7e4e3b",
+      "inference_seconds": 4.9020301923155785,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000444.parquet",
+      "rows": 512,
+      "tokens": 87930,
+      "sha256": "69aa584609cda356219774b1943417efc532447cdc19d4418a0446928e6fe9b3",
+      "inference_seconds": 4.048432767391205,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000445.parquet",
+      "rows": 512,
+      "tokens": 109814,
+      "sha256": "7027912d444a60484e2ddbf656a98b68858cb35ff9bc705ac8fc47a9896d1f41",
+      "inference_seconds": 4.869755178689957,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000446.parquet",
+      "rows": 512,
+      "tokens": 103682,
+      "sha256": "0fc5fd722c84e9d18d4e0623b592f6473f764e8229730f77db126b229812a561",
+      "inference_seconds": 4.969838343560696,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000447.parquet",
+      "rows": 512,
+      "tokens": 107591,
+      "sha256": "9d5036569f9c2ce23c83be45df46cfa04959509dab9aeba3c6d8bc398e5d64bd",
+      "inference_seconds": 5.13519611209631,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000448.parquet",
+      "rows": 512,
+      "tokens": 92338,
+      "sha256": "b69bd92a89204df2fe9dfcde2a0babb6b20743dab8e558c2b72ce9be8574e495",
+      "inference_seconds": 4.295692801475525,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000449.parquet",
+      "rows": 512,
+      "tokens": 97763,
+      "sha256": "741ea590eca1aacc2fd029027f18a2cc590ca8ac4fa9e4521df86f060cb670ca",
+      "inference_seconds": 4.518551394343376,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000450.parquet",
+      "rows": 512,
+      "tokens": 99472,
+      "sha256": "e02cb2381057444a621b8791ec6fa638dcb649877f2c3af721636e9e76aa5284",
+      "inference_seconds": 4.5424168929457664,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000451.parquet",
+      "rows": 512,
+      "tokens": 103983,
+      "sha256": "da2224c8b1524d4c954127f015df53ec338317902c3778a8dae7a7fde0812162",
+      "inference_seconds": 4.652253791689873,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000452.parquet",
+      "rows": 512,
+      "tokens": 106121,
+      "sha256": "15a39b1bbfed8a2ad1b8d10c8d5d92ac7c2eb04e4923ffbadf141180064f1843",
+      "inference_seconds": 4.855813719332218,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000453.parquet",
+      "rows": 512,
+      "tokens": 110030,
+      "sha256": "65bbe318b0daa36eab5a0502dedc349c09e78ab36ff4934966ddc0bb314486d7",
+      "inference_seconds": 4.828643962740898,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000454.parquet",
+      "rows": 512,
+      "tokens": 101342,
+      "sha256": "a7b7296b9905e4fa5b969eb2a765a73fe2bff33b5d37ebfdad139dc55d6e9bc3",
+      "inference_seconds": 4.73360188305378,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000455.parquet",
+      "rows": 512,
+      "tokens": 110342,
+      "sha256": "02e047e98382691e288d12192d3bedde34ece72fa196f00dd5771a915b47dc95",
+      "inference_seconds": 4.882693663239479,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000456.parquet",
+      "rows": 512,
+      "tokens": 104637,
+      "sha256": "76dfd67099c926acb98ee06514526a3e0abb13c2f3a5dca3f7f5fdbc03427cd0",
+      "inference_seconds": 4.461886219680309,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000457.parquet",
+      "rows": 512,
+      "tokens": 117244,
+      "sha256": "25de60b901df04b21ff83f8cf93e8cf96162b6eb6a9604236dca10c26a433122",
+      "inference_seconds": 5.136586621403694,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000458.parquet",
+      "rows": 512,
+      "tokens": 109742,
+      "sha256": "22ffa4627d30a61812da8a53691a2cda159c650b75b48068388c3ef1d3f72dec",
+      "inference_seconds": 5.057972617447376,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000459.parquet",
+      "rows": 512,
+      "tokens": 94064,
+      "sha256": "69ee3813babf2770771876c24a31e39aabdaee0f7a70504ddb2eea0903fa6892",
+      "inference_seconds": 4.495789036154747,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000460.parquet",
+      "rows": 512,
+      "tokens": 102981,
+      "sha256": "c25c97c98bb93901dde350e0a195a820817f945377689b8ee4e427c675d46fc4",
+      "inference_seconds": 4.546660363674164,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000461.parquet",
+      "rows": 512,
+      "tokens": 109167,
+      "sha256": "ff14a3759af1f1a42ed4ddb8e692e4cb599ac8d47b6fc90f804a92c7eb364648",
+      "inference_seconds": 4.931139074265957,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000462.parquet",
+      "rows": 512,
+      "tokens": 94169,
+      "sha256": "f371fad3e3c92d2b9bb6cfa5106bcacd5a9703e5eac56e3f6dc4a329e720c5a3",
+      "inference_seconds": 4.411309011280537,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000463.parquet",
+      "rows": 512,
+      "tokens": 92258,
+      "sha256": "1c463f3f45b96be41df80d354f91106fb874d89af0f6b3a07a580dace2692512",
+      "inference_seconds": 4.422845594584942,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000464.parquet",
+      "rows": 512,
+      "tokens": 99152,
+      "sha256": "3933d1161a71e7b3bfa3ea3a52395f8676bffe47a587223f4942e832ebeff075",
+      "inference_seconds": 4.708792269229889,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000465.parquet",
+      "rows": 512,
+      "tokens": 113146,
+      "sha256": "2ebdf948edb050c2c9ef944edd1855b02ec561d7f845c81f11086167747f9068",
+      "inference_seconds": 4.981297560036182,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000466.parquet",
+      "rows": 512,
+      "tokens": 107546,
+      "sha256": "b4d8c54e09fcff2150465571cab2d8f6f9baef435c88e6867261aee60c0895a4",
+      "inference_seconds": 5.075699657201767,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000467.parquet",
+      "rows": 512,
+      "tokens": 108893,
+      "sha256": "b5fc355e6d286a8d899786e88f17641a5f063cdca50689a635f2608358e77b46",
+      "inference_seconds": 5.12322973459959,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000468.parquet",
+      "rows": 512,
+      "tokens": 119111,
+      "sha256": "eb7836fb7f88a304df4ceb54e3420ef9565beb7be35896ceca7d10185381d07a",
+      "inference_seconds": 5.320098906755447,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000469.parquet",
+      "rows": 512,
+      "tokens": 110214,
+      "sha256": "94d583ae225f93f8ed4ed7d8b11da0c71eccf175a600a623d1c74fd0c323ea18",
+      "inference_seconds": 4.799755558371544,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000470.parquet",
+      "rows": 512,
+      "tokens": 92723,
+      "sha256": "7b3c2875177b7be014038afd75736c9bc397abbe39bfce58ee6f9d12eba295f3",
+      "inference_seconds": 4.345850966870785,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000471.parquet",
+      "rows": 512,
+      "tokens": 105172,
+      "sha256": "20cdd23d7f362f1c2ab1e833e43a72c568d20f5afc9f18e83b0bce16c7d20505",
+      "inference_seconds": 4.835192605853081,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000472.parquet",
+      "rows": 512,
+      "tokens": 95119,
+      "sha256": "9a1908f6d10996efc2f748523cb3bd2afe6fd660a6ca19591a936141b19d35dc",
+      "inference_seconds": 4.457364283502102,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000473.parquet",
+      "rows": 512,
+      "tokens": 102143,
+      "sha256": "e475409784d0cfa2aeb1464f32eec15e66f21b897db7ecbb2dcde14eec63e697",
+      "inference_seconds": 4.879489630460739,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000474.parquet",
+      "rows": 512,
+      "tokens": 100208,
+      "sha256": "3c1956741f943f99f94aa25f19ba04e2c1800063fefe68ff15fe336fda10ed9a",
+      "inference_seconds": 4.761416658759117,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000475.parquet",
+      "rows": 512,
+      "tokens": 103170,
+      "sha256": "210e18b6ff23e281f72a903f5b3aba4504c86d29de174360e100df7668d6bb21",
+      "inference_seconds": 4.806876167654991,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000476.parquet",
+      "rows": 512,
+      "tokens": 105917,
+      "sha256": "11e4f986a662c15f3f9880e6ab3ec1e59354d6515363f74ed4b6265cb65e2a92",
+      "inference_seconds": 4.859405301511288,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000477.parquet",
+      "rows": 512,
+      "tokens": 105054,
+      "sha256": "6f28c5308dc502954b838bb38a7e806b9238aa672439da0ce8cc72ad31e00ce8",
+      "inference_seconds": 4.581611320376396,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000478.parquet",
+      "rows": 512,
+      "tokens": 94536,
+      "sha256": "fa6fcae67f1fc764cae4baafa570260526345d16282fb1796e5774271c61e67b",
+      "inference_seconds": 4.477473400533199,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000479.parquet",
+      "rows": 512,
+      "tokens": 106471,
+      "sha256": "5e33fe2dc1e8b953d0fe5766bd60ffb40788fb8439f3a0729315a7c6b42a69e8",
+      "inference_seconds": 5.019555099308491,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000480.parquet",
+      "rows": 512,
+      "tokens": 118015,
+      "sha256": "d5383fd614703f6db197651cf769c635e145cbd93536c0b0dc09faf8d5651a00",
+      "inference_seconds": 5.148056842386723,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000481.parquet",
+      "rows": 512,
+      "tokens": 97406,
+      "sha256": "2f064f1b10752406ac81987b722931e526a9f7f6d5f61698f3a30f119832e854",
+      "inference_seconds": 4.625867418944836,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000482.parquet",
+      "rows": 512,
+      "tokens": 105920,
+      "sha256": "0508d5db56d8b5690ba8e433ef502c36497af936bceff3c49b38c2c7ef406acf",
+      "inference_seconds": 4.767887011170387,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000483.parquet",
+      "rows": 512,
+      "tokens": 110034,
+      "sha256": "2a2a71a7f1c57c2006b072c11a916a64ee55a3aeaf27ef15b97c9ccdb6f53ece",
+      "inference_seconds": 5.069166533648968,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000484.parquet",
+      "rows": 512,
+      "tokens": 116723,
+      "sha256": "9139e3015bd2c77d1a29d9767390937525231728c6c2b299bf876444c604d7dc",
+      "inference_seconds": 5.26490019261837,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000485.parquet",
+      "rows": 512,
+      "tokens": 121574,
+      "sha256": "edbf1c8b03afbdf616fa898232b91a4ab014b5dfc984db38b46ea87825ece5cf",
+      "inference_seconds": 5.580357424914837,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000486.parquet",
+      "rows": 512,
+      "tokens": 108568,
+      "sha256": "985c46c85db4c27bd68bd0b49305f978aa42e467df18a3695ea0dea9c6669f2e",
+      "inference_seconds": 4.865201354026794,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000487.parquet",
+      "rows": 512,
+      "tokens": 112789,
+      "sha256": "b63eca12f89b4b8e7a9acc2e4a53d86966f6bf690c9b5d81230efa837bfa595a",
+      "inference_seconds": 5.361344814300537,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000488.parquet",
+      "rows": 512,
+      "tokens": 104496,
+      "sha256": "b58727ffa32114cac4033bdfcb79da01b5ec227a621978f8d33e07011c954461",
+      "inference_seconds": 5.112987078726292,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000489.parquet",
+      "rows": 512,
+      "tokens": 114933,
+      "sha256": "87f26a8909213b6a6744aaba9c124092bcd2c5ddc3279a86e79799ee2835db93",
+      "inference_seconds": 4.9217870235443115,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000490.parquet",
+      "rows": 512,
+      "tokens": 98395,
+      "sha256": "1b34d6f99c2282e8d0dbd95277a3518c3c9fc1f9fd7f6cf9d481a6c06d4cb29f",
+      "inference_seconds": 4.37477645277977,
+      "batch_size": 16,
+      "dimensions": 1536
+    },
+    {
+      "path": "cache/embeddings/master_20261221/qwen_decoder_512/codenet/000491.parquet",
+      "rows": 137,
+      "tokens": 31627,
+      "sha256": "861b2a479b6d3256878d7f67fbd3f308aea3dccc7796ae7a7da259790859ad53",
+      "inference_seconds": 1.3879385516047478,
+      "batch_size": 16,
+      "dimensions": 1536
+    }
+  ],
+  "start_utc": "2026-12-21T05:37:32.100879+00:00",
+  "end_utc": "2026-12-21T06:27:40.375466+00:00",
+  "attempt_wall_seconds": 3008.2745842784643,
+  "attempt_gpu_hours_interval": 0.8356318289662401,
+  "cpu_seconds": 2983.134477,
+  "peak_host_rss_kib": 6552960,
+  "peak_gpu_allocated_bytes": 3659314688,
+  "peak_gpu_reserved_bytes": 4185915392,
+  "generated_tokens": 0,
+  "pbs_job_id": "93165.hn01",
+  "device_uuid": "GPU-40383ce7-d106-d09c-f809-8c319dd9a6fb",
+  "torch": "2.5.1+cu118",
+  "torch_cuda": "11.8",
+  "limitation": "Frozen representation cache only; no supervised effectiveness or contamination claim. Attempt timing is not cumulative across resumptions."
+}
