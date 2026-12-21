@@ -67,6 +67,13 @@ def main():
     for file in ("experiment_registry.csv", "experiment_completion_matrix.csv"):
         rows = list(csv.DictReader((ROOT / file).open()))
         index = {row["experiment_id"]: row for row in rows}
+        full_receipt = ROOT / "results/master_20261221/04_representation_baselines/qwen_decoder_full_receipt.json"
+        if "REP02_DECODER_CACHE" in index and full_receipt.exists():
+            completed = json.loads(full_receipt.read_text())
+            if completed.get("status") == "Completed" and completed.get("rows") == 256273:
+                index["REP02_DECODER_CACHE"].update(status="Completed", exit_status="0",
+                    evidence=str(full_receipt.relative_to(ROOT)),
+                    blocker="Representation cache complete; supervised and transfer comparisons remain pending")
         for ident in ("EXT03", "EFF01"):
             index[ident]["status"] = "Planned"
             index[ident]["blocker"] = "Narrow substudy complete; broader required family remains unexecuted"

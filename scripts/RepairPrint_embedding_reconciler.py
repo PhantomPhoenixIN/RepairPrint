@@ -46,10 +46,13 @@ def main():
             run([str(ROOT/".venv/bin/python"),str(ROOT/"scripts/master_export_artifacts.py")])
             # Store only derived, bounded publication metadata; large source embeddings
             # remain in the project cache with released hashes/acquisition provenance.
-            run(["git","add","reproducibility/audit_20261221"])
-            changes=subprocess.run(["git","diff","--cached","--quiet"],cwd=ROOT)
+            if run(["git","branch","--show-current"]).strip() != "research/journal-audit-20261221":
+                raise RuntimeError("Active branch changed; preserve user checkout and stop publication")
+            paths=["reproducibility/audit_20261221","experiment_registry.csv","experiment_completion_matrix.csv"]
+            run(["git","add",*paths])
+            changes=subprocess.run(["git","diff","--cached","--quiet","--",*paths],cwd=ROOT)
             if changes.returncode==1:
-                run(["git","commit","-m","Record completed frozen decoder embeddings and measured resource use"])
+                run(["git","commit","--only","-m","Record completed frozen decoder embeddings and measured resource use","--",*paths])
             elif changes.returncode!=0:
                 raise RuntimeError("Cannot inspect staged publication changes")
             run(["git","push","origin","research/journal-audit-20261221"])
