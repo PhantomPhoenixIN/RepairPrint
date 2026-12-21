@@ -20,6 +20,23 @@ BASE=ROOT/"artifacts/gpu_pool"
 LOG=logging.getLogger("RepairPrint_persistent_gpu")
 STOP=False
 CHILD=None
+WORKER_SOURCE_SHA256=digest(__file__)
+
+
+def health_tick(job,successor,uuid):
+    """Per-job CUDA challenge receipt; never infer freshness from node clocks."""
+    import torch
+    challenge=BASE/'handoff_challenge.json'
+    value=json.loads(challenge.read_text()) if challenge.exists() else {}
+    nonce=value.get('nonce') if value.get('candidate_job_id')==job else None
+    try:
+        passed=torch.ones(1,device='cuda:0').sum().item()==1
+    except Exception:
+        passed=False
+    (BASE/'health').mkdir(exist_ok=True)
+    save_json(BASE/'health'/f'{job}.json',dict(status='Completed' if passed else 'Failed',job_id=job,
+        successor=successor,device_uuid=uuid,cuda_test=passed,challenge_nonce=nonce,
+        host=platform.node(),source_sha256=WORKER_SOURCE_SHA256))
 
 
 def interrupted(signum, frame):
@@ -50,6 +67,8 @@ def main():
     result=subprocess.run(["qsub","-W",f"depend=afterany:{job}","-o",str(logs/f"worker_successor_{job}.out"),
         "-e",str(logs/f"worker_successor_{job}.err"),str(ROOT/"run_on_astra/RepairPrint_gpu_worker.pbs")],capture_output=True,text=True,check=True)
     successor=result.stdout.strip()
+    (BASE/'workers').mkdir(exist_ok=True)
+    save_json(BASE/'workers'/f'{job}.json',dict(job_id=job,successor=successor,phase='initializing'))
     registry_update(dict(job_id=job,successor=successor,phase="initializing",host=platform.node(),started_utc=datetime.now(timezone.utc).isoformat()))
     LOG.info("Persistent worker job=%s successor=%s python=%s cwd=%s",job,successor,sys.executable,ROOT)
     uuid,device_lock=reserve_device()
@@ -59,6 +78,7 @@ def main():
     if check!=1:raise RuntimeError("CUDA health check failed")
     torch.cuda.empty_cache()
     registry_update(dict(phase="idle",device_uuid=uuid,cuda_test=True,torch=torch.__version__,torch_cuda=torch.version.cuda))
+    health_tick(job,successor,uuid)
     started=time.monotonic()
     while not STOP:
         completion=ROOT/"artifacts/project.complete.json"
@@ -74,6 +94,7 @@ def main():
             registry_update(dict(phase="renewing",reason="near_walltime"))
             LOG.info("RUN_STATUS=CONTINUED successor=%s",successor);return
         registry_update(dict(heartbeat_utc=datetime.now(timezone.utc).isoformat(),phase="idle",task_id=None))
+        health_tick(job,successor,uuid)
         executed=False
         for descriptor in sorted((BASE/"pending").glob("*.json")):
             task_id=descriptor.stem
@@ -82,6 +103,7 @@ def main():
                 try:fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
                 except BlockingIOError:continue
                 spec=json.loads(descriptor.read_text())
+                if spec.get('allowed_job_ids') and job not in spec['allowed_job_ids']:continue
                 dependencies=[Path(p) for p in spec.get("depends_on",[])]
                 if any(not p.is_file() for p in dependencies):continue
                 argv=spec.get("argv")
@@ -93,7 +115,11 @@ def main():
                 LOG.info("Task starting id=%s argv=%s",task_id,argv)
                 CHILD=subprocess.Popen(argv,cwd=spec.get("cwd",str(ROOT)),env=env,start_new_session=True)
                 while CHILD.poll() is None:
+                    if time.monotonic()-started>94*3600 and not STOP:
+                        LOG.info('Checkpoint current task for prequeued wall-time continuation')
+                        interrupted(signal.SIGTERM,None)
                     registry_update(dict(phase="busy",task_id=task_id,heartbeat_utc=datetime.now(timezone.utc).isoformat()))
+                    health_tick(job,successor,uuid)
                     time.sleep(5)
                 code=CHILD.returncode;CHILD=None
                 if STOP:

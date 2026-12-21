@@ -1,0 +1,176 @@
+{
+  "scope": "Prepared tasks only; file dependencies are not allocated GPUs",
+  "tasks": [
+    {
+      "task_id": "000_retention_smoke",
+      "argv": [
+        "/home/swaminathanj/research_artifacts/NameSem/env/bin/python",
+        "/home/swaminathanj/research_artifacts/RepairPrint/content/files/RepairPrint_hardware_preflight.py"
+      ],
+      "depends_on": [],
+      "completion_marker": "/home/swaminathanj/research_artifacts/RepairPrint/results/master_20261221/16_efficiency/gpu_preflight_{job_id}.json",
+      "status": "Completed",
+      "dispatch": "Existing persistent GPU inbox; no extra GPU allocation per task"
+    },
+    {
+      "task_id": "010_prompt_full",
+      "argv": [
+        "/home/swaminathanj/research_artifacts/NameSem/env/bin/python",
+        "/home/swaminathanj/research_artifacts/RepairPrint/content/files/RepairPrint_prompt_generation.py",
+        "--stage",
+        "full"
+      ],
+      "depends_on": [
+        "/home/swaminathanj/research_artifacts/RepairPrint/results/master_20261221/08_program_repair/prompt_content_v4/pilot_scored.complete.json"
+      ],
+      "completion_marker": "/home/swaminathanj/research_artifacts/RepairPrint/results/master_20261221/08_program_repair/prompt_content_v4/full_generation.complete.json",
+      "status": "Completed",
+      "dispatch": "Existing persistent GPU inbox; no extra GPU allocation per task"
+    },
+    {
+      "task_id": "010_prompt_pilot",
+      "argv": [
+        "/home/swaminathanj/research_artifacts/NameSem/env/bin/python",
+        "/home/swaminathanj/research_artifacts/RepairPrint/content/files/RepairPrint_prompt_generation.py",
+        "--stage",
+        "pilot"
+      ],
+      "depends_on": [
+        "/home/swaminathanj/research_artifacts/RepairPrint/results/master_20261221/08_program_repair/prompt_content_v4/preparation/complete.json"
+      ],
+      "completion_marker": "/home/swaminathanj/research_artifacts/RepairPrint/results/master_20261221/08_program_repair/prompt_content_v4/pilot_generation.complete.json",
+      "status": "Completed",
+      "dispatch": "Existing persistent GPU inbox; no extra GPU allocation per task"
+    },
+    {
+      "task_id": "011_decoder_numerical_pilot_v2",
+      "argv": [
+        "/home/swaminathanj/research_artifacts/NameSem/env/bin/python",
+        "/home/swaminathanj/research_artifacts/RepairPrint/content/files/RepairPrint_decoder_numerical_pilot.py"
+      ],
+      "depends_on": [],
+      "completion_marker": "/home/swaminathanj/research_artifacts/RepairPrint/results/master_20261221/04_representation_baselines/decoder_numerical_pilot_v2/complete.json",
+      "status": "Completed",
+      "dispatch": "Existing persistent GPU inbox; no extra GPU allocation per task"
+    },
+    {
+      "task_id": "012_decoder_embeddings_v2",
+      "argv": [
+        "/home/swaminathanj/research_artifacts/NameSem/env/bin/python",
+        "/home/swaminathanj/research_artifacts/RepairPrint/content/files/RepairPrint_decoder_embeddings_v2.py"
+      ],
+      "depends_on": [
+        "/home/swaminathanj/research_artifacts/RepairPrint/results/master_20261221/04_representation_baselines/decoder_numerical_pilot_v2/finite_gate.complete.json"
+      ],
+      "completion_marker": "/home/swaminathanj/research_artifacts/RepairPrint/cache/embeddings/master_20261221/qwen_decoder_512_v2/complete.json",
+      "status": "Running",
+      "dispatch": "Existing persistent GPU inbox; no extra GPU allocation per task"
+    },
+    {
+      "task_id": "020_coderank_pilot_512",
+      "argv": [
+        "/home/swaminathanj/research_artifacts/RepairPrint/env-gpu/bin/python",
+        "/home/swaminathanj/research_artifacts/RepairPrint/content/files/RepairPrint_coderank_embeddings.py",
+        "--stage",
+        "pilot",
+        "--context",
+        "512"
+      ],
+      "depends_on": [
+        "/home/swaminathanj/research_artifacts/RepairPrint/artifacts/research_supervisor/coderank_dependencies.ready.json",
+        "/home/swaminathanj/research_artifacts/RepairPrint/results/master_20261221/04_representation_baselines/coderank_acquisition.complete.json"
+      ],
+      "completion_marker": "/home/swaminathanj/research_artifacts/RepairPrint/cache/embeddings/master_20261221/coderank_512/pilot.complete.json",
+      "status": "Planned",
+      "dispatch": "Existing persistent GPU inbox; no extra GPU allocation per task"
+    },
+    {
+      "task_id": "021_coderank_full_512",
+      "argv": [
+        "/home/swaminathanj/research_artifacts/RepairPrint/env-gpu/bin/python",
+        "/home/swaminathanj/research_artifacts/RepairPrint/content/files/RepairPrint_coderank_embeddings.py",
+        "--stage",
+        "full",
+        "--context",
+        "512"
+      ],
+      "depends_on": [
+        "/home/swaminathanj/research_artifacts/RepairPrint/artifacts/research_supervisor/coderank_dependencies.ready.json",
+        "/home/swaminathanj/research_artifacts/RepairPrint/results/master_20261221/04_representation_baselines/coderank_acquisition.complete.json",
+        "/home/swaminathanj/research_artifacts/RepairPrint/cache/embeddings/master_20261221/coderank_512/pilot.complete.json"
+      ],
+      "completion_marker": "/home/swaminathanj/research_artifacts/RepairPrint/cache/embeddings/master_20261221/coderank_512/complete.json",
+      "status": "Planned",
+      "dispatch": "Existing persistent GPU inbox; no extra GPU allocation per task"
+    },
+    {
+      "task_id": "022_coderank_pilot_8192",
+      "argv": [
+        "/home/swaminathanj/research_artifacts/RepairPrint/env-gpu/bin/python",
+        "/home/swaminathanj/research_artifacts/RepairPrint/content/files/RepairPrint_coderank_embeddings.py",
+        "--stage",
+        "pilot",
+        "--context",
+        "8192"
+      ],
+      "depends_on": [
+        "/home/swaminathanj/research_artifacts/RepairPrint/artifacts/research_supervisor/coderank_dependencies.ready.json",
+        "/home/swaminathanj/research_artifacts/RepairPrint/results/master_20261221/04_representation_baselines/coderank_acquisition.complete.json",
+        "/home/swaminathanj/research_artifacts/RepairPrint/cache/embeddings/master_20261221/coderank_512/complete.json"
+      ],
+      "completion_marker": "/home/swaminathanj/research_artifacts/RepairPrint/cache/embeddings/master_20261221/coderank_8192/pilot.complete.json",
+      "status": "Planned",
+      "dispatch": "Existing persistent GPU inbox; no extra GPU allocation per task"
+    },
+    {
+      "task_id": "023_coderank_full_8192",
+      "argv": [
+        "/home/swaminathanj/research_artifacts/RepairPrint/env-gpu/bin/python",
+        "/home/swaminathanj/research_artifacts/RepairPrint/content/files/RepairPrint_coderank_embeddings.py",
+        "--stage",
+        "full",
+        "--context",
+        "8192"
+      ],
+      "depends_on": [
+        "/home/swaminathanj/research_artifacts/RepairPrint/artifacts/research_supervisor/coderank_dependencies.ready.json",
+        "/home/swaminathanj/research_artifacts/RepairPrint/results/master_20261221/04_representation_baselines/coderank_acquisition.complete.json",
+        "/home/swaminathanj/research_artifacts/RepairPrint/cache/embeddings/master_20261221/coderank_8192/pilot.complete.json"
+      ],
+      "completion_marker": "/home/swaminathanj/research_artifacts/RepairPrint/cache/embeddings/master_20261221/coderank_8192/complete.json",
+      "status": "Planned",
+      "dispatch": "Existing persistent GPU inbox; no extra GPU allocation per task"
+    },
+    {
+      "task_id": "032_retrieval_pilot_v2",
+      "argv": [
+        "/home/swaminathanj/research_artifacts/NameSem/env/bin/python",
+        "/home/swaminathanj/research_artifacts/RepairPrint/content/files/RepairPrint_retrieval_generation.py",
+        "--stage",
+        "pilot"
+      ],
+      "depends_on": [
+        "/home/swaminathanj/research_artifacts/RepairPrint/results/master_20261221/07_retrieval/action_v4_v2/preparation.complete.json"
+      ],
+      "completion_marker": "/home/swaminathanj/research_artifacts/RepairPrint/results/master_20261221/07_retrieval/action_v4_v2/pilot_generation.complete.json",
+      "status": "Planned",
+      "dispatch": "Existing persistent GPU inbox; no extra GPU allocation per task"
+    },
+    {
+      "task_id": "033_retrieval_full_v2",
+      "argv": [
+        "/home/swaminathanj/research_artifacts/NameSem/env/bin/python",
+        "/home/swaminathanj/research_artifacts/RepairPrint/content/files/RepairPrint_retrieval_generation.py",
+        "--stage",
+        "full"
+      ],
+      "depends_on": [
+        "/home/swaminathanj/research_artifacts/RepairPrint/results/master_20261221/07_retrieval/action_v4_v2/pilot_scored.complete.json"
+      ],
+      "completion_marker": "/home/swaminathanj/research_artifacts/RepairPrint/results/master_20261221/07_retrieval/action_v4_v2/full_generation.complete.json",
+      "status": "Planned",
+      "dispatch": "Existing persistent GPU inbox; no extra GPU allocation per task"
+    }
+  ],
+  "snapshot_utc": "2026-12-21T10:27:57.250364+00:00"
+}

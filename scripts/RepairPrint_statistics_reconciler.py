@@ -9,7 +9,7 @@ import signal
 import subprocess
 import time
 
-from master_research_audit import save_json
+from master_research_audit import save_json, digest
 
 ROOT = Path(__file__).resolve().parents[1]
 STOP = False
@@ -33,11 +33,11 @@ def main():
         if (ROOT / 'artifacts/gpu_reservations.stop').exists() or (ROOT / 'artifacts/project.complete.json').exists():
             return
         paths = sorted((ROOT / 'results/master_20261221/05_classification').rglob('complete.json'))
-        fingerprint = hashlib.sha256(b''.join(str(p.relative_to(ROOT)).encode() + p.read_bytes() for p in paths)).hexdigest()
+        fingerprint = hashlib.sha256(digest(ROOT/'scripts/RepairPrint_controlled_statistics_v3.py').encode()+b''.join(str(p.relative_to(ROOT)).encode() + p.read_bytes() for p in paths)).hexdigest()
         marker = state / 'last_snapshot.json'
         previous = json.loads(marker.read_text()) if marker.exists() else {}
         if previous.get('fingerprint') != fingerprint:
-            result = subprocess.run([str(ROOT / '.venv/bin/python'), str(ROOT / 'scripts/RepairPrint_controlled_statistics_v2.py')], cwd=ROOT)
+            result = subprocess.run([str(ROOT / '.venv/bin/python'), str(ROOT / 'scripts/RepairPrint_controlled_statistics_v3.py')], cwd=ROOT)
             if result.returncode == 0:
                 save_json(marker, dict(status='Completed', fingerprint=fingerprint, pbs_job_id=os.getenv('PBS_JOBID')))
             else:

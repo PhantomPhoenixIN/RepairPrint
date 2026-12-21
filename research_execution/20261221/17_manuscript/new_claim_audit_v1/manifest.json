@@ -1,0 +1,11 @@
+{
+  "status": "Completed",
+  "identity": {
+    "source_sha256": "677d27b19241367a60d8a55b7aff00b3075f07e5d9a89251181de40269390455",
+    "generator_sha256": "2a560af1948e0fbbd8f5080f9154604ae0bb45bc625e28ef5b55bd1c4d85d44e",
+    "audit_implementation_sha256": "38f7c7274597b2b97922da958e317dfb5c697cedfde2e714446a153b00922473"
+  },
+  "claims": 107,
+  "created_utc": "2026-12-21T10:01:26.804763+00:00",
+  "scope": "Current generated section sentences and numeric table cells only; abstract/introduction and legacy atomic claim audit remain open"
+}

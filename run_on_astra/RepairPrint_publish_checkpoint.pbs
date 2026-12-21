@@ -1,0 +1,15 @@
+#!/bin/bash
+#PBS -N RepairPrint_checkpoint
+#PBS -q cpuq
+#PBS -l select=1:ncpus=1:mem=4gb:host=cn01
+#PBS -l walltime=24:00:00
+set -euo pipefail
+project_root=/home/swaminathanj/research_artifacts/RepairPrint
+cd "$project_root"
+export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 PYTHONUNBUFFERED=1
+next_job="$(qsub -W "depend=afterany:${PBS_JOBID}" -o "$project_root/logs/master_20261221/checkpoint_${PBS_JOBID}.out" -e "$project_root/logs/master_20261221/checkpoint_${PBS_JOBID}.err" "$project_root/run_on_astra/RepairPrint_publish_checkpoint.pbs")"
+interrupted=0
+trap 'interrupted=1; exit 143' TERM INT
+finish() { task_exit=$?; if [ "$interrupted" -eq 1 ] || [ "$task_exit" -eq 143 ]; then :; else qdel "$next_job" || true; fi; exit "$task_exit"; }
+trap finish EXIT
+"$project_root/.venv/bin/python" "$project_root/scripts/RepairPrint_publish_checkpoint.py"
