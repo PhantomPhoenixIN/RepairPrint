@@ -1,0 +1,7 @@
+method,reference,delta,lower95,upper95,task_groups,bootstrap_draws,analysis
+normalized_pair,none,-0.09124999999999998,-0.1525,-0.032499999999999994,160,10000,exploratory
+normalized_pair,neutral_length,-0.08625000000000001,-0.14875,-0.025,160,10000,exploratory
+normalized_pair,buggy_only,0.05,0.001249999999999997,0.1025,160,10000,exploratory
+normalized_pair,fixed_only,-0.01,-0.051250000000000004,0.032499999999999994,160,10000,exploratory
+normalized_pair,diff_only,-0.019999999999999997,-0.058750000000000004,0.01875,160,10000,exploratory
+normalized_pair,observations_only,-0.095,-0.15125,-0.042499999999999996,160,10000,exploratory

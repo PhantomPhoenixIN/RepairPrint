@@ -1,0 +1,57 @@
+{
+  "status": "Completed",
+  "identity": {
+    "paths": [
+      "results/master_20261221/05_classification/controlled/debugbench/no_syntax/2026_normalized45.parquet",
+      "results/master_20261221/05_classification/controlled_finite/debugbench/no_syntax/2026_qwen_decoder.parquet"
+    ],
+    "hashes": [
+      "2e73a7e6e41df3594d85d3cc349ac4df0b4d968170fb021a4b56b11dcb7a4da4",
+      "381f91e93a4f54ede9ad782e3fb179c15ca5db196ddd9fb7c2bc5eb4e0a40af3"
+    ],
+    "configuration": {
+      "source_sha256": "b00e849402f2b3422e56a66a31fdb4d86424a14162fedd16823395e46029830f",
+      "draws": 10000,
+      "seed": 3407,
+      "decoder_validity": "All v1 decoder contrasts excluded; use finite-gated v2 predictions only, paired by exact sample/group/label identities",
+      "primary": "normalized45",
+      "references": [
+        "token_tfidf",
+        "char_tfidf",
+        "qwen_decoder",
+        "coderank512",
+        "coderank8192"
+      ],
+      "seeds": [
+        42,
+        123,
+        2026,
+        3407,
+        7777
+      ],
+      "resampling": "Paired multinomial resampling of held-out task components within each fixed partition",
+      "multiplicity": "Pointwise 95% intervals plus Bonferroni percentile intervals for five reference comparisons within each fixed setting/partition; no global claim across settings or seeds",
+      "family_size": 5,
+      "analysis": "Exploratory; outcomes partly observed before this analysis specification",
+      "caveat": "Bootstrap coverage is approximate; no p-value or confirmatory claim; settings and overlapping partitions must not be searched for significance"
+    }
+  },
+  "result": {
+    "dataset": "debugbench",
+    "grouping": "original",
+    "subset": "no_syntax",
+    "seed": 2026,
+    "method": "normalized45",
+    "reference": "qwen_decoder",
+    "delta_macro_f1": -0.046288804295287644,
+    "lower95": -0.12522864083061683,
+    "upper95": 0.040723451715405506,
+    "bonferroni_lower": -0.14761846606501963,
+    "bonferroni_upper": 0.06893031552797498,
+    "test_records": 666,
+    "task_components": 114,
+    "largest_test_component": 37,
+    "draws": 10000,
+    "family_size": 5
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "status": "Running",
+  "updated_utc": "2026-12-21T11:02:51.876195+00:00",
+  "jobs": {
+    "93178.hn01": {
+      "name": "RepairPrint_worker",
+      "state": "R",
+      "queue": "gpuq",
+      "cpus": 4,
+      "gpus": 1,
+      "walltime_used": "03:45:05"
+    },
+    "93179.hn01": {
+      "name": "RepairPrint_worker",
+      "state": "H",
+      "queue": "gpuq",
+      "cpus": 4,
+      "gpus": 1,
+      "walltime_used": null
+    },
+    "93181.hn01": {
+      "name": "RepairPrint_controlled_probes",
+      "state": "R",
+      "queue": "cpuq",
+      "cpus": 4,
+      "gpus": null,
+      "walltime_used": "03:41:06"
+    },
+    "93183.hn01": {
+      "name": "RepairPrint_controlled_probes",
+      "state": "H",
+      "queue": "cpuq",
+      "cpus": 4,
+      "gpus": null,
+      "walltime_used": null
+    },
+    "93206.hn01": {
+      "name": "RepairPrint_group_sensitivity",
+      "state": "R",
+      "queue": "cpuq",
+      "cpus": 2,
+      "gpus": null,
+      "walltime_used": "02:06:39"
+    },
+    "93209.hn01": {
+      "name": "RepairPrint_group_sensitivity",
+      "state": "H",
+      "queue": "cpuq",
+      "cpus": 2,
+      "gpus": null,
+      "walltime_used": null
+    },
+    "93244.hn01": {
+      "name": "RepairPrint_statistics_refresh",
+      "state": "R",
+      "queue": "cpuq",
+      "cpus": 1,
+      "gpus": null,
+      "walltime_used": "00:30:03"
+    },
+    "93245.hn01": {
+      "name": "RepairPrint_research_supervisor",
+      "state": "R",
+      "queue": "cpuq",
+      "cpus": 1,
+      "gpus": null,
+      "walltime_used": "00:30:21"
+    },
+    "93258.hn01": {
+      "name": "RepairPrint_retrieval_pipeline",
+      "state": "R",
+      "queue": "cpuq",
+      "cpus": 4,
+      "gpus": null,
+      "walltime_used": "00:52:21"
+    },
+    "93259.hn01": {
+      "name": "RepairPrint_retrieval_pipeline",
+      "state": "H",
+      "queue": "cpuq",
+      "cpus": 4,
+      "gpus": null,
+      "walltime_used": null
+    },
+    "93274.hn01": {
+      "name": "RepairPrint_checkpoint",
+      "state": "Q",
+      "queue": "cpuq",
+      "cpus": 1,
+      "gpus": null,
+      "walltime_used": null
+    },
+    "93275.hn01": {
+      "name": "RepairPrint_statistics_refresh",
+      "state": "H",
+      "queue": "cpuq",
+      "cpus": 1,
+      "gpus": null,
+      "walltime_used": null
+    },
+    "93276.hn01": {
+      "name": "RepairPrint_research_supervisor",
+      "state": "H",
+      "queue": "cpuq",
+      "cpus": 1,
+      "gpus": null,
+      "walltime_used": null
+    },
+    "93277.hn01": {
+      "name": "RepairPrint_decoder_refit",
+      "state": "R",
+      "queue": "cpuq",
+      "cpus": 2,
+      "gpus": null,
+      "walltime_used": "00:07:22"
+    },
+    "93278.hn01": {
+      "name": "RepairPrint_decoder_refit",
+      "state": "H",
+      "queue": "cpuq",
+      "cpus": 2,
+      "gpus": null,
+      "walltime_used": null
+    }
+  },
+  "gpu": {
+    "job_id": "93178.hn01",
+    "successor": "93179.hn01",
+    "phase": "busy",
+    "host": "gpu03",
+    "started_utc": "2026-12-21T07:17:32.686228+00:00",
+    "device_uuid": "GPU-40383ce7-d106-d09c-f809-8c319dd9a6fb",
+    "cuda_test": true,
+    "torch": "2.5.1+cu118",
+    "torch_cuda": "11.8",
+    "heartbeat_utc": "2026-12-21T11:03:40.031647+00:00",
+    "task_id": "033_retrieval_full_v2"
+  },
+  "failed_gpu_tasks": [],
+  "handoff": {
+    "phase": "Deferred at global allocation ceiling",
+    "pending": null,
+    "interval_seconds": 7200
+  },
+  "manual_dependencies": [
+    "CodeRank: install declared einops addition in Jupyter terminal"
+  ],
+  "scope": "Prepared pipeline only. Unimplemented studies, independent human review and final scientific acceptance remain open; no automatic project-complete marker"
+}

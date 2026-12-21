@@ -1,0 +1,57 @@
+{
+  "status": "Completed",
+  "identity": {
+    "paths": [
+      "results/master_20261221/05_classification/controlled/debugbench/parsable/3407_normalized45.parquet",
+      "results/master_20261221/05_classification/controlled/debugbench/parsable/3407_token_tfidf.parquet"
+    ],
+    "hashes": [
+      "98cc810f0379c4f7e0fea0c90846b28f368f9afe7a7c796e0e416657d6e0175b",
+      "9093fb669285e6dd45bb75ecf8b84a4923680c24a9bb497205fd43ccd96150a9"
+    ],
+    "configuration": {
+      "source_sha256": "b00e849402f2b3422e56a66a31fdb4d86424a14162fedd16823395e46029830f",
+      "draws": 10000,
+      "seed": 3407,
+      "decoder_validity": "All v1 decoder contrasts excluded; use finite-gated v2 predictions only, paired by exact sample/group/label identities",
+      "primary": "normalized45",
+      "references": [
+        "token_tfidf",
+        "char_tfidf",
+        "qwen_decoder",
+        "coderank512",
+        "coderank8192"
+      ],
+      "seeds": [
+        42,
+        123,
+        2026,
+        3407,
+        7777
+      ],
+      "resampling": "Paired multinomial resampling of held-out task components within each fixed partition",
+      "multiplicity": "Pointwise 95% intervals plus Bonferroni percentile intervals for five reference comparisons within each fixed setting/partition; no global claim across settings or seeds",
+      "family_size": 5,
+      "analysis": "Exploratory; outcomes partly observed before this analysis specification",
+      "caveat": "Bootstrap coverage is approximate; no p-value or confirmatory claim; settings and overlapping partitions must not be searched for significance"
+    }
+  },
+  "result": {
+    "dataset": "debugbench",
+    "grouping": "original",
+    "subset": "parsable",
+    "seed": 3407,
+    "method": "normalized45",
+    "reference": "token_tfidf",
+    "delta_macro_f1": 0.0008845171965515264,
+    "lower95": -0.06444258861675396,
+    "upper95": 0.060085029477628234,
+    "bonferroni_lower": -0.0868100530652378,
+    "bonferroni_upper": 0.07866465678131107,
+    "test_records": 411,
+    "task_components": 112,
+    "largest_test_component": 17,
+    "draws": 10000,
+    "family_size": 5
+  }
+}

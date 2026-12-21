@@ -1,0 +1,45 @@
+{
+  "status": "Completed",
+  "configuration": {
+    "cohort": "public",
+    "subset": "no_syntax",
+    "methods": [
+      "qwen_decoder"
+    ],
+    "seeds": [
+      42,
+      123,
+      2026,
+      3407,
+      7777
+    ],
+    "C_trials": [
+      0.01,
+      0.1,
+      1.0,
+      10.0
+    ],
+    "embedding_cache": "qwen_decoder_512_v2",
+    "embedding_receipt_sha256": "69b3212b265e81d29ae21187475a6853b72b8407f17fde9e74bcd5dca2667047",
+    "learner": "logistic regression max_iter600; equal four-C grouped-development budget",
+    "extractor": "v4.0-java-float-type-correction",
+    "selection": "macro-F1 on grouped inner development; ties favor first trial",
+    "source_sha256": "8ecfaa3255f5dafee8bf2add6c5d4501f23fdae3b964639d74af6dfadf2f5d10",
+    "analysis": "exploratory original grouped partitions; near-duplicate sensitivity remains separate"
+  },
+  "rows": 3397,
+  "fits": 5,
+  "labels": [
+    "logic error",
+    "multiple error",
+    "reference error"
+  ],
+  "start_utc": "2026-12-21T10:12:00.733488+00:00",
+  "end_utc": "2026-12-21T10:12:50.265780+00:00",
+  "wall_seconds": 49.532316729426384,
+  "cpu_seconds": 138.644552,
+  "peak_host_rss_kib": 484004,
+  "gpu_hours": 0,
+  "generated_tokens": 0,
+  "pbs_job_id": "93262.hn01"
+}

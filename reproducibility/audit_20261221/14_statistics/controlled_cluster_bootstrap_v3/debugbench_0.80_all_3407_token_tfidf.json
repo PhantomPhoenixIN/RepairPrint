@@ -1,0 +1,57 @@
+{
+  "status": "Completed",
+  "identity": {
+    "paths": [
+      "results/master_20261221/05_classification/controlled_sensitivity/0.80/debugbench/all/3407_normalized45.parquet",
+      "results/master_20261221/05_classification/controlled_sensitivity/0.80/debugbench/all/3407_token_tfidf.parquet"
+    ],
+    "hashes": [
+      "a27aea728ecfd7a616b8e2b3475e20dfa35f8d9394de834d4086f6a97722601e",
+      "c24d9b27451c3a626682fc872cf6a7be7c3a5864e9f8023a7b8a5ee4f6fc4e0f"
+    ],
+    "configuration": {
+      "source_sha256": "b00e849402f2b3422e56a66a31fdb4d86424a14162fedd16823395e46029830f",
+      "draws": 10000,
+      "seed": 3407,
+      "decoder_validity": "All v1 decoder contrasts excluded; use finite-gated v2 predictions only, paired by exact sample/group/label identities",
+      "primary": "normalized45",
+      "references": [
+        "token_tfidf",
+        "char_tfidf",
+        "qwen_decoder",
+        "coderank512",
+        "coderank8192"
+      ],
+      "seeds": [
+        42,
+        123,
+        2026,
+        3407,
+        7777
+      ],
+      "resampling": "Paired multinomial resampling of held-out task components within each fixed partition",
+      "multiplicity": "Pointwise 95% intervals plus Bonferroni percentile intervals for five reference comparisons within each fixed setting/partition; no global claim across settings or seeds",
+      "family_size": 5,
+      "analysis": "Exploratory; outcomes partly observed before this analysis specification",
+      "caveat": "Bootstrap coverage is approximate; no p-value or confirmatory claim; settings and overlapping partitions must not be searched for significance"
+    }
+  },
+  "result": {
+    "dataset": "debugbench",
+    "grouping": "0.80",
+    "subset": "all",
+    "seed": 3407,
+    "method": "normalized45",
+    "reference": "token_tfidf",
+    "delta_macro_f1": 0.04335906289147151,
+    "lower95": 0.0001368035466806979,
+    "upper95": 0.09153908674422326,
+    "bonferroni_lower": -0.010437989342398278,
+    "bonferroni_upper": 0.10783880153689206,
+    "test_records": 793,
+    "task_components": 117,
+    "largest_test_component": 39,
+    "draws": 10000,
+    "family_size": 5
+  }
+}

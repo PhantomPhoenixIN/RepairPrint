@@ -1,0 +1,48 @@
+{
+  "status": "Completed",
+  "configuration": {
+    "cohort": "public",
+    "subset": "all",
+    "threshold": "0.80",
+    "components_sha256": "db62a9b4df0cc46167ba71a45403f41ef758e52f9cd22352a2dd011d7ccff2e8",
+    "methods": [
+      "qwen_decoder"
+    ],
+    "seeds": [
+      42,
+      123,
+      2026,
+      3407,
+      7777
+    ],
+    "C_trials": [
+      0.01,
+      0.1,
+      1.0,
+      10.0
+    ],
+    "embedding_cache": "qwen_decoder_512_v2",
+    "embedding_receipt_sha256": "69b3212b265e81d29ae21187475a6853b72b8407f17fde9e74bcd5dca2667047",
+    "learner": "logistic regression max_iter600; equal four-C grouped-development budget",
+    "extractor": "v4.0-java-float-type-correction",
+    "selection": "macro-F1 on grouped inner development; ties favor first trial",
+    "source_sha256": "d880ded4f0efc49d65a9363d374892465bf65eeef31da8152e1abd6f8cc5a449",
+    "analysis": "exploratory LSH-augmented grouped sensitivity; thresholds fixed before results; approximate candidate recall limitation"
+  },
+  "rows": 4156,
+  "fits": 5,
+  "labels": [
+    "logic error",
+    "multiple error",
+    "reference error",
+    "syntax error"
+  ],
+  "start_utc": "2026-12-21T10:15:04.730262+00:00",
+  "end_utc": "2026-12-21T10:16:12.880413+00:00",
+  "wall_seconds": 68.15017957985401,
+  "cpu_seconds": 190.904884,
+  "peak_host_rss_kib": 597452,
+  "gpu_hours": 0,
+  "generated_tokens": 0,
+  "pbs_job_id": "93268.hn01"
+}

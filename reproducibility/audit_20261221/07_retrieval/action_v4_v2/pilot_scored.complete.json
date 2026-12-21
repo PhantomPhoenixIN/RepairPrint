@@ -1,0 +1,16 @@
+{
+  "status": "Completed",
+  "stage": "pilot",
+  "queries": 9,
+  "candidates": 360,
+  "candidate_generation_receipt_sha256": "cbe4b7a4330e1aa2904b4d8f817bef6c0484ce05ba1914363f2337832c5b51ea",
+  "grades_sha256": "4731e1cfbdf9707aeda5c4fa620af8b95b799a320628731d5dcf15221969c966",
+  "failure_statuses": {
+    "compile_failure": 22,
+    "passed": 160,
+    "test_failure": 178
+  },
+  "completed_utc": "2026-12-21T10:57:46.230963+00:00",
+  "pbs_job_id": "93258.hn01",
+  "scope": "Finite-suite candidate outcomes; no full correctness or universal retrieval claim"
+}

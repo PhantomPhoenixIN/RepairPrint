@@ -1,0 +1,18 @@
+{
+  "status": "Completed",
+  "identity": {
+    "protocol_sha256": "0171b38a324e6a2fb518a036146b637de9d50cd8c8a6facbe02ddc6849731eba",
+    "implementation_sha256": "c7ba3b7101dda8b838318b2ba522bcf500904dce1f6f39e5b5b36f65dd22f578",
+    "original_preparation_sha256": "f697bf0d2df4799814216d5721f54b170eaf8b146b912956028f79a0e20944c4",
+    "components_sha256": "db62a9b4df0cc46167ba71a45403f41ef758e52f9cd22352a2dd011d7ccff2e8",
+    "records_sha256": "5ecab0dda744f412a38ee636850e654ce3a3d1957e7ff14bdf5fe3e011f17121",
+    "features_sha256": "086179e0c27a51b0a52d0d2f6854b191881398a3f2329b9f62b7fe77a38c3b95",
+    "embeddings_sha256": "69b3212b265e81d29ae21187475a6853b72b8407f17fde9e74bcd5dca2667047"
+  },
+  "queries": 478,
+  "changed_normalized_examples": 23,
+  "queries_sha256": "e4e9f1008da63277bd19e063a567c5f4daa68a7c9105bbb04f3a0f6eeeddf70f",
+  "pilot_sha256": "d9e6ad5d5d060fc13bef911908820971a7e771fa5d2bfdfac471b11184d1416a",
+  "wall_seconds": 28.55525078624487,
+  "completed_utc": "2026-12-21T10:09:27.667309+00:00"
+}

@@ -1,0 +1,57 @@
+{
+  "status": "Completed",
+  "identity": {
+    "paths": [
+      "results/master_20261221/05_classification/controlled/debugbench/logic_focused/7777_normalized45.parquet",
+      "results/master_20261221/05_classification/controlled_finite/debugbench/logic_focused/7777_qwen_decoder.parquet"
+    ],
+    "hashes": [
+      "5bc64c28023c8a928786a0dee12ab5bf6daefd9d23ea561447fa54a841caeb24",
+      "fced4a317efc37a0cc1884b4df17242f2a950104d66e092a56d4f62b1c52f69b"
+    ],
+    "configuration": {
+      "source_sha256": "b00e849402f2b3422e56a66a31fdb4d86424a14162fedd16823395e46029830f",
+      "draws": 10000,
+      "seed": 3407,
+      "decoder_validity": "All v1 decoder contrasts excluded; use finite-gated v2 predictions only, paired by exact sample/group/label identities",
+      "primary": "normalized45",
+      "references": [
+        "token_tfidf",
+        "char_tfidf",
+        "qwen_decoder",
+        "coderank512",
+        "coderank8192"
+      ],
+      "seeds": [
+        42,
+        123,
+        2026,
+        3407,
+        7777
+      ],
+      "resampling": "Paired multinomial resampling of held-out task components within each fixed partition",
+      "multiplicity": "Pointwise 95% intervals plus Bonferroni percentile intervals for five reference comparisons within each fixed setting/partition; no global claim across settings or seeds",
+      "family_size": 5,
+      "analysis": "Exploratory; outcomes partly observed before this analysis specification",
+      "caveat": "Bootstrap coverage is approximate; no p-value or confirmatory claim; settings and overlapping partitions must not be searched for significance"
+    }
+  },
+  "result": {
+    "dataset": "debugbench",
+    "grouping": "original",
+    "subset": "logic_focused",
+    "seed": 7777,
+    "method": "normalized45",
+    "reference": "qwen_decoder",
+    "delta_macro_f1": -0.07469049250597504,
+    "lower95": -0.14164683004652248,
+    "upper95": -0.013752132041217181,
+    "bonferroni_lower": -0.1628969233748063,
+    "bonferroni_upper": 0.004394145194628324,
+    "test_records": 256,
+    "task_components": 109,
+    "largest_test_component": 8,
+    "draws": 10000,
+    "family_size": 5
+  }
+}
