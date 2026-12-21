@@ -1,6 +1,6 @@
 {
   "status": "Running",
-  "updated_utc": "2026-12-21T15:32:12.954366+00:00",
+  "updated_utc": "2026-12-21T16:06:57.306506+00:00",
   "jobs": {
     "93178.hn01": {
       "name": "RepairPrint_worker",
@@ -8,7 +8,7 @@
       "queue": "gpuq",
       "cpus": 4,
       "gpus": 1,
-      "walltime_used": "08:14:02"
+      "walltime_used": "08:50:08"
     },
     "93179.hn01": {
       "name": "RepairPrint_worker",
@@ -24,7 +24,7 @@
       "queue": "cpuq",
       "cpus": 1,
       "gpus": null,
-      "walltime_used": "05:00:00"
+      "walltime_used": "05:34:05"
     },
     "93245.hn01": {
       "name": "RepairPrint_research_supervisor",
@@ -32,7 +32,7 @@
       "queue": "cpuq",
       "cpus": 1,
       "gpus": null,
-      "walltime_used": "04:58:59"
+      "walltime_used": "05:33:02"
     },
     "93274.hn01": {
       "name": "RepairPrint_checkpoint",
@@ -64,7 +64,7 @@
       "queue": "cpuq",
       "cpus": 2,
       "gpus": null,
-      "walltime_used": "00:29:39"
+      "walltime_used": "01:03:44"
     },
     "93304.hn01": {
       "name": "RepairPrint_group_finite",
@@ -80,7 +80,7 @@
       "queue": "cpuq",
       "cpus": 2,
       "gpus": null,
-      "walltime_used": "00:20:22"
+      "walltime_used": "00:54:27"
     },
     "93306.hn01": {
       "name": "RepairPrint_group_finite",
@@ -101,7 +101,7 @@
     "cuda_test": true,
     "torch": "2.5.1+cu118",
     "torch_cuda": "11.8",
-    "heartbeat_utc": "2026-12-21T15:33:00.233782+00:00",
+    "heartbeat_utc": "2026-12-21T16:07:44.741598+00:00",
     "task_id": null
   },
   "failed_gpu_tasks": [],
