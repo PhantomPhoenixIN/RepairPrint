@@ -1,5 +1,6 @@
 """No live PBS mutation: verify acquire-before-release rejection gates."""
 import json
+import importlib.util
 from pathlib import Path
 import sys
 
@@ -56,3 +57,30 @@ def test_global_three_allocation_ceiling(tmp_path,monkeypatch):
 def test_unrelated_job_never_deleted(monkeypatch):
     monkeypatch.setattr(handoff.subprocess,'run',lambda *a,**k:pytest.fail('Unrelated qdel attempted'))
     with pytest.raises(RuntimeError):handoff.delete_owned('foreign',{'foreign':dict(Job_Name='TrajCode',queue='gpuq')})
+
+
+def worker_module():
+    path=Path(__file__).resolve().parents[1]/'content/files/RepairPrint_gpu_worker.py'
+    sys.path.insert(0,str(path.parent))
+    spec=importlib.util.spec_from_file_location('RepairPrint_worker_safety',path)
+    module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module)
+    return module
+
+
+@pytest.mark.parametrize('payload',['{','[]'])
+def test_invalid_registry_does_not_abort_worker(tmp_path,monkeypatch,payload):
+    worker=worker_module();monkeypatch.setattr(worker,'BASE',tmp_path)
+    (tmp_path/'registry.json').write_text(payload)
+    worker.registry_update(dict(phase='idle'))
+    assert json.loads((tmp_path/'registry.json').read_text())['phase']=='idle'
+
+
+@pytest.mark.parametrize('payload',['{','[]'])
+def test_invalid_challenge_does_not_abort_worker(tmp_path,monkeypatch,payload):
+    worker=worker_module();monkeypatch.setattr(worker,'BASE',tmp_path)
+    (tmp_path/'handoff_challenge.json').write_text(payload)
+    class NoCUDA:
+        @staticmethod
+        def ones(*args,**kwargs):pytest.fail('Invalid challenge should not invoke CUDA')
+    monkeypatch.setitem(sys.modules,'torch',NoCUDA)
+    worker.health_tick('old','successor','GPU-old')
