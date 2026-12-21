@@ -1,0 +1,5 @@
+{
+  "status": "Failed",
+  "scope": "Grouping omitted language and pooled identical C/C++ text; source-group counts and duplicated pair rows do not define a language-conditioned program population",
+  "correction": "Use source_contract_conflicts_v2 grouped by language plus source hash; v1 source and outputs preserved"
+}

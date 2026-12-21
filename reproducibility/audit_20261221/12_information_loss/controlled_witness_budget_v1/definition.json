@@ -1,0 +1,25 @@
+{
+  "configuration": {
+    "source_sha256": "f83fe796444d1b33caf6914f09e0573e0f387b0b5aa4f502fefba21fdfce5865",
+    "budgets": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      49
+    ],
+    "seeds": [
+      42,
+      123,
+      2026,
+      3407,
+      7777
+    ],
+    "choice": "Fixed SHA-256 ranking of all contract inputs per seed, independent of observed outputs",
+    "endpoints": "Witness-output and source-plus-witness separation of all defect pairs and of exact source-vector collision pairs",
+    "limitation": "Exploratory synthetic finite-domain study; exhaustive endpoint guaranteed by eligibility. Not an efficacy ranking, prevalence estimate or universal evidence hierarchy"
+  },
+  "frozen_utc": "2026-12-21T09:50:16.424512+00:00"
+}

@@ -1,0 +1,11 @@
+{
+  "status": "Completed",
+  "input_sha256": "9aa558b0dfc05fbb92f8e69bfa8e3ce8ee28ac09f7b4b4be1d4a2eebc0ea008d",
+  "implementation_sha256": "4c25eeee7af70f034b91cee74b82127ba229e0ff827fd1b6f7e1bd698bb4a129",
+  "differing_span_pairs": 44,
+  "categories": {
+    "Tree-sitter span includes trailing comments; CPython ends at last syntactic token": 43,
+    "Other boundary difference; unresolved manual review": 1
+  },
+  "scope": "Deterministic text-boundary categorization only; not independent human annotation, no oracle redefinition or retroactive score correction"
+}

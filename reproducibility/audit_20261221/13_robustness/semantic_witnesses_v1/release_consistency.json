@@ -1,0 +1,21 @@
+{
+  "status": "Completed",
+  "variants": 1032,
+  "exact_source_groups": 1012,
+  "implementation_sha256": "d518292119af2587bc774c5fc886524628b60cbea62c286d5c868abc21f4bd06",
+  "output_sha256": {
+    "definition.json": "5735850c72d834a1bda02392368dd2c67eb23b49476ce194f4f30f97cacd8165",
+    "full/per_transformation.csv": "4bac1be8401eedaa11f7de67022dbc0370fd98b4b5d4d4d7ec8cef323ed10727",
+    "full/per_transformation.json": "f730dfeda02febbed1810d7dc0f9a3bc187f64ac40bf0ca8b4da52776e4f1fc3",
+    "full/summary.csv": "b850e9a928ed8222c8390138de2d560ee0fe5b147c8e4fb3dc569e801b69bfff",
+    "full.attempt.json": "44cd889158f290f3533afd0c53425d919a27877d3cbbf9de58f77ad344d6f178",
+    "full.complete.json": "8225249e65f1a376167e5d6415f5b18dada94174d3451b7fde13d42d9a092ba1",
+    "pilot/per_transformation.csv": "3ca9531cceec065458fe954b3fce0c1f6f11c1c737247338c327c546dff47f6b",
+    "pilot/per_transformation.json": "dbea19ecd55a8c9d22e54d85aeb26f7d2698d9a43948c8ec4bcf2ce82153a91a",
+    "pilot/summary.csv": "a09178ca115e820c612cb9edaf87e78bcb6dbe3496e865a79f9ccf2da240a2da",
+    "pilot.attempt.json": "16aaa13d528bdef408d038d1390f3c77af23d0e2c945eb9abb88dbaf4568abc9",
+    "pilot.complete.json": "a4f92f88c18ab150183d44aa2c51474c9f4250cee03fb6d187ae2069f8f005ae",
+    "resource_accounting_scope.json": "d5177781162f6d8efad7fdb4406a49a71164bd6e7546283e268473e959e49313"
+  },
+  "scope": "Identity, exact byte alias, feature-vector and saved-output consistency replay; no new compiler execution or independent annotation"
+}

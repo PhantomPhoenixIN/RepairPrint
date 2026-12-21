@@ -1,0 +1,128 @@
+{
+  "status": "Completed",
+  "definition": {
+    "source_sha256": "7111758df60099a9db9db096e8de8eebc15bbcc908c837b9a42c9dbb427c6ce7",
+    "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+    "revision": "2e1fd397ee46e1388853d2af2c993145b0f1098a",
+    "selection": "Same ordered eight-source operational pilot; no efficacy labels",
+    "context": 512,
+    "variants": [
+      "float16_eager",
+      "float16_sdpa",
+      "bfloat16_eager",
+      "bfloat16_sdpa",
+      "float32_eager"
+    ],
+    "gate": "Prefer bfloat16 SDPA: eight finite unit vectors, complete weights, min cosine with finite float32 eager >=0.99, unpadded repetition cosine>=0.999. If this fails, use finite complete-weight float32 eager with unpadded cosine>=0.999; otherwise no release",
+    "pooling": "Validate finite hidden states at every valid token; mask padded positions with zero before float32 mean and L2 normalization"
+  },
+  "samples": [
+    "codenet/s766175725",
+    "codenet/s125362103",
+    "codenet/s687790272",
+    "codenet/s023700404",
+    "codenet/s398806233",
+    "codenet/s963399284",
+    "codenet/s060665111",
+    "codenet/s346737518"
+  ],
+  "variants": {
+    "float16_eager": {
+      "variant": "float16_eager",
+      "loading": {
+        "missing_keys": [],
+        "unexpected_keys": [],
+        "mismatched_keys": [],
+        "error_msgs": []
+      },
+      "finite_valid_hidden": false,
+      "finite_padding_hidden": false,
+      "finite_vectors": false,
+      "unit_vectors": false,
+      "peak_gpu_allocated_bytes": 3378230784,
+      "wall_seconds": 12.128687895834446
+    },
+    "float16_sdpa": {
+      "variant": "float16_sdpa",
+      "loading": {
+        "missing_keys": [],
+        "unexpected_keys": [],
+        "mismatched_keys": [],
+        "error_msgs": []
+      },
+      "finite_valid_hidden": true,
+      "finite_padding_hidden": true,
+      "finite_vectors": true,
+      "unit_vectors": true,
+      "peak_gpu_allocated_bytes": 3371939328,
+      "wall_seconds": 3.0687385946512222,
+      "unpadded_repetition_cosine": 0.9999998807907104,
+      "vector_sha256": "9f3ad826da709531618b584e05c11e7a69f97c4548b07165da1f979777afe265"
+    },
+    "bfloat16_eager": {
+      "variant": "bfloat16_eager",
+      "loading": {
+        "missing_keys": [],
+        "unexpected_keys": [],
+        "mismatched_keys": [],
+        "error_msgs": []
+      },
+      "finite_valid_hidden": true,
+      "finite_padding_hidden": true,
+      "finite_vectors": true,
+      "unit_vectors": true,
+      "peak_gpu_allocated_bytes": 3428570624,
+      "wall_seconds": 1.5501428470015526,
+      "unpadded_repetition_cosine": 0.9999926090240479,
+      "vector_sha256": "15ed4416012b1009967ad6dbbecbde3114cf2a72730d4f41f983113b665f91e3"
+    },
+    "bfloat16_sdpa": {
+      "variant": "bfloat16_sdpa",
+      "loading": {
+        "missing_keys": [],
+        "unexpected_keys": [],
+        "mismatched_keys": [],
+        "error_msgs": []
+      },
+      "finite_valid_hidden": true,
+      "finite_padding_hidden": true,
+      "finite_vectors": true,
+      "unit_vectors": true,
+      "peak_gpu_allocated_bytes": 3371947520,
+      "wall_seconds": 1.5329776108264923,
+      "unpadded_repetition_cosine": 0.9999945759773254,
+      "vector_sha256": "703c5b22f7c134c831dc6d7cbb4322c85808016f61e0465bedce764623176a2b"
+    },
+    "float32_eager": {
+      "variant": "float32_eager",
+      "loading": {
+        "missing_keys": [],
+        "unexpected_keys": [],
+        "mismatched_keys": [],
+        "error_msgs": []
+      },
+      "finite_valid_hidden": true,
+      "finite_padding_hidden": true,
+      "finite_vectors": true,
+      "unit_vectors": true,
+      "peak_gpu_allocated_bytes": 6733709824,
+      "wall_seconds": 3.6148106679320335,
+      "unpadded_repetition_cosine": 0.9999999403953552,
+      "vector_sha256": "e65c288d50df82f08715348a01d357a8159a78f41b2ebe4f6e8d76bb4ccdfb6e"
+    }
+  },
+  "numerical_gate": "Passed",
+  "bf16_vs_float32_cosine": [
+    0.999991238117218,
+    0.9999921321868896,
+    0.9999934434890747,
+    0.9999933838844299,
+    0.9999879002571106,
+    0.9999876022338867,
+    0.9999947547912598,
+    0.9999878406524658
+  ],
+  "wall_seconds": 22.870733365416527,
+  "pbs_job_id": "93178.hn01",
+  "completed_utc": "2026-12-21T10:07:15.252240+00:00"
+}

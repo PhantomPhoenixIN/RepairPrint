@@ -1,0 +1,15 @@
+{
+  "variant": "float16_eager",
+  "loading": {
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "mismatched_keys": [],
+    "error_msgs": []
+  },
+  "finite_valid_hidden": false,
+  "finite_padding_hidden": false,
+  "finite_vectors": false,
+  "unit_vectors": false,
+  "peak_gpu_allocated_bytes": 3378230784,
+  "wall_seconds": 12.128687895834446
+}

@@ -1,0 +1,12 @@
+{
+  "status": "Completed",
+  "pilot_unique_cases": 48,
+  "pilot_unique_variants": 344,
+  "full_unique_cases": 144,
+  "full_unique_variants": 1032,
+  "full_reused_pilot_cases": 48,
+  "full_reused_pilot_variants": 344,
+  "full_new_cases": 96,
+  "full_new_variants": 688,
+  "scope": "Pilot/full intervals are distinct attempts. Sum unique work once; full interval excludes cached pilot executions. Per-case worker and waited-child CPU seconds are stored in local checkpoint JSON. No combined four-worker peak host memory or unsupported GPU measurements."
+}

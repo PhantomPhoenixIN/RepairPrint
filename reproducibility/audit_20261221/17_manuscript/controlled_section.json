@@ -1,0 +1,81 @@
+{
+  "status": "Completed",
+  "scope": "Generated exploratory evidence section only; entire manuscript is not submission-ready",
+  "inputs": [
+    {
+      "subset": "all",
+      "rows": 4156,
+      "labels": [
+        "logic error",
+        "multiple error",
+        "reference error",
+        "syntax error"
+      ],
+      "receipt_sha256": "268be26cca8ce9aff7eb8658c67d6af3b6074c39aaf26a6a6c1577373b2ac4f3",
+      "scores_sha256": "5b08e701c38501af6a12b2e05666980d0bd4e7ae7bc63f9fc80d9b970fad76c6"
+    },
+    {
+      "subset": "parsable",
+      "rows": 2061,
+      "labels": [
+        "logic error",
+        "multiple error",
+        "reference error",
+        "syntax error"
+      ],
+      "receipt_sha256": "ef6ef37feee9e69c5a57c1daabd1d006b99657d4ac6307609fb8592fcb586d42",
+      "scores_sha256": "7b13b250487562bcce9aebe2a92c87c90e10981edc9cf8a789955b72546e3458"
+    },
+    {
+      "subset": "no_syntax",
+      "rows": 3397,
+      "labels": [
+        "logic error",
+        "multiple error",
+        "reference error"
+      ],
+      "receipt_sha256": "32d26606db45a6c510ba0711e3d21eb83dcffa66d38c8b04673b236b28fe7cc1",
+      "scores_sha256": "5c72f46278c4f4ea3092654cf3f1fa513de2ebc983622ac547f9d08cf41071a4"
+    },
+    {
+      "subset": "single",
+      "rows": 2015,
+      "labels": [
+        "logic error",
+        "reference error",
+        "syntax error"
+      ],
+      "receipt_sha256": "5c16eace9fc49491b604a6ff80badf0ad1947585d2d175b4d205db2b83168052",
+      "scores_sha256": "d65c1a657a0180daff72b6df403fbf3676b42fecffb53f5adf4ccf095b77b9c0"
+    },
+    {
+      "subset": "logic_focused",
+      "rows": 1256,
+      "labels": [
+        "logic error",
+        "reference error"
+      ],
+      "receipt_sha256": "f4efbed78f36b2783993f4de1926212cd88e7c2def79671e1d9e05cdb726ce8f",
+      "scores_sha256": "ff9b1c0ab3527c756c10c78779db81087f039fc4584b1fb3e83c6295b1a57822"
+    },
+    {
+      "study": "controlled finite-domain witnesses",
+      "receipt_sha256": "8225249e65f1a376167e5d6415f5b18dada94174d3451b7fde13d42d9a092ba1"
+    },
+    {
+      "study": "controlled witness figure",
+      "sha256": "e37f9442d0e25817871ee5be6056fc32443620983074561112494e76231e13a1"
+    },
+    {
+      "study": "source/contract conflicts",
+      "receipt_sha256": "27f9e139a39e3b5e6a1160e19399a24e1fe2c0a6a6ab677bf92eb03fdc28d12f"
+    },
+    {
+      "study": "witness budgets",
+      "receipt_sha256": "0bc8abed24a3dfd83e4614df693ee28126b4a39d47d15829e16e77dbea9b3a23"
+    }
+  ],
+  "output_sha256": "677d27b19241367a60d8a55b7aff00b3075f07e5d9a89251181de40269390455",
+  "implementation_sha256": "2a560af1948e0fbbd8f5080f9154604ae0bb45bc625e28ef5b55bd1c4d85d44e",
+  "generated_utc": "2026-12-21T10:00:01.204655+00:00"
+}

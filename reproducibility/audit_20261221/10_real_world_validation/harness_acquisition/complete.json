@@ -1,0 +1,9 @@
+{
+  "status": "Completed",
+  "repositories": 2,
+  "revisions": {
+    "Defects4J_harness": "8c16da8230843cdc918eaf4ddb449637f02b83c6",
+    "BugsInPy_harness": "11c5f1eea954a42132cfd06bf257766a7963e0fd"
+  },
+  "scope": "Harness acquisition only; not completed real-world validation"
+}

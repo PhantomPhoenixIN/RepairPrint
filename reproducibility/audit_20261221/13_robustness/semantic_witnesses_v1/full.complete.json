@@ -1,0 +1,7 @@
+{
+  "status": "Completed",
+  "cases": 144,
+  "variants": 1032,
+  "attempt_sha256": "44cd889158f290f3533afd0c53425d919a27877d3cbbf9de58f77ad344d6f178",
+  "scope": "Controlled finite-domain synthetic witnesses; not real-defect prevalence or universal semantic equivalence"
+}

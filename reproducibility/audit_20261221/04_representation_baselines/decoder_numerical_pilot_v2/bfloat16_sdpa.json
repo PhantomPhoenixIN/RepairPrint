@@ -1,0 +1,17 @@
+{
+  "variant": "bfloat16_sdpa",
+  "loading": {
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "mismatched_keys": [],
+    "error_msgs": []
+  },
+  "finite_valid_hidden": true,
+  "finite_padding_hidden": true,
+  "finite_vectors": true,
+  "unit_vectors": true,
+  "peak_gpu_allocated_bytes": 3371947520,
+  "wall_seconds": 1.5329776108264923,
+  "unpadded_repetition_cosine": 0.9999945759773254,
+  "vector_sha256": "703c5b22f7c134c831dc6d7cbb4322c85808016f61e0465bedce764623176a2b"
+}

@@ -1,0 +1,10 @@
+{
+  "definition": {
+    "source_sha256": "6311ddda04eafba6c692d473dbf9a5e94d35ec33d6848c5dfd2acd55391a18de",
+    "input_sha256": "f730dfeda02febbed1810d7dc0f9a3bc187f64ac40bf0ca8b4da52776e4f1fc3",
+    "purpose": "Constructed target-conditional correctness, distinct from representation-specific information loss",
+    "rule": "Exact programming language plus extracted-source SHA-256; same observed finite-domain outputs; distinct task expectations and correctness roles",
+    "scope": "Exploratory controlled examples only; no prevalence estimate or arbitrary real-world mechanism labels"
+  },
+  "frozen_utc": "2026-12-21T09:52:15.599528+00:00"
+}

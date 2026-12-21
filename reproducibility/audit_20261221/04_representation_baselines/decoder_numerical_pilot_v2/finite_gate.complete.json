@@ -1,0 +1,7 @@
+{
+  "status": "Completed",
+  "dtype": "bfloat16",
+  "attention": "sdpa",
+  "configuration": "bfloat16 / sdpa / masked-fill mean / L2",
+  "pilot_sha256": "0f5bb1757f2a2cf96e7e2dcf616d55b299f33481e9cad937fe1c72940c610d89"
+}

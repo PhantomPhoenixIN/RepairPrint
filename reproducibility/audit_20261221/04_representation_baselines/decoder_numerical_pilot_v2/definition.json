@@ -1,0 +1,19 @@
+{
+  "definition": {
+    "source_sha256": "7111758df60099a9db9db096e8de8eebc15bbcc908c837b9a42c9dbb427c6ce7",
+    "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+    "revision": "2e1fd397ee46e1388853d2af2c993145b0f1098a",
+    "selection": "Same ordered eight-source operational pilot; no efficacy labels",
+    "context": 512,
+    "variants": [
+      "float16_eager",
+      "float16_sdpa",
+      "bfloat16_eager",
+      "bfloat16_sdpa",
+      "float32_eager"
+    ],
+    "gate": "Prefer bfloat16 SDPA: eight finite unit vectors, complete weights, min cosine with finite float32 eager >=0.99, unpadded repetition cosine>=0.999. If this fails, use finite complete-weight float32 eager with unpadded cosine>=0.999; otherwise no release",
+    "pooling": "Validate finite hidden states at every valid token; mask padded positions with zero before float32 mean and L2 normalization"
+  },
+  "frozen_utc": "2026-12-21T10:06:51.963635+00:00"
+}

@@ -1,0 +1,17 @@
+{
+  "variant": "float32_eager",
+  "loading": {
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "mismatched_keys": [],
+    "error_msgs": []
+  },
+  "finite_valid_hidden": true,
+  "finite_padding_hidden": true,
+  "finite_vectors": true,
+  "unit_vectors": true,
+  "peak_gpu_allocated_bytes": 6733709824,
+  "wall_seconds": 3.6148106679320335,
+  "unpadded_repetition_cosine": 0.9999999403953552,
+  "vector_sha256": "e65c288d50df82f08715348a01d357a8159a78f41b2ebe4f6e8d76bb4ccdfb6e"
+}
