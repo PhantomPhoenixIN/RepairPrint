@@ -1,0 +1,10 @@
+{
+  "purpose": "Project-local overlay borrowing the existing working GPU environment read-only; no packages installed",
+  "base_python": "/home/swaminathanj/research_artifacts/NameSem/env/bin/python",
+  "base_site_packages": [
+    "/home/swaminathanj/research_artifacts/NameSem/env/lib/python3.10/site-packages",
+    "/apps/anaconda3/envs/pytorch-cuda/lib/python3.10/site-packages",
+    "/home/swaminathanj/.local/lib/python3.10/site-packages"
+  ],
+  "overlay": "/home/swaminathanj/research_artifacts/RepairPrint/env-gpu"
+}

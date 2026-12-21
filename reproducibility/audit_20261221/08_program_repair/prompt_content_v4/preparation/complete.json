@@ -1,0 +1,32 @@
+{
+  "status": "Completed",
+  "extractor": "v4.0-java-float-type-correction",
+  "protocol_sha256": "3301a7c7eb8b77defcce6de3eb10d8828168a76e0c3f666bbd25370ca8906011",
+  "queries": 478,
+  "pilot_queries": 9,
+  "languages": {
+    "python": 164,
+    "java": 154,
+    "cpp": 160
+  },
+  "queries_sha256": "84829b259aad08ad180a04bf035797c13e9ebc9173b27d3697b3f82cf0174908",
+  "pilot_ids_sha256": "d9e6ad5d5d060fc13bef911908820971a7e771fa5d2bfdfac471b11184d1416a",
+  "wall_seconds": 114.38954680413008,
+  "runtime": {
+    "version": "sandbox-v2-readonly-java-policy-bindings",
+    "jdk": "/usr/lib/jvm/java-11-openjdk-11.0.25.0.9-2.el8.x86_64",
+    "policy_files": [
+      {
+        "destination": "/etc/java/java-11-openjdk/java-11-openjdk-11.0.25.0.9-2.el8.x86_64/conf/security/java.security",
+        "sha256": "898182b5708f509d8d73b6b39a2606f1a10994aef57e585c4172d6828730ee22"
+      },
+      {
+        "destination": "/etc/crypto-policies/back-ends/java.config",
+        "sha256": "88909076899834087ed25a88544e0fb0464becac536c38713dfdea2539d83ec1"
+      }
+    ]
+  },
+  "pbs_job_id": "93193.hn01",
+  "completed_utc": "2026-12-21T07:39:51.004293+00:00",
+  "information_boundary": "GPU query inputs contain buggy source/specification only; canonical solutions/tests used only for secure eligibility and later grading"
+}

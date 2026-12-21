@@ -1,0 +1,8 @@
+{
+  "sample_id": "humanevalfix/CPP/45",
+  "language": "cpp",
+  "task_sha256": "78873584a75083457eb462860b8b1bb8919b1e249216370da8bbdddbfb3bdaa5",
+  "fixed_result": "passed",
+  "buggy_result": "test_failure",
+  "eligible": true
+}

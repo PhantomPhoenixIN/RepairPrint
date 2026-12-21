@@ -1,0 +1,8 @@
+{
+  "sample_id": "humanevalfix/Python/98",
+  "language": "python",
+  "task_sha256": "0393499057a08cb16594c99e68ff1ad9d2991d4cf7b066d2e4297d23327e2e3c",
+  "fixed_result": "passed",
+  "buggy_result": "test_failure",
+  "eligible": true
+}

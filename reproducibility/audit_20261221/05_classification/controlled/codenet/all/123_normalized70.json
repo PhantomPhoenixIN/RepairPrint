@@ -1,0 +1,185 @@
+{
+  "configuration": {
+    "cohort": "codenet",
+    "subset": "all",
+    "methods": [
+      "prior",
+      "surface",
+      "language",
+      "validity",
+      "missingness",
+      "normalized45",
+      "normalized70",
+      "token_tfidf",
+      "char_tfidf",
+      "raw_ast",
+      "qwen_decoder"
+    ],
+    "seeds": [
+      42,
+      123,
+      2026,
+      3407,
+      7777
+    ],
+    "C_trials": [
+      0.01,
+      0.1,
+      1.0,
+      10.0
+    ],
+    "learner": "logistic regression max_iter600; equal four-C grouped-development budget",
+    "extractor": "v4.0-java-float-type-correction",
+    "selection": "macro-F1 on grouped inner development; ties favor first trial",
+    "source_sha256": "5a272672f06c2f9e333b48c558288932a820cf8983a14a040548efb5bc3285a3",
+    "analysis": "exploratory original grouped partitions; near-duplicate sensitivity remains separate"
+  },
+  "metrics": {
+    "dataset": "codenet",
+    "subset": "all",
+    "seed": 123,
+    "method": "normalized70",
+    "n_train": 117562,
+    "n_test": 24037,
+    "dimensions": 70,
+    "selected_C": 10.0,
+    "macro_f1": 0.14225082219458246,
+    "weighted_f1": 0.2185459670484932,
+    "accuracy": 0.34604983983026166,
+    "balanced_accuracy": 0.1967680657110071,
+    "mcc": 0.07097519897246309,
+    "macro_precision": 0.2297935725425487,
+    "macro_recall": 0.1967680657110071,
+    "fit_select_predict_seconds": 34.615501277148724,
+    "fit_warning_count": 0
+  },
+  "development_trials": [
+    {
+      "C": 0.01,
+      "development_macro_f1": 0.15603613404954536
+    },
+    {
+      "C": 0.1,
+      "development_macro_f1": 0.15705348619791404
+    },
+    {
+      "C": 1.0,
+      "development_macro_f1": 0.15704620688689708
+    },
+    {
+      "C": 10.0,
+      "development_macro_f1": 0.15723773298429544
+    }
+  ],
+  "prediction_sha256": "f78525c8fef0b78dcc777c596a86f102aaa20465b7b7f4a6b71fa567ce697135",
+  "classes": {
+    "accepted": {
+      "precision": 0.3484595397178916,
+      "recall": 0.9221512770137524,
+      "f1-score": 0.505792025862069,
+      "support": 8144.0
+    },
+    "compilation_failure": {
+      "precision": 0.3479304139172166,
+      "recall": 0.2126879354602127,
+      "f1-score": 0.26399635867091487,
+      "support": 2727.0
+    },
+    "incorrect_output": {
+      "precision": 0.30914826498422715,
+      "recall": 0.03467799009200283,
+      "f1-score": 0.062360801781737196,
+      "support": 5652.0
+    },
+    "memory_failure": {
+      "precision": 0.034482758620689655,
+      "recall": 0.001321003963011889,
+      "f1-score": 0.002544529262086514,
+      "support": 757.0
+    },
+    "runtime_failure": {
+      "precision": 0.125,
+      "recall": 0.000827357970215113,
+      "f1-score": 0.0016438356164383563,
+      "support": 3626.0
+    },
+    "timeout": {
+      "precision": 0.21374045801526717,
+      "recall": 0.008942829766847652,
+      "f1-score": 0.017167381974248927,
+      "support": 3131.0
+    },
+    "accuracy": 0.34604983983026166,
+    "macro avg": {
+      "precision": 0.2297935725425487,
+      "recall": 0.1967680657110071,
+      "f1-score": 0.14225082219458246,
+      "support": 24037.0
+    },
+    "weighted avg": {
+      "precision": 0.2780106313694419,
+      "recall": 0.34604983983026166,
+      "f1-score": 0.2185459670484932,
+      "support": 24037.0
+    }
+  },
+  "labels": [
+    "accepted",
+    "compilation_failure",
+    "incorrect_output",
+    "memory_failure",
+    "runtime_failure",
+    "timeout"
+  ],
+  "confusion_matrix": [
+    [
+      7510,
+      377,
+      210,
+      9,
+      5,
+      33
+    ],
+    [
+      2075,
+      580,
+      51,
+      4,
+      10,
+      7
+    ],
+    [
+      5147,
+      253,
+      196,
+      11,
+      3,
+      42
+    ],
+    [
+      688,
+      40,
+      15,
+      1,
+      0,
+      13
+    ],
+    [
+      3273,
+      269,
+      72,
+      1,
+      3,
+      8
+    ],
+    [
+      2859,
+      148,
+      90,
+      3,
+      3,
+      28
+    ]
+  ],
+  "warnings": []
+}

@@ -1,0 +1,122 @@
+"""Persistent project GPU worker: task completion never releases the allocation."""
+import fcntl
+import json
+import logging
+import os
+from pathlib import Path
+import platform
+import signal
+import subprocess
+import sys
+import time
+from datetime import datetime, timezone
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "scripts"))
+from master_research_audit import save_json, digest
+from RepairPrint_decoder_pilot import reserve_device
+
+BASE=ROOT/"artifacts/gpu_pool"
+LOG=logging.getLogger("RepairPrint_persistent_gpu")
+STOP=False
+CHILD=None
+
+
+def interrupted(signum, frame):
+    global STOP
+    STOP=True
+    if CHILD is not None and CHILD.poll() is None:
+        os.killpg(CHILD.pid,signal.SIGTERM)
+
+
+def registry_update(value):
+    with (BASE/"registry.lock").open("a+") as lock:
+        fcntl.flock(lock,fcntl.LOCK_EX)
+        path=BASE/"registry.json"
+        record=json.loads(path.read_text()) if path.exists() else {}
+        record.update(value)
+        save_json(path,record)
+
+
+def main():
+    global CHILD
+    for name in ("pending","done","failed","locks"):(BASE/name).mkdir(parents=True,exist_ok=True)
+    logs=ROOT/"logs/master_20261221";logs.mkdir(parents=True,exist_ok=True)
+    logging.basicConfig(level=logging.INFO,format="%(asctime)s %(levelname)s %(name)s pid=%(process)d %(message)s",
+        handlers=[logging.StreamHandler(sys.stdout),logging.FileHandler(logs/f"persistent_gpu_{os.getenv('PBS_JOBID','local')}.log")])
+    job=os.environ["PBS_JOBID"]
+    signal.signal(signal.SIGTERM,interrupted);signal.signal(signal.SIGINT,interrupted)
+    # Reserve continuation immediately; it has no allocated GPU while held.
+    result=subprocess.run(["qsub","-W",f"depend=afterany:{job}","-o",str(logs/f"worker_successor_{job}.out"),
+        "-e",str(logs/f"worker_successor_{job}.err"),str(ROOT/"run_on_astra/RepairPrint_gpu_worker.pbs")],capture_output=True,text=True,check=True)
+    successor=result.stdout.strip()
+    registry_update(dict(job_id=job,successor=successor,phase="initializing",host=platform.node(),started_utc=datetime.now(timezone.utc).isoformat()))
+    LOG.info("Persistent worker job=%s successor=%s python=%s cwd=%s",job,successor,sys.executable,ROOT)
+    uuid,device_lock=reserve_device()
+    import torch
+    if not torch.cuda.is_available() or torch.cuda.device_count()!=1:raise RuntimeError("Allocated one-device CUDA check failed")
+    check=torch.ones(1,device="cuda:0").sum().item()
+    if check!=1:raise RuntimeError("CUDA health check failed")
+    torch.cuda.empty_cache()
+    registry_update(dict(phase="idle",device_uuid=uuid,cuda_test=True,torch=torch.__version__,torch_cuda=torch.version.cuda))
+    started=time.monotonic()
+    while not STOP:
+        completion=ROOT/"artifacts/project.complete.json"
+        intentional=ROOT/"artifacts/gpu_reservations.stop"
+        # Only whole-project completion or explicit pool stop closes a healthy worker.
+        if completion.exists() or intentional.exists():
+            if completion.exists() and json.loads(completion.read_text()).get("status")!="Completed":
+                raise RuntimeError("Invalid whole-project completion marker")
+            subprocess.run(["qdel",successor],capture_output=True)
+            registry_update(dict(phase="stopped",reason="whole_project_complete" if completion.exists() else "explicit_pool_stop"))
+            LOG.info("RUN_STATUS=STOPPED whole-project completion or explicit stop");return
+        if time.monotonic()-started>94*3600:
+            registry_update(dict(phase="renewing",reason="near_walltime"))
+            LOG.info("RUN_STATUS=CONTINUED successor=%s",successor);return
+        registry_update(dict(heartbeat_utc=datetime.now(timezone.utc).isoformat(),phase="idle",task_id=None))
+        executed=False
+        for descriptor in sorted((BASE/"pending").glob("*.json")):
+            task_id=descriptor.stem
+            if (BASE/"done"/descriptor.name).exists() or (BASE/"failed"/descriptor.name).exists():continue
+            with (BASE/"locks"/f"{task_id}.lock").open("a+") as lock:
+                try:fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
+                except BlockingIOError:continue
+                spec=json.loads(descriptor.read_text())
+                dependencies=[Path(p) for p in spec.get("depends_on",[])]
+                if any(not p.is_file() for p in dependencies):continue
+                argv=spec.get("argv")
+                if not isinstance(argv,list) or not argv or not all(isinstance(x,str) for x in argv):
+                    save_json(BASE/"failed"/descriptor.name,dict(status="Failed",reason="invalid argv"));continue
+                env=os.environ.copy();env["CUDA_VISIBLE_DEVICES"]=uuid;env["REPAIRPRINT_GPU_LEASE_JOB"]=job
+                tick=time.monotonic()
+                registry_update(dict(phase="busy",task_id=task_id))
+                LOG.info("Task starting id=%s argv=%s",task_id,argv)
+                CHILD=subprocess.Popen(argv,cwd=spec.get("cwd",str(ROOT)),env=env,start_new_session=True)
+                while CHILD.poll() is None:
+                    registry_update(dict(phase="busy",task_id=task_id,heartbeat_utc=datetime.now(timezone.utc).isoformat()))
+                    time.sleep(5)
+                code=CHILD.returncode;CHILD=None
+                if STOP:
+                    LOG.info("Task interrupted; leave descriptor available for successor");break
+                marker=Path(spec["completion_marker"].format(job_id=job)) if spec.get("completion_marker") else None
+                valid=code==0 and marker is not None and marker.is_file()
+                if valid:
+                    data=json.loads(marker.read_text());valid=data.get("status")=="Completed"
+                record=dict(task_id=task_id,status="Completed" if valid else "Failed",exit_code=code,pbs_job_id=job,
+                    elapsed_seconds=time.monotonic()-tick,completed_utc=datetime.now(timezone.utc).isoformat(),
+                    marker=str(marker) if marker else None,marker_sha256=digest(marker) if valid else None)
+                save_json(BASE/("done" if valid else "failed")/descriptor.name,record)
+                LOG.info("Task ended id=%s status=%s; GPU remains reserved",task_id,record["status"])
+                executed=True
+                break
+        if not executed:time.sleep(5)
+    registry_update(dict(phase="interrupted",successor=successor))
+    LOG.info("RUN_STATUS=INTERRUPTED successor retained=%s",successor)
+    raise SystemExit(143)
+
+
+if __name__=="__main__":
+    try:main()
+    except BaseException:
+        LOG.exception("Worker exiting; investigate application/hardware status")
+        raise

@@ -1,0 +1,10 @@
+#!/bin/bash
+#PBS -N RepairPrint_worker
+#PBS -q gpuq
+#PBS -l select=1:ncpus=4:ngpus=1:mem=32gb
+#PBS -l walltime=96:00:00
+#PBS -l place=free
+set -euo pipefail
+cd /home/swaminathanj/research_artifacts/RepairPrint
+export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 TOKENIZERS_PARALLELISM=false PYTHONUNBUFFERED=1
+/home/swaminathanj/research_artifacts/NameSem/env/bin/python /home/swaminathanj/research_artifacts/RepairPrint/content/files/RepairPrint_gpu_worker.py

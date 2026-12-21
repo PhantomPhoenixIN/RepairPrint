@@ -1,0 +1,4 @@
+threshold,records,verified_edges,components,largest_component,original_components,short_sources_without_five_token_shingles
+0.8,256273,34722,3430,74202,3972,551
+0.9,256273,22227,3849,39895,3972,551
+0.95,256273,14820,3920,37947,3972,551

@@ -1,0 +1,26 @@
+{
+  "status": "Completed",
+  "stage": "pilot",
+  "queries": 9,
+  "candidates": 315,
+  "identity": "ce8cc97e38bddffe4470ae1cf9813221a76214eafaabe6f29e4f2de45dd3fddd",
+  "paths": [
+    "cache/master_20261221/prompt_content_v4/candidates/humanevalfix_Python_8.parquet",
+    "cache/master_20261221/prompt_content_v4/candidates/humanevalfix_Python_127.parquet",
+    "cache/master_20261221/prompt_content_v4/candidates/humanevalfix_Python_132.parquet",
+    "cache/master_20261221/prompt_content_v4/candidates/humanevalfix_Java_21.parquet",
+    "cache/master_20261221/prompt_content_v4/candidates/humanevalfix_Java_109.parquet",
+    "cache/master_20261221/prompt_content_v4/candidates/humanevalfix_Java_114.parquet",
+    "cache/master_20261221/prompt_content_v4/candidates/humanevalfix_CPP_114.parquet",
+    "cache/master_20261221/prompt_content_v4/candidates/humanevalfix_CPP_140.parquet",
+    "cache/master_20261221/prompt_content_v4/candidates/humanevalfix_CPP_144.parquet"
+  ],
+  "protocol_sha256": "3301a7c7eb8b77defcce6de3eb10d8828168a76e0c3f666bbd25370ca8906011",
+  "script_sha256": "f34cecd251ab277f2ab4d338c26a4158ee39fc7708a6ba03e6829f64010e3473",
+  "attempt_wall_seconds": 215.3046002984047,
+  "attempt_generated_tokens": 43373,
+  "peak_gpu_bytes": 3538317824,
+  "pbs_job_id": "93178.hn01",
+  "completed_utc": "2026-12-21T07:44:00.794692+00:00",
+  "pilot_reused_once": false
+}

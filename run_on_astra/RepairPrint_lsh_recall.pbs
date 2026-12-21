@@ -1,0 +1,15 @@
+#!/bin/bash
+#PBS -N RepairPrint_lsh_recall
+#PBS -q cpuq
+#PBS -l select=1:ncpus=1:mem=4gb
+#PBS -l walltime=04:00:00
+set -euo pipefail
+project_root=/home/swaminathanj/research_artifacts/RepairPrint
+cd "$project_root"
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONUNBUFFERED=1
+next_job="$(qsub -W "depend=afterany:${PBS_JOBID}" -o "$project_root/logs/master_20261221/lsh_recall_${PBS_JOBID}.out" -e "$project_root/logs/master_20261221/lsh_recall_${PBS_JOBID}.err" "$project_root/run_on_astra/RepairPrint_lsh_recall.pbs")"
+interrupted=0
+trap 'interrupted=1; exit 143' TERM INT
+finish() { task_exit=$?; if [ "$interrupted" -eq 1 ] || [ "$task_exit" -eq 143 ]; then :; else qdel "$next_job" || true; fi; exit "$task_exit"; }
+trap finish EXIT
+"$project_root/.venv/bin/python" "$project_root/scripts/RepairPrint_lsh_recall_followup.py"

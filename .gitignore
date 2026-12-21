@@ -17,6 +17,7 @@ results/*/predictions.parquet
 
 # Master revision: machine-local and large artifacts are represented by manifests.
 env/
+env-*/
 checkpoints/
 content/models/
 content/datasets/

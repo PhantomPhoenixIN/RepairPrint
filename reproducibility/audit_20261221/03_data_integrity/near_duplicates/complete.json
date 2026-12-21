@@ -1,0 +1,32 @@
+{
+  "status": "Completed",
+  "configuration": {
+    "extractor": "v4.0-java-float-type-correction",
+    "shingle_width": 5,
+    "signature_dimensions": 128,
+    "bands": 32,
+    "rows_per_band": 4,
+    "seed": 3407,
+    "thresholds": [
+      0.8,
+      0.9,
+      0.95
+    ],
+    "candidate_type": "affine minhash LSH over deterministic 32-bit token-tuple digests",
+    "verification": "exact Jaccard on actual five-token tuples; no hash-only edges",
+    "source_sha256": "4dc51ed8215492facf9f9d2bf0a5f0a4c20cd196eba2c79a8eed38a5629421ef",
+    "scope": "both entire processed cohorts; retain original components before adding verified edges",
+    "confirmation": "exploratory leakage diagnostic"
+  },
+  "records": 256273,
+  "verified_edges": 34722,
+  "wall_seconds": 741.0733899101615,
+  "parent_cpu_seconds": 178.327178,
+  "parent_peak_rss_kib": 2925716,
+  "child_accounting": "Separate worker CPU/memory not attributed; parent figures are not combined totals",
+  "gpu_hours": 0,
+  "generated_tokens": 0,
+  "pbs_job_id": "93184.hn01",
+  "completed_utc": "2026-12-21T07:38:35.258778+00:00",
+  "limitations": "LSH is approximate; all reported edges exact, absence of an edge is not proof of dissimilarity"
+}

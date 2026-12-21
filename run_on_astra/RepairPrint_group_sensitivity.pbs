@@ -1,0 +1,23 @@
+#!/bin/bash
+#PBS -N RepairPrint_group_sensitivity
+#PBS -q cpuq
+#PBS -l select=1:ncpus=2:mem=24gb
+#PBS -l walltime=96:00:00
+#PBS -l place=free
+set -euo pipefail
+project_root=/home/swaminathanj/research_artifacts/RepairPrint
+cd "$project_root"
+export PYTHONPATH="$project_root/src" OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 NUMEXPR_NUM_THREADS=2 PYTHONUNBUFFERED=1
+next_job="$(qsub -v "RP_PROBE_COHORT=$RP_PROBE_COHORT,RP_GROUP_THRESHOLD=$RP_GROUP_THRESHOLD" -W "depend=afterany:${PBS_JOBID}" \
+ -o "$project_root/logs/master_20261221/group_${RP_PROBE_COHORT}_${RP_GROUP_THRESHOLD}_${PBS_JOBID}.out" \
+ -e "$project_root/logs/master_20261221/group_${RP_PROBE_COHORT}_${RP_GROUP_THRESHOLD}_${PBS_JOBID}.err" "$project_root/run_on_astra/RepairPrint_group_sensitivity.pbs")"
+printf '%s\n' "$next_job" > "$project_root/artifacts/group_${RP_PROBE_COHORT}_${RP_GROUP_THRESHOLD}_successor_${PBS_JOBID}.txt"
+interrupted=0
+trap 'interrupted=1; exit 143' TERM INT
+finish() { task_exit=$?; if [ "$interrupted" -eq 1 ] || [ "$task_exit" -eq 143 ]; then :; else qdel "$next_job" || true; fi; exit "$task_exit"; }
+trap finish EXIT
+if [ "$RP_GROUP_THRESHOLD" = '0.90' ]; then
+ "$project_root/.venv/bin/python" "$project_root/scripts/RepairPrint_controlled_sensitivity.py" --cohort "$RP_PROBE_COHORT" --threshold "$RP_GROUP_THRESHOLD"
+else
+ "$project_root/.venv/bin/python" "$project_root/scripts/RepairPrint_controlled_sensitivity.py" --cohort "$RP_PROBE_COHORT" --threshold "$RP_GROUP_THRESHOLD" --methods normalized45,token_tfidf,qwen_decoder
+fi

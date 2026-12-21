@@ -1,0 +1,36 @@
+{
+  "cohort": "public",
+  "subset": "all",
+  "threshold": "0.90",
+  "methods": [
+    "prior",
+    "surface",
+    "language",
+    "validity",
+    "missingness",
+    "normalized45",
+    "normalized70",
+    "token_tfidf",
+    "char_tfidf",
+    "raw_ast",
+    "qwen_decoder"
+  ],
+  "seeds": [
+    42,
+    123,
+    2026,
+    3407,
+    7777
+  ],
+  "C_trials": [
+    0.01,
+    0.1,
+    1.0,
+    10.0
+  ],
+  "learner": "logistic regression max_iter600; equal four-C grouped-development budget",
+  "extractor": "v4.0-java-float-type-correction",
+  "selection": "macro-F1 on grouped inner development; ties favor first trial",
+  "source_sha256": "87c6462bc36e407ff84ff43c9fe34f6e8c1070b28736c8a84d48dff4389a8f11",
+  "analysis": "exploratory LSH-augmented grouped sensitivity; thresholds fixed before results; approximate candidate recall limitation"
+}

@@ -1,0 +1,22 @@
+{
+  "sample_id": "humanevalfix/Java/98",
+  "language": "java",
+  "task_sha256": "ad3ea2411281809abc7d18a45fe3b7cb6596183aa07089996d59f95d7d435fe1",
+  "fixed_result": "passed",
+  "buggy_result": "test_failure",
+  "eligible": true,
+  "runtime": {
+    "version": "sandbox-v2-readonly-java-policy-bindings",
+    "jdk": "/usr/lib/jvm/java-11-openjdk-11.0.25.0.9-2.el8.x86_64",
+    "policy_files": [
+      {
+        "destination": "/etc/java/java-11-openjdk/java-11-openjdk-11.0.25.0.9-2.el8.x86_64/conf/security/java.security",
+        "sha256": "898182b5708f509d8d73b6b39a2606f1a10994aef57e585c4172d6828730ee22"
+      },
+      {
+        "destination": "/etc/crypto-policies/back-ends/java.config",
+        "sha256": "88909076899834087ed25a88544e0fb0464becac536c38713dfdea2539d83ec1"
+      }
+    ]
+  }
+}

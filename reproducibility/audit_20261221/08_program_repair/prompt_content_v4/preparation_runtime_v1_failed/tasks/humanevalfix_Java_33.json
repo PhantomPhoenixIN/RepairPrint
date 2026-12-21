@@ -1,0 +1,8 @@
+{
+  "sample_id": "humanevalfix/Java/33",
+  "language": "java",
+  "task_sha256": "b2c5e07cd10c4487a3cbc416861d16fddca71eac0ba6636411e6d4a6f00cdfa4",
+  "fixed_result": "compile_failure",
+  "buggy_result": "compile_failure",
+  "eligible": false
+}

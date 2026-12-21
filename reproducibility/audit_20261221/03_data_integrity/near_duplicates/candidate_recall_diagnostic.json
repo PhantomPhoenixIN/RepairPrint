@@ -1,0 +1,7 @@
+{
+  "real_sources": 200,
+  "exact_positive_pairs": 0,
+  "candidate_positive_pairs": 0,
+  "recall": null,
+  "limitation": "Small random-source closed subset; does not prove exhaustive candidate recall"
+}
