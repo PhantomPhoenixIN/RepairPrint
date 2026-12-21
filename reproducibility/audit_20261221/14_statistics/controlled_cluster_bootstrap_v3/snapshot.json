@@ -1,7 +1,7 @@
 {
   "status": "Completed",
   "scope": "Available completed contrasts only; not entire statistical agenda",
-  "contrasts": 123,
+  "contrasts": 125,
   "configuration": {
     "source_sha256": "b00e849402f2b3422e56a66a31fdb4d86424a14162fedd16823395e46029830f",
     "draws": 10000,
@@ -28,5 +28,5 @@
     "analysis": "Exploratory; outcomes partly observed before this analysis specification",
     "caveat": "Bootstrap coverage is approximate; no p-value or confirmatory claim; settings and overlapping partitions must not be searched for significance"
   },
-  "updated_utc": "2026-12-21T11:47:52.340733+00:00"
+  "updated_utc": "2026-12-21T12:17:56.159494+00:00"
 }
