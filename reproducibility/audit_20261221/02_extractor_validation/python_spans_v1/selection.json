@@ -1,0 +1,4550 @@
+{
+  "inputs": {
+    "public": "5ecab0dda744f412a38ee636850e654ce3a3d1957e7ff14bdf5fe3e011f17121",
+    "codenet": "4f552009e48644bd09c59de1d220d97ae8c4b1898125d9fd0abac3f27499f025"
+  },
+  "exclusion_manifests": [
+    {
+      "path": "annotation/extractor_v2/sample_manifest.csv",
+      "sha256": "da7fab4f4f556008790010cb4d557a71e32728f8bea1a932741ef36d91ebe92d"
+    },
+    {
+      "path": "results/revision_v2/automated_extractor_audit/python_ast_comparison.csv",
+      "sha256": "f36378b4daeb595e02c652b2020a870176d4768025f9406af05a4db16f6c7328"
+    },
+    {
+      "path": "results/revision_v3/independent_python_ast/comparisons.csv",
+      "sha256": "5b7ee4d50839538634151d1c59f238414f80f3b0497cb9df16176978bc316c17"
+    },
+    {
+      "path": "results/revision_v3/independent_python_ast/skipped.csv",
+      "sha256": "4ad12dcb6290dae1e39d2ab3c482933fea656bb48b48d959d3425eaaee7aa3c9"
+    },
+    {
+      "path": "results/revision_v3/independent_python_ast_confirmation/comparisons.csv",
+      "sha256": "ec02b816eaf617c83c62d29046a81c13951c740e94855139ec43b5154c1ee962"
+    },
+    {
+      "path": "results/revision_v3/independent_python_ast_confirmation/skipped.csv",
+      "sha256": "61715dcd1617fae40eda5ddca253e4d4f14990aed6e6918ff54c7328f06a758c"
+    },
+    {
+      "path": "results/revision_v3/independent_python_ast_final_holdout/comparisons.csv",
+      "sha256": "6d94f2af17c158993c1b2b8144f297473ded5970b101c59e784749cddff6519f"
+    },
+    {
+      "path": "results/revision_v3/independent_python_ast_final_holdout/skipped.csv",
+      "sha256": "496933166e01f6d01e1aeb287973eb50f45322205084b31ac8b006ca38c71a1b"
+    },
+    {
+      "path": "results/revision_v3/independent_python_ast_post_fix_holdout/comparisons.csv",
+      "sha256": "7225b98eeef8f6b724f2efa88e256da784e149cce80da05f2c0b54f57e95ed88"
+    },
+    {
+      "path": "results/revision_v3/independent_python_ast_post_fix_holdout/skipped.csv",
+      "sha256": "c9a394fc7f0334cfc5f11be19a0b1b2e2ea34b93811efc48ab9908d3d991c400"
+    }
+  ],
+  "selected": [
+    {
+      "sample_id": "codenet/s926446228",
+      "split_group_id": "codenet:p00018",
+      "source_sha256": "271d08f022245b32cbc04d141ce1641180a4ce40a126728a5bfb18ae13ef3502"
+    },
+    {
+      "sample_id": "debugbench/3183",
+      "split_group_id": "leetcode:valid-arrangement-of-pairs",
+      "source_sha256": "2b9a6edfcfcf32546b463b933fa5b5cff9598da2918ea6ac1567fc92ff8e4d11"
+    },
+    {
+      "sample_id": "llmbugfix/D6610",
+      "split_group_id": "codenet:p00251",
+      "source_sha256": "ac0dbb9a365a8e8df8dbd9a5309ad2d029f05be4142671791f3c31d56c0ae4f2"
+    },
+    {
+      "sample_id": "llmbugfix/Q36170",
+      "split_group_id": "codenet:p02696",
+      "source_sha256": "e3315d9da20d4d02168f6e3f0747567777e3581f57d7065bffe2ef0804e9912b"
+    },
+    {
+      "sample_id": "llmbugfix/Q37492",
+      "split_group_id": "codenet:p02744",
+      "source_sha256": "dd9e02b5b616436700cb9c92e5c71eea344588f3e62e999f06d49243bd398f60"
+    },
+    {
+      "sample_id": "codenet/s060796466",
+      "split_group_id": "codenet:p00687",
+      "source_sha256": "064fdb9c4b6d635a0174749aad9a0e03f0d8753a4be72035b4bd40e9a41dcd42"
+    },
+    {
+      "sample_id": "codenet/s058628221",
+      "split_group_id": "codenet:p00794",
+      "source_sha256": "141b957a25a25366c2d6ebb8f0715e8c0f03512bbfd591bf6ff6373faa46a8db"
+    },
+    {
+      "sample_id": "codenet/s367196427",
+      "split_group_id": "codenet:p03726",
+      "source_sha256": "fe893b6bddf6ee82d4710f0ac8cefb007a89f20b1f3fcdd97b51159bb1d638ab"
+    },
+    {
+      "sample_id": "llmbugfix/Q62594",
+      "split_group_id": "codenet:p03691",
+      "source_sha256": "8bbf1075b2d466401129bd2a73dd1fb675b5f0f69634a946c693cd9ac33a380d"
+    },
+    {
+      "sample_id": "codenet/s102731662",
+      "split_group_id": "codenet:p02175",
+      "source_sha256": "0f63cd23aa85898d4faec89f7a0c0c35ad4c9154eefcde7434eeb07cf4ddef86"
+    },
+    {
+      "sample_id": "codenet/s719308701",
+      "split_group_id": "codenet:p03244",
+      "source_sha256": "e0cd9e74cd2f382c00fcce41518af11f79538525d80fc3db79b03951269385a5"
+    },
+    {
+      "sample_id": "llmbugfix/D1709",
+      "split_group_id": "codenet:p00059",
+      "source_sha256": "2c3a38f4536041dc56443c757f6cad980acfce2adf831ee615c4a54e65bb5318"
+    },
+    {
+      "sample_id": "llmbugfix/Q37050",
+      "split_group_id": "codenet:p02726",
+      "source_sha256": "b7a43071cde36c8bf617ba9f16cd9a587c7a584381e7476a00882f015cf2d65d"
+    },
+    {
+      "sample_id": "llmbugfix/Q2161",
+      "split_group_id": "codenet:p00075",
+      "source_sha256": "82fce3886b52541610fa5dbc097669faccf84b2fccf2eff5345e1487c6173d02"
+    },
+    {
+      "sample_id": "codenet/s485008599",
+      "split_group_id": "codenet:p01008",
+      "source_sha256": "a8f15545e71044be103a98c9670fb09d71b15b8e5cc19ff87bd7c2fb8de4a8ba"
+    },
+    {
+      "sample_id": "llmbugfix/Q34523",
+      "split_group_id": "codenet:p02632",
+      "source_sha256": "8a8d827989ea56002610cf305724c8460f9f68a2c32b84e1ab294a4e5419f5d1"
+    },
+    {
+      "sample_id": "llmbugfix/D7298",
+      "split_group_id": "codenet:p00283",
+      "source_sha256": "0875179fc2ff64be2ca8baa74d9e7c82adde4cd35ac4f2145bf4baeec47cf10a"
+    },
+    {
+      "sample_id": "codenet/s406888639",
+      "split_group_id": "codenet:p01932",
+      "source_sha256": "ac9e858cfe76891084d7bd0aaca0a989be5cd97733df937fe557a21d94757bf9"
+    },
+    {
+      "sample_id": "codenet/s121366025",
+      "split_group_id": "codenet:p03354",
+      "source_sha256": "a89ff740c9e82444b9b22abc491ea58a8f10059e56c2152cd218ecf7443904eb"
+    },
+    {
+      "sample_id": "llmbugfix/Q26901",
+      "split_group_id": "codenet:p02240",
+      "source_sha256": "a7dd3001d994aa30933e3fe59bd779b9459635c0d217b46f3f68d213f8b9000e"
+    },
+    {
+      "sample_id": "llmbugfix/D51847",
+      "split_group_id": "codenet:p03317",
+      "source_sha256": "8746dce23207fd78b0f224d05ad8ad6fef748e089259f4be547c5376eb513390"
+    },
+    {
+      "sample_id": "codenet/s417968854",
+      "split_group_id": "codenet:p03087",
+      "source_sha256": "6370109101082086ffe0be30b9a4a53912099798753a19528e74d29b4dc2d07d"
+    },
+    {
+      "sample_id": "codenet/s158588608",
+      "split_group_id": "codenet:p00217",
+      "source_sha256": "892b8ac5f4cad1774e77fb24f47aea067cf0c8d5b55159cfad8800a6f2e5f90f"
+    },
+    {
+      "sample_id": "llmbugfix/D66005",
+      "split_group_id": "codenet:p03890",
+      "source_sha256": "98e3cb7269245b63ff425c5d1b3d306f05de8c25317e16ea0240d89547c0acfc"
+    },
+    {
+      "sample_id": "codenet/s227291516",
+      "split_group_id": "codenet:p00713",
+      "source_sha256": "3145008153a6d2942ff326248250569495490407497a61f9c3cc2d66a0382ca3"
+    },
+    {
+      "sample_id": "codenet/s069690666",
+      "split_group_id": "codenet:p03055",
+      "source_sha256": "bc81f3a5f5711b79d091ed44ff6e545de170f8f7ef194a62ca01a2cb03b36dbe"
+    },
+    {
+      "sample_id": "llmbugfix/D38872",
+      "split_group_id": "codenet:p02813",
+      "source_sha256": "1d95731c91c375f20c727140f3b2a48fa2e63cf728c7182add4e973ce3c5d562"
+    },
+    {
+      "sample_id": "llmbugfix/D45795",
+      "split_group_id": "codenet:p01550",
+      "source_sha256": "477290d9df3534933a6fa1cec74ca8214fabb48264713749d099b625274d5aab"
+    },
+    {
+      "sample_id": "llmbugfix/D57036",
+      "split_group_id": "codenet:p03525",
+      "source_sha256": "be8081528643eb5e5248c80305c8bd25952aed46ed5439041c34da732ee4d5ff"
+    },
+    {
+      "sample_id": "llmbugfix/D38532",
+      "split_group_id": "codenet:p02799",
+      "source_sha256": "1433606ea424e4caa08705f6147c9c382b46c15435f17274c6be0ee2621caaa5"
+    },
+    {
+      "sample_id": "llmbugfix/D4014",
+      "split_group_id": "codenet:p00143",
+      "source_sha256": "6d1adc8f38df931afaf2fd07ef71e90995d74ef15572c357a292453ff1f91aa5"
+    },
+    {
+      "sample_id": "codenet/s453354870",
+      "split_group_id": "codenet:p01289",
+      "source_sha256": "2dc0477a27e1c75c0c70760f0b5e9663010956b6dee9ae604237a3b5834e1fd9"
+    },
+    {
+      "sample_id": "codenet/s233959052",
+      "split_group_id": "codenet:p03655",
+      "source_sha256": "83169d641e02c1d9ebae916fffbac387c4a7b4ffe89f1583dd64277c657e519d"
+    },
+    {
+      "sample_id": "llmbugfix/D21859",
+      "split_group_id": "codenet:p01425",
+      "source_sha256": "ca75662408e78b3367d4431370d9693d5b0cad287d2ea0e331c3245b20b3b416"
+    },
+    {
+      "sample_id": "codenet/s899066075",
+      "split_group_id": "codenet:p03910",
+      "source_sha256": "b1fbba773979a23ddc234b8dc04cbfbd8369f40572375c06e090a0539198be34"
+    },
+    {
+      "sample_id": "llmbugfix/Q58040",
+      "split_group_id": "codenet:p03509",
+      "source_sha256": "fa45967bda65900e5304a550795c9e4df86311db5931886273cfe9ba6ce45f50"
+    },
+    {
+      "sample_id": "llmbugfix/Q4905",
+      "split_group_id": "codenet:p00178",
+      "source_sha256": "e3804b5330e9015a12c313b5833b67bea6886a47e454d8c4242fa8d19752510c"
+    },
+    {
+      "sample_id": "llmbugfix/Q33134",
+      "split_group_id": "codenet:p02583",
+      "source_sha256": "5d8def55e3dcd69121cbd73c016e88dc50ca34c192b89128f44bf77b514e58b0"
+    },
+    {
+      "sample_id": "codenet/s142245957",
+      "split_group_id": "codenet:p03413",
+      "source_sha256": "c9c923098cd0471ffd4783a9abfdfafe4793078e302a24440c33e611176fd846"
+    },
+    {
+      "sample_id": "llmbugfix/Q27227",
+      "split_group_id": "codenet:p02259",
+      "source_sha256": "9ba67abe9df49edf39962a79e0a8774f8ca81c273727c9c2d45bc6620d54864b"
+    },
+    {
+      "sample_id": "llmbugfix/Q41136",
+      "split_group_id": "codenet:p02879",
+      "source_sha256": "3cd252b0a59691e9a6953b0f56c9096e63a688ad4a95b15f43ea13e40014445d"
+    },
+    {
+      "sample_id": "llmbugfix/D29785",
+      "split_group_id": "codenet:p02392",
+      "source_sha256": "7cb6c240fa29ea613c778cce721a8a7c30197b05cfe6efbe219af7784728d340"
+    },
+    {
+      "sample_id": "llmbugfix/D38817",
+      "split_group_id": "codenet:p02811",
+      "source_sha256": "906ecc9c340b63223a629c945306c7b8728d6cecb07fa06f6d9bde693a813cb7"
+    },
+    {
+      "sample_id": "llmbugfix/D31464",
+      "split_group_id": "codenet:p02470",
+      "source_sha256": "d28ec6a5cb8f78c1dc420dad2fc4cdf01170e0f866b00a64479a298c44d6927a"
+    },
+    {
+      "sample_id": "codenet/s050475424",
+      "split_group_id": "codenet:p01286",
+      "source_sha256": "4ea8ebd328a231e36c93dd43c89765fcce8dbc779d5f845a8c0ceaa5af418323"
+    },
+    {
+      "sample_id": "codenet/s367418255",
+      "split_group_id": "codenet:p03038",
+      "source_sha256": "8dd9218d27a1564d7a4d276cc783f66158c07da7df22844c2410d2a562984897"
+    },
+    {
+      "sample_id": "llmbugfix/Q56002",
+      "split_group_id": "codenet:p03434",
+      "source_sha256": "13fb05a662de40d083c81368c72b447e33771715b9e01eef011c91b75f5a4534"
+    },
+    {
+      "sample_id": "llmbugfix/Q12452",
+      "split_group_id": "codenet:p00593",
+      "source_sha256": "31d11bc79c51e7f4da749d8855d918d2277fab5128c61b93d498a9a86793798e"
+    },
+    {
+      "sample_id": "codenet/s427867781",
+      "split_group_id": "codenet:p02703",
+      "source_sha256": "5028a9eae707ebdea9dfa8f81716916de07dafec04a49fea2ca89ed878a1ab3d"
+    },
+    {
+      "sample_id": "codenet/s863543826",
+      "split_group_id": "codenet:p01942",
+      "source_sha256": "313c751ffa82a8d175f1e2a5f3f20cc728d378c6ff09ef37262eb1ff9d6c2af8"
+    },
+    {
+      "sample_id": "llmbugfix/Q59908",
+      "split_group_id": "codenet:p03584",
+      "source_sha256": "175a9e1cbfdbca51c44ab9be283be0ead02ab02deea3d0a76fb5661e843eadbd"
+    },
+    {
+      "sample_id": "llmbugfix/D29817",
+      "split_group_id": "codenet:p02393",
+      "source_sha256": "8c504c5982c734419e7e04aa6448b647b08fc20c443ce8f6afa2724cd28d7989"
+    },
+    {
+      "sample_id": "codenet/s563543968",
+      "split_group_id": "codenet:p02766",
+      "source_sha256": "610f7adf917f80eca7bdbeb6e2958c7a2a4daefa62de82fea2cde56e182f389a"
+    },
+    {
+      "sample_id": "llmbugfix/D27573",
+      "split_group_id": "codenet:p02287",
+      "source_sha256": "cc926a3ac053efc7b37770a68f07eb249bed2108f83e98a8e43f949ef4231fd9"
+    },
+    {
+      "sample_id": "llmbugfix/Q47404",
+      "split_group_id": "codenet:p03111",
+      "source_sha256": "7086fc9c825ec59e81190aabfa71f519409b38b97a689c156d4af4955afc70f5"
+    },
+    {
+      "sample_id": "llmbugfix/Q39233",
+      "split_group_id": "codenet:p02806",
+      "source_sha256": "a36de06449384bbc3fb87f85476bfb1faa3daaa3df9a8561ee0738385c70e59d"
+    },
+    {
+      "sample_id": "llmbugfix/Q44653",
+      "split_group_id": "codenet:p03010",
+      "source_sha256": "3107d5617e110c29738bc30445984ef29d20817b098d1ccb9a84b5fb858af844"
+    },
+    {
+      "sample_id": "llmbugfix/Q35784",
+      "split_group_id": "codenet:p02683",
+      "source_sha256": "9c1e516da4bd660ff4df0e52342f1a61b5d485a49c41528631d8f622467a8962"
+    },
+    {
+      "sample_id": "debugbench/4106",
+      "split_group_id": "leetcode:check-if-two-string-arrays-are-equivalent",
+      "source_sha256": "31dab34e46630e9ddcd50ebf3bbed7cb1415a1f1ad08bac852392359c1d81564"
+    },
+    {
+      "sample_id": "llmbugfix/D31756",
+      "split_group_id": "codenet:p02546",
+      "source_sha256": "ad8b462fa5d4189e30716e502d17b5b6e481ee674bf9a0de4d41664835ef12a2"
+    },
+    {
+      "sample_id": "codenet/s507841329",
+      "split_group_id": "codenet:p03765",
+      "source_sha256": "bf64bf8fe3b664a3fd918a82c4eadb4fae3e08593fae534f86342d837bd83687"
+    },
+    {
+      "sample_id": "llmbugfix/D57198",
+      "split_group_id": "codenet:p03524",
+      "source_sha256": "fc6c105e7cb1921c9a8e0009c3c8ff317906ea8dd59df52cd2f5c18739077bad"
+    },
+    {
+      "sample_id": "llmbugfix/Q41163",
+      "split_group_id": "codenet:p02880",
+      "source_sha256": "dbadea2dd2a6a3468a6d94c4b9b2df43889368664030ecd52ff1752277220755"
+    },
+    {
+      "sample_id": "llmbugfix/Q41004",
+      "split_group_id": "codenet:p02873",
+      "source_sha256": "9e773f3ecc33a7b8179eace0010b1c2c52986a7c4da5b1e346383e027e68fbad"
+    },
+    {
+      "sample_id": "llmbugfix/D27629",
+      "split_group_id": "codenet:p02289",
+      "source_sha256": "1c94b26059a71d77dd76d6dc63c62874c3bc03f902894c4d59c6b514d8a8587f"
+    },
+    {
+      "sample_id": "llmbugfix/Q46592",
+      "split_group_id": "codenet:p03080",
+      "source_sha256": "08acd03d550e188240f2caefc7298a8ab40103922b73a1496d6611dbec00885e"
+    },
+    {
+      "sample_id": "llmbugfix/Q64169",
+      "split_group_id": "codenet:p03754",
+      "source_sha256": "80ffd91095d4ba7b16291e0fec73e158d60578397a6c0f0ffe759f5ec0416305"
+    },
+    {
+      "sample_id": "llmbugfix/Q36868",
+      "split_group_id": "codenet:p02720",
+      "source_sha256": "4076f4a8c8d82ad4badc6bbbed22eb1d4fb6bd3ea4fb21bbe59459f304c20439"
+    },
+    {
+      "sample_id": "llmbugfix/Q52381",
+      "split_group_id": "codenet:p03300",
+      "source_sha256": "35b732a8e135aeed687cc97635bb0d5ec3b6f9e13dcfab0a4c3e01bc0e1617c9"
+    },
+    {
+      "sample_id": "codenet/s325113757",
+      "split_group_id": "codenet:p00378",
+      "source_sha256": "b9363cd24caacd010cefe8c5c95e5313fadd9a1d5f67091dc3d268de99e3372f"
+    },
+    {
+      "sample_id": "llmbugfix/D52223",
+      "split_group_id": "codenet:p03333",
+      "source_sha256": "cca16134f88a1d5ce610ce70e1f919c30882bbb0d9acbef6927ffde167e8e0b7"
+    },
+    {
+      "sample_id": "codenet/s811268252",
+      "split_group_id": "codenet:p00045",
+      "source_sha256": "e1875cdaaaeabf456523309c128cbbbacd49e857faa0456210bd2732d5a080f6"
+    },
+    {
+      "sample_id": "codenet/s819383985",
+      "split_group_id": "codenet:p02280",
+      "source_sha256": "0b2c30eccf6791ee99b415b11a2be59af1e7ac1efacac75a7ccf2dd463da2c46"
+    },
+    {
+      "sample_id": "llmbugfix/D56448",
+      "split_group_id": "codenet:p03496",
+      "source_sha256": "b7837c048e19b0f0d5e3aea858d68c074da96c0737a5642ccbf30861948f36eb"
+    },
+    {
+      "sample_id": "llmbugfix/D53719",
+      "split_group_id": "codenet:p03388",
+      "source_sha256": "30cea5855fefbd3b451bbbb2a6ca06753f09e1e47b29be8b170774218d569be4"
+    },
+    {
+      "sample_id": "llmbugfix/D32597",
+      "split_group_id": "codenet:p02577",
+      "source_sha256": "567ad7248ab7775a927b77cd955d152a629d21f37cc4431fd1de0a3fdfd0cc6e"
+    },
+    {
+      "sample_id": "llmbugfix/Q36959",
+      "split_group_id": "codenet:p02723",
+      "source_sha256": "fbd1f1755a06a3d5e53f0d2edc79bcafacbd4fb020bd7801849ec701a0e2dda2"
+    },
+    {
+      "sample_id": "codenet/s408145004",
+      "split_group_id": "codenet:p01770",
+      "source_sha256": "aae0663c38caecee6b22f22e708fe91cbde9872a34d4f57793fc9a744eb511da"
+    },
+    {
+      "sample_id": "codenet/s634967680",
+      "split_group_id": "codenet:p02328",
+      "source_sha256": "ffce2263ed15f9836dc0ebd620cfc73aafa4a0df6716f29bc57749d85eac4e72"
+    },
+    {
+      "sample_id": "llmbugfix/D55546",
+      "split_group_id": "codenet:p03463",
+      "source_sha256": "0084606ec4d61f95d13de4f764e089f7ae4194f67c9b0d48e3f159b3ac95d185"
+    },
+    {
+      "sample_id": "llmbugfix/Q26294",
+      "split_group_id": "codenet:p00711",
+      "source_sha256": "5e532160cd62cc92eed898c0eb0067eaded78681fc41eede361dae6979331784"
+    },
+    {
+      "sample_id": "llmbugfix/Q5945",
+      "split_group_id": "codenet:p00220",
+      "source_sha256": "4edf7b881650a6aa5ead211d1772c5943324746ea9b194443692a82201fcb104"
+    },
+    {
+      "sample_id": "codenet/s160405897",
+      "split_group_id": "codenet:p02700",
+      "source_sha256": "ac84cdecddd60a771a2871629b297a2a24b7f8259094ec4099631b68ecae3280"
+    },
+    {
+      "sample_id": "llmbugfix/Q29627",
+      "split_group_id": "codenet:p00206",
+      "source_sha256": "5dd039c3c2a28ca408f4ed2cab842db4f20c569516f14267017e28ee04698ea2"
+    },
+    {
+      "sample_id": "llmbugfix/D46478",
+      "split_group_id": "codenet:p03109",
+      "source_sha256": "cb515b8faabf95636588e1f9a547c8fb42481bd16ff2536d6d70ff53bb121ce5"
+    },
+    {
+      "sample_id": "llmbugfix/D18236",
+      "split_group_id": "codenet:p01125",
+      "source_sha256": "6a3d74ea79a7ba503fe40e59f7e339c0fb6fff5857a1c5124d21191b4054e9e9"
+    },
+    {
+      "sample_id": "codenet/s282513215",
+      "split_group_id": "codenet:p02926",
+      "source_sha256": "ebcf31aed2372285e19045002205d8a0c5d1a3f639d7c4d8620d58235dddf670"
+    },
+    {
+      "sample_id": "llmbugfix/D16350",
+      "split_group_id": "codenet:p00848",
+      "source_sha256": "2700cb50b79e950942d2d605f3c674e77bb40bba6c99e50926c67d0681a16c2a"
+    },
+    {
+      "sample_id": "llmbugfix/D63135",
+      "split_group_id": "codenet:p03773",
+      "source_sha256": "0fffe5e0d46aefa0c06a10725841c3f99362851fff7ccb4b7aabe5f4c9bcc25f"
+    },
+    {
+      "sample_id": "llmbugfix/Q48577",
+      "split_group_id": "codenet:p03160",
+      "source_sha256": "5c9758b2cf1ae83fb6dfc95d5a5d91c20cd77ba84821c1d4e39741aeeebeb8cb"
+    },
+    {
+      "sample_id": "codenet/s163445657",
+      "split_group_id": "codenet:p02943",
+      "source_sha256": "d5526298b5e095e81dfae867d90ec41270939ee9985501a8b2030d16a6e1faf9"
+    },
+    {
+      "sample_id": "llmbugfix/Q3085",
+      "split_group_id": "codenet:p00107",
+      "source_sha256": "bbb1c23de8d85c3b7ddbd9a1ebbe4a097319d46e951d95336d23648b65ba57d4"
+    },
+    {
+      "sample_id": "codenet/s458921199",
+      "split_group_id": "codenet:p03678",
+      "source_sha256": "3405f9be8b073560381f7fdee6dbee2e0950e3b05cf59c87954bb4b278ac9499"
+    },
+    {
+      "sample_id": "codenet/s517698760",
+      "split_group_id": "codenet:p03930",
+      "source_sha256": "a1affeac3c4ccc44ec70498f0df754d3a479db9df7932c084afda4bd0599088f"
+    },
+    {
+      "sample_id": "codenet/s888529284",
+      "split_group_id": "codenet:p03838",
+      "source_sha256": "c6b01aed7dfa63fa96beb4625ef09022fdc01ffb483b8d60a7a498fffc61793e"
+    },
+    {
+      "sample_id": "llmbugfix/D56332",
+      "split_group_id": "codenet:p03492",
+      "source_sha256": "62c833f68427693bb620a544a5f2d667080e66816a6aac73333376f07ffa2708"
+    },
+    {
+      "sample_id": "llmbugfix/D29725",
+      "split_group_id": "codenet:p00706",
+      "source_sha256": "2bd027fc4b80e3b4ad11d095c4f960e3f6f3e08e38c8db6870c4eb1aaa4440a4"
+    },
+    {
+      "sample_id": "llmbugfix/D30621",
+      "split_group_id": "codenet:p02421",
+      "source_sha256": "24e8f264177ba8612e6cedf6cc402d8bfd6e67ecda828f692558b4c0f4aef750"
+    },
+    {
+      "sample_id": "llmbugfix/Q17986",
+      "split_group_id": "codenet:p01048",
+      "source_sha256": "42cab0d9f5eb12d98fab60a2be8bd4c80cd7db62952667d6b2bdea655c1fb960"
+    },
+    {
+      "sample_id": "llmbugfix/Q12671",
+      "split_group_id": "codenet:p00112",
+      "source_sha256": "7f8844d2e5bd2667106b7ce5953c91b5f8af081bdf050a059bb4371b9c521167"
+    },
+    {
+      "sample_id": "codenet/s016762729",
+      "split_group_id": "codenet:p02573",
+      "source_sha256": "749817782dc923b0690c657e9546c9acd868354513163b51f2975c2789daba5d"
+    },
+    {
+      "sample_id": "llmbugfix/Q55201",
+      "split_group_id": "codenet:p03402",
+      "source_sha256": "e1e2c49460e558fec3888432d7985723fe1028353062ec68ad0441910fd5c21e"
+    },
+    {
+      "sample_id": "codenet/s827323835",
+      "split_group_id": "codenet:p00538",
+      "source_sha256": "56e6baf3d3ddc070b4ff228c3ec2ced1034aa5dcfe3d17cc05ec7d939e8246f2"
+    },
+    {
+      "sample_id": "codenet/s237810431",
+      "split_group_id": "codenet:p03488",
+      "source_sha256": "efefa6d70e08fa6a5cf1457c50792b6e2329bf88fcc86738308e57e2afccbf04"
+    },
+    {
+      "sample_id": "llmbugfix/Q56401",
+      "split_group_id": "codenet:p03267",
+      "source_sha256": "14fd7562e714266fb8f40aef4f18478d688551d274da8285a4d7982d622d6540"
+    },
+    {
+      "sample_id": "llmbugfix/Q55827",
+      "split_group_id": "codenet:p03427",
+      "source_sha256": "93095925bad78af52e78ccdf9c8197f77255cc832f7f912f67dcf0f81f295f40"
+    },
+    {
+      "sample_id": "llmbugfix/Q14615",
+      "split_group_id": "codenet:p00712",
+      "source_sha256": "a76e3a4f289750bae7790193296f31f43f8cd8ce21d58916bcb85999f9b0dd34"
+    },
+    {
+      "sample_id": "llmbugfix/Q64234",
+      "split_group_id": "codenet:p03759",
+      "source_sha256": "97ffe0d17ea73206bcc9f0ba0f600dd24e140d5a7eef929a9cd846255094fbe7"
+    },
+    {
+      "sample_id": "llmbugfix/D40183",
+      "split_group_id": "codenet:p02863",
+      "source_sha256": "21fa65ebd9d837406eb59513ade5332352b39e671e594a1d246c12f1a60393d4"
+    },
+    {
+      "sample_id": "llmbugfix/Q67107",
+      "split_group_id": "codenet:p03863",
+      "source_sha256": "5f9cfe2b8afc92dbc043838b789a5176ea04e64ad072626ca55d5c1713554555"
+    },
+    {
+      "sample_id": "llmbugfix/Q24492",
+      "split_group_id": "codenet:p01677",
+      "source_sha256": "cb7e0d1c24f4945a0142426731aab42ed98baf9860eafa0b1241c6f5dba73670"
+    },
+    {
+      "sample_id": "codenet/s743262098",
+      "split_group_id": "codenet:p03576",
+      "source_sha256": "d21cf9154420e7956903c4034f473529b4f85bafc0f731ef9d63ad98fa5cc834"
+    },
+    {
+      "sample_id": "codenet/s520472774",
+      "split_group_id": "codenet:p03582",
+      "source_sha256": "ff43d82ca1a0f22bba55070805e3f4c382eed15b79c971e65df37693c61aa623"
+    },
+    {
+      "sample_id": "debugbench/4172",
+      "split_group_id": "leetcode:max-points-on-a-line",
+      "source_sha256": "bd75f4f1ce69abcef8b5dffe02cb57d1ec9d08ced548e19487eddcf958921b7f"
+    },
+    {
+      "sample_id": "codenet/s578986818",
+      "split_group_id": "codenet:p03580",
+      "source_sha256": "f0e369a641118c3a2ad1f01ddaac9686efdf7a7314a49bc753a4db9afb5b6db2"
+    },
+    {
+      "sample_id": "codenet/s623245890",
+      "split_group_id": "codenet:p00130",
+      "source_sha256": "61b13ddaf0220b59911a4ea44c85b7c7685a85bfdc7b4651bde77984d4d980c4"
+    },
+    {
+      "sample_id": "codenet/s466298205",
+      "split_group_id": "codenet:p00375",
+      "source_sha256": "47d692b2f8c86e92cad75df09b2c743cf861cf030bd2027b1823c469a372a305"
+    },
+    {
+      "sample_id": "llmbugfix/D67831",
+      "split_group_id": "codenet:p03973",
+      "source_sha256": "07ca15a46ca08e82b4c3390c7236eda8f7ec9958ff244d01a3ce52c75a5bfbeb"
+    },
+    {
+      "sample_id": "codenet/s858268420",
+      "split_group_id": "codenet:p01984",
+      "source_sha256": "f86293dbfb3521bac50f0cc9bd077c5636108020930fc2b8abfd85a1bf06b690"
+    },
+    {
+      "sample_id": "llmbugfix/Q49351",
+      "split_group_id": "codenet:p03187",
+      "source_sha256": "c8692dbc940d5811581aa1957ee48a74c899a171153ff5f9784b413e1a0b4d4c"
+    },
+    {
+      "sample_id": "debugbench/3661",
+      "split_group_id": "leetcode:count-the-repetitions",
+      "source_sha256": "61a1b151508ba8cdf3919c33e02986f4412fa4391b2482cc1e073aca7e7f2058"
+    },
+    {
+      "sample_id": "codenet/s385366286",
+      "split_group_id": "codenet:p02688",
+      "source_sha256": "c0900058da3ade10198b65ec36ad293ba48051f6d424efe0d22853eb1153c521"
+    },
+    {
+      "sample_id": "llmbugfix/D61274",
+      "split_group_id": "codenet:p03695",
+      "source_sha256": "d32e08d51375abfb1650c581dcd290eaf044f6b278da6327b94b9f5d0d18bd15"
+    },
+    {
+      "sample_id": "llmbugfix/Q29842",
+      "split_group_id": "codenet:p02382",
+      "source_sha256": "80679b7cd3a85acc2086831b6c9b7286be08c26f8cc40f0e78deb748fc679d0b"
+    },
+    {
+      "sample_id": "llmbugfix/D61215",
+      "split_group_id": "codenet:p03693",
+      "source_sha256": "b4d0625b8555f14c823b8456196cec8a10a4079e36d304bff0124caf9fe2f8c3"
+    },
+    {
+      "sample_id": "llmbugfix/Q8954",
+      "split_group_id": "codenet:p00376",
+      "source_sha256": "932eb51e024aaacf1086351a3d69130a9d282b615da265592dffd0c07683fe59"
+    },
+    {
+      "sample_id": "codenet/s880782128",
+      "split_group_id": "codenet:p03583",
+      "source_sha256": "70a793b6e94fad283793be6b12063144489f8839778e016420742537020ee021"
+    },
+    {
+      "sample_id": "llmbugfix/D45657",
+      "split_group_id": "codenet:p03077",
+      "source_sha256": "969dfe989cc64982df4f63770008b99e2252822894ccc341762eb130cd40301f"
+    },
+    {
+      "sample_id": "llmbugfix/Q30920",
+      "split_group_id": "codenet:p02420",
+      "source_sha256": "b9f33a1c17d007c061a0064bb5fc6248895cd47f2f561cb21f94d32b06dcb66a"
+    },
+    {
+      "sample_id": "llmbugfix/Q5516",
+      "split_group_id": "codenet:p00203",
+      "source_sha256": "e18c2115bfee170529e92789494e97c11da988aa5aa6348635cbe1f3e5a4d754"
+    },
+    {
+      "sample_id": "codenet/s233975855",
+      "split_group_id": "codenet:p00244",
+      "source_sha256": "43771d830db1e448d422fc8a492f7ca5478a4b1709ddf0d2f7722f53961f9f67"
+    },
+    {
+      "sample_id": "llmbugfix/D4171",
+      "split_group_id": "codenet:p00149",
+      "source_sha256": "2df5ea96176c32d6d60964fd7baddb7e100d71d9b4e6924e003ec2e92a70e1c9"
+    },
+    {
+      "sample_id": "llmbugfix/D13151",
+      "split_group_id": "codenet:p00638",
+      "source_sha256": "2a0640259e1a0809f0528f3b417d61438c8b94ce21e660b148002a089c7ca17e"
+    },
+    {
+      "sample_id": "llmbugfix/Q57536",
+      "split_group_id": "codenet:p03491",
+      "source_sha256": "75ba941147dd87e43fac863996fc478bb6a719a8aa6977c1da721969f33c9022"
+    },
+    {
+      "sample_id": "codenet/s402250664",
+      "split_group_id": "codenet:p02745",
+      "source_sha256": "5a6b800f65e6e82330656dbf76d8c67748b4f70595d874bcda638744b0451d36"
+    },
+    {
+      "sample_id": "codenet/s924984398",
+      "split_group_id": "codenet:p03169",
+      "source_sha256": "17dc9011b08c0594711954338cc03025fef58699f2dd2a33d7078e1f3b5412ca"
+    },
+    {
+      "sample_id": "codenet/s166547906",
+      "split_group_id": "codenet:p01924",
+      "source_sha256": "d32cb0802821cadbb6ccf0b752187b5e45c2f1a9fe978f341c21334dd15d0dc8"
+    },
+    {
+      "sample_id": "codenet/s674166393",
+      "split_group_id": "codenet:p02986",
+      "source_sha256": "f668fa8f379c0c1cf9f5a111c20cd47380da82de6748ac721bfaeb7d71329890"
+    },
+    {
+      "sample_id": "llmbugfix/Q64097",
+      "split_group_id": "codenet:p03747",
+      "source_sha256": "3ff854190d8d76adeae2dcb1108ba54da7835bb086bb725ea1ef6cfba1f729c5"
+    },
+    {
+      "sample_id": "llmbugfix/D18746",
+      "split_group_id": "codenet:p01171",
+      "source_sha256": "78816b2e061c5d46c4c22c511ab3348d8f20b670f88a1503a569e1913e2f8c58"
+    },
+    {
+      "sample_id": "llmbugfix/Q26799",
+      "split_group_id": "codenet:p02239",
+      "source_sha256": "6c44d11b3f452e998b2ba53137e00f3b8d744e5add557775d57a8f89d5339fe6"
+    },
+    {
+      "sample_id": "llmbugfix/D20710",
+      "split_group_id": "codenet:p01328",
+      "source_sha256": "8aa795ee57fbbb419a31948cfb65fcf47dd32501c977619d4012b8b5ce4e0f12"
+    },
+    {
+      "sample_id": "codenet/s421386567",
+      "split_group_id": "codenet:p00906",
+      "source_sha256": "66d81814bdef59c1fe9f6decbe6ccf0c4e0802a168a5a65fa4981d33133b85f5"
+    },
+    {
+      "sample_id": "llmbugfix/Q29219",
+      "split_group_id": "codenet:p02354",
+      "source_sha256": "0b86003d6f96e572dc1f53ff16f88410ff8b834b5f2a75ed36bb06b7718b2d51"
+    },
+    {
+      "sample_id": "llmbugfix/D51168",
+      "split_group_id": "codenet:p03293",
+      "source_sha256": "5937006ce60446032a01e720c09cb1d7fe6c521b5d0c81320a5811120a0f42c9"
+    },
+    {
+      "sample_id": "codenet/s373813819",
+      "split_group_id": "codenet:p02665",
+      "source_sha256": "7a0d8fa6058ea84502248385e9a28516da954019b54edfecdd28132541a219bb"
+    },
+    {
+      "sample_id": "llmbugfix/D64203",
+      "split_group_id": "codenet:p03813",
+      "source_sha256": "24770321919545f4c36325037adf3c11c59b17c9f6a897ab5f956dd4599a7660"
+    },
+    {
+      "sample_id": "llmbugfix/D41293",
+      "split_group_id": "codenet:p02910",
+      "source_sha256": "51ba06c08babea44e53f84e23135923b8250cc3afa0afff2fb9b043b5354aad8"
+    },
+    {
+      "sample_id": "codenet/s198303556",
+      "split_group_id": "codenet:p02575",
+      "source_sha256": "42b99920f2e1d6047ee12769e285047f8dfd7147afd677b7259106477a5a9d61"
+    },
+    {
+      "sample_id": "llmbugfix/D10252",
+      "split_group_id": "codenet:p00467",
+      "source_sha256": "861d64e0a48f78600f48805395c7356d97a5e9dc98901bf3d56b420f1c5286d4"
+    },
+    {
+      "sample_id": "llmbugfix/Q61624",
+      "split_group_id": "codenet:p03654",
+      "source_sha256": "91182493ed4aff02f1413c49c4314582e326d9e1f0c7503b53a2eb7a6f3c2f71"
+    },
+    {
+      "sample_id": "codenet/s542121766",
+      "split_group_id": "codenet:p00377",
+      "source_sha256": "d130f04fa4ffff99e2e448f1de0d757c5b1a83a972cafa6611196eeb11bdbf1e"
+    },
+    {
+      "sample_id": "llmbugfix/D21892",
+      "split_group_id": "codenet:p01437",
+      "source_sha256": "cf8dd4c279250ba30fd7e502b5b55f9a368af39539c2f4ea3fc1c0c25fa84fb6"
+    },
+    {
+      "sample_id": "codenet/s697399552",
+      "split_group_id": "codenet:p02245",
+      "source_sha256": "b4b8e49d76e82dd1224fd4a1dcd6d31b477fc4dbe8ab3191c003bb118baedb3c"
+    },
+    {
+      "sample_id": "debugbench/3533",
+      "split_group_id": "leetcode:lexicographically-smallest-palindrome",
+      "source_sha256": "441378fe5bf354764eb9bfeed023e80afaaee22a40344407dfa94b574eb86d6e"
+    },
+    {
+      "sample_id": "llmbugfix/D13174",
+      "split_group_id": "codenet:p00639",
+      "source_sha256": "31082ff0a1c2d686c6f3a99475440e0f6e463d281e76a04eae9eee5f78b15838"
+    },
+    {
+      "sample_id": "llmbugfix/D57391",
+      "split_group_id": "codenet:p03544",
+      "source_sha256": "f78041093564b5603c8579d4ed92d4522051d8b31ec56ae8273c01120fbdcdc6"
+    },
+    {
+      "sample_id": "llmbugfix/D58926",
+      "split_group_id": "codenet:p03604",
+      "source_sha256": "2da7c99f47363b521bd71fde6955cfbef6053ce753c33817dacbe6a8cd6a9b17"
+    },
+    {
+      "sample_id": "codenet/s387598705",
+      "split_group_id": "codenet:p01525",
+      "source_sha256": "dcf6339349a19f297fe5fbd8a05ae4bf70553f8b87e1e1e4f2490416a4a8db6c"
+    },
+    {
+      "sample_id": "codenet/s792001236",
+      "split_group_id": "codenet:p03617",
+      "source_sha256": "295eeb27f8a47d1ba78c00e75839337df2cde04f9e138103dfa7dc2174b3fc98"
+    },
+    {
+      "sample_id": "codenet/s560005519",
+      "split_group_id": "codenet:p03090",
+      "source_sha256": "9952f2312a02e59e6a5be5c6945fee44f7c4f49ff0392a38f715bbcb43cb0717"
+    },
+    {
+      "sample_id": "llmbugfix/D63308",
+      "split_group_id": "codenet:p03779",
+      "source_sha256": "d5d5ad8e6284920f11e843c67c60189af12e626713c08b1788e8567c31fe9264"
+    },
+    {
+      "sample_id": "llmbugfix/Q36075",
+      "split_group_id": "codenet:p02693",
+      "source_sha256": "f92c25cff3d2e5bf91d96c1b85a9aee31f25f3ef6326e531e48fc784fa6fe664"
+    },
+    {
+      "sample_id": "codenet/s060276712",
+      "split_group_id": "codenet:p03041",
+      "source_sha256": "d94bd11f359fe9f73a01ea010a1fc7a9a6fe96ca874eca95d2ee77c1b1ca44c3"
+    },
+    {
+      "sample_id": "codenet/s036825911",
+      "split_group_id": "codenet:p02785",
+      "source_sha256": "109e41be0155abc88ccef15c5f0bc541cabc924773e537e4323d8e3a0849fc10"
+    },
+    {
+      "sample_id": "llmbugfix/Q32679",
+      "split_group_id": "codenet:p02567",
+      "source_sha256": "5f8001e46721c0a7bae89bb211143de60e11fec130d56906e950bea49ae9d755"
+    },
+    {
+      "sample_id": "llmbugfix/D45384",
+      "split_group_id": "codenet:p03067",
+      "source_sha256": "d8c02941c0c3a4efa8c119382feef28c1b607bedc1a12978a57a874a90ab7419"
+    },
+    {
+      "sample_id": "codenet/s519454996",
+      "split_group_id": "codenet:p01076",
+      "source_sha256": "fde34e7290e082a84321e57896b8227ccbea99ad4c329246051812e948f0c080"
+    },
+    {
+      "sample_id": "llmbugfix/D4031",
+      "split_group_id": "codenet:p00144",
+      "source_sha256": "63583edc398986321872fe3dbb0c098bdf073e6fc5c7759bb7dc289b133a040b"
+    },
+    {
+      "sample_id": "codenet/s061016939",
+      "split_group_id": "codenet:p00387",
+      "source_sha256": "1beb8974566d54a230f3c4aa0a205ec54dff3cc4ecfae0fd44f757e46d4f4e93"
+    },
+    {
+      "sample_id": "llmbugfix/Q10655",
+      "split_group_id": "codenet:p00478",
+      "source_sha256": "50b17e41a700c94faa1fcb0fef9e2ddd1d0789e2aecc6d97a4f142d7bbf636d9"
+    },
+    {
+      "sample_id": "llmbugfix/Q37163",
+      "split_group_id": "codenet:p02730",
+      "source_sha256": "c570d4e57af0a54dce59bfe922ff923e843b13243c5226af3402488973a6b65e"
+    },
+    {
+      "sample_id": "llmbugfix/D9093",
+      "split_group_id": "codenet:p00424",
+      "source_sha256": "5d50f5f64a734c2f5a6e991321164195d10ccaa2d2a1b6dfb1c5b1c2879e6c95"
+    },
+    {
+      "sample_id": "llmbugfix/D2979",
+      "split_group_id": "codenet:p00104",
+      "source_sha256": "4eb16196f0cdd3a4693fac37ab94e82895b4f70422d68455207858d45027ce58"
+    },
+    {
+      "sample_id": "llmbugfix/Q37867",
+      "split_group_id": "codenet:p02758",
+      "source_sha256": "701a9d22543d19d525ad14e78a9904984e0daf5efbd07a1823358ec579454d99"
+    },
+    {
+      "sample_id": "codenet/s503203624",
+      "split_group_id": "codenet:p02851",
+      "source_sha256": "dc9fced254fba48445b183f964a92bdc2b81585ada6dbeb879d777e70f37bf9d"
+    },
+    {
+      "sample_id": "codenet/s440512341",
+      "split_group_id": "codenet:p00456",
+      "source_sha256": "94e24a2ee96fe7ce6868ce7b7fa4e008bef718aa83cda0aef2802aff57388f1f"
+    },
+    {
+      "sample_id": "codenet/s380948787",
+      "split_group_id": "codenet:p00108",
+      "source_sha256": "784f29ee8b66178cae4fb67c1927b7f149afaca1a7c0ba9103f077c3802f9727"
+    },
+    {
+      "sample_id": "debugbench/3303",
+      "split_group_id": "leetcode:maximize-the-minimum-powered-city",
+      "source_sha256": "0a95a500678bd7653b10a9eae67b55bea0b220bd7ba0d4fc49b648f59dd15f8f"
+    },
+    {
+      "sample_id": "llmbugfix/Q44745",
+      "split_group_id": "codenet:p03013",
+      "source_sha256": "f4be94d412edd42fcb66be38263b4ebd7fc46e80b9406860998085cb8c902bf6"
+    },
+    {
+      "sample_id": "codenet/s512509324",
+      "split_group_id": "codenet:p02347",
+      "source_sha256": "74a999741a4e889adb1371ad77fae700835fa39390d13ac49b71ae1b7f1b6c78"
+    },
+    {
+      "sample_id": "llmbugfix/D35439",
+      "split_group_id": "codenet:p02687",
+      "source_sha256": "2f799f1129c11d46c24bc23c7b671cc56e8adc212ca824f1d4614c4cbbe99fe8"
+    },
+    {
+      "sample_id": "llmbugfix/D31616",
+      "split_group_id": "codenet:p02539",
+      "source_sha256": "99911719258d96c6b1caaed68d84b1174c5aa6dd13eb2cdbbd943ffb4f80628d"
+    },
+    {
+      "sample_id": "llmbugfix/D53288",
+      "split_group_id": "codenet:p03375",
+      "source_sha256": "640e81cd1af8ae33b2b1b0b143d58a337711de4c9f852c5a6e9e262eccbb5b29"
+    },
+    {
+      "sample_id": "llmbugfix/Q61952",
+      "split_group_id": "codenet:p03667",
+      "source_sha256": "6d8f6690a74d5b7203dbd57ed8bf809c36fdc279ef207a6679db83ef2ff21311"
+    },
+    {
+      "sample_id": "llmbugfix/Q45624",
+      "split_group_id": "codenet:p03045",
+      "source_sha256": "a6e58aa26ab4daab9c7a0eed220b83a02f67e2d5edb55745c45e97f527528deb"
+    },
+    {
+      "sample_id": "codenet/s461066627",
+      "split_group_id": "codenet:p02164",
+      "source_sha256": "3703183e5a30c2b632fcff85a2fd07114349a04c9a28da93a9308d8160c1bdb8"
+    },
+    {
+      "sample_id": "codenet/s175745565",
+      "split_group_id": "codenet:p02254",
+      "source_sha256": "3e2f7127b284b8a3da50deebaddeedbd3768ffa5c4f9bd9b77cb1e97c8465494"
+    },
+    {
+      "sample_id": "debugbench/4126",
+      "split_group_id": "leetcode:construct-binary-tree-from-preorder-and-inorder-traversal",
+      "source_sha256": "864f3d3ac0cd50c33bdb59eb1ffefc029c1fdf1602277ad06fa772d99a6c260d"
+    },
+    {
+      "sample_id": "codenet/s536388049",
+      "split_group_id": "codenet:p03036",
+      "source_sha256": "4e91f9b77969c09cbb493a4a77f3693b2dc42455c164c6024453b7ab17b928d2"
+    },
+    {
+      "sample_id": "codenet/s597230843",
+      "split_group_id": "codenet:p02330",
+      "source_sha256": "210945a11ebdd1421f2ebf44ee30b45bbd1d365f3329f5f6f4bda73d475c772e"
+    },
+    {
+      "sample_id": "llmbugfix/D2841",
+      "split_group_id": "codenet:p00099",
+      "source_sha256": "2acf39d157e3711a8c6b053f379e1d4e427fa302a398d1b7d8449731653adba4"
+    },
+    {
+      "sample_id": "llmbugfix/Q54559",
+      "split_group_id": "codenet:p03380",
+      "source_sha256": "c143f7214d9117dd38bf50acd73af305da1d3b6a7bc04483f84352844163f287"
+    },
+    {
+      "sample_id": "codenet/s006818964",
+      "split_group_id": "codenet:p02736",
+      "source_sha256": "8e4a861ee6757d6f44f0e4c2bf3c00ac77d887ad78c336b55d6d9341381a0a7b"
+    },
+    {
+      "sample_id": "codenet/s023005583",
+      "split_group_id": "codenet:p02356",
+      "source_sha256": "abff25ba2980672b1f1344ecadc262bc4b0d5ce5ca4002750f3fc5f2eb20a146"
+    },
+    {
+      "sample_id": "llmbugfix/D45554",
+      "split_group_id": "codenet:p03073",
+      "source_sha256": "88d2418eebe6b60cd94c3edca275e0bf0b3be76d033f4f05a795e26abc6059b9"
+    },
+    {
+      "sample_id": "llmbugfix/Q27105",
+      "split_group_id": "codenet:p02255",
+      "source_sha256": "512e1af68432f62d37f6137cf6c69f27157eb3bbb66b2160f1f60f83cd41f581"
+    },
+    {
+      "sample_id": "llmbugfix/D37757",
+      "split_group_id": "codenet:p02772",
+      "source_sha256": "1e5d056d0a5a02453300dfd2a31045f8530e69abae06f1597cafd406edc69b7d"
+    },
+    {
+      "sample_id": "llmbugfix/Q203",
+      "split_group_id": "codenet:p00007",
+      "source_sha256": "023d5ec10a770d10dcb6847baaf8ca534168f63dd3cbafcbf4ad7bf8c10911d9"
+    },
+    {
+      "sample_id": "codenet/s624003459",
+      "split_group_id": "codenet:p00588",
+      "source_sha256": "762d4266175adb1831fe1393df40820a8f067d20643bb6d6de7adaa3678a3dbf"
+    },
+    {
+      "sample_id": "codenet/s079594297",
+      "split_group_id": "codenet:p03025",
+      "source_sha256": "0610707479579f219fbe3ee1b0b1f182f41c58675d8d443b6383cd06c6ba1a28"
+    },
+    {
+      "sample_id": "debugbench/3027",
+      "split_group_id": "leetcode:length-of-the-longest-valid-substring",
+      "source_sha256": "7a26712efcf2e4fbca80d0ab57ed2505ae55d27836d4bdfd26e3756e77effda8"
+    },
+    {
+      "sample_id": "codenet/s096058843",
+      "split_group_id": "codenet:p03040",
+      "source_sha256": "416012206240e0f75adc544eb3bf24777194b354c90f18c89dcb8533eb692a5e"
+    },
+    {
+      "sample_id": "llmbugfix/Q22742",
+      "split_group_id": "codenet:p01521",
+      "source_sha256": "61c5a530fa8b95da622f273870499eb8d20d42e379e84a2f277d8bf34128f19a"
+    },
+    {
+      "sample_id": "codenet/s733210518",
+      "split_group_id": "codenet:p02847",
+      "source_sha256": "f58779474675ab2b5b2dc71e5ea52c40da53e12ab115ddfa41f9aa9ea906d023"
+    },
+    {
+      "sample_id": "codenet/s615966933",
+      "split_group_id": "codenet:p02247",
+      "source_sha256": "38b2ff639775fa89f2f895d53f968e1966b1158361edef787693de8c3d16707f"
+    },
+    {
+      "sample_id": "llmbugfix/Q61345",
+      "split_group_id": "codenet:p00401",
+      "source_sha256": "7034d9e63a754d457e93fa544d6e58460d6c782cc6f4e192684d8d5291d2ed25"
+    },
+    {
+      "sample_id": "llmbugfix/Q20278",
+      "split_group_id": "codenet:p01288",
+      "source_sha256": "8c9b254e30ed01e44ceae2d779fc3433a96b05dfaf94d3ae86e98d0436399958"
+    },
+    {
+      "sample_id": "codenet/s457378443",
+      "split_group_id": "codenet:p02339",
+      "source_sha256": "4eb7cbceb58e241b90a4f4616bd28f114ae62cb7d654e9e313d0d7a85584230f"
+    },
+    {
+      "sample_id": "llmbugfix/Q5888",
+      "split_group_id": "codenet:p00218",
+      "source_sha256": "47748b2c8863770cf6daf58b55c953e36a721b09e837452c614dc2e981466201"
+    },
+    {
+      "sample_id": "llmbugfix/Q14885",
+      "split_group_id": "codenet:p00725",
+      "source_sha256": "596ef84909c42aa52b846c7b6faedd7d2cc528ffd9a132f6a9031e856c380eab"
+    },
+    {
+      "sample_id": "llmbugfix/Q25393",
+      "split_group_id": "codenet:p01866",
+      "source_sha256": "adabc13876db657b9366641cb8d12d0ac1421f9f9931ab84d59f6b439f31881e"
+    },
+    {
+      "sample_id": "codenet/s751121794",
+      "split_group_id": "codenet:p03029",
+      "source_sha256": "ceff31969a195f7a9244a2a1c8784496f0d196cd73ae4625576c23c43df81247"
+    },
+    {
+      "sample_id": "llmbugfix/D65378",
+      "split_group_id": "codenet:p03858",
+      "source_sha256": "59e7343ab52470973f973d432801b4704c238b87153bda593280adb2f6e5116c"
+    },
+    {
+      "sample_id": "llmbugfix/D29174",
+      "split_group_id": "codenet:p02368",
+      "source_sha256": "2699a7b90ca2aabd35d637c7ec11551d8e0ac9512af33aa3accdbab37f35dc64"
+    },
+    {
+      "sample_id": "llmbugfix/Q45088",
+      "split_group_id": "codenet:p03026",
+      "source_sha256": "09ee1835cd635a24563e33db236ef6fd2889565618cc5020ece6e63e23b40113"
+    },
+    {
+      "sample_id": "llmbugfix/Q67628",
+      "split_group_id": "codenet:p03893",
+      "source_sha256": "6fdb4b473ad4e7baf50e382d92efc635435715ca33286069d49d79ef3e1f5b63"
+    },
+    {
+      "sample_id": "llmbugfix/Q51694",
+      "split_group_id": "codenet:p03275",
+      "source_sha256": "e2d18334d3ea3291a14fc33843a5778558a5256c28077b14a9b4893541826527"
+    },
+    {
+      "sample_id": "debugbench/3130",
+      "split_group_id": "leetcode:convert-sorted-list-to-binary-search-tree",
+      "source_sha256": "e5f3f5e9a62913cf8049fa3932ea9ccf18c7ebcbf88f802cd73a0a1e4f0fcd7f"
+    },
+    {
+      "sample_id": "debugbench/4050",
+      "split_group_id": "leetcode:minimum-time-to-complete-trips",
+      "source_sha256": "20233706904cae3927b62b37a37440398424b47dd6eb6a6c4b162e426e4c5f2a"
+    },
+    {
+      "sample_id": "llmbugfix/D27427",
+      "split_group_id": "codenet:p02281",
+      "source_sha256": "cf1b9ab013a4b4714bc04fd1936f3888cff80989531d90b5c4129df7106e630f"
+    },
+    {
+      "sample_id": "codenet/s946398596",
+      "split_group_id": "codenet:p03158",
+      "source_sha256": "1f10c27a7a1dd612568988f733589642c2b4a80fecfad0f128b1608b0349228e"
+    },
+    {
+      "sample_id": "codenet/s274969889",
+      "split_group_id": "codenet:p01985",
+      "source_sha256": "09c1d73b0f4577d255f7c4af76c23da406671729e8ca991b849ff82aa2271f1c"
+    },
+    {
+      "sample_id": "llmbugfix/Q70214",
+      "split_group_id": "codenet:p04006",
+      "source_sha256": "cdd19f2340653f279f9d03b0f264d6d7e35d76c40edbf375b7d222b4516e77cf"
+    },
+    {
+      "sample_id": "llmbugfix/Q11323",
+      "split_group_id": "codenet:p00507",
+      "source_sha256": "a1404bf952b7a9a05619b2f19c7e12a2c1b864693dc1ab9b1a20231713ae87de"
+    },
+    {
+      "sample_id": "codenet/s330889668",
+      "split_group_id": "codenet:p02412",
+      "source_sha256": "c46aedfac7a1d71765f615845866a06f8d84c275d25a7f08c9c3e2b68125ce1b"
+    },
+    {
+      "sample_id": "llmbugfix/Q52107",
+      "split_group_id": "codenet:p03290",
+      "source_sha256": "4f583aadd9a45b6204887c566dbda1fed07f23d4682b6a19c835766a9b1037fc"
+    },
+    {
+      "sample_id": "llmbugfix/D41198",
+      "split_group_id": "codenet:p02905",
+      "source_sha256": "a79abca0f6bb3e4503b50fd341a622dd6e5a1903586fa8d521a6592c20af4576"
+    },
+    {
+      "sample_id": "codenet/s878039554",
+      "split_group_id": "codenet:p03549",
+      "source_sha256": "2f6e886bda4ff9af924ecdf9932f45825ab1bfb0050849707acbcd61a851f708"
+    },
+    {
+      "sample_id": "llmbugfix/Q51005",
+      "split_group_id": "codenet:p03249",
+      "source_sha256": "dd8165ea8cea6e905052b2a6980e7039f886a52faf979d84daf3e4b4df923aef"
+    },
+    {
+      "sample_id": "codenet/s426397797",
+      "split_group_id": "codenet:p02871",
+      "source_sha256": "e2ef6bbd74c5803b501c31ecacea4c46c9ef28cec2b9e07236bffe885e3fd56e"
+    },
+    {
+      "sample_id": "llmbugfix/D2757",
+      "split_group_id": "codenet:p00096",
+      "source_sha256": "d28467f946bf96e142c2bca102e239f3593b93ade6942569f9ece739cd392b13"
+    },
+    {
+      "sample_id": "llmbugfix/Q38591",
+      "split_group_id": "codenet:p02783",
+      "source_sha256": "06cb366ba5faaa354540dde078db65837787819f94d024d25bd0dd415197d014"
+    },
+    {
+      "sample_id": "codenet/s043115916",
+      "split_group_id": "codenet:p00423",
+      "source_sha256": "a36eb4d49664817d28a75bb0011a7f1939a13cfd8cd9e5219dd2315025ab154f"
+    },
+    {
+      "sample_id": "codenet/s421115514",
+      "split_group_id": "codenet:p03714",
+      "source_sha256": "62003465bddd121ada037bdc0d036c27ab670e4c23f4602c0505c8bbbf5c9e57"
+    },
+    {
+      "sample_id": "llmbugfix/D37212",
+      "split_group_id": "codenet:p02753",
+      "source_sha256": "c4745c9eb05f46564c8a36bc42f027908fb79ca8a6e4830175dcb399b3cee094"
+    },
+    {
+      "sample_id": "llmbugfix/D11801",
+      "split_group_id": "codenet:p00557",
+      "source_sha256": "00ed46d248e38d1e5596ac3f7f1eac89d0a6381b7f24ddb04abfbb1918082539"
+    },
+    {
+      "sample_id": "llmbugfix/D68981",
+      "split_group_id": "codenet:p04021",
+      "source_sha256": "84ef36ddfd48134c3a611e0afa367f07c45eca95550b615ecfcba8e0b9fc5f1d"
+    },
+    {
+      "sample_id": "llmbugfix/D2023",
+      "split_group_id": "codenet:p00070",
+      "source_sha256": "2a7c5e0dd561ff8a87a8e2047c88da89219e83032c584d97cee15fec5883b1c8"
+    },
+    {
+      "sample_id": "llmbugfix/D63424",
+      "split_group_id": "codenet:p03783",
+      "source_sha256": "b2714e8262f76fd61fbb6f292df7253af862c59aec562a9e4b45b2f67bcfc800"
+    },
+    {
+      "sample_id": "llmbugfix/D42015",
+      "split_group_id": "codenet:p02936",
+      "source_sha256": "7387fa0f292a79317e42e9f3b98e49b610dbc60bef163951f762e01a651bc73c"
+    },
+    {
+      "sample_id": "llmbugfix/Q35964",
+      "split_group_id": "codenet:p02689",
+      "source_sha256": "8533b8d5857a306fc99463f00f5e8eaee0cd42011ac3ae024957e3758be19a2d"
+    },
+    {
+      "sample_id": "codenet/s080994491",
+      "split_group_id": "codenet:p02835",
+      "source_sha256": "af63b5973d5d203df536e46d01b2abf0c09938136dba12c179e30a0133e43752"
+    },
+    {
+      "sample_id": "llmbugfix/Q40332",
+      "split_group_id": "codenet:p02846",
+      "source_sha256": "c7bd0cc64f0184746b3685a316fd969409f62bfc486e22f96cbfc942a9879425"
+    },
+    {
+      "sample_id": "llmbugfix/D61307",
+      "split_group_id": "codenet:p03696",
+      "source_sha256": "e6362f8dd0854dbcac98fd80ad479b6c85458c40cfa174d7ef04b6b0858df844"
+    },
+    {
+      "sample_id": "llmbugfix/Q34018",
+      "split_group_id": "codenet:p02615",
+      "source_sha256": "715d35db9b5b190fb6d3a3ecf7da9c80cd5ff0a1b80b650c00486d412b276bc4"
+    },
+    {
+      "sample_id": "codenet/s138032683",
+      "split_group_id": "codenet:p03274",
+      "source_sha256": "008a01ddb0ec31dc0dc6e6c95966a295cf556aa6d7e2a9c1e685d2b6638bcbf5"
+    },
+    {
+      "sample_id": "llmbugfix/Q31276",
+      "split_group_id": "codenet:p02438",
+      "source_sha256": "56dc194c97711850a8b86c1b049f4aca890cfffe785e303183ccab411db92df4"
+    },
+    {
+      "sample_id": "llmbugfix/D7048",
+      "split_group_id": "codenet:p00270",
+      "source_sha256": "939f6ee77ec9ca4f4b0e1e89f32db985c8a5af4ecd2f54f29da60b5a152d8047"
+    },
+    {
+      "sample_id": "llmbugfix/Q32469",
+      "split_group_id": "codenet:p02559",
+      "source_sha256": "87297134779037f4c084b38a250fdd1c55007e4d5ce86370d6bf47016c8a9cbd"
+    },
+    {
+      "sample_id": "llmbugfix/D11080",
+      "split_group_id": "codenet:p00503",
+      "source_sha256": "3acbda1bdf70ec719e5d918610b0fa24a56ac7e760daa79b044ea8b668a143fe"
+    },
+    {
+      "sample_id": "llmbugfix/Q41750",
+      "split_group_id": "codenet:p02902",
+      "source_sha256": "c12e192e44001afec6992c24e92c81cd2ed8454a76630d38effb565fe3ff9d9c"
+    },
+    {
+      "sample_id": "humanevalfix/Python/32",
+      "split_group_id": "humaneval:32",
+      "source_sha256": "091277e6665e299ca6e8b1b206a4b130c1fcdfd951e50880651648ded08224a7"
+    },
+    {
+      "sample_id": "llmbugfix/D26975",
+      "split_group_id": "codenet:p02260",
+      "source_sha256": "2f9ba885aa2ef66ae4515d43a53820ba4824f44af4e2170cfeee6c927abfc4aa"
+    },
+    {
+      "sample_id": "llmbugfix/D64534",
+      "split_group_id": "codenet:p03826",
+      "source_sha256": "029f8d363ab5af6b33b4d2c6d9207ba06ee21a532c96b67d028ee919a206f422"
+    },
+    {
+      "sample_id": "codenet/s190019081",
+      "split_group_id": "codenet:p03859",
+      "source_sha256": "f40b2d5eb7e7c1dc4f5c2ae502633c70994a10d449e2e00ccf47b24fe77ce3f6"
+    },
+    {
+      "sample_id": "llmbugfix/D20511",
+      "split_group_id": "codenet:p01315",
+      "source_sha256": "98318c4359141149db3894acf38f84fb8336c4dfb05d7472efd5cf902f169d1e"
+    },
+    {
+      "sample_id": "llmbugfix/D43762",
+      "split_group_id": "codenet:p03004",
+      "source_sha256": "a123a9674e95b49087c5cce2c0ba2285f2f1d2ab7da46ebc29c7dfe78c666a3f"
+    },
+    {
+      "sample_id": "codenet/s094840244",
+      "split_group_id": "codenet:p00212",
+      "source_sha256": "7ec7ab6432b29833addac4fc77631ee3cd43dac802de8f5f7daa144a56a09ad7"
+    },
+    {
+      "sample_id": "llmbugfix/Q5226",
+      "split_group_id": "codenet:p00192",
+      "source_sha256": "f24b1901baa75bf92a1ca4a451634e73e4017916b45f4e9c50c20a7725aedb65"
+    },
+    {
+      "sample_id": "llmbugfix/Q12216",
+      "split_group_id": "codenet:p00575",
+      "source_sha256": "fd5ed07c4ee59d3b01f625412f89e2d76e50594db4e98f7248d4c3c30307d053"
+    },
+    {
+      "sample_id": "codenet/s536115046",
+      "split_group_id": "codenet:p00095",
+      "source_sha256": "9ebe1c86de82db8c746c11d27cca305a19ef97cbc87f9e5890218f8602b67448"
+    },
+    {
+      "sample_id": "llmbugfix/D46796",
+      "split_group_id": "codenet:p03128",
+      "source_sha256": "793562fcf1cb1c686f039772d60d78449b06a714decd82f7189ad5204490c462"
+    },
+    {
+      "sample_id": "codenet/s921181676",
+      "split_group_id": "codenet:p00265",
+      "source_sha256": "447d80978acfda87b185c5b75285b454789003d690e32534b1f1750bc31ce629"
+    },
+    {
+      "sample_id": "llmbugfix/Q12720",
+      "split_group_id": "codenet:p00606",
+      "source_sha256": "72977cf27a3e4d1003fa9046c83fbf95555898b27a96329761befd3cc2d203ea"
+    },
+    {
+      "sample_id": "codenet/s350869886",
+      "split_group_id": "codenet:p02869",
+      "source_sha256": "f3c8ecdcaccf07c78f852c317059c2ef354d915e34fa35bd2f1b2ed5cf477a33"
+    },
+    {
+      "sample_id": "codenet/s253197223",
+      "split_group_id": "codenet:p02640",
+      "source_sha256": "c2c6dc2a13ee257a12ad45d5b36aae0f060378453f4f82ce350b1844281d9a74"
+    },
+    {
+      "sample_id": "llmbugfix/Q28792",
+      "split_group_id": "codenet:p02329",
+      "source_sha256": "2d98095a79855bba446ebbe1359c6984f987069f7cf5fcbe041702dbb6ce9697"
+    },
+    {
+      "sample_id": "llmbugfix/Q60339",
+      "split_group_id": "codenet:p03494",
+      "source_sha256": "fac7791f055515d66cf720aabbded466a20aa6141b5c7fb218f9037e64aebc4d"
+    },
+    {
+      "sample_id": "codenet/s044023189",
+      "split_group_id": "codenet:p03971",
+      "source_sha256": "6d53fd99a51136d4647864995ab20041735b3feb35ef1e934fb6ad79dc3bb84a"
+    },
+    {
+      "sample_id": "codenet/s714404805",
+      "split_group_id": "codenet:p03430",
+      "source_sha256": "811c24f92509368546f8184fed3bb37986d2f98446456c18cd728a961e7e7e10"
+    },
+    {
+      "sample_id": "llmbugfix/D45946",
+      "split_group_id": "codenet:p03088",
+      "source_sha256": "fef30b96307d88b59c29ce48d7603e1b009ecf9f5ac8f66c28a715632711b4a1"
+    },
+    {
+      "sample_id": "codenet/s551652416",
+      "split_group_id": "codenet:p02856",
+      "source_sha256": "a732d6b20a7c95c03c2d6e8c1db223f82e5e978fb630637b05fe5e653daeded8"
+    },
+    {
+      "sample_id": "codenet/s809156571",
+      "split_group_id": "codenet:p00372",
+      "source_sha256": "82855ba32aaabea55029ca58fd1ed0f94580617628023db6199cf81745a3936e"
+    },
+    {
+      "sample_id": "codenet/s723198225",
+      "split_group_id": "codenet:p03476",
+      "source_sha256": "f7d742efb62b1519e1c5c53cd6c44c97adcdb781e0965c1979b45813b4cd753c"
+    },
+    {
+      "sample_id": "codenet/s105895729",
+      "split_group_id": "codenet:p03313",
+      "source_sha256": "0c331a3a0d46fd8ddee348847662be05db77cbeeae199f3421eb2d68829f8418"
+    },
+    {
+      "sample_id": "llmbugfix/D941",
+      "split_group_id": "codenet:p00032",
+      "source_sha256": "b633399260bdf197a2abe9890b2756c2128d5e3498fc8ed3f49c125f144d151a"
+    },
+    {
+      "sample_id": "llmbugfix/Q45250",
+      "split_group_id": "codenet:p03032",
+      "source_sha256": "6e26b20e0273fd466ac0188b1c6bf4bcfba33a63b0fcdfb7f5bd528cc7fcee57"
+    },
+    {
+      "sample_id": "llmbugfix/D67263",
+      "split_group_id": "codenet:p03952",
+      "source_sha256": "3a4a41bf315e669d8a4799268048ba0dc6b0b93a22b6db2b77430cb7bf9a6b36"
+    },
+    {
+      "sample_id": "codenet/s189524957",
+      "split_group_id": "codenet:p00865",
+      "source_sha256": "aceeaab4aad1ce9f4a0bc39749647c4ffdcfd6e06bb7f2a6444c618924ccb110"
+    },
+    {
+      "sample_id": "llmbugfix/Q6781",
+      "split_group_id": "codenet:p00241",
+      "source_sha256": "0ab08b9bcc5209ffe011e36114252881e713190eb645b3fbaf13cd0c2d15b51a"
+    },
+    {
+      "sample_id": "llmbugfix/Q51092",
+      "split_group_id": "codenet:p03252",
+      "source_sha256": "c97eaff97a3082e2e205ffaab03ca2e73810aec85d31a41f1550d74a9cc99f40"
+    },
+    {
+      "sample_id": "codenet/s862550304",
+      "split_group_id": "codenet:p02746",
+      "source_sha256": "332c0a9cfe26ae51b310c440021f56ebcc7a3f9e79eb3b9f49e17a10c617c82e"
+    },
+    {
+      "sample_id": "codenet/s562314742",
+      "split_group_id": "codenet:p01725",
+      "source_sha256": "be57e39483a8c5b0a6572a69bd752de2d8e727b8ade66209e9007000eb5f845c"
+    },
+    {
+      "sample_id": "debugbench/3276",
+      "split_group_id": "leetcode:kth-largest-element-in-an-array",
+      "source_sha256": "6d942f23e3b9802b8ab8f14e5b2f7235993e8566e87958c19753b3ec93bdccf3"
+    },
+    {
+      "sample_id": "debugbench/2929",
+      "split_group_id": "leetcode:maximum-elegance-of-a-k-length-subsequence",
+      "source_sha256": "ae039cdc317c4ee647baab89c13b2f55014256c55c80b2a279726428b8c550c1"
+    },
+    {
+      "sample_id": "llmbugfix/D38392",
+      "split_group_id": "codenet:p02794",
+      "source_sha256": "c97ef95b541edcda401cb2988b25751c13a98cf22da22dcfc0c518a8c25cb0c5"
+    },
+    {
+      "sample_id": "codenet/s536820883",
+      "split_group_id": "codenet:p03315",
+      "source_sha256": "b5c147811389eaba845c003c610617dc0f488e12478ad622964608b222777a47"
+    },
+    {
+      "sample_id": "llmbugfix/Q1902",
+      "split_group_id": "codenet:p00066",
+      "source_sha256": "ebe1617902ceedd2a57c37924a9532f67bbdb6c1c2fb0dc5488af8112dc2beef"
+    },
+    {
+      "sample_id": "llmbugfix/D55050",
+      "split_group_id": "codenet:p03442",
+      "source_sha256": "5f0bf649771fa61ba95e7ba114c6d2cccbe1f3a6b4e535ec91eb347de6234119"
+    },
+    {
+      "sample_id": "codenet/s387580159",
+      "split_group_id": "codenet:p02619",
+      "source_sha256": "91ab00a33c4a6e9b1c6dc602e1ead1e6b6d6a053cf1b26dc4f299278dc56ebf6"
+    },
+    {
+      "sample_id": "codenet/s638437609",
+      "split_group_id": "codenet:p03999",
+      "source_sha256": "a318c18d601544d00345e796e8c631214c387d6d138bbc398536f3282291bcc3"
+    },
+    {
+      "sample_id": "codenet/s386077952",
+      "split_group_id": "codenet:p02706",
+      "source_sha256": "231f01051e27fc33a4dc877a8f9fc06c6d2712e96701a794ac68453bbf2563ce"
+    },
+    {
+      "sample_id": "llmbugfix/Q43336",
+      "split_group_id": "codenet:p02959",
+      "source_sha256": "9739b31bc86347d635c8fb83538578947d088841677296f111f23ac1e4eea8d3"
+    },
+    {
+      "sample_id": "llmbugfix/Q20177",
+      "split_group_id": "codenet:p01283",
+      "source_sha256": "ddb810deb6ab4e429da65c17560e6ffc75af54135b1bc13a6a5c13f6e99f4c55"
+    },
+    {
+      "sample_id": "codenet/s771616079",
+      "split_group_id": "codenet:p02571",
+      "source_sha256": "650d4ca6e017e51ff35b50f05599a65a94116e848d4b5e09b0b2e403a59c80d8"
+    },
+    {
+      "sample_id": "llmbugfix/Q432",
+      "split_group_id": "codenet:p00015",
+      "source_sha256": "2f24b80912eb8df1b6a1b392f12b02bd5924c61ca9a6c64bcba418af5cdf0cf8"
+    },
+    {
+      "sample_id": "llmbugfix/Q38176",
+      "split_group_id": "codenet:p02769",
+      "source_sha256": "ff36a0bcb2b2a2803a2468598f44c150cf019c261671af7a6550156e32c87a6e"
+    },
+    {
+      "sample_id": "llmbugfix/D32874",
+      "split_group_id": "codenet:p02587",
+      "source_sha256": "0d3e8f767546246357b9b0f27337f0c0b28a9424ef3bd8b6a15f4c06760f4f80"
+    },
+    {
+      "sample_id": "codenet/s687267787",
+      "split_group_id": "codenet:p03195",
+      "source_sha256": "d9f07ac6723de1cbe889c8fe0fc875a0920d43e004c02565a4e015a7366120c4"
+    },
+    {
+      "sample_id": "llmbugfix/Q63400",
+      "split_group_id": "codenet:p03721",
+      "source_sha256": "58c1c7fea889e1799c22bfefbc35d5a89440174f1620759f27779806e8148287"
+    },
+    {
+      "sample_id": "llmbugfix/D57885",
+      "split_group_id": "codenet:p03562",
+      "source_sha256": "bc7f3c323a93c0f2d0c094d991a5d6d3da36456134c035f8e2007a4ce7e350b4"
+    },
+    {
+      "sample_id": "codenet/s905269764",
+      "split_group_id": "codenet:p03801",
+      "source_sha256": "be31cb5107ac5cb1af7256638306c187f49e945868988e403ef89c2a3000dd0f"
+    },
+    {
+      "sample_id": "codenet/s344847203",
+      "split_group_id": "codenet:p00726",
+      "source_sha256": "586656adf968bc06cafd9232315a0fcb01a5cceb7135640eba8ad56ca7e7bfac"
+    },
+    {
+      "sample_id": "llmbugfix/D65969",
+      "split_group_id": "codenet:p03889",
+      "source_sha256": "b39a896e16f7ec917a81d0796bf80d2d8149ccff9bb2733d21cfdef75b49d863"
+    },
+    {
+      "sample_id": "llmbugfix/D84",
+      "split_group_id": "codenet:p00003",
+      "source_sha256": "1b9323b7263416ab03feb421e00a48b17e42468a31f92e670c2348123a58aa2c"
+    },
+    {
+      "sample_id": "llmbugfix/D67317",
+      "split_group_id": "codenet:p03954",
+      "source_sha256": "a6ba715ffd8835b73d63d84719b64198198595a043e6ad25b82507d6a01f081a"
+    },
+    {
+      "sample_id": "codenet/s524799681",
+      "split_group_id": "codenet:p02290",
+      "source_sha256": "cb00dfd0476b2a080ff6915586ebfc0cad570f256986384a8a72ceb13d801a56"
+    },
+    {
+      "sample_id": "llmbugfix/Q34489",
+      "split_group_id": "codenet:p02631",
+      "source_sha256": "8831431d14db366b106b61443c6be8072e7ab52656cc285eb0efb0ef20286f7f"
+    },
+    {
+      "sample_id": "codenet/s532132769",
+      "split_group_id": "codenet:p02350",
+      "source_sha256": "5faa9a821e2ffb89562bac3c99c79a91a0ec28bb4a9163b052d77079c2685ce4"
+    },
+    {
+      "sample_id": "llmbugfix/Q56922",
+      "split_group_id": "codenet:p03470",
+      "source_sha256": "6cf5476116b4a8392aa788adce1086aa22d5cf38126470d0deea58d9d14f9759"
+    },
+    {
+      "sample_id": "codenet/s490229123",
+      "split_group_id": "codenet:p02843",
+      "source_sha256": "75349afbf9a000bd0f90f29a8fd1909d839361efd18ed5315c47855e0533c9f2"
+    },
+    {
+      "sample_id": "codenet/s444498303",
+      "split_group_id": "codenet:p03014",
+      "source_sha256": "d100352345fc917583b2656d97183a0d66ebeb6fb735790648e5606945077323"
+    },
+    {
+      "sample_id": "llmbugfix/D68237",
+      "split_group_id": "codenet:p03993",
+      "source_sha256": "9c6105a934317cb04a5d842b913f9654b2029596308d04ea8db17e65de0095bf"
+    },
+    {
+      "sample_id": "llmbugfix/Q15143",
+      "split_group_id": "codenet:p00737",
+      "source_sha256": "be2b61701825c951662739e98fa56fcfe8959a365222952d40c054b179bf82fb"
+    },
+    {
+      "sample_id": "llmbugfix/D33215",
+      "split_group_id": "codenet:p02600",
+      "source_sha256": "6c0bc402aa3b7af23035dc3c2de289998cd95a04f6cd7d73e7e589667b70c590"
+    },
+    {
+      "sample_id": "llmbugfix/D61993",
+      "split_group_id": "codenet:p03722",
+      "source_sha256": "4e01c4e4ff1baddae244a660efcc3fe7cbcb7201ef5cb040e76cee50c1502318"
+    },
+    {
+      "sample_id": "llmbugfix/Q29816",
+      "split_group_id": "codenet:p02381",
+      "source_sha256": "403f747317468d0eccef8b97b7e22ca3ce37d3c45cd63e6f5b27c534cf1f1f63"
+    },
+    {
+      "sample_id": "llmbugfix/D59157",
+      "split_group_id": "codenet:p03612",
+      "source_sha256": "d59560fbfaa1070ee98bfd5bcd98d3ee5a2237d12b348dfa6ede8e8e36944180"
+    },
+    {
+      "sample_id": "codenet/s167634789",
+      "split_group_id": "codenet:p01036",
+      "source_sha256": "0642e1267b1e01254b2e1eb1fc83ad2462453902874c449cc353eddbd23603eb"
+    },
+    {
+      "sample_id": "llmbugfix/D6038",
+      "split_group_id": "codenet:p00225",
+      "source_sha256": "cfd79e5fe32f98620692b88430ea53ed7024978572d5d18784fc7d0159a4476c"
+    },
+    {
+      "sample_id": "llmbugfix/Q1855",
+      "split_group_id": "codenet:p00064",
+      "source_sha256": "e08463c2ed3f39a95f3b372dd39d888c7a284685857a09a1cb2a30eeb7dc6e96"
+    },
+    {
+      "sample_id": "llmbugfix/D64678",
+      "split_group_id": "codenet:p03829",
+      "source_sha256": "7d43a8807f748bcb4eb96251ba70bf18e746e8375e292fc801678c132273bcb6"
+    },
+    {
+      "sample_id": "codenet/s658743338",
+      "split_group_id": "codenet:p03888",
+      "source_sha256": "13639063e9030e8f3c4d86225c041781691a2c06eb9fccd1c2c3d5287c7b448c"
+    },
+    {
+      "sample_id": "codenet/s188416736",
+      "split_group_id": "codenet:p03340",
+      "source_sha256": "d1b9494ae53be42672df1b715cb8e4c46b1731dc3e07fefa14f2fb927d45138d"
+    },
+    {
+      "sample_id": "codenet/s334885450",
+      "split_group_id": "codenet:p03334",
+      "source_sha256": "e576860b191f7eedaf7bf83457692d9c4d65a9892279e63ea40c08c58172927f"
+    },
+    {
+      "sample_id": "codenet/s528367133",
+      "split_group_id": "codenet:p03510",
+      "source_sha256": "59b09d04c7006a929e8494f9d2ff26856d840f2c980af9c7f6d84759516f3247"
+    },
+    {
+      "sample_id": "codenet/s770924552",
+      "split_group_id": "codenet:p03245",
+      "source_sha256": "e11fad2bf371a1ae7b3a3aa48b24f7e3728e146e60177c5a2f1595ce995cd480"
+    },
+    {
+      "sample_id": "debugbench/3947",
+      "split_group_id": "leetcode:find-all-possible-recipes-from-given-supplies",
+      "source_sha256": "1ed61cd9dbc327c7ae01a21d6cd167fe6220c3d258e809d9be46518dd64a2664"
+    },
+    {
+      "sample_id": "llmbugfix/D5049",
+      "split_group_id": "codenet:p00185",
+      "source_sha256": "eba8cb593f59476bfa44ec40e014c24522fd1b0b2de57e66214952105a7880f5"
+    },
+    {
+      "sample_id": "codenet/s163677261",
+      "split_group_id": "codenet:p02383",
+      "source_sha256": "19d7080aa08a60b5d7f5296220177035fea8704074cce37e1ba5e4ee7a51b7d1"
+    },
+    {
+      "sample_id": "llmbugfix/Q27430",
+      "split_group_id": "codenet:p02271",
+      "source_sha256": "27130e05a82346e087ea7709e7ab1d4af06f25e184f9c19f4dd62f636e93011c"
+    },
+    {
+      "sample_id": "llmbugfix/Q61060",
+      "split_group_id": "codenet:p03634",
+      "source_sha256": "eb742231f11773c18286b7f75bd95b5d69cc72e55af74d16011d07bc1eec797b"
+    },
+    {
+      "sample_id": "llmbugfix/D23436",
+      "split_group_id": "codenet:p01601",
+      "source_sha256": "80f1a492f92476bad5d4a495d987d39613dffd068c43e484c34504b29daa696d"
+    },
+    {
+      "sample_id": "llmbugfix/D7075",
+      "split_group_id": "codenet:p00271",
+      "source_sha256": "10ebbcdf88168e0d166ffd411a9bec97b514a17c93522c1c010de3fa211eb049"
+    },
+    {
+      "sample_id": "llmbugfix/Q35191",
+      "split_group_id": "codenet:p02660",
+      "source_sha256": "f5bfc95956342f5dbba50d0e34d4560f695f401bbb5421c5eb6340818c907f75"
+    },
+    {
+      "sample_id": "codenet/s157273732",
+      "split_group_id": "codenet:p02563",
+      "source_sha256": "c30a535fd3f21154594ae1f07c47e6ea6ffba25b21bb4ca14ab466bd0908ef8b"
+    },
+    {
+      "sample_id": "llmbugfix/Q15460",
+      "split_group_id": "codenet:p00760",
+      "source_sha256": "10c37f21dad559ac82e16e230d4553c0ab50c4d1963341a5faacbf08fbd635a0"
+    },
+    {
+      "sample_id": "llmbugfix/D35070",
+      "split_group_id": "codenet:p02673",
+      "source_sha256": "6d51e58d5170428972164ef9b9445e436d0a063453d5ce52e277f97484447801"
+    },
+    {
+      "sample_id": "llmbugfix/D51522",
+      "split_group_id": "codenet:p03307",
+      "source_sha256": "efbf5ca4a30faf4a0e1bbe3223fa292c8e690afebc3dd6f74b3c123dba4c8609"
+    },
+    {
+      "sample_id": "codenet/s902649688",
+      "split_group_id": "codenet:p00602",
+      "source_sha256": "043834cf0d89fd4e60155d27ccc47783627af665d3f7e0d4e68ffab0885ed0bb"
+    },
+    {
+      "sample_id": "codenet/s562013736",
+      "split_group_id": "codenet:p02125",
+      "source_sha256": "7aa0e2d7386168b063aaff0f453f12ab3901dd9a18a5f0fc75265e812d142d50"
+    },
+    {
+      "sample_id": "codenet/s650388607",
+      "split_group_id": "codenet:p00533",
+      "source_sha256": "04e7e753bcdd4187e1614ad7cf2e73f911ff3711a211fc58099c138f85f27a1d"
+    },
+    {
+      "sample_id": "llmbugfix/Q45546",
+      "split_group_id": "codenet:p03042",
+      "source_sha256": "e2bd6ed78db25ce8f5c9401eea7ee7bec71322cf14c71fb35b6c65722d189b56"
+    },
+    {
+      "sample_id": "llmbugfix/Q65187",
+      "split_group_id": "codenet:p03795",
+      "source_sha256": "13a315fc70bd324ba45cbf95fc2c40359d1bbd1a25bdbb0b85021db2daf669f4"
+    },
+    {
+      "sample_id": "codenet/s710122754",
+      "split_group_id": "codenet:p00379",
+      "source_sha256": "a36fc9c39e52d57ce1cbc7a2c81f3fdc01b84ac0a4d100955fe5ca2b25cc4888"
+    },
+    {
+      "sample_id": "llmbugfix/D2303",
+      "split_group_id": "codenet:p00080",
+      "source_sha256": "d0914903dab5f00dfea51bc20ed6638cf4ef9e336538bf31de0b084bd74d5e26"
+    },
+    {
+      "sample_id": "llmbugfix/D9751",
+      "split_group_id": "codenet:p00448",
+      "source_sha256": "e7f1ac08274f54a736d56a07a13d54fbdcce98ade47c07ae4bbfe2f3de70dc65"
+    },
+    {
+      "sample_id": "codenet/s467170949",
+      "split_group_id": "codenet:p04014",
+      "source_sha256": "48b9d2dbe389653a5b3e8f8e84eae4f89730d6c7240a529f6fea222250cb2cf7"
+    },
+    {
+      "sample_id": "llmbugfix/D24657",
+      "split_group_id": "codenet:p01712",
+      "source_sha256": "5ad93ee6557dc4523997bc7bf34b58873552664f6bd7ae225438cae58f17a53a"
+    },
+    {
+      "sample_id": "llmbugfix/Q23359",
+      "split_group_id": "codenet:p01560",
+      "source_sha256": "f537c240493f4ec6ba79bca38050c50f9318b0d3adf5be45fe4c1f5b1c75b547"
+    },
+    {
+      "sample_id": "codenet/s991896993",
+      "split_group_id": "codenet:p00199",
+      "source_sha256": "00cf63e7a9d1ece5203584c19c09fa7b30f9f60d4df99b61b0f296ac20cf6d65"
+    },
+    {
+      "sample_id": "codenet/s958957897",
+      "split_group_id": "codenet:p02738",
+      "source_sha256": "7da1b464298cd303ee6a4794a02fcdc41836f99f026da954ab4ffd2ae75a9e6d"
+    },
+    {
+      "sample_id": "codenet/s507154731",
+      "split_group_id": "codenet:p02645",
+      "source_sha256": "8a9e702799918d932a3c8bdcb355bab37da5fa0a06660a3053c1976b1d99762d"
+    },
+    {
+      "sample_id": "llmbugfix/D42383",
+      "split_group_id": "codenet:p02950",
+      "source_sha256": "97073c4770da03001a2b05f15330bfff7f39998f66b298db303c9aa271a0e4ca"
+    },
+    {
+      "sample_id": "codenet/s805240152",
+      "split_group_id": "codenet:p03455",
+      "source_sha256": "8ce34c0c4da6dd7d018bdc2fb85de2c8e9645eb6d8f765f340ff1f6c34e453c8"
+    },
+    {
+      "sample_id": "codenet/s160633720",
+      "split_group_id": "codenet:p01553",
+      "source_sha256": "c0ef217f18c86b9225f9d0e2dcaa77d5f656305a895a70fca0b9cb8eb43996f0"
+    },
+    {
+      "sample_id": "llmbugfix/D46740",
+      "split_group_id": "codenet:p03126",
+      "source_sha256": "f2944348f17050514773586e47a2f6b35da7cf6f16731a2e685ab417c1ef7212"
+    },
+    {
+      "sample_id": "codenet/s043491274",
+      "split_group_id": "codenet:p00678",
+      "source_sha256": "5b689dbdf9877ca8b0dbb0af7e8472216b3e18d7ab08c05e7833d4a218718bac"
+    },
+    {
+      "sample_id": "llmbugfix/D27711",
+      "split_group_id": "codenet:p02292",
+      "source_sha256": "555ccf8112f4868e54c98ea834226d80e1f903e70612103078a5c94a5d451526"
+    },
+    {
+      "sample_id": "codenet/s895196688",
+      "split_group_id": "codenet:p03477",
+      "source_sha256": "d69bb1e1198774f563601edfc414f2e01e12f78354268b2379b32e47ae1c61ba"
+    },
+    {
+      "sample_id": "llmbugfix/Q2190",
+      "split_group_id": "codenet:p00076",
+      "source_sha256": "da68c6f48b5135a3924bad7a9dd767baf6c5255777dd17bbd21dc48bda6465e2"
+    },
+    {
+      "sample_id": "llmbugfix/D64473",
+      "split_group_id": "codenet:p03823",
+      "source_sha256": "40209930b3863e937a9a7b116ea49199ebaf214bcb99ad1d6056ddb99a8c1b5a"
+    },
+    {
+      "sample_id": "llmbugfix/D34021",
+      "split_group_id": "codenet:p02629",
+      "source_sha256": "fe6c8c8893a70603f9e7034b8bc6e51776630959cbedb942e6a7bff0bd72b99c"
+    },
+    {
+      "sample_id": "codenet/s107287629",
+      "split_group_id": "codenet:p01096",
+      "source_sha256": "af81908a227c76a4b999cc7f7341a098b7290846cf220699b4b57432cc1ebc01"
+    },
+    {
+      "sample_id": "llmbugfix/D47735",
+      "split_group_id": "codenet:p03162",
+      "source_sha256": "5ddd71a21484f881300889b0a8d13560c924fbdb40242cc5ba2970c0fef2e0a8"
+    },
+    {
+      "sample_id": "codenet/s425975854",
+      "split_group_id": "codenet:p02886",
+      "source_sha256": "f6218e9b160af5337ca63ae3104091f2ee51de65dcb92a5201afd1e58bb0c59c"
+    },
+    {
+      "sample_id": "codenet/s197968532",
+      "split_group_id": "codenet:p02680",
+      "source_sha256": "9ba2e6008a419a24dcb4a25c057a22ee0f5b689ad1b18ff4f93c00a7a1ec7de9"
+    },
+    {
+      "sample_id": "llmbugfix/D19340",
+      "split_group_id": "codenet:p01226",
+      "source_sha256": "f462a7b60bc4b53d8d1fe2ef553b8ab8e3de47b0f2d8b3c8624ee74a4a3d7183"
+    },
+    {
+      "sample_id": "llmbugfix/Q113",
+      "split_group_id": "codenet:p00004",
+      "source_sha256": "2b150ac42bc7a0dddf67908186442cb1ec96e05bf9a85d1f4fe00946e658ee97"
+    },
+    {
+      "sample_id": "codenet/s435478844",
+      "split_group_id": "codenet:p02867",
+      "source_sha256": "8da8071276914289d064cabfc95eb1c806b3ae09322ee2c7204405779073a5ef"
+    },
+    {
+      "sample_id": "codenet/s278829349",
+      "split_group_id": "codenet:p02930",
+      "source_sha256": "7e4f97088f194eef0a52d681cca656234d2c50ed86a7d811d4e48af6ae82f8e4"
+    },
+    {
+      "sample_id": "llmbugfix/D27060",
+      "split_group_id": "codenet:p02267",
+      "source_sha256": "805b5f0ddcfdbcb8e5733cc4bd1e44886277de3bae38342d6476f113f47f2deb"
+    },
+    {
+      "sample_id": "llmbugfix/Q13168",
+      "split_group_id": "codenet:p00630",
+      "source_sha256": "e22762be286e2b07c605a8fc0f37c9b3a33ab8f7f6c3d5c28819acc8057e1af4"
+    },
+    {
+      "sample_id": "codenet/s285826376",
+      "split_group_id": "codenet:p00504",
+      "source_sha256": "4bf630e7d64b6e0c9e890079274976ade132dd1dc38e85848fddded17fae02ff"
+    },
+    {
+      "sample_id": "codenet/s911487087",
+      "split_group_id": "codenet:p03798",
+      "source_sha256": "76b568fb5c23ba2c38a4940f60cbe53e38a4b6a7822f6f8a2bc9e2a316f33438"
+    },
+    {
+      "sample_id": "llmbugfix/Q3406",
+      "split_group_id": "codenet:p00119",
+      "source_sha256": "5cb8e2da392f583fcab50cdcea32668065a6f59de2f4ccbc17e9ce6fe49f0895"
+    },
+    {
+      "sample_id": "llmbugfix/Q39391",
+      "split_group_id": "codenet:p02812",
+      "source_sha256": "743ce2ac1ed955444a2b7a93eda6e0dbf9692c004cc28571c43c939541442654"
+    },
+    {
+      "sample_id": "llmbugfix/Q30021",
+      "split_group_id": "codenet:p02389",
+      "source_sha256": "efc5d080d91951916208a280485e6ffc6ef745c1e3f2352ccb4ed0e57e65f6c6"
+    },
+    {
+      "sample_id": "llmbugfix/D2586",
+      "split_group_id": "codenet:p00090",
+      "source_sha256": "3c6a84f09bc1513f9e1b5f6c0684a0be579caf45dcc6928b7db221d5759ae6a7"
+    },
+    {
+      "sample_id": "llmbugfix/Q71081",
+      "split_group_id": "codenet:p04039",
+      "source_sha256": "83a7679fb2ca989697e46b925256925dc3ac53c947d7e0927ad9635c531b7b7c"
+    },
+    {
+      "sample_id": "llmbugfix/Q71423",
+      "split_group_id": "codenet:p04051",
+      "source_sha256": "f3c1b85cd7ef5e74a51ed840ff98f580534b9225e497a2e6670387cfc7660d54"
+    },
+    {
+      "sample_id": "debugbench/3555",
+      "split_group_id": "leetcode:find-the-string-with-lcp",
+      "source_sha256": "12f0d6333a3216acc34d011331b7ec9375a47aeef8390b435334520617dcba5a"
+    },
+    {
+      "sample_id": "codenet/s137587734",
+      "split_group_id": "codenet:p02554",
+      "source_sha256": "cf8f885955913326e4369ddef2cc60e4b1b376e96f1cb298d413245c10e1f24a"
+    },
+    {
+      "sample_id": "codenet/s117156593",
+      "split_group_id": "codenet:p01991",
+      "source_sha256": "c773f73b6d243fade0f7e49ba2b2cd30a78b4afe5ed3fe5be27233b2f3f340a8"
+    },
+    {
+      "sample_id": "llmbugfix/Q46100",
+      "split_group_id": "codenet:p03063",
+      "source_sha256": "040d3460994a697d8bce5ce7b28fb0af5e3fee34c2b232967508d488ee0ba1dc"
+    },
+    {
+      "sample_id": "llmbugfix/Q34809",
+      "split_group_id": "codenet:p02644",
+      "source_sha256": "81f70b479f3f5b62b0009a11e0898f649217404af40a65a8fb5332709a1c3b71"
+    },
+    {
+      "sample_id": "llmbugfix/D7909",
+      "split_group_id": "codenet:p00320",
+      "source_sha256": "f5a1a6ec4b920e4b0d69e971912f0a9c949a1a2ddf14905f8c7cb372e8449d64"
+    },
+    {
+      "sample_id": "llmbugfix/D68865",
+      "split_group_id": "codenet:p04017",
+      "source_sha256": "d100ecac9a4e48787b8558cc439973152eaad3f0f26bb440ff63fa11a6d87ded"
+    },
+    {
+      "sample_id": "codenet/s566118095",
+      "split_group_id": "codenet:p03458",
+      "source_sha256": "5ce6c1c20cef8b2a35367151d775b6415f0c1a50eb3dabedf28bdf9373bb2658"
+    },
+    {
+      "sample_id": "codenet/s412297822",
+      "split_group_id": "codenet:p02203",
+      "source_sha256": "4263ef5069f6607fe448a3c47a254dc1c4f149b44d39cb1fedac317c1ee0ed6c"
+    },
+    {
+      "sample_id": "llmbugfix/D51951",
+      "split_group_id": "codenet:p03323",
+      "source_sha256": "8396abfd3876f1cbdd1702565ab48546dab0bd88f8f7a804b7ae7f3bb14b3148"
+    },
+    {
+      "sample_id": "codenet/s988500708",
+      "split_group_id": "codenet:p02592",
+      "source_sha256": "8879db0caccec607b71aa36dfdbccf3ed19bf160a31f36e5dac28069cd6fba65"
+    },
+    {
+      "sample_id": "codenet/s978584097",
+      "split_group_id": "codenet:p00999",
+      "source_sha256": "c7753d43b581c6fb422ac0bc9f16cad9f55ad484749c363d7a2d3ee351c5d18c"
+    },
+    {
+      "sample_id": "codenet/s045262134",
+      "split_group_id": "codenet:p01751",
+      "source_sha256": "245f0f80d429256c3330cf8a4a84a3519da0d55265d468af44942b199cdb3fb5"
+    },
+    {
+      "sample_id": "codenet/s388527241",
+      "split_group_id": "codenet:p03935",
+      "source_sha256": "5f634631300066cc0ddc9b741e3a1a7fc8268d822d58d2bc491beaab14ff5a2d"
+    },
+    {
+      "sample_id": "llmbugfix/D14084",
+      "split_group_id": "codenet:p00695",
+      "source_sha256": "5be6dcd3b6c8aeac8281570c77adc5a32ee64bfbf6c9be1a53d124ab66f36616"
+    },
+    {
+      "sample_id": "llmbugfix/Q52047",
+      "split_group_id": "codenet:p03288",
+      "source_sha256": "cc60524dd4bc5d0ec16325111a0b623dd8406e96592b7fe3348a73ff6b11bf4c"
+    },
+    {
+      "sample_id": "llmbugfix/D42275",
+      "split_group_id": "codenet:p02946",
+      "source_sha256": "a081a83986cc5aaba9f971b4734ac0fa15e2b413407092e9e3535e1ac7b35a2a"
+    },
+    {
+      "sample_id": "llmbugfix/Q3385",
+      "split_group_id": "codenet:p00118",
+      "source_sha256": "3679f1ae966efc4fe6a19b5602adfea472d2c41bce0a855218a32061d95c7c0b"
+    },
+    {
+      "sample_id": "codenet/s485147990",
+      "split_group_id": "codenet:p01753",
+      "source_sha256": "08f249f6e21575d077015e238b14c55eb886c1cede6666cdbb7cc47ae0680cf2"
+    },
+    {
+      "sample_id": "codenet/s554105279",
+      "split_group_id": "codenet:p03811",
+      "source_sha256": "f69e1d3834624e47be4ff774487f32b1c102e6e31cbcef30e825374a814e5833"
+    },
+    {
+      "sample_id": "llmbugfix/D47871",
+      "split_group_id": "codenet:p03167",
+      "source_sha256": "24c99ddf47369ece3181e68d29b05217b07e47e0964a559f824bb1dc29e1c0f1"
+    },
+    {
+      "sample_id": "codenet/s004057466",
+      "split_group_id": "codenet:p02793",
+      "source_sha256": "6fd8ef551757748f9fcd80a34dc7eb17b5c3fb632973698833e09743e6611a47"
+    },
+    {
+      "sample_id": "llmbugfix/D34553",
+      "split_group_id": "codenet:p02651",
+      "source_sha256": "74c5b4f5be046ff0d96047cc9b582e8cac144756beb6bc5d5bb85e7c8b8ad74e"
+    },
+    {
+      "sample_id": "llmbugfix/Q48013",
+      "split_group_id": "codenet:p03140",
+      "source_sha256": "9d4ceeb50acf5a40a93c408188e34a92239f0db6dc714a40d78bdc3e8b202ca6"
+    },
+    {
+      "sample_id": "llmbugfix/Q53713",
+      "split_group_id": "codenet:p03348",
+      "source_sha256": "2b9df3abb384eae5be8c677712c02ced8e606e7952d25825d016ce064f632cf0"
+    },
+    {
+      "sample_id": "codenet/s356716004",
+      "split_group_id": "codenet:p03625",
+      "source_sha256": "a29261f675e6898e378161a24e6f75e62fb37e32718219356d03b99f14f6bf27"
+    },
+    {
+      "sample_id": "llmbugfix/Q46890",
+      "split_group_id": "codenet:p03091",
+      "source_sha256": "f9136721d244540cceb4e889e44970fffce8ae309b2e247313832262c67c724f"
+    },
+    {
+      "sample_id": "llmbugfix/D11558",
+      "split_group_id": "codenet:p00523",
+      "source_sha256": "1374098db818d4cb0f69f3a547bacfc8ec1e68396106407d55b747e3f51f67ca"
+    },
+    {
+      "sample_id": "llmbugfix/D3043",
+      "split_group_id": "codenet:p00106",
+      "source_sha256": "b12e9c99a26d075e77eb9b457c5a26fa06310459686cbe82c07d9757b0aa7d51"
+    },
+    {
+      "sample_id": "llmbugfix/Q17671",
+      "split_group_id": "codenet:p00991",
+      "source_sha256": "5934bb495a42f8d4f2d44ec1c665e3a03441132bc55122111ae43058b0d28ff1"
+    },
+    {
+      "sample_id": "codenet/s443616113",
+      "split_group_id": "codenet:p02679",
+      "source_sha256": "c4ea244844f868de56d0c9d3d1df60141bf0b27bca15ba87175233e4f11e4b79"
+    },
+    {
+      "sample_id": "codenet/s075423248",
+      "split_group_id": "codenet:p03646",
+      "source_sha256": "e75c931127a1a7862f5a69acd14cf626953f08bc0454f898371066b549398595"
+    },
+    {
+      "sample_id": "debugbench/3153",
+      "split_group_id": "leetcode:kth-largest-sum-in-a-binary-tree",
+      "source_sha256": "65f9d20f6e85ca6c43a002a0646a0d89158b0891d0da9bed943be014b43d0875"
+    },
+    {
+      "sample_id": "llmbugfix/D11627",
+      "split_group_id": "codenet:p00542",
+      "source_sha256": "326a69af8874f887d02efa859521d747695ed47dbd4a03f797ecf70255bc7a90"
+    },
+    {
+      "sample_id": "debugbench/3025",
+      "split_group_id": "leetcode:disconnect-path-in-a-binary-matrix-by-at-most-one-flip",
+      "source_sha256": "c6bc81992f6edfbe1cdee55a36877ab09d2de4e172e68c8a71b9204bfa37f486"
+    },
+    {
+      "sample_id": "llmbugfix/Q2641",
+      "split_group_id": "codenet:p00092",
+      "source_sha256": "8a9cbe827c12e773a8ca11a24a7af00f11d3055bcf5f6ecda698e0754d87a42e"
+    },
+    {
+      "sample_id": "codenet/s828507402",
+      "split_group_id": "codenet:p00769",
+      "source_sha256": "e91610140c527a3ee52145e70021a545877a133d14ffb7a69b44392071c04919"
+    },
+    {
+      "sample_id": "llmbugfix/D63001",
+      "split_group_id": "codenet:p03767",
+      "source_sha256": "1d363cb8d5d4bf4746d04cc71793f395eb4387dc0a8c0547a557a16118a61d89"
+    },
+    {
+      "sample_id": "llmbugfix/Q26636",
+      "split_group_id": "codenet:p02233",
+      "source_sha256": "7380abe349231b7195f95ea446cc134d44ba327da8839b4110f38e71085534ba"
+    },
+    {
+      "sample_id": "llmbugfix/D51757",
+      "split_group_id": "codenet:p03316",
+      "source_sha256": "2384af7f53378e32965e870279f68c508549264a2d822a77329508b410eb3198"
+    },
+    {
+      "sample_id": "llmbugfix/D43428",
+      "split_group_id": "codenet:p02991",
+      "source_sha256": "fbd0b1e42ec749fd3c01cc5d5f930187c6626447bd892785c9619137fe28e08f"
+    },
+    {
+      "sample_id": "llmbugfix/D11149",
+      "split_group_id": "codenet:p00506",
+      "source_sha256": "b631a5bd7e9b5373075d23cfa86ded4d6711b84726fc8d028451d0abd03a16ee"
+    },
+    {
+      "sample_id": "llmbugfix/Q67138",
+      "split_group_id": "codenet:p03866",
+      "source_sha256": "ad7a2c4a573e0fa4feaf0f91ea1866e5028315369a9002e4504aa73e92d8c4bc"
+    },
+    {
+      "sample_id": "codenet/s706345527",
+      "split_group_id": "codenet:p00253",
+      "source_sha256": "007bc847e69644fcfc786e4c00d78f014ce22d834337593b0ac0824a9265d3f0"
+    },
+    {
+      "sample_id": "debugbench/3480",
+      "split_group_id": "leetcode:all-elements-in-two-binary-search-trees",
+      "source_sha256": "06973996d79d49d3220569d73f72e39d1b7738e8881a22a8a3fb945bc4d04b78"
+    },
+    {
+      "sample_id": "llmbugfix/D31892",
+      "split_group_id": "codenet:p02551",
+      "source_sha256": "cdfccec3234401cbc522ec45bdd0a50eeb2ba2b340e18e1436c159c1fe2b0cda"
+    },
+    {
+      "sample_id": "codenet/s123652376",
+      "split_group_id": "codenet:p00040",
+      "source_sha256": "934e47e8538b12288172fd1bd41f2ab90aeb43cd2e7239c48d82d42397fdbe50"
+    },
+    {
+      "sample_id": "llmbugfix/Q57774",
+      "split_group_id": "codenet:p03499",
+      "source_sha256": "a1dacd609ef050a48b57a4ffd0a3142eb57ddc25b02b4c8bc5dc869d03bd5b23"
+    },
+    {
+      "sample_id": "codenet/s722725651",
+      "split_group_id": "codenet:p03979",
+      "source_sha256": "2898823ea651aadababe0553d49a91bca6c8016bc268d575801e362fc82fbffa"
+    },
+    {
+      "sample_id": "codenet/s497900571",
+      "split_group_id": "codenet:p02983",
+      "source_sha256": "f68114c6b9081f98a2d588b48318603f411643a70e75e3d501d9797829139ce2"
+    },
+    {
+      "sample_id": "codenet/s316492086",
+      "split_group_id": "codenet:p03495",
+      "source_sha256": "9a1bf3a967190371ffb42efa99966b1144d1c2ebe59a124433137031e5eb1567"
+    },
+    {
+      "sample_id": "codenet/s916232997",
+      "split_group_id": "codenet:p03219",
+      "source_sha256": "1be032b8632ccd269625742de614ad207789311f9df70b0fc6cb3c306492abb4"
+    },
+    {
+      "sample_id": "llmbugfix/D42912",
+      "split_group_id": "codenet:p02971",
+      "source_sha256": "0dc519964730429e2af69da589ad1dd4f6dc8e80d26006662b06506919559075"
+    },
+    {
+      "sample_id": "llmbugfix/D27549",
+      "split_group_id": "codenet:p02286",
+      "source_sha256": "2076df53dd5be13db55baa87d2e9c81af6ec70936d8f36356abf7623af49d3bd"
+    },
+    {
+      "sample_id": "codenet/s612389329",
+      "split_group_id": "codenet:p01793",
+      "source_sha256": "f3ab386959df6b8a8242ff216dc3ab68254bba6c6eb7774526a86c3b932295ae"
+    },
+    {
+      "sample_id": "llmbugfix/D62454",
+      "split_group_id": "codenet:p03739",
+      "source_sha256": "5db7a6e64c09a875045f33c740903dacfb2e12c9f9df713fa41eab5dd3946ca6"
+    },
+    {
+      "sample_id": "codenet/s577073739",
+      "split_group_id": "codenet:p03712",
+      "source_sha256": "5b2b039ede12d13514e388982efa9ec11559072a1913ad3f6a1c6c52f0dd4b9f"
+    },
+    {
+      "sample_id": "codenet/s082095945",
+      "split_group_id": "codenet:p00079",
+      "source_sha256": "c28f1d9814b1d2851ff51109fdd5c4697263fdb36e2cd9a137fd56912248dad6"
+    },
+    {
+      "sample_id": "llmbugfix/D1080",
+      "split_group_id": "codenet:p00037",
+      "source_sha256": "3a60a32e92823c273347ebcd1396bbbd6cd84c26f9d0f0ddd39dc9bc7eb72bcb"
+    },
+    {
+      "sample_id": "llmbugfix/Q71115",
+      "split_group_id": "codenet:p04040",
+      "source_sha256": "47cf45ddad8d65313a042de931ecc5b667d5e7c4c19a6fa15986932a1eb33f3d"
+    },
+    {
+      "sample_id": "llmbugfix/D5233",
+      "split_group_id": "codenet:p00193",
+      "source_sha256": "7e7b50604f38715d9720bbfa47c4c218cfc7b3fac5d58e9d87488510fbe7bbac"
+    },
+    {
+      "sample_id": "llmbugfix/Q70646",
+      "split_group_id": "codenet:p04022",
+      "source_sha256": "3e7d51393ca37463ca35855ad5e20f0dd083b3f91f0870478347c562014b8025"
+    },
+    {
+      "sample_id": "codenet/s895276223",
+      "split_group_id": "codenet:p02661",
+      "source_sha256": "cb9c8be7edceb18effc1b30cb8a597e8214ea2fd000662b6845acd3f203163fb"
+    },
+    {
+      "sample_id": "llmbugfix/Q63093",
+      "split_group_id": "codenet:p03710",
+      "source_sha256": "c994afc4693d260d860f36871b8360305e7342c0ee7260ddac08b4033b7f08b0"
+    },
+    {
+      "sample_id": "llmbugfix/Q65003",
+      "split_group_id": "codenet:p03787",
+      "source_sha256": "b7375853f88f65a1c13dc63d915057cdadfcde46479da5a80d480b134a5fbbca"
+    },
+    {
+      "sample_id": "llmbugfix/Q64535",
+      "split_group_id": "codenet:p03770",
+      "source_sha256": "1fe3f82f81095308a73e08e1e9f82f6d95095b396c8e5c496acd95dc8a52b786"
+    },
+    {
+      "sample_id": "llmbugfix/D45681",
+      "split_group_id": "codenet:p03078",
+      "source_sha256": "64cee9e28f7b0d3978dd6a8f5a309b55e267e1d54a6e3243f0568d16d87b8de7"
+    },
+    {
+      "sample_id": "humanevalfix/Python/69",
+      "split_group_id": "humaneval:69",
+      "source_sha256": "ec03f07ebe9f2c6a8918e39321493b021dc77476d1e66c289c3624e3546a3cf0"
+    },
+    {
+      "sample_id": "llmbugfix/Q37693",
+      "split_group_id": "codenet:p02752",
+      "source_sha256": "108c4ade32d8ff61082d21553e4ec3e9fba761a7c29d8c2d13e0b5c209b02ac2"
+    },
+    {
+      "sample_id": "llmbugfix/Q10573",
+      "split_group_id": "codenet:p00474",
+      "source_sha256": "72330a80c410c4992534d3184c6a54061e6f3be2f0c505fb66313dc5e8ea1c93"
+    },
+    {
+      "sample_id": "codenet/s395740695",
+      "split_group_id": "codenet:p02996",
+      "source_sha256": "ccf5ed06be665ad031dd5602917145e67cb0ffb42d37474620a464cd81a95c2d"
+    },
+    {
+      "sample_id": "debugbench/3392",
+      "split_group_id": "leetcode:how-many-numbers-are-smaller-than-the-current-number",
+      "source_sha256": "0558235a03efd10d17bb442eef570ad90f2189f8ff34ab6f54c32a17d398978f"
+    },
+    {
+      "sample_id": "debugbench/3848",
+      "split_group_id": "leetcode:can-place-flowers",
+      "source_sha256": "8eee2a9d2a8fe3184c1e3871170c73bafb132ffbb15055eeab99201dd41e48bb"
+    },
+    {
+      "sample_id": "codenet/s388799370",
+      "split_group_id": "codenet:p02759",
+      "source_sha256": "0f1d1c690eadaa5008389b0c8cbc2942630c2c28cbca523e2d75f2de56911d69"
+    },
+    {
+      "sample_id": "llmbugfix/D35144",
+      "split_group_id": "codenet:p02676",
+      "source_sha256": "9d0d9bb33aeaa0085b80a98ea3406fbedaea7ecea7de8a213499f1439599f025"
+    },
+    {
+      "sample_id": "llmbugfix/D67070",
+      "split_group_id": "codenet:p03944",
+      "source_sha256": "db2cec4a91d69dc1d7ea08c990b2f81da0bdee46f0168d9d2f51bf6f2e0d94a4"
+    },
+    {
+      "sample_id": "llmbugfix/Q3333",
+      "split_group_id": "codenet:p00116",
+      "source_sha256": "90760bd81f6f3c1ad318d50dac2545d3d36aef388d27c51b5a1a0ce2c2c728f3"
+    },
+    {
+      "sample_id": "llmbugfix/D29639",
+      "split_group_id": "codenet:p02386",
+      "source_sha256": "3a3a5286bcd08cd61b31e38f4ed2554de95b7639c6920895e7cdcf84b4480636"
+    },
+    {
+      "sample_id": "llmbugfix/D44535",
+      "split_group_id": "codenet:p03034",
+      "source_sha256": "c792771ffc5490622c7cba39503df9eb132bf9f2963d23f71b2dedb39caf15f6"
+    },
+    {
+      "sample_id": "llmbugfix/Q57361",
+      "split_group_id": "codenet:p03485",
+      "source_sha256": "565f80c532119ca42f70dba6250236a3a2e020924c76bfb356e42cf5a49541c4"
+    },
+    {
+      "sample_id": "llmbugfix/D26261",
+      "split_group_id": "codenet:p02129",
+      "source_sha256": "ff88c3cd9057a5aa112abb688eee9cfead5c2a685875ae1b3228aa936b4bc80b"
+    },
+    {
+      "sample_id": "llmbugfix/D60244",
+      "split_group_id": "codenet:p03653",
+      "source_sha256": "daa918cac56f1ff03c37cbaa31fdecf416387fcef9d6cfa630cd49a5be6b0a5c"
+    },
+    {
+      "sample_id": "codenet/s793402755",
+      "split_group_id": "codenet:p01809",
+      "source_sha256": "e440918da2a2969256c94f262b2f84b32aa07ecf3e017f49c021e89ecf4c429e"
+    },
+    {
+      "sample_id": "llmbugfix/Q10072",
+      "split_group_id": "codenet:p00455",
+      "source_sha256": "c512544a50ef86028416f76256fbffe1972fc35b2103bcbf03357c87cd15cf15"
+    },
+    {
+      "sample_id": "llmbugfix/D23132",
+      "split_group_id": "codenet:p01558",
+      "source_sha256": "148068b984fe58b52adb5323682f3d9c648a7437ba3b32df4f3c9bcb1695975f"
+    },
+    {
+      "sample_id": "llmbugfix/Q33197",
+      "split_group_id": "codenet:p02585",
+      "source_sha256": "554d18567dd258db29e7bf828a9bf0789bc3ffbdb4f8c02b92e480f1c175d768"
+    },
+    {
+      "sample_id": "llmbugfix/Q48720",
+      "split_group_id": "codenet:p02235",
+      "source_sha256": "4c2b7e6fa866adb136a01f712348f4b5ab48a936aa169a2113bca38f32a6deea"
+    },
+    {
+      "sample_id": "llmbugfix/D52065",
+      "split_group_id": "codenet:p03327",
+      "source_sha256": "804fa95fa2aab50d896105b0513e4a452eb8d97f1edc5e3aec5634c04b37d2dc"
+    },
+    {
+      "sample_id": "llmbugfix/D50503",
+      "split_group_id": "codenet:p03266",
+      "source_sha256": "34a1a5d76eb3220eebd218f0f0bd236ba1d0883371afaee4fc0538b96575324c"
+    },
+    {
+      "sample_id": "llmbugfix/Q39028",
+      "split_group_id": "codenet:p02798",
+      "source_sha256": "e05e4838525d43b094e4e51b41d1de45f5131dd38b8f8fb7ebcf107c1a89d0bc"
+    },
+    {
+      "sample_id": "codenet/s862629988",
+      "split_group_id": "codenet:p02755",
+      "source_sha256": "23f83123ab9458229b8dfe217844c7e8d82f46d4c4651a40044fb59d6e5e41be"
+    },
+    {
+      "sample_id": "llmbugfix/D50362",
+      "split_group_id": "codenet:p03263",
+      "source_sha256": "505f62f4a605c9c9649ab5955374dc08474f1b60d3cfad11254f6b7d7ac435a7"
+    },
+    {
+      "sample_id": "codenet/s016618384",
+      "split_group_id": "codenet:p02662",
+      "source_sha256": "0a836da8f63c76beb219a70bb1bf142b88951454248bd6710444616116f52c81"
+    },
+    {
+      "sample_id": "codenet/s507105708",
+      "split_group_id": "codenet:p02802",
+      "source_sha256": "c646cd85443b24ffd55928912a8f5d1ca91a3dca1ddca24450d79bad0194ed5a"
+    },
+    {
+      "sample_id": "llmbugfix/D11112",
+      "split_group_id": "codenet:p00505",
+      "source_sha256": "da8737e938240a50fb2c2abfa283ddc60d91b0836af2b7a6a5ae5336a03531b6"
+    },
+    {
+      "sample_id": "codenet/s886734383",
+      "split_group_id": "codenet:p02899",
+      "source_sha256": "6bc7f8fe0a8add89dcd97c272ab4cf702a079230540d25f1276d6628e7a96039"
+    },
+    {
+      "sample_id": "llmbugfix/D17520",
+      "split_group_id": "codenet:p00992",
+      "source_sha256": "47068affe3701f8ac00ffbfb1bfd72895dde7f47cdfc80cefecc4c12ab1c30c0"
+    },
+    {
+      "sample_id": "codenet/s044351089",
+      "split_group_id": "codenet:p03028",
+      "source_sha256": "64e0e9b6f106f3d24bcf040923449c551410166f96d6eb9b9eaab97cb2509d78"
+    },
+    {
+      "sample_id": "codenet/s652830494",
+      "split_group_id": "codenet:p02336",
+      "source_sha256": "4751c9faf93b5091454cd0d07e3f10f9b02693492e001c86842e4a03a6c37255"
+    },
+    {
+      "sample_id": "codenet/s780664543",
+      "split_group_id": "codenet:p01840",
+      "source_sha256": "73291649572579d0e4d4f591e9ececfbac555ce62eff730096cbdd691bdeaf54"
+    },
+    {
+      "sample_id": "llmbugfix/Q67596",
+      "split_group_id": "codenet:p00348",
+      "source_sha256": "39742590df0cef9a9b2ce3b934868c653fd1b307014a85b8eead0c3bc5cd552a"
+    },
+    {
+      "sample_id": "codenet/s906849850",
+      "split_group_id": "codenet:p02538",
+      "source_sha256": "e6e955f0c5a45ca246e090ee00bcb8271acb0c3794edc68b14546df8ca94f1fc"
+    },
+    {
+      "sample_id": "codenet/s575864637",
+      "split_group_id": "codenet:p02257",
+      "source_sha256": "7517bd45fe8f1fd244e8ecbeed3cfecfac65af596d8dac7193553d48ca05886b"
+    },
+    {
+      "sample_id": "codenet/s704079042",
+      "split_group_id": "codenet:p02302",
+      "source_sha256": "7e67a3c38b99d16580f462478ac7386865135d3510416557f776d23d12057e73"
+    },
+    {
+      "sample_id": "codenet/s106877586",
+      "split_group_id": "codenet:p02942",
+      "source_sha256": "699efeace85e1889c63cf5a85f659f989aafb1b273c9d36763126372c2dc08a2"
+    },
+    {
+      "sample_id": "llmbugfix/Q40539",
+      "split_group_id": "codenet:p02854",
+      "source_sha256": "fb9ba6106d66d7672ce028a866a86539fcc63e35c0a21b7527b8c4f6657fd86a"
+    },
+    {
+      "sample_id": "codenet/s355087258",
+      "split_group_id": "codenet:p03517",
+      "source_sha256": "4920d0f162eb6e51a35dfe71bad9a0efaf8e2e31b4cca02fc89be0c62e4db1b7"
+    },
+    {
+      "sample_id": "llmbugfix/Q20964",
+      "split_group_id": "codenet:p01335",
+      "source_sha256": "de81f153391d05d682aadf962d78bbca1b4c939c53516db2ab35b2e8a495bfa6"
+    },
+    {
+      "sample_id": "codenet/s215564168",
+      "split_group_id": "codenet:p00652",
+      "source_sha256": "a672414765c9f2707186320c8ca7518ede14c66e251b31d7a4f2c58c6100e3f1"
+    },
+    {
+      "sample_id": "codenet/s768766355",
+      "split_group_id": "codenet:p02909",
+      "source_sha256": "08937acceacdb9cc0ffa8e287ad11d0e49b19566cc6af435d1a3acef73618c69"
+    },
+    {
+      "sample_id": "llmbugfix/D43821",
+      "split_group_id": "codenet:p03006",
+      "source_sha256": "772c36e6b108c2bca163e2479ec1a8e7ebe8ee7f80c667895c9cca24e927bf65"
+    },
+    {
+      "sample_id": "codenet/s214222948",
+      "split_group_id": "codenet:p03271",
+      "source_sha256": "0aba0216f046ec9f24c54046b760779b83c2f61375c8e0074632777f496fe746"
+    },
+    {
+      "sample_id": "codenet/s154605278",
+      "split_group_id": "codenet:p00242",
+      "source_sha256": "cbf211bb92d806cd8d21de890632aae4b8d2c1c02dafbd9e4662fb84c59b45d0"
+    },
+    {
+      "sample_id": "codenet/s079523058",
+      "split_group_id": "codenet:p03785",
+      "source_sha256": "63577b425ef8d168f191f44c7e0680593172254e01ab2999082bf6a1a3c34e35"
+    },
+    {
+      "sample_id": "llmbugfix/Q71398",
+      "split_group_id": "codenet:p04050",
+      "source_sha256": "ba6ab7f85bcd1a744f3996a047ee4690473b570623b0601888976d99a60bf703"
+    },
+    {
+      "sample_id": "llmbugfix/D51284",
+      "split_group_id": "codenet:p03297",
+      "source_sha256": "d66340241bd1c3410ff63d4f40846f80a2ae7948eea45c6cf51556a0dd7ff5f4"
+    },
+    {
+      "sample_id": "llmbugfix/D52774",
+      "split_group_id": "codenet:p03353",
+      "source_sha256": "f1d8791476cfd05e4dec345e92c72667573aeb9bf2889ad26b6ee1317e24376c"
+    },
+    {
+      "sample_id": "codenet/s377589822",
+      "split_group_id": "codenet:p03201",
+      "source_sha256": "985628b744189575fdbc87126445eb778080671035ea9c2dd4683a8d5f2f2e20"
+    },
+    {
+      "sample_id": "codenet/s135777317",
+      "split_group_id": "codenet:p03157",
+      "source_sha256": "334a6cc217b7d92e6787806bcb424bf567be34a3168c44c6630a7901bd6eb439"
+    },
+    {
+      "sample_id": "llmbugfix/D29603",
+      "split_group_id": "codenet:p02385",
+      "source_sha256": "e602a0355e02350ba120d420022ea73217df41f73fd70987ca5958ea4c7f854f"
+    },
+    {
+      "sample_id": "codenet/s357462318",
+      "split_group_id": "codenet:p02527",
+      "source_sha256": "c663286a1b689eb888ae462bffdcf33d6e4a56b024c80785f01c890165bd6d58"
+    },
+    {
+      "sample_id": "codenet/s553203956",
+      "split_group_id": "codenet:p04000",
+      "source_sha256": "36984d2dbc880cbdfb8255b4673b695f0509cdbdd7696e15726e4dbb895f4e2c"
+    },
+    {
+      "sample_id": "codenet/s503354988",
+      "split_group_id": "codenet:p03913",
+      "source_sha256": "1e4cff5685f0dea99be9a45e4bd1c673e2c0e6eec6ce88c2d921ad1a88845a0f"
+    },
+    {
+      "sample_id": "codenet/s509120175",
+      "split_group_id": "codenet:p03170",
+      "source_sha256": "48626de43610e232b88f8433c73ead8166d4b8c3f8d412bd674cbf5bf8ea473b"
+    },
+    {
+      "sample_id": "llmbugfix/Q32739",
+      "split_group_id": "codenet:p02569",
+      "source_sha256": "2ca4290a3f145a8fca9cca7853ba430316b5a926c7d377185be6167aa42ab13b"
+    },
+    {
+      "sample_id": "llmbugfix/Q50565",
+      "split_group_id": "codenet:p03231",
+      "source_sha256": "d554fa01832e69b20ccf9eb51be5096afadd0011a3844b4a11384689ebac058b"
+    },
+    {
+      "sample_id": "codenet/s422088555",
+      "split_group_id": "codenet:p03435",
+      "source_sha256": "a206adb129c853dcf8462e9cd540b386fd9be4567fd06726b774cbe3d9fb0c9a"
+    },
+    {
+      "sample_id": "codenet/s694081363",
+      "split_group_id": "codenet:p03674",
+      "source_sha256": "4af4134921903acb22a17977e31d581c4affb11ec92e9be34c09454abdb6a305"
+    },
+    {
+      "sample_id": "llmbugfix/Q50590",
+      "split_group_id": "codenet:p03232",
+      "source_sha256": "42a2bf502ffc49a65490074eb316cf3afe35f64825ddee71983268a19ba0fd47"
+    },
+    {
+      "sample_id": "codenet/s054199788",
+      "split_group_id": "codenet:p03599",
+      "source_sha256": "4b95bb2df9f8625151a149b115855da9589f8291fa99f8c59e20180fbd51909e"
+    },
+    {
+      "sample_id": "codenet/s388639727",
+      "split_group_id": "codenet:p02261",
+      "source_sha256": "ffe85b39beb3cb6157d4d572050a6304ebf092340c072f1f1138e81e9a1d7e94"
+    },
+    {
+      "sample_id": "llmbugfix/Q51987",
+      "split_group_id": "codenet:p03286",
+      "source_sha256": "25b8721b2512e305e2d1530797dc12ec9b90b98c2bca47a8b1d7a555da02c8fb"
+    },
+    {
+      "sample_id": "codenet/s600887867",
+      "split_group_id": "codenet:p00730",
+      "source_sha256": "4b6338e93f759dad958d932325efd1d66c47d30c8f7d4ec5d713d5f65f997733"
+    },
+    {
+      "sample_id": "llmbugfix/Q63317",
+      "split_group_id": "codenet:p03718",
+      "source_sha256": "26d49d0e97412f1667036817cd9bd3b96b538a7c11d34524fe2f5edcc6b8ef41"
+    },
+    {
+      "sample_id": "llmbugfix/Q28343",
+      "split_group_id": "codenet:p02308",
+      "source_sha256": "52c222b92371ecbb5927cf52e83f58ac9b6a47ec7113a4312c36b3f57af3e7df"
+    },
+    {
+      "sample_id": "llmbugfix/Q13651",
+      "split_group_id": "codenet:p00659",
+      "source_sha256": "187a180cc0d4478085611809a58c69dd8dfb89feeb010e32d3a7e5874f5be838"
+    },
+    {
+      "sample_id": "llmbugfix/Q9339",
+      "split_group_id": "codenet:p00429",
+      "source_sha256": "e3b5e8bf8f3e13c3897462eaea336b62a1a6c0aad40a0c05ddaadbfef98592eb"
+    },
+    {
+      "sample_id": "llmbugfix/D42304",
+      "split_group_id": "codenet:p02947",
+      "source_sha256": "14148b33419ed339e51c318899295d3fa32f3a7541b5bf726ee84ed2b84984b4"
+    },
+    {
+      "sample_id": "codenet/s382151548",
+      "split_group_id": "codenet:p01880",
+      "source_sha256": "ea3901f823864aa4fdbb634fa407f8387448ac9807da2376d9d0237b0e0c4c76"
+    },
+    {
+      "sample_id": "llmbugfix/Q6109",
+      "split_group_id": "codenet:p00226",
+      "source_sha256": "09e634bb2cb90afa4e00db3f49f6bf648c7bb93efa161b4b5acedcd2fca226e7"
+    },
+    {
+      "sample_id": "codenet/s180531973",
+      "split_group_id": "codenet:p03553",
+      "source_sha256": "175a3a969695a03fa0c2001130291966bac500359a420a5dc071e579a2cc8c25"
+    },
+    {
+      "sample_id": "llmbugfix/D35840",
+      "split_group_id": "codenet:p02701",
+      "source_sha256": "425f12b12085281fd8c71093f5b136eea15dd27747ad4813b773a9b851579aaa"
+    },
+    {
+      "sample_id": "llmbugfix/Q57414",
+      "split_group_id": "codenet:p03487",
+      "source_sha256": "bfac9994b7fa6d2ec60cd611de7c12b475ea7d94bd854af9350961019535f608"
+    },
+    {
+      "sample_id": "llmbugfix/Q44243",
+      "split_group_id": "codenet:p02994",
+      "source_sha256": "8a7f9727c8083d62ac6531418f901a29b197c73d74533d922bafe7c090dc08ff"
+    },
+    {
+      "sample_id": "codenet/s545117718",
+      "split_group_id": "codenet:p03708",
+      "source_sha256": "66096c82224c74517a3d2d4db4d58955008de0dd04eedfc68b92f0cc21f2f197"
+    },
+    {
+      "sample_id": "llmbugfix/Q38974",
+      "split_group_id": "codenet:p02796",
+      "source_sha256": "6325098086ee1ca8d855efead2e4226fef23fe72dfe28d49f6d363f38adf7cf1"
+    },
+    {
+      "sample_id": "llmbugfix/D66382",
+      "split_group_id": "codenet:p03909",
+      "source_sha256": "eba65d300f4b6ad6dc482f3ea100ed3a7f31c5964ef3d80cc944b39148faa693"
+    },
+    {
+      "sample_id": "llmbugfix/D63251",
+      "split_group_id": "codenet:p03777",
+      "source_sha256": "f3c0559aba8002583881b178e25c63f01d26cfe81994383053dba6fc0faeeb16"
+    },
+    {
+      "sample_id": "llmbugfix/D45229",
+      "split_group_id": "codenet:p03061",
+      "source_sha256": "94ddefe0a591f44f79d048a698ecc008336ab6feb6bf4b6daee9e0e1b72b8b4f"
+    },
+    {
+      "sample_id": "llmbugfix/D32471",
+      "split_group_id": "codenet:p02572",
+      "source_sha256": "ae147d0da2a0976cceace7b46df21993af389d52c23d6cbc482e7f7ed1202a07"
+    },
+    {
+      "sample_id": "codenet/s534627537",
+      "split_group_id": "codenet:p02917",
+      "source_sha256": "1b5a3c5c031ddb0f36e4f5efeba67deafec164679bf37fe8d3eb37131905b0b1"
+    },
+    {
+      "sample_id": "llmbugfix/D7437",
+      "split_group_id": "codenet:p00085",
+      "source_sha256": "e67fa8b9fb9ddceed1db51219374235c7aebc4b8f726bac5ceedadb6309f5d09"
+    },
+    {
+      "sample_id": "llmbugfix/Q69056",
+      "split_group_id": "codenet:p03960",
+      "source_sha256": "7151fdbfcd174c7cd96dd8f0753a2dc2073181d0554aadd09cdcc8e097b75d3f"
+    },
+    {
+      "sample_id": "llmbugfix/Q58708",
+      "split_group_id": "codenet:p03546",
+      "source_sha256": "4b77fd7064fe89c6726b6c2b7094ce84fdf8deb5060a006966e3d895896a6156"
+    },
+    {
+      "sample_id": "llmbugfix/D67861",
+      "split_group_id": "codenet:p03975",
+      "source_sha256": "938910ab3bd277036eea4cfb92cb125688d085b8359b4326c826263f2c2154d2"
+    },
+    {
+      "sample_id": "llmbugfix/D9495",
+      "split_group_id": "codenet:p00439",
+      "source_sha256": "84159e66bc471fe2a0e68b296cb68867163346fb6e0331070198252eea4309b7"
+    },
+    {
+      "sample_id": "llmbugfix/D64261",
+      "split_group_id": "codenet:p03815",
+      "source_sha256": "702cbf045729bd956341f7544eb80fa1e36f936112c0e4c1438be1176a913f69"
+    },
+    {
+      "sample_id": "llmbugfix/D7214",
+      "split_group_id": "codenet:p00277",
+      "source_sha256": "867e51f2d8379c80e2aa29ecaaa1eeba0926cb92081ffabaefcaa0c65fafc80a"
+    },
+    {
+      "sample_id": "llmbugfix/D30845",
+      "split_group_id": "codenet:p02435",
+      "source_sha256": "942d45639eaf0441fde668549d6a3478820cdd316369a2697b388464e77f3941"
+    },
+    {
+      "sample_id": "codenet/s709551776",
+      "split_group_id": "codenet:p02884",
+      "source_sha256": "6e5621a8a815529a9f76df0ce48591e4466afc8cd251ab84ed0e499db8f88c03"
+    },
+    {
+      "sample_id": "llmbugfix/Q13982",
+      "split_group_id": "codenet:p00682",
+      "source_sha256": "7e6aa5eb4f639913f6039fc396086d66eba74a7bec061099a1c5d95d01c64e21"
+    },
+    {
+      "sample_id": "codenet/s575311995",
+      "split_group_id": "codenet:p03839",
+      "source_sha256": "71044b94366d3a61e4c6bbcd711832502b8c9d5bb9e11fb0b11f3d663710f462"
+    },
+    {
+      "sample_id": "llmbugfix/D39884",
+      "split_group_id": "codenet:p02852",
+      "source_sha256": "51902842c996aad145ce8c41613e371dd7f01fae5200c7768cd4ee728f2a68d5"
+    },
+    {
+      "sample_id": "codenet/s046904416",
+      "split_group_id": "codenet:p00299",
+      "source_sha256": "9e960674dafdf58546d35e9f0dfa7c1a9817fbb081ee7e5311ec4b8d9c87c60c"
+    },
+    {
+      "sample_id": "llmbugfix/Q9567",
+      "split_group_id": "codenet:p00437",
+      "source_sha256": "86a688f4e16d6485153b812967facc9dbf6992c205552134cdfbe4e9c3b30b4d"
+    },
+    {
+      "sample_id": "codenet/s392620593",
+      "split_group_id": "codenet:p03449",
+      "source_sha256": "7d02e063445f1b15efc89022cf21ff7eb0452111589ff2e7e9bdef9d2216fd99"
+    },
+    {
+      "sample_id": "codenet/s289616848",
+      "split_group_id": "codenet:p00545",
+      "source_sha256": "e2596c34e4578a5092cd7755f6a84319ac174abc956fc4af74138e2ddf6037df"
+    },
+    {
+      "sample_id": "debugbench/3070",
+      "split_group_id": "leetcode:minimum-total-cost-to-make-arrays-unequal",
+      "source_sha256": "61a6a7b5c8e57767770bc4979b375fd5230dcf83dfe242bd8a4c266c00909b1a"
+    },
+    {
+      "sample_id": "debugbench/4234",
+      "split_group_id": "leetcode:increasing-decreasing-string",
+      "source_sha256": "415698c00de3423b8c8b58e1938a194e723b20025a67df6a001d48c391e15654"
+    },
+    {
+      "sample_id": "llmbugfix/Q57029",
+      "split_group_id": "codenet:p03474",
+      "source_sha256": "90baeaeb8971f81d4edd52d635a5cf415bca09709f8e221e6089505939ace8f2"
+    },
+    {
+      "sample_id": "codenet/s567450981",
+      "split_group_id": "codenet:p03738",
+      "source_sha256": "749e2c5eb7409d665878bbac54847bae61604c312bf5789f132ee3a7e252211e"
+    },
+    {
+      "sample_id": "codenet/s337565950",
+      "split_group_id": "codenet:p00940",
+      "source_sha256": "b4eeb50c1d290785307ef800f666b5cb50d0ddfd8caf7f6e98e6acb58de21326"
+    },
+    {
+      "sample_id": "codenet/s833980025",
+      "split_group_id": "codenet:p02918",
+      "source_sha256": "e6b57dd7d237a56ae32459e868b01556f9c8b365c3a964be6ff723c4c63f05f6"
+    },
+    {
+      "sample_id": "llmbugfix/D56837",
+      "split_group_id": "codenet:p03511",
+      "source_sha256": "f99553b9fc6b0706c2c158e030cc5a0bcd326d3704faa9e70312aa1129071bec"
+    },
+    {
+      "sample_id": "llmbugfix/Q31621",
+      "split_group_id": "codenet:p02460",
+      "source_sha256": "c01ac4590423233d379640b2221ce9665d4af52c48444c546c0892cfd7fd081f"
+    },
+    {
+      "sample_id": "llmbugfix/D43026",
+      "split_group_id": "codenet:p02975",
+      "source_sha256": "b534df25d9606b8a99c1f6a900a0d08cb7025e756f68ce9add18eccbd2836d08"
+    },
+    {
+      "sample_id": "codenet/s763962481",
+      "split_group_id": "codenet:p03697",
+      "source_sha256": "0989a0b2fc85b87c9190237d56ca56e23137596924100c82357c96999506e457"
+    },
+    {
+      "sample_id": "llmbugfix/Q41536",
+      "split_group_id": "codenet:p02893",
+      "source_sha256": "f948bcb9428b418765f4fc15194f1796e6d03aea42a2acec73a3e2681b28601a"
+    },
+    {
+      "sample_id": "codenet/s529735193",
+      "split_group_id": "codenet:p00245",
+      "source_sha256": "aa796558cf23e529203164e6140b86a8375d859038408f5b223b5600b10f47ab"
+    },
+    {
+      "sample_id": "debugbench/2947",
+      "split_group_id": "leetcode:longest-happy-prefix",
+      "source_sha256": "899c749398758441120fc1aa2368bd0c9883fb551dae3a04da79fa83144a4bdf"
+    },
+    {
+      "sample_id": "llmbugfix/Q60312",
+      "split_group_id": "codenet:p03606",
+      "source_sha256": "a13cbafc2f5d0e19ea8423b5d38b09fc61cb08570662364072d2bfdfadc47114"
+    },
+    {
+      "sample_id": "llmbugfix/D47505",
+      "split_group_id": "codenet:p03154",
+      "source_sha256": "9bea51821765082b57520084014b2e761c51840f39e4a2cbe2fc2b544fe43168"
+    },
+    {
+      "sample_id": "llmbugfix/D32413",
+      "split_group_id": "codenet:p02570",
+      "source_sha256": "e10ebed605feabd547971f1f7125ebf4c87bdddbee8a222a56f3e21362bc5067"
+    },
+    {
+      "sample_id": "debugbench/4229",
+      "split_group_id": "leetcode:maximum-depth-of-n-ary-tree",
+      "source_sha256": "4ef892e62cd3c822966abd3c677508ba98bccd48569afeb49d7af486deead58f"
+    },
+    {
+      "sample_id": "codenet/s026489267",
+      "split_group_id": "codenet:p03740",
+      "source_sha256": "9128c5eaa2015efbbc56b8d6367884d71531b7f0ac4608d964b59f802d3bd8fa"
+    },
+    {
+      "sample_id": "codenet/s369482250",
+      "split_group_id": "codenet:p02238",
+      "source_sha256": "ad79ab9b8b4e7d8d7d2a0d0acbc44e87e3371624a368a60ddff397b74888a534"
+    },
+    {
+      "sample_id": "llmbugfix/D37465",
+      "split_group_id": "codenet:p02762",
+      "source_sha256": "099ee0d5ce0be4134606ce27399fa4f28edd9b4fc6fdc439536b6aaafa98049f"
+    },
+    {
+      "sample_id": "llmbugfix/Q44461",
+      "split_group_id": "codenet:p03003",
+      "source_sha256": "b605ee1a724a3d1c484660b4bcf33123104583f31a3b1e02398a77a53aaeb5d1"
+    },
+    {
+      "sample_id": "llmbugfix/Q71141",
+      "split_group_id": "codenet:p04041",
+      "source_sha256": "df6574e9b4b5991f07692751cf4c627fbd6f7de4efe493c93da5c4ef26d1a2aa"
+    },
+    {
+      "sample_id": "codenet/s276235681",
+      "split_group_id": "codenet:p01953",
+      "source_sha256": "06fec6eafd49bfd6ebfb8da368053cf16d714e1549f974d54ddd980e3da36b25"
+    },
+    {
+      "sample_id": "codenet/s188354428",
+      "split_group_id": "codenet:p03649",
+      "source_sha256": "c1883e050f91b0cdcece519a1013e0b4e0e8bb035cbadfd5e2b6613796c3fa98"
+    },
+    {
+      "sample_id": "debugbench/3502",
+      "split_group_id": "leetcode:split-linked-list-in-parts",
+      "source_sha256": "5247606d2480a0d784ee4af0ac09daa9e1f4c2c6a2949abe9709a838fff2bd4a"
+    },
+    {
+      "sample_id": "llmbugfix/Q56195",
+      "split_group_id": "codenet:p03441",
+      "source_sha256": "f948d05ebd21b0ae18ceca50b15c9c389a3db0c1ddf66f967b2ddd9953ae6b0c"
+    },
+    {
+      "sample_id": "codenet/s702119729",
+      "split_group_id": "codenet:p00152",
+      "source_sha256": "e46261a49e633409c52db91fee301d6b025c196049db028d1d60bf01ea3a2505"
+    },
+    {
+      "sample_id": "llmbugfix/Q40561",
+      "split_group_id": "codenet:p02855",
+      "source_sha256": "ca1489fbc56745bfa101d12f0043c2111b8702f0090f26ee4555c7773393b139"
+    },
+    {
+      "sample_id": "humanevalfix/Python/3",
+      "split_group_id": "humaneval:3",
+      "source_sha256": "9064855e96ee937cf70f6e67e7146add96a5812b6ebde7e04982e789b1523c4c"
+    },
+    {
+      "sample_id": "llmbugfix/D50908",
+      "split_group_id": "codenet:p03005",
+      "source_sha256": "6bb5c92639fd4ead8c5af5b4c688cdfec6bf6ae9aade62ace4ebc856aaf73e63"
+    },
+    {
+      "sample_id": "llmbugfix/D43409",
+      "split_group_id": "codenet:p02990",
+      "source_sha256": "11059a482b6a7d5f587f5c48d15b65c630d63748dc8e872fff38cce335c19c64"
+    },
+    {
+      "sample_id": "codenet/s626415562",
+      "split_group_id": "codenet:p01682",
+      "source_sha256": "290d85417d20c1893b80818fbec8fe2699d5c313a665bd45ea433e24018df557"
+    },
+    {
+      "sample_id": "codenet/s709626298",
+      "split_group_id": "codenet:p03264",
+      "source_sha256": "2f892bd832284bee56e7d9769a56e50e5cc00a64060a9664471dd5e0d6d460c8"
+    },
+    {
+      "sample_id": "llmbugfix/D54735",
+      "split_group_id": "codenet:p03429",
+      "source_sha256": "7020419627c75d3a13e513a1dd72e39122a94a6701e510d4a8222bf1aa6f69d7"
+    },
+    {
+      "sample_id": "llmbugfix/D47102",
+      "split_group_id": "codenet:p03139",
+      "source_sha256": "64566604ff57160ab35916795385c5e021a3e60cd2296a9d33c288e5e11f7551"
+    },
+    {
+      "sample_id": "llmbugfix/D47457",
+      "split_group_id": "codenet:p03152",
+      "source_sha256": "1a0942b33567403f20b0ea36b035de244cfcb1937289e7fad75212feb906d2e6"
+    },
+    {
+      "sample_id": "codenet/s159315846",
+      "split_group_id": "codenet:p01422",
+      "source_sha256": "bf5f3bb64fe1bf4d84863792cfaaeaa51751ab5263aa49e57b7b97dd7dcfb426"
+    },
+    {
+      "sample_id": "llmbugfix/D9385",
+      "split_group_id": "codenet:p00435",
+      "source_sha256": "b7271ab091800bffa91fc2c2fe35f74aba6659ffed418f61cd249bf294c36951"
+    },
+    {
+      "sample_id": "llmbugfix/D30531",
+      "split_group_id": "codenet:p02418",
+      "source_sha256": "08e7b38d3d7e706f62718e372b500ea6dc29af23e21999724ff7816bae8286be"
+    },
+    {
+      "sample_id": "llmbugfix/Q6311",
+      "split_group_id": "codenet:p00234",
+      "source_sha256": "7fc2ee89bd2997eefd8eba37b4d479d246e63fb5fd74a9e421d64d37acaf50c8"
+    },
+    {
+      "sample_id": "llmbugfix/Q3202",
+      "split_group_id": "codenet:p00111",
+      "source_sha256": "0d92ae9cf7a59202468b4e23b3cc46884ca71ef0f3fcc7a32a2e9be557730c8c"
+    },
+    {
+      "sample_id": "llmbugfix/Q61430",
+      "split_group_id": "codenet:p03645",
+      "source_sha256": "dfd3684f8918f6b4f18333bfb7217900f30c0a33016a7d79a81f9c52e74d3719"
+    },
+    {
+      "sample_id": "debugbench/3708",
+      "split_group_id": "leetcode:grid-game",
+      "source_sha256": "46587b2d83284525a1baaf00ec9ebf19b648f8556a30dbfd2404e4781408cb68"
+    },
+    {
+      "sample_id": "codenet/s616286043",
+      "split_group_id": "codenet:p00948",
+      "source_sha256": "c536653e9e834c01e3fb32976de91db533b8970317f76232d97975d56b5bed3a"
+    },
+    {
+      "sample_id": "llmbugfix/D39408",
+      "split_group_id": "codenet:p02834",
+      "source_sha256": "fb281c59c1b37f0422c48d4fb377e340ea7fc2fecedfd106b2aadcdf8d256909"
+    },
+    {
+      "sample_id": "llmbugfix/D54352",
+      "split_group_id": "codenet:p02541",
+      "source_sha256": "d5f6559150abd7ecec1b944bbca95781e4a3f60ba1dbaab4314edd91176a6d53"
+    },
+    {
+      "sample_id": "llmbugfix/D56032",
+      "split_group_id": "codenet:p03479",
+      "source_sha256": "1697529788a648d1324210d4ddbfdcf98e8868518cc6cfd7eaab6ca2aef0a526"
+    },
+    {
+      "sample_id": "llmbugfix/D22685",
+      "split_group_id": "codenet:p01531",
+      "source_sha256": "42e90508087a95c06d84a566a2949d6a85ac06e80947b4521aa73f1345f3c716"
+    },
+    {
+      "sample_id": "codenet/s037997278",
+      "split_group_id": "codenet:p02312",
+      "source_sha256": "fa2bfe743215e03be1f7170bc4e90b4bd01bb17b347419a5eebf03aa090524b4"
+    },
+    {
+      "sample_id": "codenet/s350939802",
+      "split_group_id": "codenet:p01992",
+      "source_sha256": "e6043fb83847a26b09deb9d9306e7ce9092df4f14da99b78a4534c3d3849c831"
+    },
+    {
+      "sample_id": "llmbugfix/D42099",
+      "split_group_id": "codenet:p02939",
+      "source_sha256": "08c080bd53ab8fc84ba2275600b8183f85f24a567d29c3588aa7cc8d61fe6a52"
+    },
+    {
+      "sample_id": "llmbugfix/Q29673",
+      "split_group_id": "codenet:p02375",
+      "source_sha256": "5dd230be4908b0e89f957fe038b8f5a6d1e68051d05d8e03f8cebd590c18fdcb"
+    },
+    {
+      "sample_id": "codenet/s821933439",
+      "split_group_id": "codenet:p00536",
+      "source_sha256": "0f818345e3efd42ceb85fcd30c463ffd926d9ec154e183d82943eae6293c779d"
+    },
+    {
+      "sample_id": "debugbench/2887",
+      "split_group_id": "leetcode:minimum-time-to-complete-all-tasks",
+      "source_sha256": "442ae556f98932873f16fad20ee26689ff28ab6db82d04125390b02d6afe943c"
+    },
+    {
+      "sample_id": "codenet/s621938646",
+      "split_group_id": "codenet:p00230",
+      "source_sha256": "67c90f9f114a0cb92aed7fd465514a21f6f38ad43fbc5a29ef556d57d023dd8b"
+    },
+    {
+      "sample_id": "codenet/s571799521",
+      "split_group_id": "codenet:p01334",
+      "source_sha256": "d3256924c013e2c1f0ca9b4bab7324a99d02fa8fa0b18d22180009f7dfe025b9"
+    },
+    {
+      "sample_id": "llmbugfix/D41138",
+      "split_group_id": "codenet:p02903",
+      "source_sha256": "273bd2ed5a8acd378c055f590372458badc7e5445f87eca1e477ed63587e8540"
+    },
+    {
+      "sample_id": "codenet/s160975742",
+      "split_group_id": "codenet:p00147",
+      "source_sha256": "57b1b796f61c827ff0593ff425dd33cabc27ab5d43f42c07c2e183fa0ba255ba"
+    },
+    {
+      "sample_id": "codenet/s579892154",
+      "split_group_id": "codenet:p03329",
+      "source_sha256": "467537fbd068e0005285c9492cc4fd943689f50e442a043b01c940efe41c1033"
+    },
+    {
+      "sample_id": "llmbugfix/Q52022",
+      "split_group_id": "codenet:p03287",
+      "source_sha256": "5e97c872bec22667cb9dc7c4a73e7dcfa74e0536860ecfd4ff0cb91c073fb95f"
+    },
+    {
+      "sample_id": "llmbugfix/Q67776",
+      "split_group_id": "codenet:p03899",
+      "source_sha256": "b8aa0aa4c6b0ae8cfd6bb017320541371e524a17f75e8fb4da0557ff6e81dc5f"
+    },
+    {
+      "sample_id": "codenet/s382874524",
+      "split_group_id": "codenet:p02423",
+      "source_sha256": "0b84c246b38f526e47cdc909b03330eae22636578e7217fdc5ac395e43a19843"
+    },
+    {
+      "sample_id": "llmbugfix/D36118",
+      "split_group_id": "codenet:p02711",
+      "source_sha256": "1f728b5cdcd1575b6a7c0bb4f05c2ffebb3cf833e09237db31df20381234fe90"
+    },
+    {
+      "sample_id": "llmbugfix/D46174",
+      "split_group_id": "codenet:p03097",
+      "source_sha256": "4dd18a9c5d52301c1d78b774ff0fe24054ad097498dd7a8c5bb24dbd7540a64d"
+    },
+    {
+      "sample_id": "codenet/s999852552",
+      "split_group_id": "codenet:p00200",
+      "source_sha256": "e0dfb03d195fdb5436a4135d48dfae31cad552499d804323cf02c93f27fa707f"
+    },
+    {
+      "sample_id": "codenet/s636264510",
+      "split_group_id": "codenet:p03103",
+      "source_sha256": "aab4a84bf2b4bb8fd4a6bcc4389300481d56dca1bc6c33a8ab054008c401b862"
+    },
+    {
+      "sample_id": "llmbugfix/D44267",
+      "split_group_id": "codenet:p03024",
+      "source_sha256": "c63fb1f584d95c43709a4867a27505b4da0ad3b3bf9c8cea2d4140e8a52a5f00"
+    },
+    {
+      "sample_id": "llmbugfix/D39321",
+      "split_group_id": "codenet:p02831",
+      "source_sha256": "39629ed529d56a6acfe4038068da2b761b5df08105f286b42a702e5f55998593"
+    },
+    {
+      "sample_id": "llmbugfix/D9523",
+      "split_group_id": "codenet:p00434",
+      "source_sha256": "a4e84c63ca38e1c1272ed3f1e630c6f816d4c3c0ed7071241269a6a923b73cb5"
+    },
+    {
+      "sample_id": "codenet/s646687500",
+      "split_group_id": "codenet:p00267",
+      "source_sha256": "eebdaeff5c393f92363d564773d62e2a32af90906ab44770edc849b50fe04eda"
+    },
+    {
+      "sample_id": "codenet/s056743384",
+      "split_group_id": "codenet:p00842",
+      "source_sha256": "35871bf2aaa8fabf58aa353d08f3ecb5b2fa8f91fc8c9f1c8dc2b68002cfa4f3"
+    },
+    {
+      "sample_id": "llmbugfix/Q63624",
+      "split_group_id": "codenet:p03730",
+      "source_sha256": "8be41da29999c6a8fa7ba32aad25a5d912803be28162f5fd0ccacc53caba865d"
+    },
+    {
+      "sample_id": "codenet/s345993526",
+      "split_group_id": "codenet:p03145",
+      "source_sha256": "c57f9886ce61d5e30d8790836be9e8669b3572b5c349c67b8c83768495de45d1"
+    },
+    {
+      "sample_id": "llmbugfix/D32654",
+      "split_group_id": "codenet:p02579",
+      "source_sha256": "f8e2bf4f994cfd8ee2aaaa0036d5a91c93ca70c663d21391844489714775b87e"
+    },
+    {
+      "sample_id": "codenet/s000873533",
+      "split_group_id": "codenet:p02406",
+      "source_sha256": "db07ef91ea22335beb6ca9c92d4fdb6ff00d2a325c50524a1665c9e3f432875e"
+    },
+    {
+      "sample_id": "codenet/s739100559",
+      "split_group_id": "codenet:p03074",
+      "source_sha256": "7c945dd9f5a0952c20fd40b6958f1776d14b805e91acebb5fe558d818db77e59"
+    },
+    {
+      "sample_id": "codenet/s529681316",
+      "split_group_id": "codenet:p02170",
+      "source_sha256": "5b0620f689a9e1a5b8055d689ab585376e251fc5e22946c71c66722725c67e68"
+    },
+    {
+      "sample_id": "codenet/s585270180",
+      "split_group_id": "codenet:p02270",
+      "source_sha256": "fc8b32949da99760196da8d928c95b78b72c4e89441be818b1a1212c0e730d7e"
+    },
+    {
+      "sample_id": "codenet/s448868183",
+      "split_group_id": "codenet:p03989",
+      "source_sha256": "03db8602b1c7d132e9326c8b2e51a3ada7dc41cfa86557c045723a96a22830e5"
+    },
+    {
+      "sample_id": "llmbugfix/D60407",
+      "split_group_id": "codenet:p03660",
+      "source_sha256": "b49fab521eaa2bd5c2e02774c872dcd04806acf6b97c294bbbbf70b54de84398"
+    },
+    {
+      "sample_id": "codenet/s079507440",
+      "split_group_id": "codenet:p00027",
+      "source_sha256": "3217a9f327e92fd7c86fb41259ac9f0bb031bc614b89bfc490507b53d9e731ee"
+    },
+    {
+      "sample_id": "llmbugfix/D56752",
+      "split_group_id": "codenet:p03508",
+      "source_sha256": "68393db3abd40361a9543ed9011076f795151f37d0e0721fe4173628bbb51833"
+    },
+    {
+      "sample_id": "codenet/s506478136",
+      "split_group_id": "codenet:p00855",
+      "source_sha256": "39437853eb8ad4220d136e086c310c57e19520a2ac71d80e68cdf978e1afdb78"
+    },
+    {
+      "sample_id": "codenet/s856870513",
+      "split_group_id": "codenet:p02810",
+      "source_sha256": "002026ccdb30ec23d2404f4201f7b8ba59b4da68eb1e1d9fdccf067347ac41fe"
+    },
+    {
+      "sample_id": "llmbugfix/D67596",
+      "split_group_id": "codenet:p03965",
+      "source_sha256": "9fb7b813b06ad30fb7912509975587854f6a5063a65fd4f0cb15b97d4123236a"
+    },
+    {
+      "sample_id": "codenet/s942785545",
+      "split_group_id": "codenet:p00774",
+      "source_sha256": "52f2d6bfe52d5c1c88d39c9a4fd9b5999fe6701cd30a05068518f9e567ef8a9a"
+    },
+    {
+      "sample_id": "llmbugfix/Q50619",
+      "split_group_id": "codenet:p00431",
+      "source_sha256": "c71f0a12605cd3f77428c63835e662dca0bb22746033e40a7d0027b149004720"
+    },
+    {
+      "sample_id": "codenet/s208332942",
+      "split_group_id": "codenet:p03359",
+      "source_sha256": "ef298f9bd3645b0627a48da23d5a1fb91b887d7a51e33c6ff6404a2dd752fdd5"
+    },
+    {
+      "sample_id": "debugbench/3087",
+      "split_group_id": "leetcode:create-components-with-same-value",
+      "source_sha256": "79169446fa03ffc34e0ef36ba634077ca76e14720eb9a8aaf1ff523640d72e70"
+    },
+    {
+      "sample_id": "llmbugfix/Q47643",
+      "split_group_id": "codenet:p03127",
+      "source_sha256": "16189ab041e22fe51aaa472eec2b66d32d9c427ac94509b6e08188b2dbe770bb"
+    },
+    {
+      "sample_id": "llmbugfix/Q10550",
+      "split_group_id": "codenet:p00473",
+      "source_sha256": "d99a185a7cc879fd222072fb260121ec84f9f4c567833b6baa6802435484f9d8"
+    },
+    {
+      "sample_id": "llmbugfix/Q11149",
+      "split_group_id": "codenet:p00499",
+      "source_sha256": "eea4bb73a90f4d7b4361d270fce58565fb078340122ff2ba719eea43b38ac2db"
+    },
+    {
+      "sample_id": "codenet/s808034324",
+      "split_group_id": "codenet:p03309",
+      "source_sha256": "6851c0532abe5483ddd6aeffff0fab15bbda60065300b053a1403adaecd8a08b"
+    },
+    {
+      "sample_id": "llmbugfix/D47157",
+      "split_group_id": "codenet:p03141",
+      "source_sha256": "47356f6065c3e1be48dedd7fa3b40173bc57394be8f4e38af2b0894c2cc1c261"
+    },
+    {
+      "sample_id": "llmbugfix/D66443",
+      "split_group_id": "codenet:p03911",
+      "source_sha256": "8ff8642cbaaec686c1e5ff3aa34c014663dea05bf52611900585ffcecde04bea"
+    },
+    {
+      "sample_id": "codenet/s593217875",
+      "split_group_id": "codenet:p02441",
+      "source_sha256": "fb7d74462adaf4f51fa5ca6115f24b4aadf4b96bd8933737aa058e11531a8d83"
+    },
+    {
+      "sample_id": "llmbugfix/Q62775",
+      "split_group_id": "codenet:p03698",
+      "source_sha256": "384a36013e76c78d1e7060bf19b8fedc5f6469c5f74b66bc549e150251504966"
+    },
+    {
+      "sample_id": "llmbugfix/Q66076",
+      "split_group_id": "codenet:p03827",
+      "source_sha256": "1fd6d07f40eaac3e434375be267b0055c065cb9098013c0c04450d3933577876"
+    },
+    {
+      "sample_id": "codenet/s052355599",
+      "split_group_id": "codenet:p01109",
+      "source_sha256": "57eff4b91c2a04706602801a4ef8b5bcefb5e6f6a8583ecc6b50a1b66655a873"
+    },
+    {
+      "sample_id": "llmbugfix/Q20530",
+      "split_group_id": "codenet:p01304",
+      "source_sha256": "3efa3e09ce65b0db15d3c86439b0d589ab8f869b03fc3496da4b6987630250e8"
+    },
+    {
+      "sample_id": "llmbugfix/D13126",
+      "split_group_id": "codenet:p00432",
+      "source_sha256": "5c21777fcb40d1a6c38eef7695245044b5888d26be1dbd08e5814311ecec4c1b"
+    },
+    {
+      "sample_id": "llmbugfix/Q65420",
+      "split_group_id": "codenet:p03803",
+      "source_sha256": "7d009f9f5168bb00a548067d0233e121c6394b9b70cf3dd61c5f7ac9a3a63b9d"
+    },
+    {
+      "sample_id": "llmbugfix/D51610",
+      "split_group_id": "codenet:p03310",
+      "source_sha256": "56ffcd10e129f53cbd7a90b3d289ea053ac0eaffaaebabb82f7d7bcd9fea0314"
+    },
+    {
+      "sample_id": "llmbugfix/Q63721",
+      "split_group_id": "codenet:p03731",
+      "source_sha256": "61d39195830c89eec73fe18bdddf9175da796f7980a69cf06ec097a61bc30956"
+    },
+    {
+      "sample_id": "llmbugfix/Q39148",
+      "split_group_id": "codenet:p00572",
+      "source_sha256": "7dbbac097f04868451974dfe1d0ee6e64b9435b33020d965445592a27d436cd5"
+    },
+    {
+      "sample_id": "llmbugfix/D3269",
+      "split_group_id": "codenet:p00114",
+      "source_sha256": "8762327f563ca63cfb2e27d3ed3b19d5c0857f21ea7a7609ed907eaba9f2261a"
+    },
+    {
+      "sample_id": "codenet/s132516847",
+      "split_group_id": "codenet:p00532",
+      "source_sha256": "9233d46c2dc10227df9cd6dbb26e79b671b7229c7d39cfcb0413da3d7523927c"
+    },
+    {
+      "sample_id": "llmbugfix/Q3023",
+      "split_group_id": "codenet:p00105",
+      "source_sha256": "87c93e38151d0a44fde46091cbe3062e570441fae5732b4b937029716bdc9a7a"
+    },
+    {
+      "sample_id": "llmbugfix/Q60285",
+      "split_group_id": "codenet:p03605",
+      "source_sha256": "d00c00bf2f910d809f6cedecf681b96a2d96d6bdccaa7de9507e699c80aff74c"
+    },
+    {
+      "sample_id": "codenet/s500664713",
+      "split_group_id": "codenet:p01706",
+      "source_sha256": "7c1049f04d416700c0968ee3d4f440525e382c2979036d36213ae88eb78021e0"
+    },
+    {
+      "sample_id": "codenet/s383940779",
+      "split_group_id": "codenet:p00609",
+      "source_sha256": "6b72743b3da402156149f7d626733d03918e27e149de766c99d1f4a3233392a3"
+    },
+    {
+      "sample_id": "llmbugfix/Q7217",
+      "split_group_id": "codenet:p00275",
+      "source_sha256": "40169faf5663d351e3b0626cedd228c8b944225465ad2d02ea2d7ce9df10fcef"
+    },
+    {
+      "sample_id": "debugbench/3019",
+      "split_group_id": "leetcode:construct-binary-tree-from-inorder-and-postorder-traversal",
+      "source_sha256": "c2454b01dff2fb7efe68526cea64721a18307cd8313f7bd320531706a7fd0f1c"
+    },
+    {
+      "sample_id": "llmbugfix/Q69082",
+      "split_group_id": "codenet:p03961",
+      "source_sha256": "9c5c8a6c1f54bc623fc9b0cf706c087e3dcc59ca6aa704210e6d4216b4a1dac4"
+    },
+    {
+      "sample_id": "llmbugfix/D4846",
+      "split_group_id": "codenet:p00176",
+      "source_sha256": "9bc7cee115a4d29bb001f41643946fb357b6c16ff4dfc88e7a7c1a6f5ca1f399"
+    },
+    {
+      "sample_id": "llmbugfix/D53692",
+      "split_group_id": "codenet:p03387",
+      "source_sha256": "788cd47428961cc9807500d83b3700774772930e2cba388fc7301e28c8c3f2b5"
+    },
+    {
+      "sample_id": "llmbugfix/D33303",
+      "split_group_id": "codenet:p02603",
+      "source_sha256": "d3f83ece305d17c0da2b6922f1eb1f3c48862cdc51ce973fe265a577ca57cfb8"
+    },
+    {
+      "sample_id": "codenet/s996522430",
+      "split_group_id": "codenet:p00315",
+      "source_sha256": "ec4a056f6b9a19635194a5797813edda87d0c1c6a355e8145b05c32063eef2c3"
+    },
+    {
+      "sample_id": "llmbugfix/Q13701",
+      "split_group_id": "codenet:p00662",
+      "source_sha256": "8a17c17fdf3085f32444bba3dff8dc6bb4ede349de5eb431945870451cad4729"
+    },
+    {
+      "sample_id": "llmbugfix/Q4207",
+      "split_group_id": "codenet:p00150",
+      "source_sha256": "032e66e0adac30c50213a3f83e99f4fd0f29b094b72ca92841e16dd6180d6168"
+    },
+    {
+      "sample_id": "codenet/s431856520",
+      "split_group_id": "codenet:p02735",
+      "source_sha256": "95b135f14a7d96248d5fb4a79d3f6329f21105f36e8726248ba0c0a2bcc833b3"
+    },
+    {
+      "sample_id": "codenet/s247558140",
+      "split_group_id": "codenet:p00388",
+      "source_sha256": "2b0ef66268d8b2805ad181bdd61ea77723d12472676c85f3e5e5f193c02decd7"
+    },
+    {
+      "sample_id": "llmbugfix/D6302",
+      "split_group_id": "codenet:p00235",
+      "source_sha256": "82760c2931c7dc4a8a3cb07b6b50b64a6dc8a59fbc7d90e10d33c575c52bafdf"
+    },
+    {
+      "sample_id": "codenet/s705177539",
+      "split_group_id": "codenet:p02333",
+      "source_sha256": "52b6344868dda68d132ed48bbc31770676ea83dd7b97c7e8cbabc5f62ba8063b"
+    },
+    {
+      "sample_id": "llmbugfix/D14276",
+      "split_group_id": "codenet:p00705",
+      "source_sha256": "f489d15ebcd0f678ddd25ea8f3bc683bce539e3787ad93f1b91c5d9f299860ee"
+    },
+    {
+      "sample_id": "llmbugfix/Q68079",
+      "split_group_id": "codenet:p02865",
+      "source_sha256": "92f0c02b4e5aa81b4595af19bc3f03e757afaa53b2bb93cf465bf51ca428a89c"
+    },
+    {
+      "sample_id": "llmbugfix/Q53441",
+      "split_group_id": "codenet:p03338",
+      "source_sha256": "87bd0d7f2d3894f82cf66fba04975c9f1baa161b4d2978df337ddeb96bf0f8c8"
+    },
+    {
+      "sample_id": "debugbench/3665",
+      "split_group_id": "leetcode:sum-of-subarray-minimums",
+      "source_sha256": "0f81fef1efb30317e53ba0617ca27a56a03a6e69c4544daf89238c24b3eb1276"
+    },
+    {
+      "sample_id": "llmbugfix/D45613",
+      "split_group_id": "codenet:p03075",
+      "source_sha256": "0e9fa479ecfd2caef273d80add9a262e6bbdbf6523c089c374feba051475c662"
+    },
+    {
+      "sample_id": "llmbugfix/Q38682",
+      "split_group_id": "codenet:p02786",
+      "source_sha256": "4d76ea32c7536a8a595c54a8cc16b4b02628e402b13f2090ec751f6e1c3d3113"
+    },
+    {
+      "sample_id": "codenet/s914029377",
+      "split_group_id": "codenet:p02875",
+      "source_sha256": "e1c9d7d68e110e3e25415fd9c36ab0fec91eef239be0d91d30abb301e48744d7"
+    },
+    {
+      "sample_id": "llmbugfix/Q47259",
+      "split_group_id": "codenet:p03106",
+      "source_sha256": "0d625db3393b4fcd905fa85965cb3a90b1fde07ff3ebd92ecf381ccaf57cfd34"
+    },
+    {
+      "sample_id": "codenet/s356789566",
+      "split_group_id": "codenet:p02052",
+      "source_sha256": "b7a99793c3391f993d6054cc037a5b14295530d2ceb73dd5703427d795b5ea16"
+    },
+    {
+      "sample_id": "llmbugfix/Q29181",
+      "split_group_id": "codenet:p02352",
+      "source_sha256": "00e06bad0849b3d5b7c961860efbf77e2c6da51cd985eb37ac0151abbf357e9a"
+    },
+    {
+      "sample_id": "llmbugfix/Q25568",
+      "split_group_id": "codenet:p01906",
+      "source_sha256": "0e69175dc6f9b9bb8100128aab293983c62f409370e15a5d258cd895f3fe9b67"
+    },
+    {
+      "sample_id": "llmbugfix/D11233",
+      "split_group_id": "codenet:p00510",
+      "source_sha256": "23ee878c6c2bbd7bbe9c4efeccfad6915d2c759a25c986fdfecb4712931caf83"
+    },
+    {
+      "sample_id": "llmbugfix/Q27886",
+      "split_group_id": "codenet:p02288",
+      "source_sha256": "2e5e191ff403808430de39603566252c031db7b7308d050b76d464437cd20b34"
+    },
+    {
+      "sample_id": "codenet/s886572503",
+      "split_group_id": "codenet:p00029",
+      "source_sha256": "87e555afc10289c8855b6c41ff84e6f3df1487aca7844d0753680f5e491a6ada"
+    },
+    {
+      "sample_id": "llmbugfix/D10774",
+      "split_group_id": "codenet:p00489",
+      "source_sha256": "c3950aab33096d846cead667ec352ecc7906a35fc91d2950db46ae9e9e5a9b58"
+    },
+    {
+      "sample_id": "llmbugfix/D6914",
+      "split_group_id": "codenet:p00263",
+      "source_sha256": "9af1a6aef884dca6505fe1dff3cf859f486e7aa4947e9e1ff933c9cd8e81429f"
+    },
+    {
+      "sample_id": "codenet/s634265405",
+      "split_group_id": "codenet:p02956",
+      "source_sha256": "f968820496fddebaae6c087d1ee2f601ac52fd37a2b4e8fde8cc7cb357a82ee8"
+    },
+    {
+      "sample_id": "codenet/s427273429",
+      "split_group_id": "codenet:p04044",
+      "source_sha256": "cffcbaaba5af2a5b2a902096c6ae9a6108a18a64c5bce5c22c70f00d18c5b20c"
+    },
+    {
+      "sample_id": "codenet/s234249453",
+      "split_group_id": "codenet:p03939",
+      "source_sha256": "967334a5c84d3979a66905ef5425d974b8af44b3975e9fdf0a90d94f7b809f60"
+    },
+    {
+      "sample_id": "llmbugfix/Q9223",
+      "split_group_id": "codenet:p00425",
+      "source_sha256": "267d2264d8f6e40e82993a7da14f25ba04e1512894519f9cbeb1c275ace6b926"
+    },
+    {
+      "sample_id": "llmbugfix/D25771",
+      "split_group_id": "codenet:p01976",
+      "source_sha256": "d338a0ebf677edfac38480cd9bf13643e2a3e6111dca099eaa348481cb536ab8"
+    },
+    {
+      "sample_id": "llmbugfix/Q48166",
+      "split_group_id": "codenet:p03146",
+      "source_sha256": "76130e0b1f9eeb7482c25224d796ddc210570eec88b000daae320b4bf6d5c5bf"
+    },
+    {
+      "sample_id": "llmbugfix/Q45395",
+      "split_group_id": "codenet:p03037",
+      "source_sha256": "e537f1b26401b547c7f526e76d7a81fa836fb41a2f59209792673e1ba805080e"
+    },
+    {
+      "sample_id": "codenet/s853967933",
+      "split_group_id": "codenet:p02974",
+      "source_sha256": "87294a2070e9e24cfa950b0c7ccfb064207514e9c9c323d7018c59a18a3ba137"
+    },
+    {
+      "sample_id": "llmbugfix/Q69521",
+      "split_group_id": "codenet:p03977",
+      "source_sha256": "98a1d6b79ffbb85bf060ea77c6c15699b093d2c3641b6d41e79ee40a6c45590d"
+    },
+    {
+      "sample_id": "llmbugfix/D36012",
+      "split_group_id": "codenet:p02707",
+      "source_sha256": "408827e8ddf82aa2fcc8a0fec123f0c5125852be6b883db40052a3da9e6fa4d7"
+    },
+    {
+      "sample_id": "codenet/s492192491",
+      "split_group_id": "codenet:p00694",
+      "source_sha256": "a8438177d568ef0a52073d3cb335582586e4479c0ff5a7beddda74bdd57d568b"
+    },
+    {
+      "sample_id": "codenet/s928895205",
+      "split_group_id": "codenet:p03015",
+      "source_sha256": "554639fab6b8c477bfad9d54a90f7ad2901e1c1af3be464d85b639b58ca95cb7"
+    },
+    {
+      "sample_id": "codenet/s275775117",
+      "split_group_id": "codenet:p00164",
+      "source_sha256": "1866e38eade88e5793b007d1b1c873466b12b1ba13c53a7846bee97407cf2cdc"
+    },
+    {
+      "sample_id": "llmbugfix/D5454",
+      "split_group_id": "codenet:p00202",
+      "source_sha256": "aa1b00d6156332391fb9d3d72957b9cfdefdfbe08dc152a1d96b20ebb30ad778"
+    },
+    {
+      "sample_id": "llmbugfix/D63223",
+      "split_group_id": "codenet:p03776",
+      "source_sha256": "c2fd98b64885422d0d67898808cd1cfd8e8bbc3e4b26bf67ec7cadec2925925d"
+    },
+    {
+      "sample_id": "llmbugfix/Q38237",
+      "split_group_id": "codenet:p02771",
+      "source_sha256": "808729ae386d7ff139786203c1e0a09ea04623267307f6b20881253f1bdf7bd0"
+    },
+    {
+      "sample_id": "llmbugfix/Q48227",
+      "split_group_id": "codenet:p03148",
+      "source_sha256": "7832e1ca69d7ef4a2bb2d2d063b83c37950c87dba0d2dac191cbff75e889531f"
+    },
+    {
+      "sample_id": "codenet/s032364753",
+      "split_group_id": "codenet:p00035",
+      "source_sha256": "382ffb5c00fedb2aa91242e9d60165a1e94374b24f5ec6ef1621df0a684e7834"
+    },
+    {
+      "sample_id": "codenet/s014659424",
+      "split_group_id": "codenet:p02566",
+      "source_sha256": "af918ad252f4d13a2e049767957bbe8ed109c7b17051816bf7ddaa58656c1f5a"
+    },
+    {
+      "sample_id": "llmbugfix/D289",
+      "split_group_id": "codenet:p00010",
+      "source_sha256": "ffd6ff2d36272fb1813654be8024e8b138edffb81d9453462ae1e6fc98d8c0f5"
+    },
+    {
+      "sample_id": "llmbugfix/Q2067",
+      "split_group_id": "codenet:p00072",
+      "source_sha256": "959547757986616082d428f118012ec1160bfe3552ddf37ed5d12574f9343d35"
+    },
+    {
+      "sample_id": "llmbugfix/D3491",
+      "split_group_id": "codenet:p00123",
+      "source_sha256": "3c4466d25f24634f510b7cdbddb5f1c8f37efc4f36e68ffd984279ee7ff0c726"
+    },
+    {
+      "sample_id": "llmbugfix/D21730",
+      "split_group_id": "codenet:p01417",
+      "source_sha256": "5628d89b0c777f95e74bf80abdd9bc76ecc079d4d0d4c6d79b0e1e2ca6c19a5c"
+    },
+    {
+      "sample_id": "codenet/s545600461",
+      "split_group_id": "codenet:p01803",
+      "source_sha256": "f4ab6cc5266295f961261ecea0d9c9ff67097b4e5a827600366c6fc004ed35c6"
+    },
+    {
+      "sample_id": "codenet/s845062931",
+      "split_group_id": "codenet:p03453",
+      "source_sha256": "40c915917066c3226267eaa8f12902bef1d048eec060614bb81a8fea23152b69"
+    },
+    {
+      "sample_id": "llmbugfix/Q42923",
+      "split_group_id": "codenet:p02945",
+      "source_sha256": "fee0ae6d049c019ff97ad2569bb92af734e8ef75285d96e0b4c5532d7fb154cd"
+    },
+    {
+      "sample_id": "llmbugfix/D2552",
+      "split_group_id": "codenet:p00089",
+      "source_sha256": "65011802fe0c6847bb468b6f1897c256d51fe08a539ee795dfd9239dca506302"
+    },
+    {
+      "sample_id": "llmbugfix/D34871",
+      "split_group_id": "codenet:p02664",
+      "source_sha256": "bbc1080d77b01ff80b3ec2a27dcf0d4f2fa3bfe043dcff1dcd1ca327de117a3b"
+    },
+    {
+      "sample_id": "codenet/s840595157",
+      "split_group_id": "codenet:p02453",
+      "source_sha256": "838380e92bb555db6bf8cc4dc945cb0991d33dee79a1567b6256c0df38250709"
+    },
+    {
+      "sample_id": "codenet/s740703195",
+      "split_group_id": "codenet:p01715",
+      "source_sha256": "24bbead760f003401ac66c26e0d68516b5dd196726d4f55ad03766af8f11ce2d"
+    },
+    {
+      "sample_id": "humanevalfix/Python/126",
+      "split_group_id": "humaneval:126",
+      "source_sha256": "e9fcb5c20844eb5e2940a882bce60e46a09acf4ccc3532e9b3a492ba30422313"
+    },
+    {
+      "sample_id": "codenet/s291382636",
+      "split_group_id": "codenet:p02888",
+      "source_sha256": "39d5908064c0e84ad40eb1ae1fec2f96df43c7ea46a0ea6ff2d19353e1d5b28d"
+    },
+    {
+      "sample_id": "codenet/s566077908",
+      "split_group_id": "codenet:p02970",
+      "source_sha256": "54d4724a5c9aa5d8df7ea9689d417d6c2579786e12b23b0cba177b84551f6c35"
+    },
+    {
+      "sample_id": "llmbugfix/D42770",
+      "split_group_id": "codenet:p02964",
+      "source_sha256": "b64bd39a8104f883e648589de05f59bfe762c2b60f844327606bfff088b65adb"
+    },
+    {
+      "sample_id": "llmbugfix/Q30560",
+      "split_group_id": "codenet:p02408",
+      "source_sha256": "38160bbf32c909d2fe0efcb5579d304bae16899d6dcc968cdd5919c47b265bd2"
+    },
+    {
+      "sample_id": "llmbugfix/D47430",
+      "split_group_id": "codenet:p03151",
+      "source_sha256": "7f820dac8f844eb7bd8d5903432f91e1e0ed1f76c65b25ff3d9b73e20a40545e"
+    },
+    {
+      "sample_id": "codenet/s928438271",
+      "split_group_id": "codenet:p02063",
+      "source_sha256": "9dee49ae6aa18e71f850e8533a518bfb2809efd888c22cca0e45336c2fd86510"
+    },
+    {
+      "sample_id": "llmbugfix/D17327",
+      "split_group_id": "codenet:p00910",
+      "source_sha256": "f5bb9b908ff119b1154e987db23dada87806a25ab9cafe527bcc0093ec242668"
+    },
+    {
+      "sample_id": "codenet/s492776669",
+      "split_group_id": "codenet:p02825",
+      "source_sha256": "60b1d67e420b51dde7382af12cd44332f3c9f5059583a80aa4e1e3907a90a012"
+    },
+    {
+      "sample_id": "debugbench/4006",
+      "split_group_id": "leetcode:ways-to-split-array-into-good-subarrays",
+      "source_sha256": "7ebc10f0186a09a42851b33fc25ede10fe660e565726e6c45e99343d1efcfcb5"
+    },
+    {
+      "sample_id": "codenet/s814213383",
+      "split_group_id": "codenet:p00716",
+      "source_sha256": "9373a89769b11677f955bd61c9c902934d692ced189f2dc8ec70fede3432fda4"
+    },
+    {
+      "sample_id": "llmbugfix/D17226",
+      "split_group_id": "codenet:p00905",
+      "source_sha256": "4903a5f70509fef77855c11f95271d4fffa09fd7d7849fb2a813898aad2a6933"
+    },
+    {
+      "sample_id": "llmbugfix/Q399",
+      "split_group_id": "codenet:p00014",
+      "source_sha256": "fb74fffd69379f496aea8579d71b94ca6d6f15c1daaebff560eeb8209e99335b"
+    },
+    {
+      "sample_id": "codenet/s892825781",
+      "split_group_id": "codenet:p02685",
+      "source_sha256": "4b32886a61f3834654eae55ab9722fcf81e1ffca572f6db0040e4bb2b9fff2e6"
+    },
+    {
+      "sample_id": "llmbugfix/Q39790",
+      "split_group_id": "codenet:p02826",
+      "source_sha256": "b8d4aa87bf7d4989e239bf98e22ed87405962b6444fbb00cb8eee7ae36ee2ece"
+    },
+    {
+      "sample_id": "debugbench/3619",
+      "split_group_id": "leetcode:construct-quad-tree",
+      "source_sha256": "b2e17d5733b45ffeffabf7a3a0095a5b50ed013380b13ebdd4010b7082408d80"
+    },
+    {
+      "sample_id": "llmbugfix/Q39709",
+      "split_group_id": "codenet:p02823",
+      "source_sha256": "78abbdac646b755cb1d7f9beae21a7b0a926a4de0b97c16fa48265b2778b7932"
+    },
+    {
+      "sample_id": "llmbugfix/D59567",
+      "split_group_id": "codenet:p03629",
+      "source_sha256": "963f65c437872f39dfd043fd1665105c19dcef4e3ce0aea0566bead802e0cac3"
+    },
+    {
+      "sample_id": "codenet/s937503591",
+      "split_group_id": "codenet:p02614",
+      "source_sha256": "6d856a02e4520e0f6e14dede747801fde522fbd9303e61daad72004e39bade8f"
+    },
+    {
+      "sample_id": "llmbugfix/D61856",
+      "split_group_id": "codenet:p03717",
+      "source_sha256": "dde5fb5d5bf419c9370fbeccc78c70f728b589353c939adf60f5ac8613f8fd6c"
+    },
+    {
+      "sample_id": "codenet/s792069043",
+      "split_group_id": "codenet:p04052",
+      "source_sha256": "3edc24b1493c17c83b2b05322599f5d5070fa7714f1e7d7e53247c2755dc4296"
+    },
+    {
+      "sample_id": "llmbugfix/D68685",
+      "split_group_id": "codenet:p04011",
+      "source_sha256": "2aa65060285a5c089f5f7cc183d678db4a5e471c0b41547774fa9a8d10596fa4"
+    },
+    {
+      "sample_id": "codenet/s889546310",
+      "split_group_id": "codenet:p02126",
+      "source_sha256": "bc40290684dd1d81a4978598fbac53ddf92b801e32590f73a7822bf746d46d82"
+    },
+    {
+      "sample_id": "codenet/s109071385",
+      "split_group_id": "codenet:p00082",
+      "source_sha256": "287f1377fa4ba7471100b7608076cc284085a43930dbe2acfe7fd1f1f1ec67c9"
+    },
+    {
+      "sample_id": "llmbugfix/D49210",
+      "split_group_id": "codenet:p03217",
+      "source_sha256": "11918fc7215cc5f2587f75cfd43a3eefbe80fd22e499da818b580b5ffda1eb85"
+    },
+    {
+      "sample_id": "llmbugfix/D30265",
+      "split_group_id": "codenet:p02409",
+      "source_sha256": "e8ca147a7db5fdf871f5b2a2771bd9696406e12385fb969b200a9628aa44a3d3"
+    },
+    {
+      "sample_id": "llmbugfix/Q53073",
+      "split_group_id": "codenet:p03325",
+      "source_sha256": "934960d900262b32400f7e1094856c769728700e91298a9295b580143c2fcffe"
+    },
+    {
+      "sample_id": "llmbugfix/Q45858",
+      "split_group_id": "codenet:p03054",
+      "source_sha256": "0aad87815fee0320020cb5f6203361fce1426712aa6e359f720a2aa8df542fc3"
+    },
+    {
+      "sample_id": "llmbugfix/D10114",
+      "split_group_id": "codenet:p00461",
+      "source_sha256": "9341004b77791717af721b33141f252b7107268a2bff0367d4f84889db38352d"
+    },
+    {
+      "sample_id": "codenet/s227055718",
+      "split_group_id": "codenet:p00338",
+      "source_sha256": "c066eba711ba6716593228bcee5729201d875bda12a5f648717dc38204021d2c"
+    },
+    {
+      "sample_id": "llmbugfix/D6229",
+      "split_group_id": "codenet:p00232",
+      "source_sha256": "2483d6ae8ef4cfb583e41d36977f41e62e0885dcf4c296b90196149254f00c2d"
+    },
+    {
+      "sample_id": "llmbugfix/Q33109",
+      "split_group_id": "codenet:p02582",
+      "source_sha256": "a02a5f68ebf62e1680aea2a3c47d9c8cd75c908f7c0cf767ed1e4ea97b3ef39f"
+    },
+    {
+      "sample_id": "llmbugfix/Q2242",
+      "split_group_id": "codenet:p00078",
+      "source_sha256": "b91e3974c57f68114865962abe9be5788a54d970a90654fc4417ad732b89d7e3"
+    },
+    {
+      "sample_id": "llmbugfix/Q32704",
+      "split_group_id": "codenet:p02568",
+      "source_sha256": "3d9404942ccc4efb5fe52cdca23a566a51e1d49cfb9955502204b4730265eda5"
+    },
+    {
+      "sample_id": "codenet/s622492364",
+      "split_group_id": "codenet:p03193",
+      "source_sha256": "1a92ac5f79e0547e59bf7959a0ac2b2324d307022473f09fde03af423672800c"
+    },
+    {
+      "sample_id": "llmbugfix/D53954",
+      "split_group_id": "codenet:p03400",
+      "source_sha256": "a80397c560802244643603a7e5104d1ca2462d5bc2cb9ab192eddc85ee3c80a4"
+    },
+    {
+      "sample_id": "codenet/s197561329",
+      "split_group_id": "codenet:p02756",
+      "source_sha256": "c91245db9610fb9cb6fd046c58e3b993125480f14528957ac3aefd454d55e019"
+    },
+    {
+      "sample_id": "llmbugfix/Q20459",
+      "split_group_id": "codenet:p01300",
+      "source_sha256": "6f7f1c45fd582298c8707a272fb653cc1472bf4b84d84a269de6e76f3af20c07"
+    },
+    {
+      "sample_id": "llmbugfix/Q56339",
+      "split_group_id": "codenet:p03448",
+      "source_sha256": "e8edecd0849d655c89025c06174df71126ce8c9948d8869932f4bd842bbccd8e"
+    },
+    {
+      "sample_id": "llmbugfix/Q70906",
+      "split_group_id": "codenet:p04026",
+      "source_sha256": "6275768e7d25fdda78a7602d709bf7c4751eb3e33537bed1b22aa811d48726f4"
+    },
+    {
+      "sample_id": "llmbugfix/D25551",
+      "split_group_id": "codenet:p00057",
+      "source_sha256": "467b9ced7d83fe3e8bc4224efb4de7ad562afbe9c0903aa5e7f6c00f1bb3fd18"
+    },
+    {
+      "sample_id": "llmbugfix/Q46358",
+      "split_group_id": "codenet:p03072",
+      "source_sha256": "1415dc3a4085ba9530e139da1a784ff01d27735618f9884b9ff159c358d1e0d7"
+    },
+    {
+      "sample_id": "debugbench/3577",
+      "split_group_id": "leetcode:two-furthest-houses-with-different-colors",
+      "source_sha256": "ff822fcd9ad797301794ad6c6234bcbbd3d5f96db5b01b5087dbb818da3e1d41"
+    },
+    {
+      "sample_id": "llmbugfix/D40812",
+      "split_group_id": "codenet:p02890",
+      "source_sha256": "2fa45ddf02bb04d19f7b845c6521140049d5c7d98aa290151b24caa095c42d57"
+    },
+    {
+      "sample_id": "llmbugfix/D43894",
+      "split_group_id": "codenet:p03009",
+      "source_sha256": "5ecd7bc2aa9151a7f82e35060f331d3eb50a9ad80e8d90efae22a37611b081c6"
+    },
+    {
+      "sample_id": "codenet/s809485809",
+      "split_group_id": "codenet:p02590",
+      "source_sha256": "3f6d689d96bbda34127f0cc19607b4919515a10b5a9625970320f7e8481ab8a1"
+    },
+    {
+      "sample_id": "debugbench/3746",
+      "split_group_id": "leetcode:restore-ip-addresses",
+      "source_sha256": "ba33892f26eed55febc0e582f23a9bb001a8e404b01b00e48bf5e7eb46a97776"
+    },
+    {
+      "sample_id": "codenet/s037975295",
+      "split_group_id": "codenet:p03461",
+      "source_sha256": "a8b3c08728361e6cb595bdb7e596db53f2cce95949eaa7cc7f817066aa201712"
+    },
+    {
+      "sample_id": "llmbugfix/D18400",
+      "split_group_id": "codenet:p01132",
+      "source_sha256": "364aab5a2231ca5233e02792f77b1a599cb0958de3b5c4cda80395e59bc236f0"
+    },
+    {
+      "sample_id": "llmbugfix/D54514",
+      "split_group_id": "codenet:p03421",
+      "source_sha256": "119612d6cfae755291507205a179825bd0556897a68f077aafd791e99bd26d5e"
+    },
+    {
+      "sample_id": "llmbugfix/D5318",
+      "split_group_id": "codenet:p00197",
+      "source_sha256": "707f17524934b92ff3bfdfa105c53d9c89cfaed0d72037e3a0c02db7e8a040d5"
+    },
+    {
+      "sample_id": "codenet/s649182355",
+      "split_group_id": "codenet:p00159",
+      "source_sha256": "63728d3adbb39495f15655ea9a0fcf3b497bb5cf79ef6d707f618fdffa70aabb"
+    },
+    {
+      "sample_id": "llmbugfix/Q14218",
+      "split_group_id": "codenet:p00693",
+      "source_sha256": "8e1059d8c6882348fa8e2cb4ae1d1bfbc96c93ced1175da4835c0a3797bfeaba"
+    },
+    {
+      "sample_id": "llmbugfix/D42967",
+      "split_group_id": "codenet:p02973",
+      "source_sha256": "cefd22991d50b39f096a922dd42913738333de2074afa518896ad7b27cc3a975"
+    },
+    {
+      "sample_id": "codenet/s245907802",
+      "split_group_id": "codenet:p02916",
+      "source_sha256": "96990af2769da1d699227a1a016eb3236e92612a5a50b1d3dc1317326b4879d5"
+    },
+    {
+      "sample_id": "llmbugfix/D67341",
+      "split_group_id": "codenet:p03955",
+      "source_sha256": "e506e23bf51bf5eda1ef25814ac5970508d0115052bbed90a9caf9f7f58b6495"
+    },
+    {
+      "sample_id": "codenet/s319581662",
+      "split_group_id": "codenet:p00888",
+      "source_sha256": "b0335d883e18f1dcad01c2a2a9eb29d4e4e289ccb4330029caeea4c3f6928502"
+    },
+    {
+      "sample_id": "llmbugfix/D40041",
+      "split_group_id": "codenet:p02858",
+      "source_sha256": "bbe2f1e7a59a756d874f585973576ffee65f6f3ffdcadedb971ebd76b9d943a0"
+    },
+    {
+      "sample_id": "llmbugfix/D28221",
+      "split_group_id": "codenet:p02317",
+      "source_sha256": "09833c9eb306f4fe43988a0d04549ce9bd251e3eb33cc993eaa9f2c0b3491dda"
+    },
+    {
+      "sample_id": "llmbugfix/D42123",
+      "split_group_id": "codenet:p02940",
+      "source_sha256": "78f5fd6534574bee5b2bc7d3e64b47e6b6c25ff809bcba142ceaf1bd619020c5"
+    },
+    {
+      "sample_id": "codenet/s196627552",
+      "split_group_id": "codenet:p03610",
+      "source_sha256": "80ef1796cb6e955b609cb86f05f2988abca2a07f670386f90ffa200311acbd80"
+    },
+    {
+      "sample_id": "llmbugfix/Q30380",
+      "split_group_id": "codenet:p02402",
+      "source_sha256": "102b8993501238cd64087e8fa0a6b73cc37fee1823136e76b342e36c405e0287"
+    },
+    {
+      "sample_id": "llmbugfix/D46958",
+      "split_group_id": "codenet:p03134",
+      "source_sha256": "3c219c7f750c76fc3ba92e9f5bd4f306bcbf7644b87a19920feca0ff4e322087"
+    },
+    {
+      "sample_id": "codenet/s650223686",
+      "split_group_id": "codenet:p00460",
+      "source_sha256": "b7797ec897b3747a3da4d0d39c1dbf5f70434a19e54b3e9da1e637485ea348f9"
+    },
+    {
+      "sample_id": "llmbugfix/D56680",
+      "split_group_id": "codenet:p03505",
+      "source_sha256": "b9b110c0429c5d096a774b66b5444e732e3e0797fe65b762382ffcdd039e4965"
+    },
+    {
+      "sample_id": "llmbugfix/Q59967",
+      "split_group_id": "codenet:p03592",
+      "source_sha256": "4e0c7aa0540ce5587b2c95f4d82e0884ef54bf5becb2709331f3a0862cdb59cd"
+    },
+    {
+      "sample_id": "codenet/s330022724",
+      "split_group_id": "codenet:p01853",
+      "source_sha256": "68dd14dee449b0b6777f6876629b6013be1648e9747cfe45361523143a21da06"
+    },
+    {
+      "sample_id": "llmbugfix/Q31697",
+      "split_group_id": "codenet:p02467",
+      "source_sha256": "e5fc0683eff7ea42666ad9b2065790f56ce94771e07bf9e698e24be3d05135db"
+    },
+    {
+      "sample_id": "codenet/s136013937",
+      "split_group_id": "codenet:p01423",
+      "source_sha256": "9f8b1824623a5edd710bd913d2ea0b2245e8afdfb634cf9b72012d181b534f93"
+    },
+    {
+      "sample_id": "llmbugfix/Q48965",
+      "split_group_id": "codenet:p03173",
+      "source_sha256": "622f5b5c13ec33b47bf713b9c3ae19221fca8a3c003e7cdf2d28bba76e2a514f"
+    },
+    {
+      "sample_id": "llmbugfix/D1795",
+      "split_group_id": "codenet:p00062",
+      "source_sha256": "e5ed476d59ed1a8ba8fd607ce19d81b173a3edb9f5e5af4cb7d71a92f06a5e5a"
+    },
+    {
+      "sample_id": "llmbugfix/Q25369",
+      "split_group_id": "codenet:p01865",
+      "source_sha256": "48ab918cb4cef2582a73cd5cf1aebcdfda0d8a919ea3694879378e265aa465ea"
+    },
+    {
+      "sample_id": "llmbugfix/Q48612",
+      "split_group_id": "codenet:p03161",
+      "source_sha256": "e56687d9db5dfb4be5f317be119ccd5944b845c61ff7134f4be7487a168331a9"
+    },
+    {
+      "sample_id": "codenet/s980700095",
+      "split_group_id": "codenet:p03218",
+      "source_sha256": "5d3c25f54514b216507f7c0c85bc26cba1b360e5502c076029f2f4196067f420"
+    },
+    {
+      "sample_id": "llmbugfix/D345",
+      "split_group_id": "codenet:p00012",
+      "source_sha256": "2f0498d9d835c8c0311694b5bf1d49c1ea39eba2918d4ac695a023997638a351"
+    },
+    {
+      "sample_id": "llmbugfix/D45007",
+      "split_group_id": "codenet:p03051",
+      "source_sha256": "9a3767218ffcd6b522cdc1242a85c7be25c9d850e6fc4447143c2e590afc30bd"
+    },
+    {
+      "sample_id": "codenet/s077417851",
+      "split_group_id": "codenet:p00447",
+      "source_sha256": "b4adf4bba19031ba36c65082e95c85669525ea9822f002a81be871e31fe1ce6f"
+    },
+    {
+      "sample_id": "llmbugfix/D6100",
+      "split_group_id": "codenet:p00227",
+      "source_sha256": "2fffddd9fd66adc0ab0afc31446817dab23cc1ce52af0707de40630917047d25"
+    },
+    {
+      "sample_id": "llmbugfix/Q61144",
+      "split_group_id": "codenet:p03637",
+      "source_sha256": "ac64e4104071d6e3895b90117b0ab3eaeb1355e95cb72abbc4815e839f72ff5f"
+    },
+    {
+      "sample_id": "codenet/s338100862",
+      "split_group_id": "codenet:p02338",
+      "source_sha256": "4e3dccbea4b29a42ac588d2f1b70bc0b272f0c2ac83ff675a2a77d8255e787fe"
+    },
+    {
+      "sample_id": "llmbugfix/Q11999",
+      "split_group_id": "codenet:p00559",
+      "source_sha256": "47be5a5418db5c0eab6e07cad3d6d9f111ecc63b8e9e90edc177e833cb3f2ac7"
+    },
+    {
+      "sample_id": "llmbugfix/D37960",
+      "split_group_id": "codenet:p02779",
+      "source_sha256": "789335dcc9751668cbc235c76007d1fcfdbb4fa8d6b92e63afb008a76c9f8361"
+    },
+    {
+      "sample_id": "codenet/s249797248",
+      "split_group_id": "codenet:p00331",
+      "source_sha256": "b6e3829067f0e47141d905f8078eed36d6a07fbe94a4d0cc434a87a2a915d590"
+    },
+    {
+      "sample_id": "codenet/s487610619",
+      "split_group_id": "codenet:p03963",
+      "source_sha256": "6366322136c3b0df155879945d5df5d96555d0bb58a9459db75cdae5c67a5b06"
+    },
+    {
+      "sample_id": "codenet/s490519104",
+      "split_group_id": "codenet:p00894",
+      "source_sha256": "0b9d9867703e5e3bff290d4035c60d3fa1c87cdb844986a2f3a002419462bb03"
+    },
+    {
+      "sample_id": "llmbugfix/Q61982",
+      "split_group_id": "codenet:p03668",
+      "source_sha256": "5c123afd4763c97b575269c46216b52eeaa74fe670febcf300df4652346bba97"
+    },
+    {
+      "sample_id": "llmbugfix/Q43421",
+      "split_group_id": "codenet:p02962",
+      "source_sha256": "176c7ea1c47ee4b987c1580d8ffdf1b6270b1fbc38e52970d7ea3841953309ef"
+    },
+    {
+      "sample_id": "llmbugfix/D34273",
+      "split_group_id": "codenet:p02639",
+      "source_sha256": "f443df6f3e3f1152b8636ba529b8f618bd6bee58b761765eefdf9bc40bff348e"
+    },
+    {
+      "sample_id": "codenet/s641427588",
+      "split_group_id": "codenet:p02376",
+      "source_sha256": "5a820119676eb89cfc0f28838f40d38424736e5a5fe20cbd5ee9627d3c8d38d5"
+    },
+    {
+      "sample_id": "llmbugfix/Q62986",
+      "split_group_id": "codenet:p03705",
+      "source_sha256": "17cb78fd660c4d55b9646333df7d037dbfa534a30392a49dda91612cefc25036"
+    },
+    {
+      "sample_id": "codenet/s325412939",
+      "split_group_id": "codenet:p03017",
+      "source_sha256": "f606c1a407443434cbb17221b0423d11c7fe0fdd36fc78acca42df2f94a9406b"
+    },
+    {
+      "sample_id": "llmbugfix/D5183",
+      "split_group_id": "codenet:p00191",
+      "source_sha256": "346dbbda7679392c6564ebbe33f84b66e9477cb7c544a29b2b31f0c8208c63ea"
+    },
+    {
+      "sample_id": "llmbugfix/Q12369",
+      "split_group_id": "codenet:p00590",
+      "source_sha256": "7245e1253d0ae8c458ea41ab5e0c69b052f3670f697ba4c5f8ae11e6629ab7c6"
+    },
+    {
+      "sample_id": "codenet/s714133871",
+      "split_group_id": "codenet:p01470",
+      "source_sha256": "cb798acc28490a77b9a126e5cb024400d1db0fb28adf65d2d72ed43f3b00cc48"
+    },
+    {
+      "sample_id": "llmbugfix/Q37747",
+      "split_group_id": "codenet:p02754",
+      "source_sha256": "1821293afa0a74f49ffe63325120b8f0f4b47d11b97c8315521677bafcccc856"
+    },
+    {
+      "sample_id": "llmbugfix/D51199",
+      "split_group_id": "codenet:p03294",
+      "source_sha256": "dcc5fe8f71b18d6c6467b3c5949595808180fac47db0e4426dd098c2383a2efa"
+    },
+    {
+      "sample_id": "llmbugfix/Q37657",
+      "split_group_id": "codenet:p02750",
+      "source_sha256": "ea4cd3d20e8bbb63548e29ca454c9a1ef1c1f472f14e9d11e0c49696ddd30846"
+    },
+    {
+      "sample_id": "codenet/s920720788",
+      "split_group_id": "codenet:p02327",
+      "source_sha256": "a8bc0226d63c09016a4ab237ac4357dfa39c407973fa7a3f1a57542cfbd3fc8d"
+    },
+    {
+      "sample_id": "llmbugfix/Q13135",
+      "split_group_id": "codenet:p00629",
+      "source_sha256": "b7183c40460382265cb022986e5219de6fa8c7f2a7bc344a700f1088320f139f"
+    },
+    {
+      "sample_id": "codenet/s962573761",
+      "split_group_id": "codenet:p02611",
+      "source_sha256": "5108afc9a7ff413ef18294dbce97f388574f46f8d67cf4deb08535fc8c8ee13e"
+    },
+    {
+      "sample_id": "llmbugfix/D31403",
+      "split_group_id": "codenet:p02468",
+      "source_sha256": "401a96393c9862ad974cf3d88c5533cd4804247cd95d7f2067a8c6ce2e167a44"
+    },
+    {
+      "sample_id": "llmbugfix/D51905",
+      "split_group_id": "codenet:p03321",
+      "source_sha256": "06d82744fe04b77f62f8801fb5b01f33bb8fb2c9a20be6104a8ac6f15662d199"
+    },
+    {
+      "sample_id": "codenet/s977428272",
+      "split_group_id": "codenet:p00691",
+      "source_sha256": "d029be617d97af16a51e8a8716c1743cc7cd53e2be497006dd87fd02cc813d0d"
+    },
+    {
+      "sample_id": "llmbugfix/Q51846",
+      "split_group_id": "codenet:p03281",
+      "source_sha256": "3c3ef7643d37f731b194d8a0e0faac25fce35c8a2dc73f7ce1c662f6a08597ff"
+    },
+    {
+      "sample_id": "codenet/s771807203",
+      "split_group_id": "codenet:p02952",
+      "source_sha256": "a9c6226c6fbc3e3e2858bd431766a407e5e8a214f8e896b08918cc8a11eef369"
+    },
+    {
+      "sample_id": "llmbugfix/D8286",
+      "split_group_id": "codenet:p00341",
+      "source_sha256": "8478fc4d1f349505d4e34ac54573f13e3616e32f108c2a301a84864a40aaa08f"
+    },
+    {
+      "sample_id": "debugbench/3124",
+      "split_group_id": "leetcode:minimum-cost-to-cut-a-stick",
+      "source_sha256": "c4456e25b25601550d71bdde3b6d66eb95fa38d13b7d46fd97e13a17d39d1dbd"
+    },
+    {
+      "sample_id": "codenet/s516058650",
+      "split_group_id": "codenet:p00054",
+      "source_sha256": "91f9d03a21a6e5454aa882606ca8b3bd33e01197b20073bc1d0df7325e268839"
+    },
+    {
+      "sample_id": "llmbugfix/D10154",
+      "split_group_id": "codenet:p00463",
+      "source_sha256": "be97f1275c8678b71520fa1b30c30bab9655b6a4ebef1b4a0096be3cadaa5389"
+    },
+    {
+      "sample_id": "codenet/s725688188",
+      "split_group_id": "codenet:p01812",
+      "source_sha256": "d2f7977fa446a1bd0514cad247d21d168522874b5910456c27fcd3d511653ecb"
+    },
+    {
+      "sample_id": "llmbugfix/D39128",
+      "split_group_id": "codenet:p02822",
+      "source_sha256": "cabffa3e8ffcf7160fff2fadef5673b0b4626ebb7803a083a6f5172a0fa2105c"
+    },
+    {
+      "sample_id": "llmbugfix/Q6286",
+      "split_group_id": "codenet:p00233",
+      "source_sha256": "3884e772f07d272948769489811cfbae485f59aa66f1d9655c8e41d42207f0f6"
+    },
+    {
+      "sample_id": "llmbugfix/D3901",
+      "split_group_id": "codenet:p00139",
+      "source_sha256": "da519b4de8dc0c61ae1d257b05e95878d7a02ceee9f8a911bf2671e02eaa944a"
+    },
+    {
+      "sample_id": "codenet/s032706025",
+      "split_group_id": "codenet:p00526",
+      "source_sha256": "75c7aeac76178073c7de7e98d53bb93b1eed00eb87adafaf9fbeb841652ba55e"
+    },
+    {
+      "sample_id": "llmbugfix/D12434",
+      "split_group_id": "codenet:p00600",
+      "source_sha256": "a95c1cd9ee852402c881d93831a2cd6afab3efce6735e72812f823c0f8f0e735"
+    },
+    {
+      "sample_id": "codenet/s199461342",
+      "split_group_id": "codenet:p03672",
+      "source_sha256": "949e66600879589611697cb64872af3dd4a9adfed20934b1ee101e2cf48037aa"
+    },
+    {
+      "sample_id": "llmbugfix/D40724",
+      "split_group_id": "codenet:p02887",
+      "source_sha256": "fa9cf5fb8146cae6bcb860f887376fcb29fd94dcdeaff0232ca7a3cc94ed4aa2"
+    },
+    {
+      "sample_id": "llmbugfix/D6887",
+      "split_group_id": "codenet:p00262",
+      "source_sha256": "fe9fdd99b70707f39dae28ef2c8c089826a1f85d0ce5ae36678a6372b5d0566f"
+    },
+    {
+      "sample_id": "llmbugfix/Q31119",
+      "split_group_id": "codenet:p02433",
+      "source_sha256": "3c2aca0dc9c9499c5e5827981803f716f9be69685781a067dc3a34b791bf54ff"
+    },
+    {
+      "sample_id": "llmbugfix/Q2791",
+      "split_group_id": "codenet:p00097",
+      "source_sha256": "1525af4a2926b5b2621c3a602804d5caae74e4411a255c926c8fff3acfb42d96"
+    },
+    {
+      "sample_id": "codenet/s866006272",
+      "split_group_id": "codenet:p02443",
+      "source_sha256": "4026c1a778a36421a0f3a77b8bf51c7172ffdf8f9a7807ab74404c45b5863385"
+    },
+    {
+      "sample_id": "codenet/s541522343",
+      "split_group_id": "codenet:p01651",
+      "source_sha256": "82d4fbde88d92f2a87892a7f7877243ffd35350e47baa2f75be04cbd5c578a51"
+    },
+    {
+      "sample_id": "llmbugfix/Q38418",
+      "split_group_id": "codenet:p02777",
+      "source_sha256": "b94bb553e9fb9a9ec1ccca5cacf7f7fa1d14a9b416357b7925690d953be24649"
+    },
+    {
+      "sample_id": "llmbugfix/Q700",
+      "split_group_id": "codenet:p00024",
+      "source_sha256": "6426d6fb36a2d03f585e0a389284c37fb53f408180b4fb42009c66196d609fe8"
+    },
+    {
+      "sample_id": "codenet/s855528178",
+      "split_group_id": "codenet:p02560",
+      "source_sha256": "261786e02f0c819c2833ebfcfcc23e05d6613c81e814a4c4121e848b4b2569e5"
+    },
+    {
+      "sample_id": "quixbugs/python/detect_cycle",
+      "split_group_id": "quixbugs:detect_cycle",
+      "source_sha256": "0f3f0f1a5160f1fca66f164de1a73d884bb83d45fea702c46512bcac520bc1ba"
+    },
+    {
+      "sample_id": "codenet/s027198288",
+      "split_group_id": "codenet:p03824",
+      "source_sha256": "dae5ef93b211c1428027b7eb2be80ebe70c24f72c99ae1dec75ed44dee4ff92a"
+    },
+    {
+      "sample_id": "llmbugfix/D43081",
+      "split_group_id": "codenet:p02977",
+      "source_sha256": "22a0d8bd7a1b9e6dbd6297d23afe6a9ddde0b8cbff1de7db5a837b084dec414e"
+    },
+    {
+      "sample_id": "llmbugfix/Q44962",
+      "split_group_id": "codenet:p03021",
+      "source_sha256": "f325423a25be44c3f07590c92624d3cd64bc98541780f67ee41f362e2b298b54"
+    },
+    {
+      "sample_id": "codenet/s776673356",
+      "split_group_id": "codenet:p02841",
+      "source_sha256": "35bc1f31df6507ccea8cd128b21ae08c8e2d981a45456f95ff5fe1fc6d1b69d4"
+    },
+    {
+      "sample_id": "llmbugfix/D18343",
+      "split_group_id": "codenet:p01130",
+      "source_sha256": "c206360f7d032a232245fa982604532764c82f46faa02b151ad905c4c9a9c66e"
+    },
+    {
+      "sample_id": "codenet/s928073348",
+      "split_group_id": "codenet:p03203",
+      "source_sha256": "c3e0635527c2b8a6f8b2bf244595947a8417ecee7b40c8040db2cd5a7d581b4e"
+    },
+    {
+      "sample_id": "llmbugfix/Q51634",
+      "split_group_id": "codenet:p03273",
+      "source_sha256": "3dd4709c3c398faeb0fd57c94fd453730115c944f06f114d705d2bfe983296b0"
+    },
+    {
+      "sample_id": "llmbugfix/D44960",
+      "split_group_id": "codenet:p03049",
+      "source_sha256": "4d888a533d21309a2ee06f3fa33694a8470da997de3739e39ee42292f161f4ad"
+    },
+    {
+      "sample_id": "llmbugfix/Q42497",
+      "split_group_id": "codenet:p02929",
+      "source_sha256": "275d54988c13cdbd2972e9573b69bced677e9fe22269365f735f1cf2e6740670"
+    },
+    {
+      "sample_id": "llmbugfix/Q64423",
+      "split_group_id": "codenet:p03766",
+      "source_sha256": "bbb9dc21bd9e9d87da9413bb3835f27d955281f000d5c0adbdda5445a796bd22"
+    },
+    {
+      "sample_id": "codenet/s212420631",
+      "split_group_id": "codenet:p00558",
+      "source_sha256": "d746bc1f0495bef7a606f8e18a4add7c6dc83c3b83957a655d1037878227ce1d"
+    },
+    {
+      "sample_id": "codenet/s827111337",
+      "split_group_id": "codenet:p01938",
+      "source_sha256": "6f7a916ec8721c64e23e88dc11e17a7fd8574c3063da6c5a021456132b539682"
+    },
+    {
+      "sample_id": "codenet/s310234233",
+      "split_group_id": "codenet:p03330",
+      "source_sha256": "bd0539b49f99f00dce43f56c7ed5ba8e909316417dd96b53335646d5e04bd7a0"
+    },
+    {
+      "sample_id": "llmbugfix/D57487",
+      "split_group_id": "codenet:p03548",
+      "source_sha256": "3929227bfe93632039dcd4b3eed0c6716bf3c11ac1a113f489d36371e31fab90"
+    },
+    {
+      "sample_id": "codenet/s192520089",
+      "split_group_id": "codenet:p00187",
+      "source_sha256": "cea479067f03ef9edbd33e3a4d801d39f516f8775cfb1eae2af1f22f8eadd9c6"
+    },
+    {
+      "sample_id": "llmbugfix/D64699",
+      "split_group_id": "codenet:p03832",
+      "source_sha256": "687c06ca6b4e152cab1aa910904f801cc23ae0d0559b53d3bf6fb5612e74e05b"
+    },
+    {
+      "sample_id": "llmbugfix/Q15654",
+      "split_group_id": "codenet:p00782",
+      "source_sha256": "9fe1523448c02bf9cbd831acd88f32d95bb8d9482aa7b3613cf0c053bbf9f2d0"
+    },
+    {
+      "sample_id": "codenet/s264211650",
+      "split_group_id": "codenet:p01981",
+      "source_sha256": "d54f0783c4c5d3050e1264515a4a9a5de1ac3746f2cf7b031452243047affc54"
+    },
+    {
+      "sample_id": "codenet/s955598709",
+      "split_group_id": "codenet:p03545",
+      "source_sha256": "3f99977fa9441a890e1a4c95050b0d068cad516850add8524e5e0d49ae5536f8"
+    },
+    {
+      "sample_id": "codenet/s400466393",
+      "split_group_id": "codenet:p02621",
+      "source_sha256": "c0d2d247f1557b7d40b224a717b3848be46da7d17a0893b5ace027620b9aa23d"
+    },
+    {
+      "sample_id": "llmbugfix/D10746",
+      "split_group_id": "codenet:p00488",
+      "source_sha256": "b433ca6fffc34dd8da621644d60c8cdfbcab5392a0350f6c7f4f2982c319b58d"
+    },
+    {
+      "sample_id": "codenet/s795313411",
+      "split_group_id": "codenet:p02536",
+      "source_sha256": "b12ac21c14685c6bc88f182332be58525cbe7e8d9b69a629a750a9c1c886fa55"
+    },
+    {
+      "sample_id": "llmbugfix/Q55975",
+      "split_group_id": "codenet:p03433",
+      "source_sha256": "858462f4d7ecbb0aff6b6dcb840a5e6fc8d78b04c0189937d249cc15381592b3"
+    },
+    {
+      "sample_id": "codenet/s751317877",
+      "split_group_id": "codenet:p00837",
+      "source_sha256": "3f7a225f3ddac3cae9e2c39723c4ddfabe6554be8a1af0e49569576e5761232c"
+    },
+    {
+      "sample_id": "codenet/s318463906",
+      "split_group_id": "codenet:p01450",
+      "source_sha256": "d19a82608ba1ad60b831deb41590bd3ef00bb36f02a01e7ba3da6223255507d5"
+    },
+    {
+      "sample_id": "llmbugfix/D16896",
+      "split_group_id": "codenet:p00885",
+      "source_sha256": "215d67607f8b9725bacb931304e9cb198cf2ef8a6beedada515dfdfe2d0e375d"
+    },
+    {
+      "sample_id": "codenet/s960621423",
+      "split_group_id": "codenet:p03250",
+      "source_sha256": "287cce30bab7e1155b0406aa308a0ce6f09168d910f834eebc5a9bf4f0efd921"
+    },
+    {
+      "sample_id": "llmbugfix/Q12570",
+      "split_group_id": "codenet:p00598",
+      "source_sha256": "09c6cfa27be93955bd16f4a82be4bd7449e89e6ef278433a640722a4b692ffe1"
+    },
+    {
+      "sample_id": "codenet/s385127854",
+      "split_group_id": "codenet:p02471",
+      "source_sha256": "a5da1857ae15447a16edeeeec7679bb703ca794e11dab2d1d26ffb4a6b137105"
+    },
+    {
+      "sample_id": "codenet/s471729406",
+      "split_group_id": "codenet:p02634",
+      "source_sha256": "12cf9da80b21c0b8c6cd7d9b948e28b654c5cd90113853ce08ffc9e1eb5f8cc4"
+    },
+    {
+      "sample_id": "codenet/s191001919",
+      "split_group_id": "codenet:p03480",
+      "source_sha256": "065913cb4ac22ac558f347b87c0c0f77d0a959c0983ba8b5f2dfa1c19bc5a5e3"
+    },
+    {
+      "sample_id": "llmbugfix/Q33523",
+      "split_group_id": "codenet:p02598",
+      "source_sha256": "d91af7d0a5adc08a36b5fa9275d124935f3cb32e527cdd936b708d52a93edfce"
+    },
+    {
+      "sample_id": "llmbugfix/Q19255",
+      "split_group_id": "codenet:p01202",
+      "source_sha256": "df69e5980df09033fb0a16887fe515a4518ffa2e0eaf295adc738fde3485c54c"
+    },
+    {
+      "sample_id": "llmbugfix/D32930",
+      "split_group_id": "codenet:p02589",
+      "source_sha256": "dc9252bd3a495d3b1c156adfe88ab1527b309c15ee9630a10d4bdc8ad1f40d92"
+    },
+    {
+      "sample_id": "llmbugfix/Q9996",
+      "split_group_id": "codenet:p00452",
+      "source_sha256": "5fb3e73d91b5eaa7522979c53cacddd34f7424773479390848891f7a6359c61f"
+    },
+    {
+      "sample_id": "debugbench/3895",
+      "split_group_id": "leetcode:maximum-difference-between-node-and-ancestor",
+      "source_sha256": "0d1fbeb285d685b64df793273464aa036b3cdeefd885dc539d652860e215a33d"
+    },
+    {
+      "sample_id": "llmbugfix/Q53096",
+      "split_group_id": "codenet:p03326",
+      "source_sha256": "6131486c2d23b95b7d27fb3f9ea112fac09ea08c57730eca6e6ffdc393d2f5b1"
+    },
+    {
+      "sample_id": "llmbugfix/Q51207",
+      "split_group_id": "codenet:p03256",
+      "source_sha256": "af6ccfedfc9837b6b1cf89e53fd834a7a611ed92689022b281917bddea372553"
+    },
+    {
+      "sample_id": "llmbugfix/D31810",
+      "split_group_id": "codenet:p02548",
+      "source_sha256": "ce5be880a0f4ff63478f03e0e335a153158ca539c67111f032669cb6c4ec437a"
+    },
+    {
+      "sample_id": "llmbugfix/Q5294",
+      "split_group_id": "codenet:p00195",
+      "source_sha256": "4f847ce0b21551b3be5eae19c63536b61ac04a1ed7c0e6b8c34e7eb01afdc7d3"
+    },
+    {
+      "sample_id": "llmbugfix/D44421",
+      "split_group_id": "codenet:p03030",
+      "source_sha256": "e5085fc1c17559a12c0cb1125f6c935bd41b07005f3239018a615049fff3a3c0"
+    },
+    {
+      "sample_id": "llmbugfix/Q62926",
+      "split_group_id": "codenet:p03703",
+      "source_sha256": "a7234ad4cdb14d3af3308c529909a90a7a585fee3f8dea631f8a6b925bfe2a26"
+    },
+    {
+      "sample_id": "codenet/s886808277",
+      "split_group_id": "codenet:p03985",
+      "source_sha256": "00eac50e756d428fdbbedb1748a04083c3d889f75867d94525c5ba103dc896be"
+    },
+    {
+      "sample_id": "llmbugfix/Q15250",
+      "split_group_id": "codenet:p00742",
+      "source_sha256": "49e7a89bd8f7d09fd4d5677197862713a0f4dd923d15180102f4d4d32996285b"
+    },
+    {
+      "sample_id": "humanevalfix/Python/10",
+      "split_group_id": "humaneval:10",
+      "source_sha256": "40bc76c570b3d6b309c37c39e62390317d293c61d163044c30ab8a64fe27e544"
+    },
+    {
+      "sample_id": "codenet/s179963700",
+      "split_group_id": "codenet:p03107",
+      "source_sha256": "1255ed93a825557301121de3e3ae51de713adad24cd97b93f2b52c91a29a2896"
+    },
+    {
+      "sample_id": "llmbugfix/Q28364",
+      "split_group_id": "codenet:p02309",
+      "source_sha256": "5a00ee779620fca0f86156d36fbfb1ff86323b0e839a09d86c383feee32e1388"
+    },
+    {
+      "sample_id": "llmbugfix/D54898",
+      "split_group_id": "codenet:p03436",
+      "source_sha256": "19d012ce98249855b0d16457939d9358c07e70ec00a91767d404fc4fc6f6e90a"
+    },
+    {
+      "sample_id": "llmbugfix/Q36020",
+      "split_group_id": "codenet:p02691",
+      "source_sha256": "dc26898624402a75e43bec8b78f5422b6bead063f87e83696307192f4ef2bd71"
+    },
+    {
+      "sample_id": "llmbugfix/Q38003",
+      "split_group_id": "codenet:p02763",
+      "source_sha256": "f4d0aee30962abc3356fe4eedebe5b4a84ad104a7e299295c7b2c4a32f0c741f"
+    },
+    {
+      "sample_id": "codenet/s704780949",
+      "split_group_id": "codenet:p01117",
+      "source_sha256": "43399e1afed382c8d2e79552d35ba04407986c8b99595a84e9f45fdd1c8612b8"
+    },
+    {
+      "sample_id": "codenet/s280008965",
+      "split_group_id": "codenet:p00592",
+      "source_sha256": "5bf139474ba0f46a088451e94c809d22c471c437f7e1269b809c2b33293f5b7e"
+    },
+    {
+      "sample_id": "codenet/s105067805",
+      "split_group_id": "codenet:p03369",
+      "source_sha256": "7842613f67ce4830d593e515a5a6d42627160303428cc414757ea0ae01b279f8"
+    },
+    {
+      "sample_id": "llmbugfix/Q59198",
+      "split_group_id": "codenet:p03563",
+      "source_sha256": "0d4ad992725326e006f2874119b7fc64c9db1c16be6f36848ffcd9b13f599b20"
+    },
+    {
+      "sample_id": "codenet/s265952243",
+      "split_group_id": "codenet:p00183",
+      "source_sha256": "97ba8764d41389c0bd64517132f5a563800a7d37384353bbc2840f2ffae42074"
+    }
+  ]
+}

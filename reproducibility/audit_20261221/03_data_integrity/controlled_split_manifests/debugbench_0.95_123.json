@@ -1,0 +1,391 @@
+{
+  "status": "Completed",
+  "identity": {
+    "configuration": {
+      "seeds": [
+        42,
+        123,
+        2026,
+        3407,
+        7777
+      ],
+      "outer_test_fraction": 0.2,
+      "inner_dev_fraction": 0.2,
+      "inner_seed_offset": 911,
+      "source_sha256": "399b98cd230cc02acc474d82299f9141eddce7901565fdb6058bc6d8d0d98782",
+      "scope": "Exact membership replay; exploratory, not retrospective preregistration"
+    },
+    "inputs": {
+      "records_sha256": "5ecab0dda744f412a38ee636850e654ce3a3d1957e7ff14bdf5fe3e011f17121",
+      "population": 4156
+    },
+    "components_sha256": "716c68391a6e859f9fd0176425e66a0a8940cbb5f625c7f41f1abb0343a15ac9",
+    "grouping": "0.95",
+    "seed": 123
+  },
+  "rows": 4156,
+  "sha256": "27de9000ba65ef9216fc72cdb958ca0109de6de0cb5235ca10aa2b5b4411383f",
+  "summary": [
+    {
+      "dataset": "debugbench",
+      "grouping": "0.95",
+      "seed": 123,
+      "role": "fit",
+      "language": "cpp",
+      "label": "logic error",
+      "records": 122,
+      "groups": 119
+    },
+    {
+      "dataset": "debugbench",
+      "grouping": "0.95",
+      "seed": 123,
+      "role": "fit",
+      "language": "cpp",
+      "label": "multiple error",
+      "records": 515,
+      "groups": 85
+    },
+    {
+      "dataset": "debugbench",
+      "grouping": "0.95",
+      "seed": 123,
+      "role": "fit",
+      "language": "cpp",
+      "label": "reference error",
+      "records": 149,
+      "groups": 102
+    },
+    {
+      "dataset": "debugbench",
+      "grouping": "0.95",
+      "seed": 123,
+      "role": "fit",
+      "language": "cpp",
+      "label": "syntax error",
+      "records": 172,
+      "groups": 108
+    },
+    {
+      "dataset": "debugbench",
+      "grouping": "0.95",
+      "seed": 123,
+      "role": "fit",
+      "language": "java",
+      "label": "logic error",
+      "records": 125,
+      "groups": 118
+    },
+    {
+      "dataset": "debugbench",
+      "grouping": "0.95",
+      "seed": 123,
+      "role": "fit",
+      "language": "java",
+      "label": "multiple error",
+      "records": 500,
+      "groups": 81
+    },
+    {
+      "dataset": "debugbench",
+      "grouping": "0.95",
+      "seed": 123,
+      "role": "fit",
+      "language": "java",
+      "label": "reference error",
+      "records": 129,
+      "groups": 88
+    },
+    {
+      "dataset": "debugbench",
+      "grouping": "0.95",
+      "seed": 123,
+      "role": "fit",
+      "language": "java",
+      "label": "syntax error",
+      "records": 159,
+      "groups": 99
+    },
+    {
+      "dataset": "debugbench",
+      "grouping": "0.95",
+      "seed": 123,
+      "role": "fit",
+      "language": "python",
+      "label": "logic error",
+      "records": 121,
+      "groups": 113
+    },
+    {
+      "dataset": "debugbench",
+      "grouping": "0.95",
+      "seed": 123,
+      "role": "fit",
+      "language": "python",
+      "label": "multiple error",
+      "records": 451,
+      "groups": 85
+    },
+    {
+      "dataset": "debugbench",
+      "grouping": "0.95",
+      "seed": 123,
+      "role": "fit",
+      "language": "python",
+      "label": "reference error",
+      "records": 154,
+      "groups": 104
+    },
+    {
+      "dataset": "debugbench",
+      "grouping": "0.95",
+      "seed": 123,
+      "role": "fit",
+      "language": "python",
+      "label": "syntax error",
+      "records": 150,
+      "groups": 97
+    },
+    {
+      "dataset": "debugbench",
+      "grouping": "0.95",
+      "seed": 123,
+      "role": "development",
+      "language": "cpp",
+      "label": "logic error",
+      "records": 31,
+      "groups": 28
+    },
+    {
+      "dataset": "debugbench",
+      "grouping": "0.95",
+      "seed": 123,
+      "role": "development",
+      "language": "cpp",
+      "label": "multiple error",
+      "records": 85,
+      "groups": 25
+    },
+    {
+      "dataset": "debugbench",
+      "grouping": "0.95",
+      "seed": 123,
+      "role": "development",
+      "language": "cpp",
+      "label": "reference error",
+      "records": 39,
+      "groups": 27
+    },
+    {
+      "dataset": "debugbench",
+      "grouping": "0.95",
+      "seed": 123,
+      "role": "development",
+      "language": "cpp",
+      "label": "syntax error",
+      "records": 40,
+      "groups": 27
+    },
+    {
+      "dataset": "debugbench",
+      "grouping": "0.95",
+      "seed": 123,
+      "role": "development",
+      "language": "java",
+      "label": "logic error",
+      "records": 31,
+      "groups": 27
+    },
+    {
+      "dataset": "debugbench",
+      "grouping": "0.95",
+      "seed": 123,
+      "role": "development",
+      "language": "java",
+      "label": "multiple error",
+      "records": 113,
+      "groups": 28
+    },
+    {
+      "dataset": "debugbench",
+      "grouping": "0.95",
+      "seed": 123,
+      "role": "development",
+      "language": "java",
+      "label": "reference error",
+      "records": 52,
+      "groups": 29
+    },
+    {
+      "dataset": "debugbench",
+      "grouping": "0.95",
+      "seed": 123,
+      "role": "development",
+      "language": "java",
+      "label": "syntax error",
+      "records": 35,
+      "groups": 23
+    },
+    {
+      "dataset": "debugbench",
+      "grouping": "0.95",
+      "seed": 123,
+      "role": "development",
+      "language": "python",
+      "label": "logic error",
+      "records": 31,
+      "groups": 28
+    },
+    {
+      "dataset": "debugbench",
+      "grouping": "0.95",
+      "seed": 123,
+      "role": "development",
+      "language": "python",
+      "label": "multiple error",
+      "records": 126,
+      "groups": 20
+    },
+    {
+      "dataset": "debugbench",
+      "grouping": "0.95",
+      "seed": 123,
+      "role": "development",
+      "language": "python",
+      "label": "reference error",
+      "records": 41,
+      "groups": 23
+    },
+    {
+      "dataset": "debugbench",
+      "grouping": "0.95",
+      "seed": 123,
+      "role": "development",
+      "language": "python",
+      "label": "syntax error",
+      "records": 46,
+      "groups": 27
+    },
+    {
+      "dataset": "debugbench",
+      "grouping": "0.95",
+      "seed": 123,
+      "role": "test",
+      "language": "cpp",
+      "label": "logic error",
+      "records": 44,
+      "groups": 44
+    },
+    {
+      "dataset": "debugbench",
+      "grouping": "0.95",
+      "seed": 123,
+      "role": "test",
+      "language": "cpp",
+      "label": "multiple error",
+      "records": 115,
+      "groups": 29
+    },
+    {
+      "dataset": "debugbench",
+      "grouping": "0.95",
+      "seed": 123,
+      "role": "test",
+      "language": "cpp",
+      "label": "reference error",
+      "records": 45,
+      "groups": 32
+    },
+    {
+      "dataset": "debugbench",
+      "grouping": "0.95",
+      "seed": 123,
+      "role": "test",
+      "language": "cpp",
+      "label": "syntax error",
+      "records": 54,
+      "groups": 33
+    },
+    {
+      "dataset": "debugbench",
+      "grouping": "0.95",
+      "seed": 123,
+      "role": "test",
+      "language": "java",
+      "label": "logic error",
+      "records": 35,
+      "groups": 34
+    },
+    {
+      "dataset": "debugbench",
+      "grouping": "0.95",
+      "seed": 123,
+      "role": "test",
+      "language": "java",
+      "label": "multiple error",
+      "records": 126,
+      "groups": 30
+    },
+    {
+      "dataset": "debugbench",
+      "grouping": "0.95",
+      "seed": 123,
+      "role": "test",
+      "language": "java",
+      "label": "reference error",
+      "records": 37,
+      "groups": 27
+    },
+    {
+      "dataset": "debugbench",
+      "grouping": "0.95",
+      "seed": 123,
+      "role": "test",
+      "language": "java",
+      "label": "syntax error",
+      "records": 41,
+      "groups": 25
+    },
+    {
+      "dataset": "debugbench",
+      "grouping": "0.95",
+      "seed": 123,
+      "role": "test",
+      "language": "python",
+      "label": "logic error",
+      "records": 41,
+      "groups": 38
+    },
+    {
+      "dataset": "debugbench",
+      "grouping": "0.95",
+      "seed": 123,
+      "role": "test",
+      "language": "python",
+      "label": "multiple error",
+      "records": 110,
+      "groups": 30
+    },
+    {
+      "dataset": "debugbench",
+      "grouping": "0.95",
+      "seed": 123,
+      "role": "test",
+      "language": "python",
+      "label": "reference error",
+      "records": 29,
+      "groups": 25
+    },
+    {
+      "dataset": "debugbench",
+      "grouping": "0.95",
+      "seed": 123,
+      "role": "test",
+      "language": "python",
+      "label": "syntax error",
+      "records": 62,
+      "groups": 34
+    }
+  ],
+  "wall_seconds": 0.04277349263429642
+}

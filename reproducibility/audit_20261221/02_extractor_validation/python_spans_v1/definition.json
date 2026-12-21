@@ -1,0 +1,33 @@
+{
+  "definition": {
+    "source_sha256": "cc5d0c6525296f753f0895e64d6bde6fef946121824f4d8e624b1d20023aa8ea",
+    "extractor": "v4.0-java-float-type-correction",
+    "reference": "CPython ast.parse node UTF-8 byte coordinates; no tree-sitter oracle",
+    "coordinates": [
+      "function",
+      "branch",
+      "loop",
+      "break",
+      "continue",
+      "compound_assignment",
+      "attribute",
+      "call",
+      "return",
+      "yield",
+      "exception_raise",
+      "exception_handler",
+      "try",
+      "with",
+      "assert",
+      "literal_number",
+      "literal_null"
+    ],
+    "candidate_limit": 900,
+    "counting": "One listed AST node; numeric excludes bool; elif excluded under existing branch grammar; comprehensions excluded from statement-loop count",
+    "spans": "Entire listed AST node [start_byte,end_byte); no tokenizer/parser-definition adaptation after disagreements",
+    "selection": "Fixed hash rank, new sample IDs and exact-source hashes, at most one source per existing split component",
+    "malformed": "AST parse failures and RepairPrint parse failures reported separately; not silently scored as zero",
+    "analysis": "Exploratory independent-parser validation; not independent human review or full 70-coordinate validity"
+  },
+  "frozen_utc": "2026-12-21T09:23:22.059193+00:00"
+}

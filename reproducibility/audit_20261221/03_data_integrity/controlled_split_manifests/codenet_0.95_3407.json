@@ -1,0 +1,721 @@
+{
+  "status": "Completed",
+  "identity": {
+    "configuration": {
+      "seeds": [
+        42,
+        123,
+        2026,
+        3407,
+        7777
+      ],
+      "outer_test_fraction": 0.2,
+      "inner_dev_fraction": 0.2,
+      "inner_seed_offset": 911,
+      "source_sha256": "399b98cd230cc02acc474d82299f9141eddce7901565fdb6058bc6d8d0d98782",
+      "scope": "Exact membership replay; exploratory, not retrospective preregistration"
+    },
+    "inputs": {
+      "records_sha256": "4f552009e48644bd09c59de1d220d97ae8c4b1898125d9fd0abac3f27499f025",
+      "population": 141599
+    },
+    "components_sha256": "716c68391a6e859f9fd0176425e66a0a8940cbb5f625c7f41f1abb0343a15ac9",
+    "grouping": "0.95",
+    "seed": 3407
+  },
+  "rows": 141599,
+  "sha256": "636c9020852a4ededba88479c3614753d0cc98f2421b1a7544f8519b8e6af11e",
+  "summary": [
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "fit",
+      "language": "c",
+      "label": "accepted",
+      "records": 4315,
+      "groups": 1583
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "fit",
+      "language": "c",
+      "label": "compilation_failure",
+      "records": 1964,
+      "groups": 958
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "fit",
+      "language": "c",
+      "label": "incorrect_output",
+      "records": 3070,
+      "groups": 1263
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "fit",
+      "language": "c",
+      "label": "memory_failure",
+      "records": 123,
+      "groups": 82
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "fit",
+      "language": "c",
+      "label": "runtime_failure",
+      "records": 2011,
+      "groups": 968
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "fit",
+      "language": "c",
+      "label": "timeout",
+      "records": 1574,
+      "groups": 804
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "fit",
+      "language": "cpp",
+      "label": "accepted",
+      "records": 13376,
+      "groups": 1988
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "fit",
+      "language": "cpp",
+      "label": "compilation_failure",
+      "records": 4898,
+      "groups": 1637
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "fit",
+      "language": "cpp",
+      "label": "incorrect_output",
+      "records": 8974,
+      "groups": 1786
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "fit",
+      "language": "cpp",
+      "label": "memory_failure",
+      "records": 1667,
+      "groups": 683
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "fit",
+      "language": "cpp",
+      "label": "runtime_failure",
+      "records": 4920,
+      "groups": 1573
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "fit",
+      "language": "cpp",
+      "label": "timeout",
+      "records": 5140,
+      "groups": 1567
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "fit",
+      "language": "java",
+      "label": "accepted",
+      "records": 4359,
+      "groups": 1557
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "fit",
+      "language": "java",
+      "label": "compilation_failure",
+      "records": 1987,
+      "groups": 987
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "fit",
+      "language": "java",
+      "label": "incorrect_output",
+      "records": 3423,
+      "groups": 1340
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "fit",
+      "language": "java",
+      "label": "memory_failure",
+      "records": 465,
+      "groups": 269
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "fit",
+      "language": "java",
+      "label": "runtime_failure",
+      "records": 2273,
+      "groups": 1073
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "fit",
+      "language": "java",
+      "label": "timeout",
+      "records": 1670,
+      "groups": 803
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "fit",
+      "language": "python",
+      "label": "accepted",
+      "records": 4407,
+      "groups": 1524
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "fit",
+      "language": "python",
+      "label": "incorrect_output",
+      "records": 2840,
+      "groups": 1158
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "fit",
+      "language": "python",
+      "label": "memory_failure",
+      "records": 175,
+      "groups": 117
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "fit",
+      "language": "python",
+      "label": "runtime_failure",
+      "records": 2463,
+      "groups": 1067
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "fit",
+      "language": "python",
+      "label": "timeout",
+      "records": 1642,
+      "groups": 762
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "development",
+      "language": "c",
+      "label": "accepted",
+      "records": 1132,
+      "groups": 407
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "development",
+      "language": "c",
+      "label": "compilation_failure",
+      "records": 486,
+      "groups": 252
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "development",
+      "language": "c",
+      "label": "incorrect_output",
+      "records": 786,
+      "groups": 338
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "development",
+      "language": "c",
+      "label": "memory_failure",
+      "records": 32,
+      "groups": 21
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "development",
+      "language": "c",
+      "label": "runtime_failure",
+      "records": 513,
+      "groups": 258
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "development",
+      "language": "c",
+      "label": "timeout",
+      "records": 400,
+      "groups": 202
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "development",
+      "language": "cpp",
+      "label": "accepted",
+      "records": 3273,
+      "groups": 498
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "development",
+      "language": "cpp",
+      "label": "compilation_failure",
+      "records": 1256,
+      "groups": 428
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "development",
+      "language": "cpp",
+      "label": "incorrect_output",
+      "records": 2164,
+      "groups": 458
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "development",
+      "language": "cpp",
+      "label": "memory_failure",
+      "records": 378,
+      "groups": 166
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "development",
+      "language": "cpp",
+      "label": "runtime_failure",
+      "records": 1247,
+      "groups": 405
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "development",
+      "language": "cpp",
+      "label": "timeout",
+      "records": 1247,
+      "groups": 402
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "development",
+      "language": "java",
+      "label": "accepted",
+      "records": 1185,
+      "groups": 406
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "development",
+      "language": "java",
+      "label": "compilation_failure",
+      "records": 507,
+      "groups": 253
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "development",
+      "language": "java",
+      "label": "incorrect_output",
+      "records": 872,
+      "groups": 349
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "development",
+      "language": "java",
+      "label": "memory_failure",
+      "records": 145,
+      "groups": 72
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "development",
+      "language": "java",
+      "label": "runtime_failure",
+      "records": 583,
+      "groups": 280
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "development",
+      "language": "java",
+      "label": "timeout",
+      "records": 384,
+      "groups": 190
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "development",
+      "language": "python",
+      "label": "accepted",
+      "records": 1101,
+      "groups": 392
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "development",
+      "language": "python",
+      "label": "incorrect_output",
+      "records": 742,
+      "groups": 299
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "development",
+      "language": "python",
+      "label": "memory_failure",
+      "records": 61,
+      "groups": 41
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "development",
+      "language": "python",
+      "label": "runtime_failure",
+      "records": 640,
+      "groups": 280
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "development",
+      "language": "python",
+      "label": "timeout",
+      "records": 400,
+      "groups": 183
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "test",
+      "language": "c",
+      "label": "accepted",
+      "records": 2540,
+      "groups": 510
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "test",
+      "language": "c",
+      "label": "compilation_failure",
+      "records": 1128,
+      "groups": 291
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "test",
+      "language": "c",
+      "label": "incorrect_output",
+      "records": 1758,
+      "groups": 403
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "test",
+      "language": "c",
+      "label": "memory_failure",
+      "records": 64,
+      "groups": 30
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "test",
+      "language": "c",
+      "label": "runtime_failure",
+      "records": 1158,
+      "groups": 296
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "test",
+      "language": "c",
+      "label": "timeout",
+      "records": 895,
+      "groups": 251
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "test",
+      "language": "cpp",
+      "label": "accepted",
+      "records": 7002,
+      "groups": 624
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "test",
+      "language": "cpp",
+      "label": "compilation_failure",
+      "records": 2855,
+      "groups": 519
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "test",
+      "language": "cpp",
+      "label": "incorrect_output",
+      "records": 4893,
+      "groups": 569
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "test",
+      "language": "cpp",
+      "label": "memory_failure",
+      "records": 945,
+      "groups": 223
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "test",
+      "language": "cpp",
+      "label": "runtime_failure",
+      "records": 2851,
+      "groups": 504
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "test",
+      "language": "cpp",
+      "label": "timeout",
+      "records": 2757,
+      "groups": 494
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "test",
+      "language": "java",
+      "label": "accepted",
+      "records": 2590,
+      "groups": 496
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "test",
+      "language": "java",
+      "label": "compilation_failure",
+      "records": 1175,
+      "groups": 317
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "test",
+      "language": "java",
+      "label": "incorrect_output",
+      "records": 1955,
+      "groups": 427
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "test",
+      "language": "java",
+      "label": "memory_failure",
+      "records": 307,
+      "groups": 95
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "test",
+      "language": "java",
+      "label": "runtime_failure",
+      "records": 1345,
+      "groups": 339
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "test",
+      "language": "java",
+      "label": "timeout",
+      "records": 960,
+      "groups": 254
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "test",
+      "language": "python",
+      "label": "accepted",
+      "records": 2837,
+      "groups": 473
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "test",
+      "language": "python",
+      "label": "incorrect_output",
+      "records": 1737,
+      "groups": 364
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "test",
+      "language": "python",
+      "label": "memory_failure",
+      "records": 107,
+      "groups": 37
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "test",
+      "language": "python",
+      "label": "runtime_failure",
+      "records": 1479,
+      "groups": 329
+    },
+    {
+      "dataset": "codenet",
+      "grouping": "0.95",
+      "seed": 3407,
+      "role": "test",
+      "language": "python",
+      "label": "timeout",
+      "records": 991,
+      "groups": 234
+    }
+  ],
+  "wall_seconds": 2.1194333136081696
+}

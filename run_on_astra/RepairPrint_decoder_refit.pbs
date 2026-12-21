@@ -1,0 +1,19 @@
+#!/bin/bash
+#PBS -N RepairPrint_decoder_refit
+#PBS -q cpuq
+#PBS -l select=1:ncpus=2:mem=24gb
+#PBS -l walltime=96:00:00
+set -euo pipefail
+project_root=/home/swaminathanj/research_artifacts/RepairPrint
+cd "$project_root"
+export PYTHONPATH="$project_root/src" OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 NUMEXPR_NUM_THREADS=2 PYTHONUNBUFFERED=1
+next_job="$(qsub -v "RP_REPAIR_COHORT=$RP_REPAIR_COHORT,RP_REPAIR_SUBSET=$RP_REPAIR_SUBSET,RP_REPAIR_THRESHOLD=$RP_REPAIR_THRESHOLD" -W "depend=afterany:${PBS_JOBID}" -o "$project_root/logs/master_20261221/decoder_refit_${PBS_JOBID}.out" -e "$project_root/logs/master_20261221/decoder_refit_${PBS_JOBID}.err" "$project_root/run_on_astra/RepairPrint_decoder_refit.pbs")"
+interrupted=0
+trap 'interrupted=1; exit 143' TERM INT
+finish() { task_exit=$?; if [ "$interrupted" -eq 1 ] || [ "$task_exit" -eq 143 ]; then :; else qdel "$next_job" || true; fi; exit "$task_exit"; }
+trap finish EXIT
+if [ "$RP_REPAIR_THRESHOLD" = original ]; then
+ "$project_root/.venv/bin/python" "$project_root/scripts/RepairPrint_controlled_finite.py" --cohort "$RP_REPAIR_COHORT" --subset "$RP_REPAIR_SUBSET" --methods qwen_decoder
+else
+ "$project_root/.venv/bin/python" "$project_root/scripts/RepairPrint_sensitivity_finite.py" --cohort "$RP_REPAIR_COHORT" --threshold "$RP_REPAIR_THRESHOLD" --subset "$RP_REPAIR_SUBSET" --methods qwen_decoder
+fi

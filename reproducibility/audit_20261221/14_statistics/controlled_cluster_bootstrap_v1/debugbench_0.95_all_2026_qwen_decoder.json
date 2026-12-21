@@ -1,0 +1,54 @@
+{
+  "status": "Completed",
+  "identity": {
+    "paths": [
+      "results/master_20261221/05_classification/controlled_sensitivity/0.95/debugbench/all/2026_normalized45.parquet",
+      "results/master_20261221/05_classification/controlled_sensitivity/0.95/debugbench/all/2026_qwen_decoder.parquet"
+    ],
+    "hashes": [
+      "d1a3ad7c7f7df8303c2d4593ae101cf00442f5932f8326e2acec4dfd8a7afbbe",
+      "cec9b05f290154d2fb23f77b76048d9a0fd2b6ef2e2537679df9f124547bf2bf"
+    ],
+    "configuration": {
+      "source_sha256": "1fab66bb0c87bd21fe72ecefd4cbc660716446e45d9cceba4d3ffcb25f0c5dbc",
+      "draws": 10000,
+      "seed": 3407,
+      "primary": "normalized45",
+      "references": [
+        "token_tfidf",
+        "char_tfidf",
+        "qwen_decoder"
+      ],
+      "seeds": [
+        42,
+        123,
+        2026,
+        3407,
+        7777
+      ],
+      "resampling": "Paired multinomial resampling of held-out task components within each fixed partition",
+      "multiplicity": "Pointwise 95% intervals plus Bonferroni percentile intervals for three reference comparisons within each fixed setting/partition; no global claim across settings or seeds",
+      "family_size": 3,
+      "analysis": "Exploratory; outcomes partly observed before this analysis specification",
+      "caveat": "Bootstrap coverage is approximate; no p-value or confirmatory claim; settings and overlapping partitions must not be searched for significance"
+    }
+  },
+  "result": {
+    "dataset": "debugbench",
+    "grouping": "0.95",
+    "subset": "all",
+    "seed": 2026,
+    "method": "normalized45",
+    "reference": "qwen_decoder",
+    "delta_macro_f1": 0.16242783432861843,
+    "lower95": 0.12386393423504445,
+    "upper95": 0.19920593713565624,
+    "bonferroni_lower": 0.11669443031078006,
+    "bonferroni_upper": 0.2072331407660339,
+    "test_records": 734,
+    "task_components": 117,
+    "largest_test_component": 40,
+    "draws": 10000,
+    "family_size": 3
+  }
+}

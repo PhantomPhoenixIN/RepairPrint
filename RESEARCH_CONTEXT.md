@@ -75,3 +75,14 @@ Controller-only update: after adding scoped Git commits, an active-branch guard 
 ## 2026-12-21 — Persistent execution following GPU-retention correction
 
 Continue the complete agenda. Detailed current outcomes, failures, GPU retention policy, PBS IDs and remaining acceptance gates are in `research_execution/20261221/01_audit/continuation_0938UTC.md`. GPU 93178 remains allocated with successor 93179; task completion does not stop it. Full multilingual generation and two CodeNet studies are active. All 627 original snapshot hashes passed again. New sources/protocols/results are versioned separately. Do not treat earlier exact-continuation paragraphs as the latest status.
+
+
+## 2026-12-21 — Critical numerical validity correction and continued work
+
+Decoder-v1 outputs are non-finite: 512/512 first-shard vectors all NaN, and the 4,156-row DebugBench matrix is non-finite. The earlier apparent majority-class effectiveness is invalid, not a negative model result. All dependent decoder classifier/statistics endpoints are invalidated; non-decoder fits stay usable. Retrieval preparation 93228 was moved intact to `action_v4_invalid_decoder_93228` and its cache counterpart; GPU descriptors 030/031 were blocked before execution. CPU waiting coordinator 93230 and held successor 93231 were canceled; no GPU was interrupted. See known_issues.md and decoder_v1_validity.json. GPU tasks 011 numerical diagnostic and 012 gated v2 rebuild follow current prompt generation on the same retained worker. Updated supervisor code will queue only corrected dependent runs and retain all prior attempts. Root cause is still unknown.
+
+Independent Python span validation: job 93232 failed before selection because PBS lacked PYTHONPATH; corrected 93236 completed. 900 new source IDs selected (one per existing component), 800 jointly parsable; all 13,600 count comparisons agree on 17 coordinates, but only 774/800 exact span vectors agree. Span disagreements remain, especially function/branch/loop/attribute. Rare-coordinate support is sparse; this does not validate all 70 coordinates.
+
+Additional jobs: 93224 completed 110 available paired bootstrap contrasts, but its decoder contrasts are invalidated by the discovery above. Valid lexical contrasts remain exploratory. External harness acquisition 93234 failed because git is unavailable on cn02; retry 93238 targets known-compatible cn01. No external bug efficacy test was performed. CodeRank remains blocked on the documented manual einops installation.
+
+Full-cache numerical audit 93239 confirms all 256,273/256,273 vectors are NaN, not just a sample. Revised statistics snapshot excludes those endpoints and contains 70 currently valid lexical contrasts. External harness retry 93238 completed both pinned repositories; historical bug execution and clean-room setup remain pending. Supervisor is being continued through its CPU successor to load validity gating; GPU 93178 is untouched.

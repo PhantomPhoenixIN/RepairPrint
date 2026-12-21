@@ -1,0 +1,15 @@
+{
+  "definition": {
+    "source_sha256": "312df2efe92d6d270535bf6e2fb0c82477a9543aa1be9d7051617a88e56d092d",
+    "groups_per_language": 50,
+    "maximum_sources_per_group": 20,
+    "thresholds": [
+      0.8,
+      0.9,
+      0.95
+    ],
+    "selection": "Native dataset/problem/language groups with >=2 records; fixed hash ranks; no edge lookup",
+    "analysis": "Exploratory follow-up after zero-positive random diagnostic; task-neighbor enriched, not global recall"
+  },
+  "frozen_utc": "2026-12-21T09:07:55.035951+00:00"
+}

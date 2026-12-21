@@ -1,0 +1,3520 @@
+{
+  "inputs": {
+    "public": "5ecab0dda744f412a38ee636850e654ce3a3d1957e7ff14bdf5fe3e011f17121",
+    "codenet": "4f552009e48644bd09c59de1d220d97ae8c4b1898125d9fd0abac3f27499f025"
+  },
+  "groups": [
+    {
+      "language": "c",
+      "dataset": "codenet",
+      "task": "codenet:p03775",
+      "sample_ids": [
+        "codenet/s014291235",
+        "codenet/s525920101",
+        "codenet/s991523651",
+        "codenet/s065903982",
+        "codenet/s829529589",
+        "codenet/s986179459",
+        "codenet/s852296770",
+        "codenet/s453146958",
+        "codenet/s304417138"
+      ]
+    },
+    {
+      "language": "c",
+      "dataset": "codenet",
+      "task": "codenet:p00877",
+      "sample_ids": [
+        "codenet/s431686756",
+        "codenet/s358403986"
+      ]
+    },
+    {
+      "language": "c",
+      "dataset": "codenet",
+      "task": "codenet:p02697",
+      "sample_ids": [
+        "codenet/s914308064",
+        "codenet/s567357058",
+        "codenet/s088647014",
+        "codenet/s493776460",
+        "codenet/s107518301",
+        "codenet/s239465007",
+        "codenet/s305669786",
+        "codenet/s860802577",
+        "codenet/s157632415"
+      ]
+    },
+    {
+      "language": "c",
+      "dataset": "codenet",
+      "task": "codenet:p02922",
+      "sample_ids": [
+        "codenet/s741417518",
+        "codenet/s643819434",
+        "codenet/s819517239",
+        "codenet/s252496816",
+        "codenet/s675099986",
+        "codenet/s779619936",
+        "codenet/s360270430",
+        "codenet/s811089163",
+        "codenet/s216300186",
+        "codenet/s297910754"
+      ]
+    },
+    {
+      "language": "c",
+      "dataset": "codenet",
+      "task": "codenet:p01641",
+      "sample_ids": [
+        "codenet/s146003121",
+        "codenet/s120820570",
+        "codenet/s812099436",
+        "codenet/s833960463",
+        "codenet/s076524791",
+        "codenet/s574577610",
+        "codenet/s794509854",
+        "codenet/s203903525",
+        "codenet/s059651540",
+        "codenet/s712265368"
+      ]
+    },
+    {
+      "language": "c",
+      "dataset": "codenet",
+      "task": "codenet:p00684",
+      "sample_ids": [
+        "codenet/s262172638",
+        "codenet/s983534407",
+        "codenet/s914361875",
+        "codenet/s170937464",
+        "codenet/s770444629",
+        "codenet/s145388777",
+        "codenet/s188648138"
+      ]
+    },
+    {
+      "language": "c",
+      "dataset": "codenet",
+      "task": "codenet:p02852",
+      "sample_ids": [
+        "codenet/s278970351",
+        "codenet/s246020523",
+        "codenet/s180049386",
+        "codenet/s526427944",
+        "codenet/s880207052"
+      ]
+    },
+    {
+      "language": "c",
+      "dataset": "codenet",
+      "task": "codenet:p01305",
+      "sample_ids": [
+        "codenet/s577901731",
+        "codenet/s301182846",
+        "codenet/s543465938",
+        "codenet/s181824139",
+        "codenet/s732834438"
+      ]
+    },
+    {
+      "language": "c",
+      "dataset": "codenet",
+      "task": "codenet:p04043",
+      "sample_ids": [
+        "codenet/s112968623",
+        "codenet/s827262448",
+        "codenet/s900984710",
+        "codenet/s971265589",
+        "codenet/s203736438",
+        "codenet/s680966878",
+        "codenet/s679786127",
+        "codenet/s757226066",
+        "codenet/s541919029",
+        "codenet/s085915651"
+      ]
+    },
+    {
+      "language": "c",
+      "dataset": "codenet",
+      "task": "codenet:p04006",
+      "sample_ids": [
+        "codenet/s263030912",
+        "codenet/s502617235",
+        "codenet/s968266031",
+        "codenet/s628562075",
+        "codenet/s682931849",
+        "codenet/s749061489",
+        "codenet/s127586654",
+        "codenet/s723936460"
+      ]
+    },
+    {
+      "language": "c",
+      "dataset": "codenet",
+      "task": "codenet:p00930",
+      "sample_ids": [
+        "codenet/s790763064",
+        "codenet/s333039151",
+        "codenet/s535825350",
+        "codenet/s503642991",
+        "codenet/s571483112",
+        "codenet/s529058511"
+      ]
+    },
+    {
+      "language": "c",
+      "dataset": "codenet",
+      "task": "codenet:p02562",
+      "sample_ids": [
+        "codenet/s854703932",
+        "codenet/s230193571",
+        "codenet/s233387562",
+        "codenet/s377664408"
+      ]
+    },
+    {
+      "language": "c",
+      "dataset": "codenet",
+      "task": "codenet:p02951",
+      "sample_ids": [
+        "codenet/s638399630",
+        "codenet/s974143260",
+        "codenet/s547499567",
+        "codenet/s012554740",
+        "codenet/s010029964",
+        "codenet/s550197482",
+        "codenet/s041857090",
+        "codenet/s609855615",
+        "codenet/s802765145",
+        "codenet/s399616027"
+      ]
+    },
+    {
+      "language": "c",
+      "dataset": "codenet",
+      "task": "codenet:p02378",
+      "sample_ids": [
+        "codenet/s999825278",
+        "codenet/s077258382",
+        "codenet/s240620696",
+        "codenet/s551339421",
+        "codenet/s683857788",
+        "codenet/s755615635",
+        "codenet/s823686097"
+      ]
+    },
+    {
+      "language": "c",
+      "dataset": "codenet",
+      "task": "codenet:p02024",
+      "sample_ids": [
+        "codenet/s238430508",
+        "codenet/s304228286"
+      ]
+    },
+    {
+      "language": "c",
+      "dataset": "codenet",
+      "task": "codenet:p02203",
+      "sample_ids": [
+        "codenet/s230317791",
+        "codenet/s061767969",
+        "codenet/s273717205",
+        "codenet/s161848284",
+        "codenet/s048229851",
+        "codenet/s293307588"
+      ]
+    },
+    {
+      "language": "c",
+      "dataset": "codenet",
+      "task": "codenet:p01287",
+      "sample_ids": [
+        "codenet/s981763340",
+        "codenet/s646962695",
+        "codenet/s126629937"
+      ]
+    },
+    {
+      "language": "c",
+      "dataset": "codenet",
+      "task": "codenet:p00805",
+      "sample_ids": [
+        "codenet/s279987277",
+        "codenet/s201506051"
+      ]
+    },
+    {
+      "language": "c",
+      "dataset": "codenet",
+      "task": "codenet:p02701",
+      "sample_ids": [
+        "codenet/s826673947",
+        "codenet/s158700749",
+        "codenet/s357569300",
+        "codenet/s101304894",
+        "codenet/s739879849",
+        "codenet/s787572700",
+        "codenet/s111864847",
+        "codenet/s929732499",
+        "codenet/s247513880",
+        "codenet/s673102271"
+      ]
+    },
+    {
+      "language": "c",
+      "dataset": "codenet",
+      "task": "codenet:p02038",
+      "sample_ids": [
+        "codenet/s172482335",
+        "codenet/s557753253",
+        "codenet/s440989670",
+        "codenet/s933696606",
+        "codenet/s624841412"
+      ]
+    },
+    {
+      "language": "c",
+      "dataset": "codenet",
+      "task": "codenet:p03233",
+      "sample_ids": [
+        "codenet/s677687110",
+        "codenet/s932559526",
+        "codenet/s525322162",
+        "codenet/s093782557",
+        "codenet/s185926481",
+        "codenet/s921478158"
+      ]
+    },
+    {
+      "language": "c",
+      "dataset": "codenet",
+      "task": "codenet:p04031",
+      "sample_ids": [
+        "codenet/s467441326",
+        "codenet/s710703111",
+        "codenet/s080313363",
+        "codenet/s195208457",
+        "codenet/s050799931",
+        "codenet/s852439709",
+        "codenet/s618430336",
+        "codenet/s796496604"
+      ]
+    },
+    {
+      "language": "c",
+      "dataset": "codenet",
+      "task": "codenet:p01694",
+      "sample_ids": [
+        "codenet/s867681151",
+        "codenet/s912489448",
+        "codenet/s162776611",
+        "codenet/s280271046",
+        "codenet/s308157172",
+        "codenet/s875189017",
+        "codenet/s287225029",
+        "codenet/s326389264",
+        "codenet/s310364578",
+        "codenet/s404598200"
+      ]
+    },
+    {
+      "language": "c",
+      "dataset": "codenet",
+      "task": "codenet:p01156",
+      "sample_ids": [
+        "codenet/s811628424",
+        "codenet/s961911770",
+        "codenet/s321329812",
+        "codenet/s961626589",
+        "codenet/s259473316"
+      ]
+    },
+    {
+      "language": "c",
+      "dataset": "codenet",
+      "task": "codenet:p03136",
+      "sample_ids": [
+        "codenet/s016216005",
+        "codenet/s296535592",
+        "codenet/s488552401",
+        "codenet/s832970013",
+        "codenet/s842343441",
+        "codenet/s039273423",
+        "codenet/s809401254",
+        "codenet/s757040783",
+        "codenet/s207155988",
+        "codenet/s859191610"
+      ]
+    },
+    {
+      "language": "c",
+      "dataset": "codenet",
+      "task": "codenet:p02978",
+      "sample_ids": [
+        "codenet/s488303648",
+        "codenet/s199146147",
+        "codenet/s677501862",
+        "codenet/s793767242",
+        "codenet/s897952114",
+        "codenet/s651058755",
+        "codenet/s097106862",
+        "codenet/s767612729"
+      ]
+    },
+    {
+      "language": "c",
+      "dataset": "codenet",
+      "task": "codenet:p00292",
+      "sample_ids": [
+        "codenet/s495728947",
+        "codenet/s014765904",
+        "codenet/s490787675",
+        "codenet/s026238135",
+        "codenet/s168859680",
+        "codenet/s656051139",
+        "codenet/s414921979",
+        "codenet/s198567160",
+        "codenet/s548321070",
+        "codenet/s937947202"
+      ]
+    },
+    {
+      "language": "c",
+      "dataset": "codenet",
+      "task": "codenet:p03298",
+      "sample_ids": [
+        "codenet/s450145123",
+        "codenet/s305338771",
+        "codenet/s964347899",
+        "codenet/s349209777",
+        "codenet/s382731876"
+      ]
+    },
+    {
+      "language": "c",
+      "dataset": "codenet",
+      "task": "codenet:p02630",
+      "sample_ids": [
+        "codenet/s198463395",
+        "codenet/s673560460",
+        "codenet/s962347777",
+        "codenet/s792074992",
+        "codenet/s743254290",
+        "codenet/s509308483",
+        "codenet/s439049094",
+        "codenet/s879503513",
+        "codenet/s295741613",
+        "codenet/s359624325"
+      ]
+    },
+    {
+      "language": "c",
+      "dataset": "codenet",
+      "task": "codenet:p03079",
+      "sample_ids": [
+        "codenet/s838661785",
+        "codenet/s860453431",
+        "codenet/s091769836",
+        "codenet/s784794648",
+        "codenet/s484928882",
+        "codenet/s301851119",
+        "codenet/s586834518",
+        "codenet/s783771678",
+        "codenet/s856394773"
+      ]
+    },
+    {
+      "language": "c",
+      "dataset": "codenet",
+      "task": "codenet:p00114",
+      "sample_ids": [
+        "codenet/s665129817",
+        "codenet/s544344463",
+        "codenet/s089739960",
+        "codenet/s451010961",
+        "codenet/s138245839",
+        "codenet/s690275050",
+        "codenet/s538052140",
+        "codenet/s910621076",
+        "codenet/s980132687",
+        "codenet/s588386504"
+      ]
+    },
+    {
+      "language": "c",
+      "dataset": "codenet",
+      "task": "codenet:p00566",
+      "sample_ids": [
+        "codenet/s500287804",
+        "codenet/s054887303",
+        "codenet/s185778349",
+        "codenet/s294095688",
+        "codenet/s983886956",
+        "codenet/s304626489",
+        "codenet/s554617911"
+      ]
+    },
+    {
+      "language": "c",
+      "dataset": "codenet",
+      "task": "codenet:p03497",
+      "sample_ids": [
+        "codenet/s304115817",
+        "codenet/s066444278",
+        "codenet/s173377653",
+        "codenet/s808176250",
+        "codenet/s858258977",
+        "codenet/s198063911",
+        "codenet/s205878044",
+        "codenet/s575152831",
+        "codenet/s160109102",
+        "codenet/s701452453"
+      ]
+    },
+    {
+      "language": "c",
+      "dataset": "codenet",
+      "task": "codenet:p02461",
+      "sample_ids": [
+        "codenet/s142982215",
+        "codenet/s576000347",
+        "codenet/s798541529"
+      ]
+    },
+    {
+      "language": "c",
+      "dataset": "codenet",
+      "task": "codenet:p02017",
+      "sample_ids": [
+        "codenet/s377353952",
+        "codenet/s147734778",
+        "codenet/s802235298",
+        "codenet/s815272532",
+        "codenet/s061767720"
+      ]
+    },
+    {
+      "language": "c",
+      "dataset": "codenet",
+      "task": "codenet:p01330",
+      "sample_ids": [
+        "codenet/s191617951",
+        "codenet/s196729174"
+      ]
+    },
+    {
+      "language": "c",
+      "dataset": "codenet",
+      "task": "codenet:p03767",
+      "sample_ids": [
+        "codenet/s669411674",
+        "codenet/s234548758",
+        "codenet/s078203665",
+        "codenet/s474765072",
+        "codenet/s299903312",
+        "codenet/s438081118",
+        "codenet/s608452752",
+        "codenet/s942597762",
+        "codenet/s189725658",
+        "codenet/s583987494"
+      ]
+    },
+    {
+      "language": "c",
+      "dataset": "codenet",
+      "task": "codenet:p00864",
+      "sample_ids": [
+        "codenet/s676920200",
+        "codenet/s038074096",
+        "codenet/s937630812",
+        "codenet/s308207618",
+        "codenet/s130499754",
+        "codenet/s578758687",
+        "codenet/s779395030"
+      ]
+    },
+    {
+      "language": "c",
+      "dataset": "codenet",
+      "task": "codenet:p03703",
+      "sample_ids": [
+        "codenet/s480936484",
+        "codenet/s224834800",
+        "codenet/s429228279",
+        "codenet/s163304606",
+        "codenet/s423727164",
+        "codenet/s499672894",
+        "codenet/s010189013",
+        "codenet/s347707660"
+      ]
+    },
+    {
+      "language": "c",
+      "dataset": "codenet",
+      "task": "codenet:p00015",
+      "sample_ids": [
+        "codenet/s312559822",
+        "codenet/s799467007",
+        "codenet/s847480272",
+        "codenet/s959454194",
+        "codenet/s830039777",
+        "codenet/s703802892",
+        "codenet/s512064469",
+        "codenet/s767528846",
+        "codenet/s053258865",
+        "codenet/s081654342",
+        "codenet/s344424684",
+        "codenet/s077652102"
+      ]
+    },
+    {
+      "language": "c",
+      "dataset": "codenet",
+      "task": "codenet:p02266",
+      "sample_ids": [
+        "codenet/s508120437",
+        "codenet/s509489391",
+        "codenet/s887219493",
+        "codenet/s073024672",
+        "codenet/s313416396",
+        "codenet/s510489919",
+        "codenet/s802153550",
+        "codenet/s257653738",
+        "codenet/s264179826",
+        "codenet/s145808888"
+      ]
+    },
+    {
+      "language": "c",
+      "dataset": "codenet",
+      "task": "codenet:p03615",
+      "sample_ids": [
+        "codenet/s965977204",
+        "codenet/s984614083",
+        "codenet/s100088374",
+        "codenet/s779243558",
+        "codenet/s349734757",
+        "codenet/s946339838"
+      ]
+    },
+    {
+      "language": "c",
+      "dataset": "codenet",
+      "task": "codenet:p00749",
+      "sample_ids": [
+        "codenet/s006919360",
+        "codenet/s943435209",
+        "codenet/s833266727",
+        "codenet/s680927637",
+        "codenet/s184151911",
+        "codenet/s344126314"
+      ]
+    },
+    {
+      "language": "c",
+      "dataset": "codenet",
+      "task": "codenet:p02715",
+      "sample_ids": [
+        "codenet/s535953326",
+        "codenet/s142071496",
+        "codenet/s911471927",
+        "codenet/s014120897",
+        "codenet/s314354692",
+        "codenet/s282805782",
+        "codenet/s208080450",
+        "codenet/s041819940",
+        "codenet/s638105753"
+      ]
+    },
+    {
+      "language": "c",
+      "dataset": "codenet",
+      "task": "codenet:p00510",
+      "sample_ids": [
+        "codenet/s207344049",
+        "codenet/s378927696",
+        "codenet/s807841554",
+        "codenet/s249879866",
+        "codenet/s700505650",
+        "codenet/s599069337",
+        "codenet/s875331673",
+        "codenet/s569209046",
+        "codenet/s491032335",
+        "codenet/s293085790",
+        "codenet/s161294605",
+        "codenet/s138725116"
+      ]
+    },
+    {
+      "language": "c",
+      "dataset": "codenet",
+      "task": "codenet:p03415",
+      "sample_ids": [
+        "codenet/s852200304",
+        "codenet/s302804884",
+        "codenet/s599376968",
+        "codenet/s155201857",
+        "codenet/s184550677",
+        "codenet/s814925585",
+        "codenet/s675954083",
+        "codenet/s681603330",
+        "codenet/s359751971",
+        "codenet/s798149609",
+        "codenet/s534078878"
+      ]
+    },
+    {
+      "language": "c",
+      "dataset": "codenet",
+      "task": "codenet:p03463",
+      "sample_ids": [
+        "codenet/s360664439",
+        "codenet/s235213154",
+        "codenet/s494738078",
+        "codenet/s616266715",
+        "codenet/s825594538",
+        "codenet/s764986581",
+        "codenet/s672319997",
+        "codenet/s102066329"
+      ]
+    },
+    {
+      "language": "c",
+      "dataset": "codenet",
+      "task": "codenet:p03021",
+      "sample_ids": [
+        "codenet/s670314189",
+        "codenet/s381734142",
+        "codenet/s159133183",
+        "codenet/s548251509",
+        "codenet/s198870567"
+      ]
+    },
+    {
+      "language": "c",
+      "dataset": "codenet",
+      "task": "codenet:p00388",
+      "sample_ids": [
+        "codenet/s243354338",
+        "codenet/s634578708",
+        "codenet/s398864368",
+        "codenet/s909940969",
+        "codenet/s354844928",
+        "codenet/s302880497",
+        "codenet/s269241274",
+        "codenet/s326261013",
+        "codenet/s245001575"
+      ]
+    },
+    {
+      "language": "c",
+      "dataset": "codenet",
+      "task": "codenet:p03979",
+      "sample_ids": [
+        "codenet/s738803823",
+        "codenet/s088703506",
+        "codenet/s429545766",
+        "codenet/s689364930",
+        "codenet/s215182933",
+        "codenet/s350737540"
+      ]
+    },
+    {
+      "language": "cpp",
+      "dataset": "codenet",
+      "task": "codenet:p02980",
+      "sample_ids": [
+        "codenet/s032278066",
+        "codenet/s810876328",
+        "codenet/s121532613",
+        "codenet/s231684626",
+        "codenet/s360732739",
+        "codenet/s276018225",
+        "codenet/s221346930",
+        "codenet/s596728845",
+        "codenet/s038174566",
+        "codenet/s139105868",
+        "codenet/s153230616",
+        "codenet/s181156580",
+        "codenet/s481375626",
+        "codenet/s111396437",
+        "codenet/s551010383",
+        "codenet/s666815218",
+        "codenet/s020119042",
+        "codenet/s881183998",
+        "codenet/s225012919",
+        "codenet/s204635967"
+      ]
+    },
+    {
+      "language": "cpp",
+      "dataset": "codenet",
+      "task": "codenet:p03017",
+      "sample_ids": [
+        "codenet/s045191050",
+        "codenet/s374551124",
+        "codenet/s378229511",
+        "codenet/s695459093",
+        "codenet/s276144219",
+        "codenet/s254380689",
+        "codenet/s114555725",
+        "codenet/s659511772",
+        "codenet/s198788907",
+        "codenet/s020826505"
+      ]
+    },
+    {
+      "language": "cpp",
+      "dataset": "codenet",
+      "task": "codenet:p00856",
+      "sample_ids": [
+        "codenet/s179918534",
+        "codenet/s782014908",
+        "codenet/s314777500",
+        "codenet/s129258952",
+        "codenet/s787509046",
+        "codenet/s346523580",
+        "codenet/s262882707",
+        "codenet/s150678155",
+        "codenet/s874499255",
+        "codenet/s423118597",
+        "codenet/s424080554",
+        "codenet/s301212419",
+        "codenet/s322027252",
+        "codenet/s042954659"
+      ]
+    },
+    {
+      "language": "cpp",
+      "dataset": "codenet",
+      "task": "codenet:p03355",
+      "sample_ids": [
+        "codenet/s740965450",
+        "codenet/s528773351",
+        "codenet/s387945510",
+        "codenet/s739488177",
+        "codenet/s925883151",
+        "codenet/s805035840",
+        "codenet/s668338384",
+        "codenet/s268177667",
+        "codenet/s569817453",
+        "codenet/s033841643",
+        "codenet/s305204298",
+        "codenet/s613173759"
+      ]
+    },
+    {
+      "language": "cpp",
+      "dataset": "llmbugfix",
+      "task": "codenet:p03377",
+      "sample_ids": [
+        "llmbugfix/Q54454",
+        "llmbugfix/D53322",
+        "llmbugfix/Q54452",
+        "llmbugfix/D53324",
+        "llmbugfix/Q54450",
+        "llmbugfix/D53325",
+        "llmbugfix/D53326",
+        "llmbugfix/Q54451",
+        "llmbugfix/D53323",
+        "llmbugfix/Q54453"
+      ]
+    },
+    {
+      "language": "cpp",
+      "dataset": "codenet",
+      "task": "codenet:p00340",
+      "sample_ids": [
+        "codenet/s431363261",
+        "codenet/s161901678",
+        "codenet/s509545831",
+        "codenet/s465808667",
+        "codenet/s705453727",
+        "codenet/s219498018",
+        "codenet/s246287409",
+        "codenet/s426944250",
+        "codenet/s813445401"
+      ]
+    },
+    {
+      "language": "cpp",
+      "dataset": "llmbugfix",
+      "task": "codenet:p02250",
+      "sample_ids": [
+        "llmbugfix/D26782",
+        "llmbugfix/Q27055",
+        "llmbugfix/D26777",
+        "llmbugfix/Q27053",
+        "llmbugfix/D26779",
+        "llmbugfix/D26778",
+        "llmbugfix/Q27057",
+        "llmbugfix/D26776",
+        "llmbugfix/Q27056",
+        "llmbugfix/D26781",
+        "llmbugfix/Q27054",
+        "llmbugfix/Q27058",
+        "llmbugfix/D26780"
+      ]
+    },
+    {
+      "language": "cpp",
+      "dataset": "codenet",
+      "task": "codenet:p01858",
+      "sample_ids": [
+        "codenet/s045868814",
+        "codenet/s205495609",
+        "codenet/s597009255",
+        "codenet/s848869275",
+        "codenet/s145977668",
+        "codenet/s198496704",
+        "codenet/s921676049",
+        "codenet/s088251006",
+        "codenet/s706680382",
+        "codenet/s107620025",
+        "codenet/s641080439",
+        "codenet/s923739624",
+        "codenet/s510527778",
+        "codenet/s353635331"
+      ]
+    },
+    {
+      "language": "cpp",
+      "dataset": "llmbugfix",
+      "task": "codenet:p03009",
+      "sample_ids": [
+        "llmbugfix/D43890",
+        "llmbugfix/D43889",
+        "llmbugfix/Q44621",
+        "llmbugfix/D43892",
+        "llmbugfix/D43885",
+        "llmbugfix/Q44623",
+        "llmbugfix/D43891",
+        "llmbugfix/Q44618",
+        "llmbugfix/D43883",
+        "llmbugfix/Q44617",
+        "llmbugfix/Q44619",
+        "llmbugfix/D43886",
+        "llmbugfix/Q44616",
+        "llmbugfix/Q44622",
+        "llmbugfix/Q44620",
+        "llmbugfix/Q44624",
+        "llmbugfix/Q44625",
+        "llmbugfix/D43884",
+        "llmbugfix/D43887",
+        "llmbugfix/D43888"
+      ]
+    },
+    {
+      "language": "cpp",
+      "dataset": "codenet",
+      "task": "codenet:p00131",
+      "sample_ids": [
+        "codenet/s776518111",
+        "codenet/s333948626",
+        "codenet/s444658860",
+        "codenet/s675380717",
+        "codenet/s876108667",
+        "codenet/s072906723",
+        "codenet/s302282753",
+        "codenet/s011145161",
+        "codenet/s509332806",
+        "codenet/s492510357",
+        "codenet/s558807644",
+        "codenet/s150170423",
+        "codenet/s924217367",
+        "codenet/s224398978",
+        "codenet/s402222658",
+        "codenet/s056560049",
+        "codenet/s422746431",
+        "codenet/s185335349",
+        "codenet/s973074604",
+        "codenet/s084407177"
+      ]
+    },
+    {
+      "language": "cpp",
+      "dataset": "llmbugfix",
+      "task": "codenet:p02041",
+      "sample_ids": [
+        "llmbugfix/Q26065",
+        "llmbugfix/Q26066",
+        "llmbugfix/D25841",
+        "llmbugfix/D25838",
+        "llmbugfix/Q26069",
+        "llmbugfix/Q26071",
+        "llmbugfix/Q26063",
+        "llmbugfix/D25835",
+        "llmbugfix/D25842",
+        "llmbugfix/Q26067",
+        "llmbugfix/D25837",
+        "llmbugfix/Q26072",
+        "llmbugfix/Q26068",
+        "llmbugfix/Q26064",
+        "llmbugfix/Q26070",
+        "llmbugfix/D25840",
+        "llmbugfix/D25839",
+        "llmbugfix/D25836"
+      ]
+    },
+    {
+      "language": "cpp",
+      "dataset": "debugbench",
+      "task": "leetcode:game-of-life",
+      "sample_ids": [
+        "debugbench/1260",
+        "debugbench/1376",
+        "debugbench/381",
+        "debugbench/218"
+      ]
+    },
+    {
+      "language": "cpp",
+      "dataset": "codenet",
+      "task": "codenet:p03262",
+      "sample_ids": [
+        "codenet/s337613711",
+        "codenet/s803545611",
+        "codenet/s408657727",
+        "codenet/s467196933",
+        "codenet/s066837971",
+        "codenet/s995717141",
+        "codenet/s458276688",
+        "codenet/s917788653",
+        "codenet/s809986009",
+        "codenet/s848889184"
+      ]
+    },
+    {
+      "language": "cpp",
+      "dataset": "codenet",
+      "task": "codenet:p03319",
+      "sample_ids": [
+        "codenet/s962486921",
+        "codenet/s725423840",
+        "codenet/s709638164",
+        "codenet/s212668841",
+        "codenet/s680141988",
+        "codenet/s318042366",
+        "codenet/s422710602",
+        "codenet/s135538179",
+        "codenet/s482911676",
+        "codenet/s011246277",
+        "codenet/s876048198",
+        "codenet/s963131559"
+      ]
+    },
+    {
+      "language": "cpp",
+      "dataset": "codenet",
+      "task": "codenet:p03179",
+      "sample_ids": [
+        "codenet/s951066669",
+        "codenet/s649492815",
+        "codenet/s180327348",
+        "codenet/s951430070",
+        "codenet/s336651919",
+        "codenet/s267994948",
+        "codenet/s025613294",
+        "codenet/s919958057",
+        "codenet/s182422054",
+        "codenet/s711651168",
+        "codenet/s363735678",
+        "codenet/s922211004",
+        "codenet/s577881583"
+      ]
+    },
+    {
+      "language": "cpp",
+      "dataset": "codenet",
+      "task": "codenet:p01931",
+      "sample_ids": [
+        "codenet/s000660453",
+        "codenet/s120879611",
+        "codenet/s970641561",
+        "codenet/s568946922",
+        "codenet/s310466369",
+        "codenet/s054362861",
+        "codenet/s701056645",
+        "codenet/s779904172",
+        "codenet/s802799544",
+        "codenet/s449767115",
+        "codenet/s287882097",
+        "codenet/s298522433",
+        "codenet/s623106516",
+        "codenet/s039994737",
+        "codenet/s491015357",
+        "codenet/s750078751",
+        "codenet/s892296149"
+      ]
+    },
+    {
+      "language": "cpp",
+      "dataset": "llmbugfix",
+      "task": "codenet:p01867",
+      "sample_ids": [
+        "llmbugfix/Q25401",
+        "llmbugfix/D25198",
+        "llmbugfix/D25202",
+        "llmbugfix/Q25406",
+        "llmbugfix/Q25405",
+        "llmbugfix/D25204",
+        "llmbugfix/D25203",
+        "llmbugfix/Q25403",
+        "llmbugfix/D25200",
+        "llmbugfix/Q25409",
+        "llmbugfix/Q25408",
+        "llmbugfix/D25201",
+        "llmbugfix/Q25400",
+        "llmbugfix/Q25407",
+        "llmbugfix/Q25402",
+        "llmbugfix/D25199",
+        "llmbugfix/Q25404"
+      ]
+    },
+    {
+      "language": "cpp",
+      "dataset": "llmbugfix",
+      "task": "codenet:p02394",
+      "sample_ids": [
+        "llmbugfix/D29822",
+        "llmbugfix/Q30153",
+        "llmbugfix/D29823",
+        "llmbugfix/D29825",
+        "llmbugfix/Q30154",
+        "llmbugfix/Q30157",
+        "llmbugfix/Q30150",
+        "llmbugfix/Q30151",
+        "llmbugfix/Q30158",
+        "llmbugfix/Q30152",
+        "llmbugfix/Q30155",
+        "llmbugfix/D29824",
+        "llmbugfix/D29826",
+        "llmbugfix/Q30156"
+      ]
+    },
+    {
+      "language": "cpp",
+      "dataset": "llmbugfix",
+      "task": "codenet:p00879",
+      "sample_ids": [
+        "llmbugfix/Q16979",
+        "llmbugfix/Q16975",
+        "llmbugfix/D16790",
+        "llmbugfix/Q16978",
+        "llmbugfix/D16789",
+        "llmbugfix/Q16977",
+        "llmbugfix/D16788",
+        "llmbugfix/D16787",
+        "llmbugfix/D16786",
+        "llmbugfix/Q16976"
+      ]
+    },
+    {
+      "language": "cpp",
+      "dataset": "codenet",
+      "task": "codenet:p02439",
+      "sample_ids": [
+        "codenet/s810615208",
+        "codenet/s032798551",
+        "codenet/s426990663",
+        "codenet/s426523397",
+        "codenet/s194383691",
+        "codenet/s621239187",
+        "codenet/s701860743",
+        "codenet/s400238490",
+        "codenet/s800671057",
+        "codenet/s147879711",
+        "codenet/s758266451"
+      ]
+    },
+    {
+      "language": "cpp",
+      "dataset": "llmbugfix",
+      "task": "codenet:p00262",
+      "sample_ids": [
+        "llmbugfix/Q6903",
+        "llmbugfix/D6866",
+        "llmbugfix/D6864",
+        "llmbugfix/D6867",
+        "llmbugfix/Q6908",
+        "llmbugfix/D6862",
+        "llmbugfix/D6869",
+        "llmbugfix/Q6907",
+        "llmbugfix/D6870",
+        "llmbugfix/Q6901",
+        "llmbugfix/D6863",
+        "llmbugfix/Q6904",
+        "llmbugfix/Q6906",
+        "llmbugfix/D6871",
+        "llmbugfix/D6865",
+        "llmbugfix/Q6902",
+        "llmbugfix/Q6905",
+        "llmbugfix/D6868"
+      ]
+    },
+    {
+      "language": "cpp",
+      "dataset": "llmbugfix",
+      "task": "codenet:p03466",
+      "sample_ids": [
+        "llmbugfix/Q56809",
+        "llmbugfix/Q56811",
+        "llmbugfix/Q56810",
+        "llmbugfix/D55614",
+        "llmbugfix/D55616",
+        "llmbugfix/D55612",
+        "llmbugfix/D55615",
+        "llmbugfix/Q56818",
+        "llmbugfix/Q56812",
+        "llmbugfix/D55611",
+        "llmbugfix/D55613",
+        "llmbugfix/Q56813",
+        "llmbugfix/Q56814",
+        "llmbugfix/D55617",
+        "llmbugfix/Q56817"
+      ]
+    },
+    {
+      "language": "cpp",
+      "dataset": "codenet",
+      "task": "codenet:p00932",
+      "sample_ids": [
+        "codenet/s571892578",
+        "codenet/s737795584",
+        "codenet/s468644427",
+        "codenet/s822977959",
+        "codenet/s603394560",
+        "codenet/s372373287",
+        "codenet/s570132323",
+        "codenet/s979238900",
+        "codenet/s123605537",
+        "codenet/s016909395",
+        "codenet/s832600509",
+        "codenet/s713171117",
+        "codenet/s016339230",
+        "codenet/s215013127",
+        "codenet/s433652326",
+        "codenet/s349872041",
+        "codenet/s832681938",
+        "codenet/s067111923",
+        "codenet/s887590326",
+        "codenet/s698485704"
+      ]
+    },
+    {
+      "language": "cpp",
+      "dataset": "llmbugfix",
+      "task": "codenet:p01683",
+      "sample_ids": [
+        "llmbugfix/Q24558",
+        "llmbugfix/Q24557",
+        "llmbugfix/D24368",
+        "llmbugfix/Q24561",
+        "llmbugfix/D24369",
+        "llmbugfix/Q24556",
+        "llmbugfix/Q24559",
+        "llmbugfix/D24367",
+        "llmbugfix/Q24564",
+        "llmbugfix/D24371",
+        "llmbugfix/D24366",
+        "llmbugfix/D24373",
+        "llmbugfix/D24365",
+        "llmbugfix/D24364",
+        "llmbugfix/Q24560"
+      ]
+    },
+    {
+      "language": "cpp",
+      "dataset": "llmbugfix",
+      "task": "codenet:p03968",
+      "sample_ids": [
+        "llmbugfix/Q69271",
+        "llmbugfix/D67665",
+        "llmbugfix/D67667",
+        "llmbugfix/Q69268",
+        "llmbugfix/Q69264",
+        "llmbugfix/Q69269",
+        "llmbugfix/Q69267",
+        "llmbugfix/Q69265",
+        "llmbugfix/D67664",
+        "llmbugfix/D67666",
+        "llmbugfix/Q69272",
+        "llmbugfix/Q69263"
+      ]
+    },
+    {
+      "language": "cpp",
+      "dataset": "codenet",
+      "task": "codenet:p02357",
+      "sample_ids": [
+        "codenet/s393618751",
+        "codenet/s196244969",
+        "codenet/s302488246",
+        "codenet/s509971264",
+        "codenet/s954109262",
+        "codenet/s441413755",
+        "codenet/s270206351",
+        "codenet/s674553477",
+        "codenet/s208678669",
+        "codenet/s729742548",
+        "codenet/s200007354",
+        "codenet/s330760966",
+        "codenet/s318154596",
+        "codenet/s455049034",
+        "codenet/s929746271"
+      ]
+    },
+    {
+      "language": "cpp",
+      "dataset": "codenet",
+      "task": "codenet:p01328",
+      "sample_ids": [
+        "codenet/s934395954",
+        "codenet/s579806260",
+        "codenet/s611949962",
+        "codenet/s622876785",
+        "codenet/s025594744",
+        "codenet/s490227193",
+        "codenet/s897141654",
+        "codenet/s830424847",
+        "codenet/s843096566",
+        "codenet/s889958226",
+        "codenet/s792795560",
+        "codenet/s810040242",
+        "codenet/s869997091",
+        "codenet/s852434877",
+        "codenet/s059497302",
+        "codenet/s743752105",
+        "codenet/s337966588",
+        "codenet/s792924746",
+        "codenet/s910597557",
+        "codenet/s345052370"
+      ]
+    },
+    {
+      "language": "cpp",
+      "dataset": "codenet",
+      "task": "codenet:p02729",
+      "sample_ids": [
+        "codenet/s362077063",
+        "codenet/s963793733",
+        "codenet/s121063845",
+        "codenet/s616561246",
+        "codenet/s558119029",
+        "codenet/s807610221",
+        "codenet/s403256726",
+        "codenet/s102381090",
+        "codenet/s248364631",
+        "codenet/s277163858",
+        "codenet/s750104875"
+      ]
+    },
+    {
+      "language": "cpp",
+      "dataset": "llmbugfix",
+      "task": "codenet:p00154",
+      "sample_ids": [
+        "llmbugfix/Q4282",
+        "llmbugfix/D4266",
+        "llmbugfix/Q4286",
+        "llmbugfix/D4269",
+        "llmbugfix/D4270",
+        "llmbugfix/Q4281",
+        "llmbugfix/D4267",
+        "llmbugfix/Q4283",
+        "llmbugfix/Q4290",
+        "llmbugfix/Q4284",
+        "llmbugfix/D4268",
+        "llmbugfix/Q4285",
+        "llmbugfix/D4271"
+      ]
+    },
+    {
+      "language": "cpp",
+      "dataset": "codenet",
+      "task": "codenet:p00937",
+      "sample_ids": [
+        "codenet/s821458851",
+        "codenet/s706936620",
+        "codenet/s603338383",
+        "codenet/s174449190",
+        "codenet/s986832841",
+        "codenet/s268440289",
+        "codenet/s172419680",
+        "codenet/s192570852",
+        "codenet/s430124716",
+        "codenet/s525636121",
+        "codenet/s039386686",
+        "codenet/s126922697",
+        "codenet/s490649065",
+        "codenet/s082608485",
+        "codenet/s135109047",
+        "codenet/s996408428",
+        "codenet/s730444962",
+        "codenet/s975208319",
+        "codenet/s003858844",
+        "codenet/s897480611"
+      ]
+    },
+    {
+      "language": "cpp",
+      "dataset": "codenet",
+      "task": "codenet:p02451",
+      "sample_ids": [
+        "codenet/s408844177",
+        "codenet/s406469424",
+        "codenet/s898885794",
+        "codenet/s964442443",
+        "codenet/s386447928",
+        "codenet/s500824939",
+        "codenet/s526729288",
+        "codenet/s295241852",
+        "codenet/s981328381",
+        "codenet/s259262558",
+        "codenet/s716739582",
+        "codenet/s840914012",
+        "codenet/s211085899"
+      ]
+    },
+    {
+      "language": "cpp",
+      "dataset": "codenet",
+      "task": "codenet:p00839",
+      "sample_ids": [
+        "codenet/s963950852",
+        "codenet/s214247431",
+        "codenet/s621067516",
+        "codenet/s909929319",
+        "codenet/s623845882",
+        "codenet/s709903242",
+        "codenet/s072177520",
+        "codenet/s814769883",
+        "codenet/s205012732",
+        "codenet/s661246387",
+        "codenet/s970146674",
+        "codenet/s764589256",
+        "codenet/s644152166",
+        "codenet/s652014900",
+        "codenet/s416824431",
+        "codenet/s320589449",
+        "codenet/s781687666",
+        "codenet/s893518749",
+        "codenet/s221544550",
+        "codenet/s055014240"
+      ]
+    },
+    {
+      "language": "cpp",
+      "dataset": "codenet",
+      "task": "codenet:p03696",
+      "sample_ids": [
+        "codenet/s230119344",
+        "codenet/s819688383",
+        "codenet/s571198127",
+        "codenet/s345950596",
+        "codenet/s852554896",
+        "codenet/s442747629",
+        "codenet/s386936846",
+        "codenet/s460318499",
+        "codenet/s191274754",
+        "codenet/s047186480",
+        "codenet/s562271988"
+      ]
+    },
+    {
+      "language": "cpp",
+      "dataset": "llmbugfix",
+      "task": "codenet:p02791",
+      "sample_ids": [
+        "llmbugfix/Q38807",
+        "llmbugfix/Q38810",
+        "llmbugfix/Q38812",
+        "llmbugfix/Q38804",
+        "llmbugfix/D38291",
+        "llmbugfix/Q38808",
+        "llmbugfix/Q38809",
+        "llmbugfix/D38285",
+        "llmbugfix/Q38805",
+        "llmbugfix/Q38806",
+        "llmbugfix/D38286",
+        "llmbugfix/Q38803",
+        "llmbugfix/D38287",
+        "llmbugfix/Q38811",
+        "llmbugfix/D38288",
+        "llmbugfix/D38284"
+      ]
+    },
+    {
+      "language": "cpp",
+      "dataset": "codenet",
+      "task": "codenet:p02360",
+      "sample_ids": [
+        "codenet/s289974305",
+        "codenet/s115173831",
+        "codenet/s071017795",
+        "codenet/s506090610",
+        "codenet/s075296561",
+        "codenet/s098960936",
+        "codenet/s015764552",
+        "codenet/s312430526",
+        "codenet/s379740681",
+        "codenet/s446953297",
+        "codenet/s234978257",
+        "codenet/s376503852",
+        "codenet/s557862768",
+        "codenet/s712326049",
+        "codenet/s795460521",
+        "codenet/s223260226",
+        "codenet/s100024620"
+      ]
+    },
+    {
+      "language": "cpp",
+      "dataset": "codenet",
+      "task": "codenet:p02897",
+      "sample_ids": [
+        "codenet/s787960792",
+        "codenet/s265314360",
+        "codenet/s292532529",
+        "codenet/s554374598",
+        "codenet/s299579208",
+        "codenet/s374516816",
+        "codenet/s234381917",
+        "codenet/s456620234",
+        "codenet/s488971925",
+        "codenet/s611927798",
+        "codenet/s493278840",
+        "codenet/s001597308"
+      ]
+    },
+    {
+      "language": "cpp",
+      "dataset": "codenet",
+      "task": "codenet:p02287",
+      "sample_ids": [
+        "codenet/s580419028",
+        "codenet/s631683907",
+        "codenet/s782483300",
+        "codenet/s336068889",
+        "codenet/s216846368",
+        "codenet/s294520542",
+        "codenet/s590533897",
+        "codenet/s167322205",
+        "codenet/s673662360",
+        "codenet/s966612214"
+      ]
+    },
+    {
+      "language": "cpp",
+      "dataset": "codenet",
+      "task": "codenet:p03947",
+      "sample_ids": [
+        "codenet/s059657071",
+        "codenet/s779810953",
+        "codenet/s050314150",
+        "codenet/s360018475",
+        "codenet/s760802129",
+        "codenet/s489460089",
+        "codenet/s557253115",
+        "codenet/s284859617",
+        "codenet/s321748614",
+        "codenet/s579944556",
+        "codenet/s464336602"
+      ]
+    },
+    {
+      "language": "cpp",
+      "dataset": "llmbugfix",
+      "task": "codenet:p02769",
+      "sample_ids": [
+        "llmbugfix/D37653",
+        "llmbugfix/D37648",
+        "llmbugfix/D37652",
+        "llmbugfix/Q38156",
+        "llmbugfix/Q38161",
+        "llmbugfix/D37651",
+        "llmbugfix/D37649",
+        "llmbugfix/D37647",
+        "llmbugfix/Q38163",
+        "llmbugfix/Q38157",
+        "llmbugfix/Q38160",
+        "llmbugfix/Q38158",
+        "llmbugfix/Q38164",
+        "llmbugfix/Q38155",
+        "llmbugfix/Q38159",
+        "llmbugfix/D37650"
+      ]
+    },
+    {
+      "language": "cpp",
+      "dataset": "codenet",
+      "task": "codenet:p02051",
+      "sample_ids": [
+        "codenet/s519757215",
+        "codenet/s200532849",
+        "codenet/s068408076",
+        "codenet/s084360866",
+        "codenet/s509719082",
+        "codenet/s834118083"
+      ]
+    },
+    {
+      "language": "cpp",
+      "dataset": "llmbugfix",
+      "task": "codenet:p00482",
+      "sample_ids": [
+        "llmbugfix/D10609",
+        "llmbugfix/Q10750",
+        "llmbugfix/D10606",
+        "llmbugfix/Q10751",
+        "llmbugfix/Q10752",
+        "llmbugfix/D10608",
+        "llmbugfix/Q10748",
+        "llmbugfix/Q10754",
+        "llmbugfix/Q10753",
+        "llmbugfix/D10605",
+        "llmbugfix/D10607",
+        "llmbugfix/Q10747",
+        "llmbugfix/Q10749"
+      ]
+    },
+    {
+      "language": "cpp",
+      "dataset": "llmbugfix",
+      "task": "codenet:p03026",
+      "sample_ids": [
+        "llmbugfix/D44304",
+        "llmbugfix/Q45071",
+        "llmbugfix/D44302",
+        "llmbugfix/Q45067",
+        "llmbugfix/Q45063",
+        "llmbugfix/D44305",
+        "llmbugfix/Q45064",
+        "llmbugfix/D44300",
+        "llmbugfix/D44299",
+        "llmbugfix/D44297",
+        "llmbugfix/Q45065",
+        "llmbugfix/Q45066",
+        "llmbugfix/Q45070",
+        "llmbugfix/D44298",
+        "llmbugfix/Q45069",
+        "llmbugfix/D44301",
+        "llmbugfix/Q45068",
+        "llmbugfix/D44303"
+      ]
+    },
+    {
+      "language": "cpp",
+      "dataset": "codenet",
+      "task": "codenet:p01006",
+      "sample_ids": [
+        "codenet/s446565289",
+        "codenet/s901591009",
+        "codenet/s557217831",
+        "codenet/s870398234",
+        "codenet/s530370423",
+        "codenet/s433646424",
+        "codenet/s100798812",
+        "codenet/s270254376",
+        "codenet/s185446274",
+        "codenet/s314152651",
+        "codenet/s213116930",
+        "codenet/s940914533",
+        "codenet/s672758948",
+        "codenet/s280768352",
+        "codenet/s531019425"
+      ]
+    },
+    {
+      "language": "cpp",
+      "dataset": "llmbugfix",
+      "task": "codenet:p03668",
+      "sample_ids": [
+        "llmbugfix/D60588",
+        "llmbugfix/D60589",
+        "llmbugfix/Q61958",
+        "llmbugfix/D60587",
+        "llmbugfix/D60590",
+        "llmbugfix/Q61962",
+        "llmbugfix/Q61959",
+        "llmbugfix/Q61961",
+        "llmbugfix/Q61960",
+        "llmbugfix/Q61963",
+        "llmbugfix/D60586",
+        "llmbugfix/Q61964",
+        "llmbugfix/Q61965"
+      ]
+    },
+    {
+      "language": "cpp",
+      "dataset": "llmbugfix",
+      "task": "codenet:p00343",
+      "sample_ids": [
+        "llmbugfix/D8315",
+        "llmbugfix/D8318",
+        "llmbugfix/D8317",
+        "llmbugfix/D8316",
+        "llmbugfix/D8320",
+        "llmbugfix/Q8428",
+        "llmbugfix/Q8430",
+        "llmbugfix/Q8431",
+        "llmbugfix/D8319",
+        "llmbugfix/Q8429",
+        "llmbugfix/Q8432"
+      ]
+    },
+    {
+      "language": "cpp",
+      "dataset": "codenet",
+      "task": "codenet:p03329",
+      "sample_ids": [
+        "codenet/s080221695",
+        "codenet/s697199571",
+        "codenet/s294322285",
+        "codenet/s444458839",
+        "codenet/s313193483",
+        "codenet/s341659782",
+        "codenet/s645914911",
+        "codenet/s080521706",
+        "codenet/s511556159",
+        "codenet/s008410451",
+        "codenet/s194462335",
+        "codenet/s095384475"
+      ]
+    },
+    {
+      "language": "cpp",
+      "dataset": "codenet",
+      "task": "codenet:p02624",
+      "sample_ids": [
+        "codenet/s053668841",
+        "codenet/s818938964",
+        "codenet/s808473518",
+        "codenet/s031268776",
+        "codenet/s916094469",
+        "codenet/s360397547",
+        "codenet/s034652747",
+        "codenet/s101868569",
+        "codenet/s506865970",
+        "codenet/s815115291",
+        "codenet/s128657122"
+      ]
+    },
+    {
+      "language": "cpp",
+      "dataset": "llmbugfix",
+      "task": "codenet:p03302",
+      "sample_ids": [
+        "llmbugfix/Q52403",
+        "llmbugfix/D51371",
+        "llmbugfix/Q52405",
+        "llmbugfix/D51369",
+        "llmbugfix/D51368",
+        "llmbugfix/Q52404",
+        "llmbugfix/Q52401",
+        "llmbugfix/Q52402",
+        "llmbugfix/D51370",
+        "llmbugfix/D51367"
+      ]
+    },
+    {
+      "language": "cpp",
+      "dataset": "codenet",
+      "task": "codenet:p00628",
+      "sample_ids": [
+        "codenet/s681209779",
+        "codenet/s770440279",
+        "codenet/s230634851",
+        "codenet/s383656351",
+        "codenet/s730736873",
+        "codenet/s841959774",
+        "codenet/s551735072",
+        "codenet/s303031593",
+        "codenet/s932838400",
+        "codenet/s636502520",
+        "codenet/s985026385"
+      ]
+    },
+    {
+      "language": "cpp",
+      "dataset": "codenet",
+      "task": "codenet:p02786",
+      "sample_ids": [
+        "codenet/s030468708",
+        "codenet/s428227879",
+        "codenet/s663465998",
+        "codenet/s239556472",
+        "codenet/s627839081",
+        "codenet/s448379412",
+        "codenet/s153760668",
+        "codenet/s496392843",
+        "codenet/s707512652",
+        "codenet/s019711451",
+        "codenet/s081184972"
+      ]
+    },
+    {
+      "language": "java",
+      "dataset": "codenet",
+      "task": "codenet:p02958",
+      "sample_ids": [
+        "codenet/s812554697",
+        "codenet/s260665862",
+        "codenet/s296808444",
+        "codenet/s379478718",
+        "codenet/s981259297",
+        "codenet/s334029933",
+        "codenet/s960212323",
+        "codenet/s281514401"
+      ]
+    },
+    {
+      "language": "java",
+      "dataset": "codenet",
+      "task": "codenet:p00430",
+      "sample_ids": [
+        "codenet/s956612665",
+        "codenet/s524176757",
+        "codenet/s908165447",
+        "codenet/s499148421",
+        "codenet/s745929002",
+        "codenet/s106360467",
+        "codenet/s053510899",
+        "codenet/s791336879",
+        "codenet/s191329802",
+        "codenet/s778799281",
+        "codenet/s797570737"
+      ]
+    },
+    {
+      "language": "java",
+      "dataset": "llmbugfix",
+      "task": "codenet:p03055",
+      "sample_ids": [
+        "llmbugfix/Q45883",
+        "llmbugfix/D45079",
+        "llmbugfix/D45078",
+        "llmbugfix/D45081",
+        "llmbugfix/Q45878",
+        "llmbugfix/Q45880",
+        "llmbugfix/D45080",
+        "llmbugfix/Q45881",
+        "llmbugfix/Q45879",
+        "llmbugfix/Q45885",
+        "llmbugfix/D45082",
+        "llmbugfix/D45077",
+        "llmbugfix/Q45876",
+        "llmbugfix/D45075",
+        "llmbugfix/Q45877",
+        "llmbugfix/D45074",
+        "llmbugfix/Q45882",
+        "llmbugfix/D45076"
+      ]
+    },
+    {
+      "language": "java",
+      "dataset": "llmbugfix",
+      "task": "codenet:p00258",
+      "sample_ids": [
+        "llmbugfix/D6791",
+        "llmbugfix/D6790",
+        "llmbugfix/Q6827",
+        "llmbugfix/Q6826",
+        "llmbugfix/Q6825",
+        "llmbugfix/Q6824",
+        "llmbugfix/D6788",
+        "llmbugfix/D6792",
+        "llmbugfix/Q6823",
+        "llmbugfix/D6789"
+      ]
+    },
+    {
+      "language": "java",
+      "dataset": "codenet",
+      "task": "codenet:p03081",
+      "sample_ids": [
+        "codenet/s429786323",
+        "codenet/s681774531",
+        "codenet/s316989756",
+        "codenet/s944403993",
+        "codenet/s261734674",
+        "codenet/s099935860",
+        "codenet/s067040883",
+        "codenet/s482058062",
+        "codenet/s291416333",
+        "codenet/s491883294"
+      ]
+    },
+    {
+      "language": "java",
+      "dataset": "debugbench",
+      "task": "leetcode:add-strings",
+      "sample_ids": [
+        "debugbench/2809",
+        "debugbench/2341",
+        "debugbench/2767",
+        "debugbench/2574",
+        "debugbench/1840",
+        "debugbench/2467",
+        "debugbench/1671",
+        "debugbench/1961",
+        "debugbench/2408",
+        "debugbench/1821",
+        "debugbench/2402",
+        "debugbench/1536",
+        "debugbench/1791",
+        "debugbench/1691",
+        "debugbench/2403",
+        "debugbench/1647",
+        "debugbench/2406"
+      ]
+    },
+    {
+      "language": "java",
+      "dataset": "codenet",
+      "task": "codenet:p03009",
+      "sample_ids": [
+        "codenet/s334606944",
+        "codenet/s686035722",
+        "codenet/s421681470",
+        "codenet/s944335825",
+        "codenet/s008041542"
+      ]
+    },
+    {
+      "language": "java",
+      "dataset": "llmbugfix",
+      "task": "codenet:p01967",
+      "sample_ids": [
+        "llmbugfix/D25673",
+        "llmbugfix/D25674",
+        "llmbugfix/D25670",
+        "llmbugfix/D25675",
+        "llmbugfix/D25672",
+        "llmbugfix/Q25880",
+        "llmbugfix/Q25876",
+        "llmbugfix/D25671",
+        "llmbugfix/Q25878",
+        "llmbugfix/D25669",
+        "llmbugfix/Q25877",
+        "llmbugfix/Q25879",
+        "llmbugfix/Q25881",
+        "llmbugfix/Q25875",
+        "llmbugfix/D25676"
+      ]
+    },
+    {
+      "language": "java",
+      "dataset": "llmbugfix",
+      "task": "codenet:p00714",
+      "sample_ids": [
+        "llmbugfix/D14498",
+        "llmbugfix/Q14660",
+        "llmbugfix/D14495",
+        "llmbugfix/Q14664",
+        "llmbugfix/D14492",
+        "llmbugfix/Q14661",
+        "llmbugfix/D14493",
+        "llmbugfix/Q14668",
+        "llmbugfix/Q14662",
+        "llmbugfix/Q14663",
+        "llmbugfix/D14494",
+        "llmbugfix/D14491"
+      ]
+    },
+    {
+      "language": "java",
+      "dataset": "codenet",
+      "task": "codenet:p00543",
+      "sample_ids": [
+        "codenet/s616532782",
+        "codenet/s880879942",
+        "codenet/s432461365",
+        "codenet/s285777500",
+        "codenet/s428425006"
+      ]
+    },
+    {
+      "language": "java",
+      "dataset": "codenet",
+      "task": "codenet:p01128",
+      "sample_ids": [
+        "codenet/s674137028",
+        "codenet/s662062040",
+        "codenet/s627575644",
+        "codenet/s569659751",
+        "codenet/s301292403",
+        "codenet/s861762676",
+        "codenet/s436751735",
+        "codenet/s815413092"
+      ]
+    },
+    {
+      "language": "java",
+      "dataset": "codenet",
+      "task": "codenet:p02673",
+      "sample_ids": [
+        "codenet/s314601498",
+        "codenet/s411901531",
+        "codenet/s209197361",
+        "codenet/s568001297"
+      ]
+    },
+    {
+      "language": "java",
+      "dataset": "llmbugfix",
+      "task": "codenet:p03951",
+      "sample_ids": [
+        "llmbugfix/Q68802",
+        "llmbugfix/D67232",
+        "llmbugfix/D67231",
+        "llmbugfix/Q68810",
+        "llmbugfix/Q68809",
+        "llmbugfix/Q68806",
+        "llmbugfix/Q68808",
+        "llmbugfix/D67230",
+        "llmbugfix/Q68803",
+        "llmbugfix/D67229",
+        "llmbugfix/D67228",
+        "llmbugfix/D67233",
+        "llmbugfix/D67225",
+        "llmbugfix/Q68804",
+        "llmbugfix/Q68807",
+        "llmbugfix/D67226",
+        "llmbugfix/D67227",
+        "llmbugfix/Q68805",
+        "llmbugfix/D67234"
+      ]
+    },
+    {
+      "language": "java",
+      "dataset": "codenet",
+      "task": "codenet:p02873",
+      "sample_ids": [
+        "codenet/s486102330",
+        "codenet/s766291367",
+        "codenet/s251967601",
+        "codenet/s734113771",
+        "codenet/s861178253",
+        "codenet/s504643146",
+        "codenet/s392157866",
+        "codenet/s361330513",
+        "codenet/s314063260",
+        "codenet/s406839929"
+      ]
+    },
+    {
+      "language": "java",
+      "dataset": "codenet",
+      "task": "codenet:p02989",
+      "sample_ids": [
+        "codenet/s516526130",
+        "codenet/s888230821",
+        "codenet/s606692883",
+        "codenet/s113691804",
+        "codenet/s117577023",
+        "codenet/s876427867",
+        "codenet/s931833817",
+        "codenet/s910469101",
+        "codenet/s046227442",
+        "codenet/s649631669"
+      ]
+    },
+    {
+      "language": "java",
+      "dataset": "codenet",
+      "task": "codenet:p03883",
+      "sample_ids": [
+        "codenet/s719532749",
+        "codenet/s662000586",
+        "codenet/s170550589",
+        "codenet/s164811862",
+        "codenet/s283658181",
+        "codenet/s530146850",
+        "codenet/s845956685"
+      ]
+    },
+    {
+      "language": "java",
+      "dataset": "llmbugfix",
+      "task": "codenet:p03270",
+      "sample_ids": [
+        "llmbugfix/D50547",
+        "llmbugfix/Q51561",
+        "llmbugfix/Q51560",
+        "llmbugfix/Q51565",
+        "llmbugfix/D50549",
+        "llmbugfix/D50550",
+        "llmbugfix/D50546",
+        "llmbugfix/D50553",
+        "llmbugfix/Q51558",
+        "llmbugfix/D50551",
+        "llmbugfix/D50548",
+        "llmbugfix/D50552",
+        "llmbugfix/Q51563",
+        "llmbugfix/D50544",
+        "llmbugfix/Q51559",
+        "llmbugfix/Q51557",
+        "llmbugfix/D50545",
+        "llmbugfix/Q51562"
+      ]
+    },
+    {
+      "language": "java",
+      "dataset": "llmbugfix",
+      "task": "codenet:p01482",
+      "sample_ids": [
+        "llmbugfix/D22321",
+        "llmbugfix/D22324",
+        "llmbugfix/Q22537",
+        "llmbugfix/D22322",
+        "llmbugfix/Q22540",
+        "llmbugfix/Q22538",
+        "llmbugfix/D22320",
+        "llmbugfix/Q22541",
+        "llmbugfix/D22323",
+        "llmbugfix/Q22539"
+      ]
+    },
+    {
+      "language": "java",
+      "dataset": "llmbugfix",
+      "task": "codenet:p03302",
+      "sample_ids": [
+        "llmbugfix/D51378",
+        "llmbugfix/D51381",
+        "llmbugfix/D51379",
+        "llmbugfix/Q52415",
+        "llmbugfix/Q52412",
+        "llmbugfix/Q52411",
+        "llmbugfix/Q52414",
+        "llmbugfix/D51377",
+        "llmbugfix/Q52413",
+        "llmbugfix/D51380",
+        "llmbugfix/Q52416"
+      ]
+    },
+    {
+      "language": "java",
+      "dataset": "llmbugfix",
+      "task": "codenet:p00036",
+      "sample_ids": [
+        "llmbugfix/D1042",
+        "llmbugfix/D1044",
+        "llmbugfix/D1051",
+        "llmbugfix/Q1030",
+        "llmbugfix/Q1036",
+        "llmbugfix/Q1035",
+        "llmbugfix/Q1034",
+        "llmbugfix/Q1032",
+        "llmbugfix/D1048",
+        "llmbugfix/D1045",
+        "llmbugfix/D1047",
+        "llmbugfix/D1043",
+        "llmbugfix/Q1033",
+        "llmbugfix/Q1031",
+        "llmbugfix/D1049",
+        "llmbugfix/D1046"
+      ]
+    },
+    {
+      "language": "java",
+      "dataset": "codenet",
+      "task": "codenet:p00643",
+      "sample_ids": [
+        "codenet/s941559464",
+        "codenet/s522815274",
+        "codenet/s370726394",
+        "codenet/s590996015",
+        "codenet/s099043689",
+        "codenet/s583293716",
+        "codenet/s662108062",
+        "codenet/s774657278",
+        "codenet/s451651286"
+      ]
+    },
+    {
+      "language": "java",
+      "dataset": "codenet",
+      "task": "codenet:p01394",
+      "sample_ids": [
+        "codenet/s884952951",
+        "codenet/s029277323"
+      ]
+    },
+    {
+      "language": "java",
+      "dataset": "codenet",
+      "task": "codenet:p01742",
+      "sample_ids": [
+        "codenet/s753354511",
+        "codenet/s113652881"
+      ]
+    },
+    {
+      "language": "java",
+      "dataset": "codenet",
+      "task": "codenet:p03607",
+      "sample_ids": [
+        "codenet/s990089329",
+        "codenet/s247821335",
+        "codenet/s190093534",
+        "codenet/s167157270",
+        "codenet/s487211082",
+        "codenet/s877941664",
+        "codenet/s601876120",
+        "codenet/s250062415"
+      ]
+    },
+    {
+      "language": "java",
+      "dataset": "codenet",
+      "task": "codenet:p00816",
+      "sample_ids": [
+        "codenet/s931223311",
+        "codenet/s796709514",
+        "codenet/s996871982",
+        "codenet/s533838860",
+        "codenet/s001605668",
+        "codenet/s113883389",
+        "codenet/s373116152",
+        "codenet/s262145008",
+        "codenet/s339357621"
+      ]
+    },
+    {
+      "language": "java",
+      "dataset": "llmbugfix",
+      "task": "codenet:p01294",
+      "sample_ids": [
+        "llmbugfix/D20148",
+        "llmbugfix/Q20343",
+        "llmbugfix/D20140",
+        "llmbugfix/Q20342",
+        "llmbugfix/Q20348",
+        "llmbugfix/D20141",
+        "llmbugfix/D20147",
+        "llmbugfix/Q20341",
+        "llmbugfix/D20146",
+        "llmbugfix/Q20344",
+        "llmbugfix/Q20346",
+        "llmbugfix/Q20345",
+        "llmbugfix/D20142",
+        "llmbugfix/D20145",
+        "llmbugfix/D20143",
+        "llmbugfix/D20144"
+      ]
+    },
+    {
+      "language": "java",
+      "dataset": "codenet",
+      "task": "codenet:p03460",
+      "sample_ids": [
+        "codenet/s698976634",
+        "codenet/s325960047",
+        "codenet/s682765758",
+        "codenet/s295236167",
+        "codenet/s147632231",
+        "codenet/s376610534",
+        "codenet/s628655335",
+        "codenet/s370869380",
+        "codenet/s363501534",
+        "codenet/s545320540"
+      ]
+    },
+    {
+      "language": "java",
+      "dataset": "codenet",
+      "task": "codenet:p01353",
+      "sample_ids": [
+        "codenet/s881208406",
+        "codenet/s255438546",
+        "codenet/s099461995",
+        "codenet/s654988884",
+        "codenet/s114721847",
+        "codenet/s735050456",
+        "codenet/s971891411",
+        "codenet/s830971148",
+        "codenet/s512315516",
+        "codenet/s349743950"
+      ]
+    },
+    {
+      "language": "java",
+      "dataset": "codenet",
+      "task": "codenet:p02017",
+      "sample_ids": [
+        "codenet/s844646260",
+        "codenet/s094398299"
+      ]
+    },
+    {
+      "language": "java",
+      "dataset": "llmbugfix",
+      "task": "codenet:p04026",
+      "sample_ids": [
+        "llmbugfix/Q70727",
+        "llmbugfix/Q70724",
+        "llmbugfix/Q70723",
+        "llmbugfix/D69077",
+        "llmbugfix/D69080",
+        "llmbugfix/D69078",
+        "llmbugfix/Q70720",
+        "llmbugfix/D69083",
+        "llmbugfix/D69079",
+        "llmbugfix/Q70726",
+        "llmbugfix/Q70722",
+        "llmbugfix/Q70721",
+        "llmbugfix/D69076",
+        "llmbugfix/Q70725",
+        "llmbugfix/Q70719",
+        "llmbugfix/Q70728",
+        "llmbugfix/D69075"
+      ]
+    },
+    {
+      "language": "java",
+      "dataset": "codenet",
+      "task": "codenet:p00131",
+      "sample_ids": [
+        "codenet/s667810325",
+        "codenet/s887464891",
+        "codenet/s953447993",
+        "codenet/s973679230",
+        "codenet/s881836204",
+        "codenet/s656533816",
+        "codenet/s337395118"
+      ]
+    },
+    {
+      "language": "java",
+      "dataset": "codenet",
+      "task": "codenet:p01372",
+      "sample_ids": [
+        "codenet/s604095344",
+        "codenet/s411046012",
+        "codenet/s609292916",
+        "codenet/s538946733",
+        "codenet/s904289826",
+        "codenet/s529931971",
+        "codenet/s166233296",
+        "codenet/s421942734",
+        "codenet/s014716918",
+        "codenet/s006311557",
+        "codenet/s611930447"
+      ]
+    },
+    {
+      "language": "java",
+      "dataset": "codenet",
+      "task": "codenet:p01199",
+      "sample_ids": [
+        "codenet/s674471543",
+        "codenet/s089807687",
+        "codenet/s544088708"
+      ]
+    },
+    {
+      "language": "java",
+      "dataset": "llmbugfix",
+      "task": "codenet:p03898",
+      "sample_ids": [
+        "llmbugfix/D66196",
+        "llmbugfix/Q67742",
+        "llmbugfix/D66191",
+        "llmbugfix/Q67739",
+        "llmbugfix/Q67741",
+        "llmbugfix/D66190",
+        "llmbugfix/D66193",
+        "llmbugfix/Q67738",
+        "llmbugfix/D66195",
+        "llmbugfix/Q67740",
+        "llmbugfix/D66192",
+        "llmbugfix/D66189",
+        "llmbugfix/Q67744",
+        "llmbugfix/D66194",
+        "llmbugfix/Q67743"
+      ]
+    },
+    {
+      "language": "java",
+      "dataset": "codenet",
+      "task": "codenet:p02359",
+      "sample_ids": [
+        "codenet/s384438663",
+        "codenet/s641067219",
+        "codenet/s560163835",
+        "codenet/s264512396",
+        "codenet/s973505874",
+        "codenet/s533090211"
+      ]
+    },
+    {
+      "language": "java",
+      "dataset": "llmbugfix",
+      "task": "codenet:p03883",
+      "sample_ids": [
+        "llmbugfix/Q67402",
+        "llmbugfix/Q67401",
+        "llmbugfix/D65856",
+        "llmbugfix/Q67395",
+        "llmbugfix/D65849",
+        "llmbugfix/Q67399",
+        "llmbugfix/D65851",
+        "llmbugfix/D65850",
+        "llmbugfix/D65855",
+        "llmbugfix/Q67400",
+        "llmbugfix/D65848",
+        "llmbugfix/D65857",
+        "llmbugfix/Q67393",
+        "llmbugfix/D65852",
+        "llmbugfix/Q67397",
+        "llmbugfix/D65854",
+        "llmbugfix/Q67398",
+        "llmbugfix/Q67394",
+        "llmbugfix/D65853",
+        "llmbugfix/Q67396"
+      ]
+    },
+    {
+      "language": "java",
+      "dataset": "codenet",
+      "task": "codenet:p01283",
+      "sample_ids": [
+        "codenet/s676846753",
+        "codenet/s856585608",
+        "codenet/s913475237",
+        "codenet/s684785530",
+        "codenet/s524313613",
+        "codenet/s367574432",
+        "codenet/s946855004",
+        "codenet/s788623464",
+        "codenet/s514644343"
+      ]
+    },
+    {
+      "language": "java",
+      "dataset": "llmbugfix",
+      "task": "codenet:p00522",
+      "sample_ids": [
+        "llmbugfix/D11531",
+        "llmbugfix/D11530",
+        "llmbugfix/Q11699",
+        "llmbugfix/Q11701",
+        "llmbugfix/D11533",
+        "llmbugfix/D11534",
+        "llmbugfix/Q11702",
+        "llmbugfix/Q11700",
+        "llmbugfix/Q11698",
+        "llmbugfix/D11532"
+      ]
+    },
+    {
+      "language": "java",
+      "dataset": "codenet",
+      "task": "codenet:p03970",
+      "sample_ids": [
+        "codenet/s608549734",
+        "codenet/s810828734",
+        "codenet/s001103369",
+        "codenet/s849745658",
+        "codenet/s330279111",
+        "codenet/s979339266",
+        "codenet/s041134914",
+        "codenet/s177313751",
+        "codenet/s924227378"
+      ]
+    },
+    {
+      "language": "java",
+      "dataset": "codenet",
+      "task": "codenet:p02521",
+      "sample_ids": [
+        "codenet/s422644164",
+        "codenet/s802341874",
+        "codenet/s438286771",
+        "codenet/s877373182",
+        "codenet/s763452644",
+        "codenet/s692134177",
+        "codenet/s745329625",
+        "codenet/s186958604",
+        "codenet/s745360924",
+        "codenet/s305289925",
+        "codenet/s603327625"
+      ]
+    },
+    {
+      "language": "java",
+      "dataset": "llmbugfix",
+      "task": "codenet:p04051",
+      "sample_ids": [
+        "llmbugfix/Q71419",
+        "llmbugfix/D69734",
+        "llmbugfix/D69737",
+        "llmbugfix/D69738",
+        "llmbugfix/Q71418",
+        "llmbugfix/Q71422",
+        "llmbugfix/Q71416",
+        "llmbugfix/D69735",
+        "llmbugfix/Q71421",
+        "llmbugfix/Q71414",
+        "llmbugfix/Q71415",
+        "llmbugfix/D69733",
+        "llmbugfix/Q71417",
+        "llmbugfix/Q71420",
+        "llmbugfix/D69739",
+        "llmbugfix/D69736"
+      ]
+    },
+    {
+      "language": "java",
+      "dataset": "codenet",
+      "task": "codenet:p03684",
+      "sample_ids": [
+        "codenet/s082124525",
+        "codenet/s453221698",
+        "codenet/s994278634",
+        "codenet/s937626226",
+        "codenet/s407974263",
+        "codenet/s804975520",
+        "codenet/s696088898",
+        "codenet/s478064018",
+        "codenet/s361251261"
+      ]
+    },
+    {
+      "language": "java",
+      "dataset": "llmbugfix",
+      "task": "codenet:p00109",
+      "sample_ids": [
+        "llmbugfix/D3109",
+        "llmbugfix/D3113",
+        "llmbugfix/D3112",
+        "llmbugfix/Q3131",
+        "llmbugfix/D3118",
+        "llmbugfix/Q3134",
+        "llmbugfix/Q3135",
+        "llmbugfix/Q3137",
+        "llmbugfix/Q3133",
+        "llmbugfix/Q3130",
+        "llmbugfix/D3111",
+        "llmbugfix/D3117",
+        "llmbugfix/D3110",
+        "llmbugfix/D3114",
+        "llmbugfix/Q3132",
+        "llmbugfix/Q3129",
+        "llmbugfix/D3116",
+        "llmbugfix/D3115"
+      ]
+    },
+    {
+      "language": "java",
+      "dataset": "llmbugfix",
+      "task": "codenet:p03107",
+      "sample_ids": [
+        "llmbugfix/Q47281",
+        "llmbugfix/Q47279",
+        "llmbugfix/D46417",
+        "llmbugfix/D46410",
+        "llmbugfix/D46415",
+        "llmbugfix/Q47283",
+        "llmbugfix/D46416",
+        "llmbugfix/Q47278",
+        "llmbugfix/D46409",
+        "llmbugfix/Q47275",
+        "llmbugfix/Q47282",
+        "llmbugfix/D46414",
+        "llmbugfix/D46412",
+        "llmbugfix/Q47284",
+        "llmbugfix/D46413",
+        "llmbugfix/Q47276",
+        "llmbugfix/Q47280",
+        "llmbugfix/Q47277",
+        "llmbugfix/D46411",
+        "llmbugfix/D46408"
+      ]
+    },
+    {
+      "language": "java",
+      "dataset": "codenet",
+      "task": "codenet:p01444",
+      "sample_ids": [
+        "codenet/s318855895",
+        "codenet/s945393789"
+      ]
+    },
+    {
+      "language": "java",
+      "dataset": "codenet",
+      "task": "codenet:p00423",
+      "sample_ids": [
+        "codenet/s446820364",
+        "codenet/s363347494",
+        "codenet/s566686958",
+        "codenet/s744728610",
+        "codenet/s797999611",
+        "codenet/s204241812",
+        "codenet/s903639831",
+        "codenet/s062265606",
+        "codenet/s700799814"
+      ]
+    },
+    {
+      "language": "java",
+      "dataset": "llmbugfix",
+      "task": "codenet:p04037",
+      "sample_ids": [
+        "llmbugfix/D69366",
+        "llmbugfix/Q71020",
+        "llmbugfix/Q71018",
+        "llmbugfix/D69365",
+        "llmbugfix/D69369",
+        "llmbugfix/Q71013",
+        "llmbugfix/Q71016",
+        "llmbugfix/D69364",
+        "llmbugfix/Q71021",
+        "llmbugfix/Q71019",
+        "llmbugfix/D69360",
+        "llmbugfix/D69363",
+        "llmbugfix/D69362",
+        "llmbugfix/Q71022",
+        "llmbugfix/D69361",
+        "llmbugfix/Q71017",
+        "llmbugfix/Q71015",
+        "llmbugfix/Q71014"
+      ]
+    },
+    {
+      "language": "java",
+      "dataset": "llmbugfix",
+      "task": "codenet:p01416",
+      "sample_ids": [
+        "llmbugfix/Q21914",
+        "llmbugfix/Q21910",
+        "llmbugfix/Q21906",
+        "llmbugfix/D21712",
+        "llmbugfix/Q21911",
+        "llmbugfix/D21706",
+        "llmbugfix/Q21907",
+        "llmbugfix/D21709",
+        "llmbugfix/Q21912",
+        "llmbugfix/D21707",
+        "llmbugfix/Q21905",
+        "llmbugfix/D21710",
+        "llmbugfix/D21708",
+        "llmbugfix/Q21909",
+        "llmbugfix/Q21913",
+        "llmbugfix/Q21908",
+        "llmbugfix/D21705",
+        "llmbugfix/D21711"
+      ]
+    },
+    {
+      "language": "java",
+      "dataset": "codenet",
+      "task": "codenet:p02913",
+      "sample_ids": [
+        "codenet/s106593628",
+        "codenet/s943432886",
+        "codenet/s843046927",
+        "codenet/s986688174",
+        "codenet/s208322338",
+        "codenet/s114039661",
+        "codenet/s644401420",
+        "codenet/s002448415",
+        "codenet/s909893792",
+        "codenet/s267142990"
+      ]
+    },
+    {
+      "language": "java",
+      "dataset": "llmbugfix",
+      "task": "codenet:p02779",
+      "sample_ids": [
+        "llmbugfix/Q38468",
+        "llmbugfix/Q38462",
+        "llmbugfix/Q38464",
+        "llmbugfix/D37953",
+        "llmbugfix/D37951",
+        "llmbugfix/Q38463",
+        "llmbugfix/Q38467",
+        "llmbugfix/Q38461",
+        "llmbugfix/D37948",
+        "llmbugfix/D37949",
+        "llmbugfix/Q38460",
+        "llmbugfix/D37950",
+        "llmbugfix/D37952",
+        "llmbugfix/Q38466",
+        "llmbugfix/Q38465"
+      ]
+    },
+    {
+      "language": "python",
+      "dataset": "codenet",
+      "task": "codenet:p02619",
+      "sample_ids": [
+        "codenet/s968220673",
+        "codenet/s685670220",
+        "codenet/s367425761",
+        "codenet/s872290663",
+        "codenet/s708484329",
+        "codenet/s069024304",
+        "codenet/s883013348",
+        "codenet/s064122413",
+        "codenet/s529442020",
+        "codenet/s470385737"
+      ]
+    },
+    {
+      "language": "python",
+      "dataset": "llmbugfix",
+      "task": "codenet:p03014",
+      "sample_ids": [
+        "llmbugfix/Q44765",
+        "llmbugfix/Q44764",
+        "llmbugfix/Q44770",
+        "llmbugfix/Q44769",
+        "llmbugfix/D44018",
+        "llmbugfix/D44021",
+        "llmbugfix/D44020",
+        "llmbugfix/D44017",
+        "llmbugfix/Q44771",
+        "llmbugfix/Q44766",
+        "llmbugfix/Q44767",
+        "llmbugfix/Q44768",
+        "llmbugfix/Q44772",
+        "llmbugfix/D44019",
+        "llmbugfix/Q44773"
+      ]
+    },
+    {
+      "language": "python",
+      "dataset": "codenet",
+      "task": "codenet:p00817",
+      "sample_ids": [
+        "codenet/s542804803",
+        "codenet/s338744034",
+        "codenet/s959867657",
+        "codenet/s280884146",
+        "codenet/s358671975",
+        "codenet/s779555087",
+        "codenet/s740149593",
+        "codenet/s106352371"
+      ]
+    },
+    {
+      "language": "python",
+      "dataset": "llmbugfix",
+      "task": "codenet:p03009",
+      "sample_ids": [
+        "llmbugfix/D43899",
+        "llmbugfix/Q44626",
+        "llmbugfix/D43896",
+        "llmbugfix/D43895",
+        "llmbugfix/D43897",
+        "llmbugfix/Q44631",
+        "llmbugfix/D43900",
+        "llmbugfix/D43898",
+        "llmbugfix/Q44630",
+        "llmbugfix/Q44628",
+        "llmbugfix/Q44634",
+        "llmbugfix/D43894",
+        "llmbugfix/Q44629",
+        "llmbugfix/Q44627",
+        "llmbugfix/Q44632",
+        "llmbugfix/D43893",
+        "llmbugfix/Q44633"
+      ]
+    },
+    {
+      "language": "python",
+      "dataset": "llmbugfix",
+      "task": "codenet:p03919",
+      "sample_ids": [
+        "llmbugfix/Q68159",
+        "llmbugfix/D66599",
+        "llmbugfix/Q68160",
+        "llmbugfix/Q68158",
+        "llmbugfix/Q68161",
+        "llmbugfix/D66596",
+        "llmbugfix/D66598",
+        "llmbugfix/D66600",
+        "llmbugfix/Q68162",
+        "llmbugfix/D66597",
+        "llmbugfix/D66603",
+        "llmbugfix/Q68157",
+        "llmbugfix/D66604",
+        "llmbugfix/D66605",
+        "llmbugfix/Q68163",
+        "llmbugfix/D66602",
+        "llmbugfix/Q68166",
+        "llmbugfix/Q68164",
+        "llmbugfix/D66601"
+      ]
+    },
+    {
+      "language": "python",
+      "dataset": "codenet",
+      "task": "codenet:p02672",
+      "sample_ids": [
+        "codenet/s367130003",
+        "codenet/s692790435",
+        "codenet/s814690266",
+        "codenet/s952349546",
+        "codenet/s346891094",
+        "codenet/s254141630",
+        "codenet/s181696010",
+        "codenet/s147186484",
+        "codenet/s773179289"
+      ]
+    },
+    {
+      "language": "python",
+      "dataset": "llmbugfix",
+      "task": "codenet:p03221",
+      "sample_ids": [
+        "llmbugfix/Q50286",
+        "llmbugfix/D49312",
+        "llmbugfix/Q50281",
+        "llmbugfix/Q50284",
+        "llmbugfix/Q50280",
+        "llmbugfix/D49309",
+        "llmbugfix/D49308",
+        "llmbugfix/D49310",
+        "llmbugfix/Q50278",
+        "llmbugfix/D49315",
+        "llmbugfix/Q50282",
+        "llmbugfix/Q50283",
+        "llmbugfix/Q50279",
+        "llmbugfix/Q50287",
+        "llmbugfix/D49311",
+        "llmbugfix/Q50285"
+      ]
+    },
+    {
+      "language": "python",
+      "dataset": "llmbugfix",
+      "task": "codenet:p03909",
+      "sample_ids": [
+        "llmbugfix/Q67939",
+        "llmbugfix/D66383",
+        "llmbugfix/Q67933",
+        "llmbugfix/D66386",
+        "llmbugfix/D66385",
+        "llmbugfix/D66381",
+        "llmbugfix/D66388",
+        "llmbugfix/Q67936",
+        "llmbugfix/D66384",
+        "llmbugfix/D66389",
+        "llmbugfix/Q67935",
+        "llmbugfix/D66387",
+        "llmbugfix/Q67937",
+        "llmbugfix/Q67938",
+        "llmbugfix/Q67934",
+        "llmbugfix/D66382"
+      ]
+    },
+    {
+      "language": "python",
+      "dataset": "codenet",
+      "task": "codenet:p00535",
+      "sample_ids": [
+        "codenet/s153281684",
+        "codenet/s786968461",
+        "codenet/s627478581",
+        "codenet/s380530166"
+      ]
+    },
+    {
+      "language": "python",
+      "dataset": "codenet",
+      "task": "codenet:p03584",
+      "sample_ids": [
+        "codenet/s478821497",
+        "codenet/s075073985",
+        "codenet/s621394374",
+        "codenet/s144236152",
+        "codenet/s651068473",
+        "codenet/s682316815",
+        "codenet/s962924367",
+        "codenet/s459299529",
+        "codenet/s956201785",
+        "codenet/s655677879"
+      ]
+    },
+    {
+      "language": "python",
+      "dataset": "llmbugfix",
+      "task": "codenet:p00204",
+      "sample_ids": [
+        "llmbugfix/Q5533",
+        "llmbugfix/Q5529",
+        "llmbugfix/D5499",
+        "llmbugfix/Q5530",
+        "llmbugfix/D5500",
+        "llmbugfix/D5501",
+        "llmbugfix/Q5532",
+        "llmbugfix/D5504",
+        "llmbugfix/D5502",
+        "llmbugfix/D5507",
+        "llmbugfix/D5505",
+        "llmbugfix/D5503",
+        "llmbugfix/D5506",
+        "llmbugfix/Q5531",
+        "llmbugfix/Q5528"
+      ]
+    },
+    {
+      "language": "python",
+      "dataset": "codenet",
+      "task": "codenet:p02981",
+      "sample_ids": [
+        "codenet/s698428481",
+        "codenet/s921720830",
+        "codenet/s183757063",
+        "codenet/s125415139",
+        "codenet/s288835978",
+        "codenet/s036416104",
+        "codenet/s561893646",
+        "codenet/s572958667",
+        "codenet/s405668155"
+      ]
+    },
+    {
+      "language": "python",
+      "dataset": "debugbench",
+      "task": "leetcode:binary-tree-inorder-traversal",
+      "sample_ids": [
+        "debugbench/4251",
+        "debugbench/3504",
+        "debugbench/2925",
+        "debugbench/2886"
+      ]
+    },
+    {
+      "language": "python",
+      "dataset": "codenet",
+      "task": "codenet:p03192",
+      "sample_ids": [
+        "codenet/s719599111",
+        "codenet/s286340891",
+        "codenet/s085957997",
+        "codenet/s980279559",
+        "codenet/s944436474",
+        "codenet/s508817499",
+        "codenet/s097133121"
+      ]
+    },
+    {
+      "language": "python",
+      "dataset": "llmbugfix",
+      "task": "codenet:p03570",
+      "sample_ids": [
+        "llmbugfix/Q59410",
+        "llmbugfix/Q59407",
+        "llmbugfix/D58113",
+        "llmbugfix/D58115",
+        "llmbugfix/D58112",
+        "llmbugfix/D58114",
+        "llmbugfix/Q59406",
+        "llmbugfix/Q59412",
+        "llmbugfix/D58116",
+        "llmbugfix/D58117",
+        "llmbugfix/Q59408",
+        "llmbugfix/Q59409"
+      ]
+    },
+    {
+      "language": "python",
+      "dataset": "llmbugfix",
+      "task": "codenet:p02802",
+      "sample_ids": [
+        "llmbugfix/Q39119",
+        "llmbugfix/Q39112",
+        "llmbugfix/D38602",
+        "llmbugfix/D38603",
+        "llmbugfix/Q39114",
+        "llmbugfix/D38597",
+        "llmbugfix/Q39117",
+        "llmbugfix/Q39120",
+        "llmbugfix/D38596",
+        "llmbugfix/D38599",
+        "llmbugfix/Q39118",
+        "llmbugfix/Q39115",
+        "llmbugfix/D38601",
+        "llmbugfix/Q39113",
+        "llmbugfix/D38604",
+        "llmbugfix/D38600",
+        "llmbugfix/Q39121",
+        "llmbugfix/Q39116",
+        "llmbugfix/D38598"
+      ]
+    },
+    {
+      "language": "python",
+      "dataset": "codenet",
+      "task": "codenet:p00127",
+      "sample_ids": [
+        "codenet/s003455329",
+        "codenet/s136565974",
+        "codenet/s328628355",
+        "codenet/s610107876",
+        "codenet/s495130188",
+        "codenet/s007473206",
+        "codenet/s432348752"
+      ]
+    },
+    {
+      "language": "python",
+      "dataset": "codenet",
+      "task": "codenet:p03608",
+      "sample_ids": [
+        "codenet/s985632990",
+        "codenet/s245826170",
+        "codenet/s972525558",
+        "codenet/s718908612",
+        "codenet/s124438928",
+        "codenet/s972706420",
+        "codenet/s612748277",
+        "codenet/s550905741",
+        "codenet/s496547297"
+      ]
+    },
+    {
+      "language": "python",
+      "dataset": "llmbugfix",
+      "task": "codenet:p02887",
+      "sample_ids": [
+        "llmbugfix/Q41367",
+        "llmbugfix/D40728",
+        "llmbugfix/D40727",
+        "llmbugfix/D40725",
+        "llmbugfix/Q41365",
+        "llmbugfix/Q41366",
+        "llmbugfix/Q41373",
+        "llmbugfix/Q41369",
+        "llmbugfix/Q41368",
+        "llmbugfix/D40724",
+        "llmbugfix/Q41364",
+        "llmbugfix/D40726"
+      ]
+    },
+    {
+      "language": "python",
+      "dataset": "llmbugfix",
+      "task": "codenet:p03536",
+      "sample_ids": [
+        "llmbugfix/Q58517",
+        "llmbugfix/Q58516",
+        "llmbugfix/D57257",
+        "llmbugfix/Q58522",
+        "llmbugfix/D57259",
+        "llmbugfix/D57265",
+        "llmbugfix/Q58524",
+        "llmbugfix/Q58523",
+        "llmbugfix/Q58515",
+        "llmbugfix/Q58518",
+        "llmbugfix/Q58521",
+        "llmbugfix/D57261",
+        "llmbugfix/Q58520",
+        "llmbugfix/D57260",
+        "llmbugfix/D57258",
+        "llmbugfix/Q58519"
+      ]
+    },
+    {
+      "language": "python",
+      "dataset": "llmbugfix",
+      "task": "codenet:p03870",
+      "sample_ids": [
+        "llmbugfix/Q67210",
+        "llmbugfix/D65669",
+        "llmbugfix/Q67208",
+        "llmbugfix/Q67216",
+        "llmbugfix/Q67207",
+        "llmbugfix/D65670",
+        "llmbugfix/D65672",
+        "llmbugfix/Q67209",
+        "llmbugfix/D65673",
+        "llmbugfix/D65671",
+        "llmbugfix/Q67211",
+        "llmbugfix/D65668",
+        "llmbugfix/Q67212"
+      ]
+    },
+    {
+      "language": "python",
+      "dataset": "codenet",
+      "task": "codenet:p02543",
+      "sample_ids": [
+        "codenet/s277698145",
+        "codenet/s393494135",
+        "codenet/s221493448"
+      ]
+    },
+    {
+      "language": "python",
+      "dataset": "codenet",
+      "task": "codenet:p03150",
+      "sample_ids": [
+        "codenet/s045729082",
+        "codenet/s036743576",
+        "codenet/s505252102",
+        "codenet/s058497004",
+        "codenet/s434531429",
+        "codenet/s885564730",
+        "codenet/s244913933",
+        "codenet/s994664376",
+        "codenet/s599502365"
+      ]
+    },
+    {
+      "language": "python",
+      "dataset": "llmbugfix",
+      "task": "codenet:p02554",
+      "sample_ids": [
+        "llmbugfix/Q32320",
+        "llmbugfix/D31975",
+        "llmbugfix/D31980",
+        "llmbugfix/D31976",
+        "llmbugfix/Q32319",
+        "llmbugfix/D31977",
+        "llmbugfix/D31979",
+        "llmbugfix/D31974",
+        "llmbugfix/Q32322",
+        "llmbugfix/Q32318",
+        "llmbugfix/D31978",
+        "llmbugfix/Q32323",
+        "llmbugfix/Q32321",
+        "llmbugfix/Q32324"
+      ]
+    },
+    {
+      "language": "python",
+      "dataset": "llmbugfix",
+      "task": "codenet:p02983",
+      "sample_ids": [
+        "llmbugfix/D43215",
+        "llmbugfix/D43217",
+        "llmbugfix/Q43933",
+        "llmbugfix/Q43935",
+        "llmbugfix/D43216",
+        "llmbugfix/Q43934",
+        "llmbugfix/D43212",
+        "llmbugfix/Q43936",
+        "llmbugfix/D43214",
+        "llmbugfix/Q43931",
+        "llmbugfix/D43213",
+        "llmbugfix/Q43932",
+        "llmbugfix/Q43937"
+      ]
+    },
+    {
+      "language": "python",
+      "dataset": "codenet",
+      "task": "codenet:p00935",
+      "sample_ids": [
+        "codenet/s522109018",
+        "codenet/s369380414",
+        "codenet/s366303400",
+        "codenet/s250861057",
+        "codenet/s463966470",
+        "codenet/s827568934",
+        "codenet/s342975036"
+      ]
+    },
+    {
+      "language": "python",
+      "dataset": "llmbugfix",
+      "task": "codenet:p02951",
+      "sample_ids": [
+        "llmbugfix/Q43099",
+        "llmbugfix/Q43097",
+        "llmbugfix/D42409",
+        "llmbugfix/D42408",
+        "llmbugfix/Q43100",
+        "llmbugfix/Q43098",
+        "llmbugfix/Q43101",
+        "llmbugfix/D42410",
+        "llmbugfix/Q43103",
+        "llmbugfix/D42412",
+        "llmbugfix/D42411"
+      ]
+    },
+    {
+      "language": "python",
+      "dataset": "codenet",
+      "task": "codenet:p03177",
+      "sample_ids": [
+        "codenet/s917438776",
+        "codenet/s061678799",
+        "codenet/s834228128",
+        "codenet/s465119452",
+        "codenet/s034662256",
+        "codenet/s607468204",
+        "codenet/s347048321",
+        "codenet/s580853140",
+        "codenet/s409187267",
+        "codenet/s658950187"
+      ]
+    },
+    {
+      "language": "python",
+      "dataset": "llmbugfix",
+      "task": "codenet:p02548",
+      "sample_ids": [
+        "llmbugfix/Q32150",
+        "llmbugfix/Q32147",
+        "llmbugfix/D31811",
+        "llmbugfix/D31808",
+        "llmbugfix/Q32149",
+        "llmbugfix/D31807",
+        "llmbugfix/D31810",
+        "llmbugfix/Q32145",
+        "llmbugfix/D31809",
+        "llmbugfix/Q32148",
+        "llmbugfix/Q32151",
+        "llmbugfix/Q32146"
+      ]
+    },
+    {
+      "language": "python",
+      "dataset": "llmbugfix",
+      "task": "codenet:p02468",
+      "sample_ids": [
+        "llmbugfix/D31402",
+        "llmbugfix/D31403",
+        "llmbugfix/Q31727",
+        "llmbugfix/Q31730",
+        "llmbugfix/Q31725",
+        "llmbugfix/D31401",
+        "llmbugfix/D31406",
+        "llmbugfix/Q31726",
+        "llmbugfix/Q31729",
+        "llmbugfix/Q31734",
+        "llmbugfix/Q31728",
+        "llmbugfix/D31404",
+        "llmbugfix/D31405"
+      ]
+    },
+    {
+      "language": "python",
+      "dataset": "codenet",
+      "task": "codenet:p03734",
+      "sample_ids": [
+        "codenet/s273733653",
+        "codenet/s826448473",
+        "codenet/s027204930",
+        "codenet/s159886183",
+        "codenet/s505005465",
+        "codenet/s628510986",
+        "codenet/s548155392",
+        "codenet/s755059152",
+        "codenet/s411100555"
+      ]
+    },
+    {
+      "language": "python",
+      "dataset": "codenet",
+      "task": "codenet:p02752",
+      "sample_ids": [
+        "codenet/s769821626",
+        "codenet/s836323843",
+        "codenet/s857846183",
+        "codenet/s487109999",
+        "codenet/s390410317"
+      ]
+    },
+    {
+      "language": "python",
+      "dataset": "codenet",
+      "task": "codenet:p01093",
+      "sample_ids": [
+        "codenet/s987877818",
+        "codenet/s175470203",
+        "codenet/s601463206",
+        "codenet/s585555010",
+        "codenet/s425491482",
+        "codenet/s133907467",
+        "codenet/s791948914"
+      ]
+    },
+    {
+      "language": "python",
+      "dataset": "llmbugfix",
+      "task": "codenet:p00344",
+      "sample_ids": [
+        "llmbugfix/D8355",
+        "llmbugfix/Q8468",
+        "llmbugfix/Q8470",
+        "llmbugfix/D8356",
+        "llmbugfix/Q8466",
+        "llmbugfix/D8359",
+        "llmbugfix/D8357",
+        "llmbugfix/Q8465",
+        "llmbugfix/Q8469",
+        "llmbugfix/D8354",
+        "llmbugfix/D8361",
+        "llmbugfix/D8358",
+        "llmbugfix/Q8467",
+        "llmbugfix/D8353",
+        "llmbugfix/Q8471"
+      ]
+    },
+    {
+      "language": "python",
+      "dataset": "codenet",
+      "task": "codenet:p01370",
+      "sample_ids": [
+        "codenet/s407005117",
+        "codenet/s009514882",
+        "codenet/s415303949",
+        "codenet/s713605178",
+        "codenet/s839353510",
+        "codenet/s036616488"
+      ]
+    },
+    {
+      "language": "python",
+      "dataset": "codenet",
+      "task": "codenet:p02639",
+      "sample_ids": [
+        "codenet/s314536663",
+        "codenet/s309729416",
+        "codenet/s773742125",
+        "codenet/s101335520",
+        "codenet/s728529037",
+        "codenet/s461982939",
+        "codenet/s826131160",
+        "codenet/s269750588",
+        "codenet/s921489917"
+      ]
+    },
+    {
+      "language": "python",
+      "dataset": "llmbugfix",
+      "task": "codenet:p02607",
+      "sample_ids": [
+        "llmbugfix/Q33791",
+        "llmbugfix/D33401",
+        "llmbugfix/Q33789",
+        "llmbugfix/D33405",
+        "llmbugfix/Q33792",
+        "llmbugfix/Q33788",
+        "llmbugfix/Q33790",
+        "llmbugfix/D33403",
+        "llmbugfix/D33402",
+        "llmbugfix/D33404"
+      ]
+    },
+    {
+      "language": "python",
+      "dataset": "codenet",
+      "task": "codenet:p02936",
+      "sample_ids": [
+        "codenet/s146352226",
+        "codenet/s457230947",
+        "codenet/s046635129",
+        "codenet/s156300124",
+        "codenet/s556369039",
+        "codenet/s053805502",
+        "codenet/s101335347",
+        "codenet/s920519794"
+      ]
+    },
+    {
+      "language": "python",
+      "dataset": "codenet",
+      "task": "codenet:p00603",
+      "sample_ids": [
+        "codenet/s875215416",
+        "codenet/s863436994",
+        "codenet/s066395757",
+        "codenet/s030475449",
+        "codenet/s177034625",
+        "codenet/s151174817"
+      ]
+    },
+    {
+      "language": "python",
+      "dataset": "llmbugfix",
+      "task": "codenet:p02778",
+      "sample_ids": [
+        "llmbugfix/Q38444",
+        "llmbugfix/Q38440",
+        "llmbugfix/D37932",
+        "llmbugfix/D37928",
+        "llmbugfix/D37929",
+        "llmbugfix/Q38443",
+        "llmbugfix/D37931",
+        "llmbugfix/D37930",
+        "llmbugfix/Q38442",
+        "llmbugfix/Q38441"
+      ]
+    },
+    {
+      "language": "python",
+      "dataset": "llmbugfix",
+      "task": "codenet:p03920",
+      "sample_ids": [
+        "llmbugfix/Q68188",
+        "llmbugfix/Q68192",
+        "llmbugfix/Q68189",
+        "llmbugfix/D66627",
+        "llmbugfix/D66630",
+        "llmbugfix/Q68190",
+        "llmbugfix/Q68187",
+        "llmbugfix/Q68191",
+        "llmbugfix/D66626",
+        "llmbugfix/D66629",
+        "llmbugfix/D66628",
+        "llmbugfix/Q68193"
+      ]
+    },
+    {
+      "language": "python",
+      "dataset": "llmbugfix",
+      "task": "codenet:p03719",
+      "sample_ids": [
+        "llmbugfix/Q63344",
+        "llmbugfix/D61902",
+        "llmbugfix/D61911",
+        "llmbugfix/D61904",
+        "llmbugfix/D61906",
+        "llmbugfix/Q63340",
+        "llmbugfix/Q63342",
+        "llmbugfix/D61903",
+        "llmbugfix/Q63343",
+        "llmbugfix/Q63341"
+      ]
+    },
+    {
+      "language": "python",
+      "dataset": "codenet",
+      "task": "codenet:p02374",
+      "sample_ids": [
+        "codenet/s254865021",
+        "codenet/s875107764",
+        "codenet/s325049396",
+        "codenet/s282331973",
+        "codenet/s941205625",
+        "codenet/s496228135",
+        "codenet/s859652526",
+        "codenet/s299555244",
+        "codenet/s588013569",
+        "codenet/s216836427",
+        "codenet/s686853462",
+        "codenet/s436540053"
+      ]
+    },
+    {
+      "language": "python",
+      "dataset": "codenet",
+      "task": "codenet:p01144",
+      "sample_ids": [
+        "codenet/s870726358",
+        "codenet/s659208807",
+        "codenet/s716162384",
+        "codenet/s958678746",
+        "codenet/s274247647",
+        "codenet/s182985275",
+        "codenet/s336846157",
+        "codenet/s661014502",
+        "codenet/s513349556"
+      ]
+    },
+    {
+      "language": "python",
+      "dataset": "codenet",
+      "task": "codenet:p02624",
+      "sample_ids": [
+        "codenet/s272771470",
+        "codenet/s771462287",
+        "codenet/s956900926",
+        "codenet/s363053648",
+        "codenet/s558768775",
+        "codenet/s012408273",
+        "codenet/s801152646",
+        "codenet/s544198027"
+      ]
+    },
+    {
+      "language": "python",
+      "dataset": "codenet",
+      "task": "codenet:p03245",
+      "sample_ids": [
+        "codenet/s417139680",
+        "codenet/s907371512",
+        "codenet/s770924552",
+        "codenet/s068046248",
+        "codenet/s492207363",
+        "codenet/s234984342",
+        "codenet/s865154228",
+        "codenet/s142930450",
+        "codenet/s782839119",
+        "codenet/s033580678"
+      ]
+    },
+    {
+      "language": "python",
+      "dataset": "debugbench",
+      "task": "leetcode:count-subtrees-with-max-distance-between-cities",
+      "sample_ids": [
+        "debugbench/3134",
+        "debugbench/3494"
+      ]
+    },
+    {
+      "language": "python",
+      "dataset": "llmbugfix",
+      "task": "codenet:p03923",
+      "sample_ids": [
+        "llmbugfix/D66720",
+        "llmbugfix/Q68278",
+        "llmbugfix/Q68280",
+        "llmbugfix/D66714",
+        "llmbugfix/D66719",
+        "llmbugfix/Q68281",
+        "llmbugfix/D66715",
+        "llmbugfix/Q68279",
+        "llmbugfix/D66718",
+        "llmbugfix/Q68277",
+        "llmbugfix/D66716",
+        "llmbugfix/D66717",
+        "llmbugfix/D66721",
+        "llmbugfix/D66713"
+      ]
+    },
+    {
+      "language": "python",
+      "dataset": "debugbench",
+      "task": "leetcode:substring-with-concatenation-of-all-words",
+      "sample_ids": [
+        "debugbench/3230",
+        "debugbench/2856",
+        "debugbench/3326",
+        "debugbench/4003",
+        "debugbench/4099",
+        "debugbench/4242",
+        "debugbench/3454"
+      ]
+    },
+    {
+      "language": "python",
+      "dataset": "codenet",
+      "task": "codenet:p03499",
+      "sample_ids": [
+        "codenet/s442955664",
+        "codenet/s736580576",
+        "codenet/s614549014",
+        "codenet/s177117860",
+        "codenet/s595194593",
+        "codenet/s432070594",
+        "codenet/s071188729",
+        "codenet/s398196874"
+      ]
+    }
+  ]
+}

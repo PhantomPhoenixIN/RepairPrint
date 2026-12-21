@@ -1,0 +1,2101 @@
+dataset,grouping,seed,role,language,label,records,groups
+debugbench,original,42,fit,cpp,logic error,132,126
+debugbench,original,42,fit,cpp,multiple error,447,92
+debugbench,original,42,fit,cpp,reference error,154,103
+debugbench,original,42,fit,cpp,syntax error,179,112
+debugbench,original,42,fit,java,logic error,127,119
+debugbench,original,42,fit,java,multiple error,520,90
+debugbench,original,42,fit,java,reference error,144,96
+debugbench,original,42,fit,java,syntax error,155,96
+debugbench,original,42,fit,python,logic error,128,115
+debugbench,original,42,fit,python,multiple error,456,86
+debugbench,original,42,fit,python,reference error,139,92
+debugbench,original,42,fit,python,syntax error,166,96
+debugbench,original,42,development,cpp,logic error,36,36
+debugbench,original,42,development,cpp,multiple error,163,24
+debugbench,original,42,development,cpp,reference error,44,32
+debugbench,original,42,development,cpp,syntax error,50,30
+debugbench,original,42,development,java,logic error,32,29
+debugbench,original,42,development,java,multiple error,83,18
+debugbench,original,42,development,java,reference error,30,19
+debugbench,original,42,development,java,syntax error,38,27
+debugbench,original,42,development,python,logic error,26,25
+debugbench,original,42,development,python,multiple error,74,17
+debugbench,original,42,development,python,reference error,32,22
+debugbench,original,42,development,python,syntax error,33,23
+debugbench,original,42,test,cpp,logic error,29,29
+debugbench,original,42,test,cpp,multiple error,105,23
+debugbench,original,42,test,cpp,reference error,35,26
+debugbench,original,42,test,cpp,syntax error,37,26
+debugbench,original,42,test,java,logic error,32,31
+debugbench,original,42,test,java,multiple error,136,31
+debugbench,original,42,test,java,reference error,44,29
+debugbench,original,42,test,java,syntax error,42,24
+debugbench,original,42,test,python,logic error,39,39
+debugbench,original,42,test,python,multiple error,157,32
+debugbench,original,42,test,python,reference error,53,38
+debugbench,original,42,test,python,syntax error,59,39
+debugbench,original,123,fit,cpp,logic error,122,119
+debugbench,original,123,fit,cpp,multiple error,515,85
+debugbench,original,123,fit,cpp,reference error,149,102
+debugbench,original,123,fit,cpp,syntax error,172,108
+debugbench,original,123,fit,java,logic error,125,118
+debugbench,original,123,fit,java,multiple error,500,81
+debugbench,original,123,fit,java,reference error,129,88
+debugbench,original,123,fit,java,syntax error,159,99
+debugbench,original,123,fit,python,logic error,121,113
+debugbench,original,123,fit,python,multiple error,451,85
+debugbench,original,123,fit,python,reference error,154,104
+debugbench,original,123,fit,python,syntax error,150,97
+debugbench,original,123,development,cpp,logic error,31,28
+debugbench,original,123,development,cpp,multiple error,85,25
+debugbench,original,123,development,cpp,reference error,39,27
+debugbench,original,123,development,cpp,syntax error,40,27
+debugbench,original,123,development,java,logic error,31,27
+debugbench,original,123,development,java,multiple error,113,28
+debugbench,original,123,development,java,reference error,52,29
+debugbench,original,123,development,java,syntax error,35,23
+debugbench,original,123,development,python,logic error,31,28
+debugbench,original,123,development,python,multiple error,126,20
+debugbench,original,123,development,python,reference error,41,23
+debugbench,original,123,development,python,syntax error,46,27
+debugbench,original,123,test,cpp,logic error,44,44
+debugbench,original,123,test,cpp,multiple error,115,29
+debugbench,original,123,test,cpp,reference error,45,32
+debugbench,original,123,test,cpp,syntax error,54,33
+debugbench,original,123,test,java,logic error,35,34
+debugbench,original,123,test,java,multiple error,126,30
+debugbench,original,123,test,java,reference error,37,27
+debugbench,original,123,test,java,syntax error,41,25
+debugbench,original,123,test,python,logic error,41,38
+debugbench,original,123,test,python,multiple error,110,30
+debugbench,original,123,test,python,reference error,29,25
+debugbench,original,123,test,python,syntax error,62,34
+debugbench,original,2026,fit,cpp,logic error,132,128
+debugbench,original,2026,fit,cpp,multiple error,507,98
+debugbench,original,2026,fit,cpp,reference error,152,106
+debugbench,original,2026,fit,cpp,syntax error,186,116
+debugbench,original,2026,fit,java,logic error,125,116
+debugbench,original,2026,fit,java,multiple error,494,90
+debugbench,original,2026,fit,java,reference error,144,92
+debugbench,original,2026,fit,java,syntax error,154,90
+debugbench,original,2026,fit,python,logic error,123,114
+debugbench,original,2026,fit,python,multiple error,369,86
+debugbench,original,2026,fit,python,reference error,143,99
+debugbench,original,2026,fit,python,syntax error,159,100
+debugbench,original,2026,development,cpp,logic error,32,32
+debugbench,original,2026,development,cpp,multiple error,108,18
+debugbench,original,2026,development,cpp,reference error,44,29
+debugbench,original,2026,development,cpp,syntax error,33,22
+debugbench,original,2026,development,java,logic error,27,26
+debugbench,original,2026,development,java,multiple error,111,18
+debugbench,original,2026,development,java,reference error,28,20
+debugbench,original,2026,development,java,syntax error,32,21
+debugbench,original,2026,development,python,logic error,38,36
+debugbench,original,2026,development,python,multiple error,180,26
+debugbench,original,2026,development,python,reference error,46,31
+debugbench,original,2026,development,python,syntax error,55,32
+debugbench,original,2026,test,cpp,logic error,33,31
+debugbench,original,2026,test,cpp,multiple error,100,23
+debugbench,original,2026,test,cpp,reference error,37,26
+debugbench,original,2026,test,cpp,syntax error,47,30
+debugbench,original,2026,test,java,logic error,39,37
+debugbench,original,2026,test,java,multiple error,134,31
+debugbench,original,2026,test,java,reference error,46,32
+debugbench,original,2026,test,java,syntax error,49,36
+debugbench,original,2026,test,python,logic error,32,29
+debugbench,original,2026,test,python,multiple error,138,23
+debugbench,original,2026,test,python,reference error,35,22
+debugbench,original,2026,test,python,syntax error,44,26
+debugbench,original,3407,fit,cpp,logic error,129,123
+debugbench,original,3407,fit,cpp,multiple error,490,92
+debugbench,original,3407,fit,cpp,reference error,157,105
+debugbench,original,3407,fit,cpp,syntax error,184,113
+debugbench,original,3407,fit,java,logic error,119,113
+debugbench,original,3407,fit,java,multiple error,444,88
+debugbench,original,3407,fit,java,reference error,134,93
+debugbench,original,3407,fit,java,syntax error,148,93
+debugbench,original,3407,fit,python,logic error,115,109
+debugbench,original,3407,fit,python,multiple error,406,79
+debugbench,original,3407,fit,python,reference error,128,91
+debugbench,original,3407,fit,python,syntax error,158,99
+debugbench,original,3407,development,cpp,logic error,23,23
+debugbench,original,3407,development,cpp,multiple error,66,13
+debugbench,original,3407,development,cpp,reference error,26,19
+debugbench,original,3407,development,cpp,syntax error,23,15
+debugbench,original,3407,development,java,logic error,34,29
+debugbench,original,3407,development,java,multiple error,179,26
+debugbench,original,3407,development,java,reference error,49,29
+debugbench,original,3407,development,java,syntax error,44,26
+debugbench,original,3407,development,python,logic error,41,38
+debugbench,original,3407,development,python,multiple error,160,29
+debugbench,original,3407,development,python,reference error,54,32
+debugbench,original,3407,development,python,syntax error,52,30
+debugbench,original,3407,test,cpp,logic error,45,45
+debugbench,original,3407,test,cpp,multiple error,159,34
+debugbench,original,3407,test,cpp,reference error,50,37
+debugbench,original,3407,test,cpp,syntax error,59,40
+debugbench,original,3407,test,java,logic error,38,37
+debugbench,original,3407,test,java,multiple error,116,25
+debugbench,original,3407,test,java,reference error,35,22
+debugbench,original,3407,test,java,syntax error,43,28
+debugbench,original,3407,test,python,logic error,37,32
+debugbench,original,3407,test,python,multiple error,121,27
+debugbench,original,3407,test,python,reference error,42,29
+debugbench,original,3407,test,python,syntax error,48,29
+debugbench,original,7777,fit,cpp,logic error,111,107
+debugbench,original,7777,fit,cpp,multiple error,392,83
+debugbench,original,7777,fit,cpp,reference error,130,95
+debugbench,original,7777,fit,cpp,syntax error,160,102
+debugbench,original,7777,fit,java,logic error,121,114
+debugbench,original,7777,fit,java,multiple error,425,85
+debugbench,original,7777,fit,java,reference error,140,96
+debugbench,original,7777,fit,java,syntax error,139,93
+debugbench,original,7777,fit,python,logic error,127,120
+debugbench,original,7777,fit,python,multiple error,454,92
+debugbench,original,7777,fit,python,reference error,141,96
+debugbench,original,7777,fit,python,syntax error,171,105
+debugbench,original,7777,development,cpp,logic error,46,45
+debugbench,original,7777,development,cpp,multiple error,160,30
+debugbench,original,7777,development,cpp,reference error,54,36
+debugbench,original,7777,development,cpp,syntax error,60,36
+debugbench,original,7777,development,java,logic error,23,22
+debugbench,original,7777,development,java,multiple error,154,20
+debugbench,original,7777,development,java,reference error,27,18
+debugbench,original,7777,development,java,syntax error,37,21
+debugbench,original,7777,development,python,logic error,22,20
+debugbench,original,7777,development,python,multiple error,41,14
+debugbench,original,7777,development,python,reference error,27,20
+debugbench,original,7777,development,python,syntax error,28,18
+debugbench,original,7777,test,cpp,logic error,40,39
+debugbench,original,7777,test,cpp,multiple error,163,26
+debugbench,original,7777,test,cpp,reference error,49,30
+debugbench,original,7777,test,cpp,syntax error,46,30
+debugbench,original,7777,test,java,logic error,47,43
+debugbench,original,7777,test,java,multiple error,160,34
+debugbench,original,7777,test,java,reference error,51,30
+debugbench,original,7777,test,java,syntax error,59,33
+debugbench,original,7777,test,python,logic error,44,39
+debugbench,original,7777,test,python,multiple error,192,29
+debugbench,original,7777,test,python,reference error,56,36
+debugbench,original,7777,test,python,syntax error,59,35
+debugbench,0.80,42,fit,cpp,logic error,132,126
+debugbench,0.80,42,fit,cpp,multiple error,447,92
+debugbench,0.80,42,fit,cpp,reference error,154,103
+debugbench,0.80,42,fit,cpp,syntax error,179,112
+debugbench,0.80,42,fit,java,logic error,127,119
+debugbench,0.80,42,fit,java,multiple error,520,90
+debugbench,0.80,42,fit,java,reference error,144,96
+debugbench,0.80,42,fit,java,syntax error,155,96
+debugbench,0.80,42,fit,python,logic error,128,115
+debugbench,0.80,42,fit,python,multiple error,456,86
+debugbench,0.80,42,fit,python,reference error,139,92
+debugbench,0.80,42,fit,python,syntax error,166,96
+debugbench,0.80,42,development,cpp,logic error,36,36
+debugbench,0.80,42,development,cpp,multiple error,163,24
+debugbench,0.80,42,development,cpp,reference error,44,32
+debugbench,0.80,42,development,cpp,syntax error,50,30
+debugbench,0.80,42,development,java,logic error,32,29
+debugbench,0.80,42,development,java,multiple error,83,18
+debugbench,0.80,42,development,java,reference error,30,19
+debugbench,0.80,42,development,java,syntax error,38,27
+debugbench,0.80,42,development,python,logic error,26,25
+debugbench,0.80,42,development,python,multiple error,74,17
+debugbench,0.80,42,development,python,reference error,32,22
+debugbench,0.80,42,development,python,syntax error,33,23
+debugbench,0.80,42,test,cpp,logic error,29,29
+debugbench,0.80,42,test,cpp,multiple error,105,23
+debugbench,0.80,42,test,cpp,reference error,35,26
+debugbench,0.80,42,test,cpp,syntax error,37,26
+debugbench,0.80,42,test,java,logic error,32,31
+debugbench,0.80,42,test,java,multiple error,136,31
+debugbench,0.80,42,test,java,reference error,44,29
+debugbench,0.80,42,test,java,syntax error,42,24
+debugbench,0.80,42,test,python,logic error,39,39
+debugbench,0.80,42,test,python,multiple error,157,32
+debugbench,0.80,42,test,python,reference error,53,38
+debugbench,0.80,42,test,python,syntax error,59,39
+debugbench,0.80,123,fit,cpp,logic error,122,119
+debugbench,0.80,123,fit,cpp,multiple error,515,85
+debugbench,0.80,123,fit,cpp,reference error,149,102
+debugbench,0.80,123,fit,cpp,syntax error,172,108
+debugbench,0.80,123,fit,java,logic error,125,118
+debugbench,0.80,123,fit,java,multiple error,500,81
+debugbench,0.80,123,fit,java,reference error,129,88
+debugbench,0.80,123,fit,java,syntax error,159,99
+debugbench,0.80,123,fit,python,logic error,121,113
+debugbench,0.80,123,fit,python,multiple error,451,85
+debugbench,0.80,123,fit,python,reference error,154,104
+debugbench,0.80,123,fit,python,syntax error,150,97
+debugbench,0.80,123,development,cpp,logic error,31,28
+debugbench,0.80,123,development,cpp,multiple error,85,25
+debugbench,0.80,123,development,cpp,reference error,39,27
+debugbench,0.80,123,development,cpp,syntax error,40,27
+debugbench,0.80,123,development,java,logic error,31,27
+debugbench,0.80,123,development,java,multiple error,113,28
+debugbench,0.80,123,development,java,reference error,52,29
+debugbench,0.80,123,development,java,syntax error,35,23
+debugbench,0.80,123,development,python,logic error,31,28
+debugbench,0.80,123,development,python,multiple error,126,20
+debugbench,0.80,123,development,python,reference error,41,23
+debugbench,0.80,123,development,python,syntax error,46,27
+debugbench,0.80,123,test,cpp,logic error,44,44
+debugbench,0.80,123,test,cpp,multiple error,115,29
+debugbench,0.80,123,test,cpp,reference error,45,32
+debugbench,0.80,123,test,cpp,syntax error,54,33
+debugbench,0.80,123,test,java,logic error,35,34
+debugbench,0.80,123,test,java,multiple error,126,30
+debugbench,0.80,123,test,java,reference error,37,27
+debugbench,0.80,123,test,java,syntax error,41,25
+debugbench,0.80,123,test,python,logic error,41,38
+debugbench,0.80,123,test,python,multiple error,110,30
+debugbench,0.80,123,test,python,reference error,29,25
+debugbench,0.80,123,test,python,syntax error,62,34
+debugbench,0.80,2026,fit,cpp,logic error,132,128
+debugbench,0.80,2026,fit,cpp,multiple error,507,98
+debugbench,0.80,2026,fit,cpp,reference error,152,106
+debugbench,0.80,2026,fit,cpp,syntax error,186,116
+debugbench,0.80,2026,fit,java,logic error,125,116
+debugbench,0.80,2026,fit,java,multiple error,494,90
+debugbench,0.80,2026,fit,java,reference error,144,92
+debugbench,0.80,2026,fit,java,syntax error,154,90
+debugbench,0.80,2026,fit,python,logic error,123,114
+debugbench,0.80,2026,fit,python,multiple error,369,86
+debugbench,0.80,2026,fit,python,reference error,143,99
+debugbench,0.80,2026,fit,python,syntax error,159,100
+debugbench,0.80,2026,development,cpp,logic error,32,32
+debugbench,0.80,2026,development,cpp,multiple error,108,18
+debugbench,0.80,2026,development,cpp,reference error,44,29
+debugbench,0.80,2026,development,cpp,syntax error,33,22
+debugbench,0.80,2026,development,java,logic error,27,26
+debugbench,0.80,2026,development,java,multiple error,111,18
+debugbench,0.80,2026,development,java,reference error,28,20
+debugbench,0.80,2026,development,java,syntax error,32,21
+debugbench,0.80,2026,development,python,logic error,38,36
+debugbench,0.80,2026,development,python,multiple error,180,26
+debugbench,0.80,2026,development,python,reference error,46,31
+debugbench,0.80,2026,development,python,syntax error,55,32
+debugbench,0.80,2026,test,cpp,logic error,33,31
+debugbench,0.80,2026,test,cpp,multiple error,100,23
+debugbench,0.80,2026,test,cpp,reference error,37,26
+debugbench,0.80,2026,test,cpp,syntax error,47,30
+debugbench,0.80,2026,test,java,logic error,39,37
+debugbench,0.80,2026,test,java,multiple error,134,31
+debugbench,0.80,2026,test,java,reference error,46,32
+debugbench,0.80,2026,test,java,syntax error,49,36
+debugbench,0.80,2026,test,python,logic error,32,29
+debugbench,0.80,2026,test,python,multiple error,138,23
+debugbench,0.80,2026,test,python,reference error,35,22
+debugbench,0.80,2026,test,python,syntax error,44,26
+debugbench,0.80,3407,fit,cpp,logic error,129,123
+debugbench,0.80,3407,fit,cpp,multiple error,490,92
+debugbench,0.80,3407,fit,cpp,reference error,157,105
+debugbench,0.80,3407,fit,cpp,syntax error,184,113
+debugbench,0.80,3407,fit,java,logic error,119,113
+debugbench,0.80,3407,fit,java,multiple error,444,88
+debugbench,0.80,3407,fit,java,reference error,134,93
+debugbench,0.80,3407,fit,java,syntax error,148,93
+debugbench,0.80,3407,fit,python,logic error,115,109
+debugbench,0.80,3407,fit,python,multiple error,406,79
+debugbench,0.80,3407,fit,python,reference error,128,91
+debugbench,0.80,3407,fit,python,syntax error,158,99
+debugbench,0.80,3407,development,cpp,logic error,23,23
+debugbench,0.80,3407,development,cpp,multiple error,66,13
+debugbench,0.80,3407,development,cpp,reference error,26,19
+debugbench,0.80,3407,development,cpp,syntax error,23,15
+debugbench,0.80,3407,development,java,logic error,34,29
+debugbench,0.80,3407,development,java,multiple error,179,26
+debugbench,0.80,3407,development,java,reference error,49,29
+debugbench,0.80,3407,development,java,syntax error,44,26
+debugbench,0.80,3407,development,python,logic error,41,38
+debugbench,0.80,3407,development,python,multiple error,160,29
+debugbench,0.80,3407,development,python,reference error,54,32
+debugbench,0.80,3407,development,python,syntax error,52,30
+debugbench,0.80,3407,test,cpp,logic error,45,45
+debugbench,0.80,3407,test,cpp,multiple error,159,34
+debugbench,0.80,3407,test,cpp,reference error,50,37
+debugbench,0.80,3407,test,cpp,syntax error,59,40
+debugbench,0.80,3407,test,java,logic error,38,37
+debugbench,0.80,3407,test,java,multiple error,116,25
+debugbench,0.80,3407,test,java,reference error,35,22
+debugbench,0.80,3407,test,java,syntax error,43,28
+debugbench,0.80,3407,test,python,logic error,37,32
+debugbench,0.80,3407,test,python,multiple error,121,27
+debugbench,0.80,3407,test,python,reference error,42,29
+debugbench,0.80,3407,test,python,syntax error,48,29
+debugbench,0.80,7777,fit,cpp,logic error,111,107
+debugbench,0.80,7777,fit,cpp,multiple error,392,83
+debugbench,0.80,7777,fit,cpp,reference error,130,95
+debugbench,0.80,7777,fit,cpp,syntax error,160,102
+debugbench,0.80,7777,fit,java,logic error,121,114
+debugbench,0.80,7777,fit,java,multiple error,425,85
+debugbench,0.80,7777,fit,java,reference error,140,96
+debugbench,0.80,7777,fit,java,syntax error,139,93
+debugbench,0.80,7777,fit,python,logic error,127,120
+debugbench,0.80,7777,fit,python,multiple error,454,92
+debugbench,0.80,7777,fit,python,reference error,141,96
+debugbench,0.80,7777,fit,python,syntax error,171,105
+debugbench,0.80,7777,development,cpp,logic error,46,45
+debugbench,0.80,7777,development,cpp,multiple error,160,30
+debugbench,0.80,7777,development,cpp,reference error,54,36
+debugbench,0.80,7777,development,cpp,syntax error,60,36
+debugbench,0.80,7777,development,java,logic error,23,22
+debugbench,0.80,7777,development,java,multiple error,154,20
+debugbench,0.80,7777,development,java,reference error,27,18
+debugbench,0.80,7777,development,java,syntax error,37,21
+debugbench,0.80,7777,development,python,logic error,22,20
+debugbench,0.80,7777,development,python,multiple error,41,14
+debugbench,0.80,7777,development,python,reference error,27,20
+debugbench,0.80,7777,development,python,syntax error,28,18
+debugbench,0.80,7777,test,cpp,logic error,40,39
+debugbench,0.80,7777,test,cpp,multiple error,163,26
+debugbench,0.80,7777,test,cpp,reference error,49,30
+debugbench,0.80,7777,test,cpp,syntax error,46,30
+debugbench,0.80,7777,test,java,logic error,47,43
+debugbench,0.80,7777,test,java,multiple error,160,34
+debugbench,0.80,7777,test,java,reference error,51,30
+debugbench,0.80,7777,test,java,syntax error,59,33
+debugbench,0.80,7777,test,python,logic error,44,39
+debugbench,0.80,7777,test,python,multiple error,192,29
+debugbench,0.80,7777,test,python,reference error,56,36
+debugbench,0.80,7777,test,python,syntax error,59,35
+debugbench,0.90,42,fit,cpp,logic error,132,126
+debugbench,0.90,42,fit,cpp,multiple error,447,92
+debugbench,0.90,42,fit,cpp,reference error,154,103
+debugbench,0.90,42,fit,cpp,syntax error,179,112
+debugbench,0.90,42,fit,java,logic error,127,119
+debugbench,0.90,42,fit,java,multiple error,520,90
+debugbench,0.90,42,fit,java,reference error,144,96
+debugbench,0.90,42,fit,java,syntax error,155,96
+debugbench,0.90,42,fit,python,logic error,128,115
+debugbench,0.90,42,fit,python,multiple error,456,86
+debugbench,0.90,42,fit,python,reference error,139,92
+debugbench,0.90,42,fit,python,syntax error,166,96
+debugbench,0.90,42,development,cpp,logic error,36,36
+debugbench,0.90,42,development,cpp,multiple error,163,24
+debugbench,0.90,42,development,cpp,reference error,44,32
+debugbench,0.90,42,development,cpp,syntax error,50,30
+debugbench,0.90,42,development,java,logic error,32,29
+debugbench,0.90,42,development,java,multiple error,83,18
+debugbench,0.90,42,development,java,reference error,30,19
+debugbench,0.90,42,development,java,syntax error,38,27
+debugbench,0.90,42,development,python,logic error,26,25
+debugbench,0.90,42,development,python,multiple error,74,17
+debugbench,0.90,42,development,python,reference error,32,22
+debugbench,0.90,42,development,python,syntax error,33,23
+debugbench,0.90,42,test,cpp,logic error,29,29
+debugbench,0.90,42,test,cpp,multiple error,105,23
+debugbench,0.90,42,test,cpp,reference error,35,26
+debugbench,0.90,42,test,cpp,syntax error,37,26
+debugbench,0.90,42,test,java,logic error,32,31
+debugbench,0.90,42,test,java,multiple error,136,31
+debugbench,0.90,42,test,java,reference error,44,29
+debugbench,0.90,42,test,java,syntax error,42,24
+debugbench,0.90,42,test,python,logic error,39,39
+debugbench,0.90,42,test,python,multiple error,157,32
+debugbench,0.90,42,test,python,reference error,53,38
+debugbench,0.90,42,test,python,syntax error,59,39
+debugbench,0.90,123,fit,cpp,logic error,122,119
+debugbench,0.90,123,fit,cpp,multiple error,515,85
+debugbench,0.90,123,fit,cpp,reference error,149,102
+debugbench,0.90,123,fit,cpp,syntax error,172,108
+debugbench,0.90,123,fit,java,logic error,125,118
+debugbench,0.90,123,fit,java,multiple error,500,81
+debugbench,0.90,123,fit,java,reference error,129,88
+debugbench,0.90,123,fit,java,syntax error,159,99
+debugbench,0.90,123,fit,python,logic error,121,113
+debugbench,0.90,123,fit,python,multiple error,451,85
+debugbench,0.90,123,fit,python,reference error,154,104
+debugbench,0.90,123,fit,python,syntax error,150,97
+debugbench,0.90,123,development,cpp,logic error,31,28
+debugbench,0.90,123,development,cpp,multiple error,85,25
+debugbench,0.90,123,development,cpp,reference error,39,27
+debugbench,0.90,123,development,cpp,syntax error,40,27
+debugbench,0.90,123,development,java,logic error,31,27
+debugbench,0.90,123,development,java,multiple error,113,28
+debugbench,0.90,123,development,java,reference error,52,29
+debugbench,0.90,123,development,java,syntax error,35,23
+debugbench,0.90,123,development,python,logic error,31,28
+debugbench,0.90,123,development,python,multiple error,126,20
+debugbench,0.90,123,development,python,reference error,41,23
+debugbench,0.90,123,development,python,syntax error,46,27
+debugbench,0.90,123,test,cpp,logic error,44,44
+debugbench,0.90,123,test,cpp,multiple error,115,29
+debugbench,0.90,123,test,cpp,reference error,45,32
+debugbench,0.90,123,test,cpp,syntax error,54,33
+debugbench,0.90,123,test,java,logic error,35,34
+debugbench,0.90,123,test,java,multiple error,126,30
+debugbench,0.90,123,test,java,reference error,37,27
+debugbench,0.90,123,test,java,syntax error,41,25
+debugbench,0.90,123,test,python,logic error,41,38
+debugbench,0.90,123,test,python,multiple error,110,30
+debugbench,0.90,123,test,python,reference error,29,25
+debugbench,0.90,123,test,python,syntax error,62,34
+debugbench,0.90,2026,fit,cpp,logic error,132,128
+debugbench,0.90,2026,fit,cpp,multiple error,507,98
+debugbench,0.90,2026,fit,cpp,reference error,152,106
+debugbench,0.90,2026,fit,cpp,syntax error,186,116
+debugbench,0.90,2026,fit,java,logic error,125,116
+debugbench,0.90,2026,fit,java,multiple error,494,90
+debugbench,0.90,2026,fit,java,reference error,144,92
+debugbench,0.90,2026,fit,java,syntax error,154,90
+debugbench,0.90,2026,fit,python,logic error,123,114
+debugbench,0.90,2026,fit,python,multiple error,369,86
+debugbench,0.90,2026,fit,python,reference error,143,99
+debugbench,0.90,2026,fit,python,syntax error,159,100
+debugbench,0.90,2026,development,cpp,logic error,32,32
+debugbench,0.90,2026,development,cpp,multiple error,108,18
+debugbench,0.90,2026,development,cpp,reference error,44,29
+debugbench,0.90,2026,development,cpp,syntax error,33,22
+debugbench,0.90,2026,development,java,logic error,27,26
+debugbench,0.90,2026,development,java,multiple error,111,18
+debugbench,0.90,2026,development,java,reference error,28,20
+debugbench,0.90,2026,development,java,syntax error,32,21
+debugbench,0.90,2026,development,python,logic error,38,36
+debugbench,0.90,2026,development,python,multiple error,180,26
+debugbench,0.90,2026,development,python,reference error,46,31
+debugbench,0.90,2026,development,python,syntax error,55,32
+debugbench,0.90,2026,test,cpp,logic error,33,31
+debugbench,0.90,2026,test,cpp,multiple error,100,23
+debugbench,0.90,2026,test,cpp,reference error,37,26
+debugbench,0.90,2026,test,cpp,syntax error,47,30
+debugbench,0.90,2026,test,java,logic error,39,37
+debugbench,0.90,2026,test,java,multiple error,134,31
+debugbench,0.90,2026,test,java,reference error,46,32
+debugbench,0.90,2026,test,java,syntax error,49,36
+debugbench,0.90,2026,test,python,logic error,32,29
+debugbench,0.90,2026,test,python,multiple error,138,23
+debugbench,0.90,2026,test,python,reference error,35,22
+debugbench,0.90,2026,test,python,syntax error,44,26
+debugbench,0.90,3407,fit,cpp,logic error,129,123
+debugbench,0.90,3407,fit,cpp,multiple error,490,92
+debugbench,0.90,3407,fit,cpp,reference error,157,105
+debugbench,0.90,3407,fit,cpp,syntax error,184,113
+debugbench,0.90,3407,fit,java,logic error,119,113
+debugbench,0.90,3407,fit,java,multiple error,444,88
+debugbench,0.90,3407,fit,java,reference error,134,93
+debugbench,0.90,3407,fit,java,syntax error,148,93
+debugbench,0.90,3407,fit,python,logic error,115,109
+debugbench,0.90,3407,fit,python,multiple error,406,79
+debugbench,0.90,3407,fit,python,reference error,128,91
+debugbench,0.90,3407,fit,python,syntax error,158,99
+debugbench,0.90,3407,development,cpp,logic error,23,23
+debugbench,0.90,3407,development,cpp,multiple error,66,13
+debugbench,0.90,3407,development,cpp,reference error,26,19
+debugbench,0.90,3407,development,cpp,syntax error,23,15
+debugbench,0.90,3407,development,java,logic error,34,29
+debugbench,0.90,3407,development,java,multiple error,179,26
+debugbench,0.90,3407,development,java,reference error,49,29
+debugbench,0.90,3407,development,java,syntax error,44,26
+debugbench,0.90,3407,development,python,logic error,41,38
+debugbench,0.90,3407,development,python,multiple error,160,29
+debugbench,0.90,3407,development,python,reference error,54,32
+debugbench,0.90,3407,development,python,syntax error,52,30
+debugbench,0.90,3407,test,cpp,logic error,45,45
+debugbench,0.90,3407,test,cpp,multiple error,159,34
+debugbench,0.90,3407,test,cpp,reference error,50,37
+debugbench,0.90,3407,test,cpp,syntax error,59,40
+debugbench,0.90,3407,test,java,logic error,38,37
+debugbench,0.90,3407,test,java,multiple error,116,25
+debugbench,0.90,3407,test,java,reference error,35,22
+debugbench,0.90,3407,test,java,syntax error,43,28
+debugbench,0.90,3407,test,python,logic error,37,32
+debugbench,0.90,3407,test,python,multiple error,121,27
+debugbench,0.90,3407,test,python,reference error,42,29
+debugbench,0.90,3407,test,python,syntax error,48,29
+debugbench,0.90,7777,fit,cpp,logic error,111,107
+debugbench,0.90,7777,fit,cpp,multiple error,392,83
+debugbench,0.90,7777,fit,cpp,reference error,130,95
+debugbench,0.90,7777,fit,cpp,syntax error,160,102
+debugbench,0.90,7777,fit,java,logic error,121,114
+debugbench,0.90,7777,fit,java,multiple error,425,85
+debugbench,0.90,7777,fit,java,reference error,140,96
+debugbench,0.90,7777,fit,java,syntax error,139,93
+debugbench,0.90,7777,fit,python,logic error,127,120
+debugbench,0.90,7777,fit,python,multiple error,454,92
+debugbench,0.90,7777,fit,python,reference error,141,96
+debugbench,0.90,7777,fit,python,syntax error,171,105
+debugbench,0.90,7777,development,cpp,logic error,46,45
+debugbench,0.90,7777,development,cpp,multiple error,160,30
+debugbench,0.90,7777,development,cpp,reference error,54,36
+debugbench,0.90,7777,development,cpp,syntax error,60,36
+debugbench,0.90,7777,development,java,logic error,23,22
+debugbench,0.90,7777,development,java,multiple error,154,20
+debugbench,0.90,7777,development,java,reference error,27,18
+debugbench,0.90,7777,development,java,syntax error,37,21
+debugbench,0.90,7777,development,python,logic error,22,20
+debugbench,0.90,7777,development,python,multiple error,41,14
+debugbench,0.90,7777,development,python,reference error,27,20
+debugbench,0.90,7777,development,python,syntax error,28,18
+debugbench,0.90,7777,test,cpp,logic error,40,39
+debugbench,0.90,7777,test,cpp,multiple error,163,26
+debugbench,0.90,7777,test,cpp,reference error,49,30
+debugbench,0.90,7777,test,cpp,syntax error,46,30
+debugbench,0.90,7777,test,java,logic error,47,43
+debugbench,0.90,7777,test,java,multiple error,160,34
+debugbench,0.90,7777,test,java,reference error,51,30
+debugbench,0.90,7777,test,java,syntax error,59,33
+debugbench,0.90,7777,test,python,logic error,44,39
+debugbench,0.90,7777,test,python,multiple error,192,29
+debugbench,0.90,7777,test,python,reference error,56,36
+debugbench,0.90,7777,test,python,syntax error,59,35
+debugbench,0.95,42,fit,cpp,logic error,132,126
+debugbench,0.95,42,fit,cpp,multiple error,447,92
+debugbench,0.95,42,fit,cpp,reference error,154,103
+debugbench,0.95,42,fit,cpp,syntax error,179,112
+debugbench,0.95,42,fit,java,logic error,127,119
+debugbench,0.95,42,fit,java,multiple error,520,90
+debugbench,0.95,42,fit,java,reference error,144,96
+debugbench,0.95,42,fit,java,syntax error,155,96
+debugbench,0.95,42,fit,python,logic error,128,115
+debugbench,0.95,42,fit,python,multiple error,456,86
+debugbench,0.95,42,fit,python,reference error,139,92
+debugbench,0.95,42,fit,python,syntax error,166,96
+debugbench,0.95,42,development,cpp,logic error,36,36
+debugbench,0.95,42,development,cpp,multiple error,163,24
+debugbench,0.95,42,development,cpp,reference error,44,32
+debugbench,0.95,42,development,cpp,syntax error,50,30
+debugbench,0.95,42,development,java,logic error,32,29
+debugbench,0.95,42,development,java,multiple error,83,18
+debugbench,0.95,42,development,java,reference error,30,19
+debugbench,0.95,42,development,java,syntax error,38,27
+debugbench,0.95,42,development,python,logic error,26,25
+debugbench,0.95,42,development,python,multiple error,74,17
+debugbench,0.95,42,development,python,reference error,32,22
+debugbench,0.95,42,development,python,syntax error,33,23
+debugbench,0.95,42,test,cpp,logic error,29,29
+debugbench,0.95,42,test,cpp,multiple error,105,23
+debugbench,0.95,42,test,cpp,reference error,35,26
+debugbench,0.95,42,test,cpp,syntax error,37,26
+debugbench,0.95,42,test,java,logic error,32,31
+debugbench,0.95,42,test,java,multiple error,136,31
+debugbench,0.95,42,test,java,reference error,44,29
+debugbench,0.95,42,test,java,syntax error,42,24
+debugbench,0.95,42,test,python,logic error,39,39
+debugbench,0.95,42,test,python,multiple error,157,32
+debugbench,0.95,42,test,python,reference error,53,38
+debugbench,0.95,42,test,python,syntax error,59,39
+debugbench,0.95,123,fit,cpp,logic error,122,119
+debugbench,0.95,123,fit,cpp,multiple error,515,85
+debugbench,0.95,123,fit,cpp,reference error,149,102
+debugbench,0.95,123,fit,cpp,syntax error,172,108
+debugbench,0.95,123,fit,java,logic error,125,118
+debugbench,0.95,123,fit,java,multiple error,500,81
+debugbench,0.95,123,fit,java,reference error,129,88
+debugbench,0.95,123,fit,java,syntax error,159,99
+debugbench,0.95,123,fit,python,logic error,121,113
+debugbench,0.95,123,fit,python,multiple error,451,85
+debugbench,0.95,123,fit,python,reference error,154,104
+debugbench,0.95,123,fit,python,syntax error,150,97
+debugbench,0.95,123,development,cpp,logic error,31,28
+debugbench,0.95,123,development,cpp,multiple error,85,25
+debugbench,0.95,123,development,cpp,reference error,39,27
+debugbench,0.95,123,development,cpp,syntax error,40,27
+debugbench,0.95,123,development,java,logic error,31,27
+debugbench,0.95,123,development,java,multiple error,113,28
+debugbench,0.95,123,development,java,reference error,52,29
+debugbench,0.95,123,development,java,syntax error,35,23
+debugbench,0.95,123,development,python,logic error,31,28
+debugbench,0.95,123,development,python,multiple error,126,20
+debugbench,0.95,123,development,python,reference error,41,23
+debugbench,0.95,123,development,python,syntax error,46,27
+debugbench,0.95,123,test,cpp,logic error,44,44
+debugbench,0.95,123,test,cpp,multiple error,115,29
+debugbench,0.95,123,test,cpp,reference error,45,32
+debugbench,0.95,123,test,cpp,syntax error,54,33
+debugbench,0.95,123,test,java,logic error,35,34
+debugbench,0.95,123,test,java,multiple error,126,30
+debugbench,0.95,123,test,java,reference error,37,27
+debugbench,0.95,123,test,java,syntax error,41,25
+debugbench,0.95,123,test,python,logic error,41,38
+debugbench,0.95,123,test,python,multiple error,110,30
+debugbench,0.95,123,test,python,reference error,29,25
+debugbench,0.95,123,test,python,syntax error,62,34
+debugbench,0.95,2026,fit,cpp,logic error,132,128
+debugbench,0.95,2026,fit,cpp,multiple error,507,98
+debugbench,0.95,2026,fit,cpp,reference error,152,106
+debugbench,0.95,2026,fit,cpp,syntax error,186,116
+debugbench,0.95,2026,fit,java,logic error,125,116
+debugbench,0.95,2026,fit,java,multiple error,494,90
+debugbench,0.95,2026,fit,java,reference error,144,92
+debugbench,0.95,2026,fit,java,syntax error,154,90
+debugbench,0.95,2026,fit,python,logic error,123,114
+debugbench,0.95,2026,fit,python,multiple error,369,86
+debugbench,0.95,2026,fit,python,reference error,143,99
+debugbench,0.95,2026,fit,python,syntax error,159,100
+debugbench,0.95,2026,development,cpp,logic error,32,32
+debugbench,0.95,2026,development,cpp,multiple error,108,18
+debugbench,0.95,2026,development,cpp,reference error,44,29
+debugbench,0.95,2026,development,cpp,syntax error,33,22
+debugbench,0.95,2026,development,java,logic error,27,26
+debugbench,0.95,2026,development,java,multiple error,111,18
+debugbench,0.95,2026,development,java,reference error,28,20
+debugbench,0.95,2026,development,java,syntax error,32,21
+debugbench,0.95,2026,development,python,logic error,38,36
+debugbench,0.95,2026,development,python,multiple error,180,26
+debugbench,0.95,2026,development,python,reference error,46,31
+debugbench,0.95,2026,development,python,syntax error,55,32
+debugbench,0.95,2026,test,cpp,logic error,33,31
+debugbench,0.95,2026,test,cpp,multiple error,100,23
+debugbench,0.95,2026,test,cpp,reference error,37,26
+debugbench,0.95,2026,test,cpp,syntax error,47,30
+debugbench,0.95,2026,test,java,logic error,39,37
+debugbench,0.95,2026,test,java,multiple error,134,31
+debugbench,0.95,2026,test,java,reference error,46,32
+debugbench,0.95,2026,test,java,syntax error,49,36
+debugbench,0.95,2026,test,python,logic error,32,29
+debugbench,0.95,2026,test,python,multiple error,138,23
+debugbench,0.95,2026,test,python,reference error,35,22
+debugbench,0.95,2026,test,python,syntax error,44,26
+debugbench,0.95,3407,fit,cpp,logic error,129,123
+debugbench,0.95,3407,fit,cpp,multiple error,490,92
+debugbench,0.95,3407,fit,cpp,reference error,157,105
+debugbench,0.95,3407,fit,cpp,syntax error,184,113
+debugbench,0.95,3407,fit,java,logic error,119,113
+debugbench,0.95,3407,fit,java,multiple error,444,88
+debugbench,0.95,3407,fit,java,reference error,134,93
+debugbench,0.95,3407,fit,java,syntax error,148,93
+debugbench,0.95,3407,fit,python,logic error,115,109
+debugbench,0.95,3407,fit,python,multiple error,406,79
+debugbench,0.95,3407,fit,python,reference error,128,91
+debugbench,0.95,3407,fit,python,syntax error,158,99
+debugbench,0.95,3407,development,cpp,logic error,23,23
+debugbench,0.95,3407,development,cpp,multiple error,66,13
+debugbench,0.95,3407,development,cpp,reference error,26,19
+debugbench,0.95,3407,development,cpp,syntax error,23,15
+debugbench,0.95,3407,development,java,logic error,34,29
+debugbench,0.95,3407,development,java,multiple error,179,26
+debugbench,0.95,3407,development,java,reference error,49,29
+debugbench,0.95,3407,development,java,syntax error,44,26
+debugbench,0.95,3407,development,python,logic error,41,38
+debugbench,0.95,3407,development,python,multiple error,160,29
+debugbench,0.95,3407,development,python,reference error,54,32
+debugbench,0.95,3407,development,python,syntax error,52,30
+debugbench,0.95,3407,test,cpp,logic error,45,45
+debugbench,0.95,3407,test,cpp,multiple error,159,34
+debugbench,0.95,3407,test,cpp,reference error,50,37
+debugbench,0.95,3407,test,cpp,syntax error,59,40
+debugbench,0.95,3407,test,java,logic error,38,37
+debugbench,0.95,3407,test,java,multiple error,116,25
+debugbench,0.95,3407,test,java,reference error,35,22
+debugbench,0.95,3407,test,java,syntax error,43,28
+debugbench,0.95,3407,test,python,logic error,37,32
+debugbench,0.95,3407,test,python,multiple error,121,27
+debugbench,0.95,3407,test,python,reference error,42,29
+debugbench,0.95,3407,test,python,syntax error,48,29
+debugbench,0.95,7777,fit,cpp,logic error,111,107
+debugbench,0.95,7777,fit,cpp,multiple error,392,83
+debugbench,0.95,7777,fit,cpp,reference error,130,95
+debugbench,0.95,7777,fit,cpp,syntax error,160,102
+debugbench,0.95,7777,fit,java,logic error,121,114
+debugbench,0.95,7777,fit,java,multiple error,425,85
+debugbench,0.95,7777,fit,java,reference error,140,96
+debugbench,0.95,7777,fit,java,syntax error,139,93
+debugbench,0.95,7777,fit,python,logic error,127,120
+debugbench,0.95,7777,fit,python,multiple error,454,92
+debugbench,0.95,7777,fit,python,reference error,141,96
+debugbench,0.95,7777,fit,python,syntax error,171,105
+debugbench,0.95,7777,development,cpp,logic error,46,45
+debugbench,0.95,7777,development,cpp,multiple error,160,30
+debugbench,0.95,7777,development,cpp,reference error,54,36
+debugbench,0.95,7777,development,cpp,syntax error,60,36
+debugbench,0.95,7777,development,java,logic error,23,22
+debugbench,0.95,7777,development,java,multiple error,154,20
+debugbench,0.95,7777,development,java,reference error,27,18
+debugbench,0.95,7777,development,java,syntax error,37,21
+debugbench,0.95,7777,development,python,logic error,22,20
+debugbench,0.95,7777,development,python,multiple error,41,14
+debugbench,0.95,7777,development,python,reference error,27,20
+debugbench,0.95,7777,development,python,syntax error,28,18
+debugbench,0.95,7777,test,cpp,logic error,40,39
+debugbench,0.95,7777,test,cpp,multiple error,163,26
+debugbench,0.95,7777,test,cpp,reference error,49,30
+debugbench,0.95,7777,test,cpp,syntax error,46,30
+debugbench,0.95,7777,test,java,logic error,47,43
+debugbench,0.95,7777,test,java,multiple error,160,34
+debugbench,0.95,7777,test,java,reference error,51,30
+debugbench,0.95,7777,test,java,syntax error,59,33
+debugbench,0.95,7777,test,python,logic error,44,39
+debugbench,0.95,7777,test,python,multiple error,192,29
+debugbench,0.95,7777,test,python,reference error,56,36
+debugbench,0.95,7777,test,python,syntax error,59,35
+codenet,original,42,fit,c,accepted,5527,1634
+codenet,original,42,fit,c,compilation_failure,2491,970
+codenet,original,42,fit,c,incorrect_output,3897,1309
+codenet,original,42,fit,c,memory_failure,140,81
+codenet,original,42,fit,c,runtime_failure,2599,991
+codenet,original,42,fit,c,timeout,1997,820
+codenet,original,42,fit,cpp,accepted,15477,2023
+codenet,original,42,fit,cpp,compilation_failure,6250,1686
+codenet,original,42,fit,cpp,incorrect_output,10887,1831
+codenet,original,42,fit,cpp,memory_failure,2049,697
+codenet,original,42,fit,cpp,runtime_failure,6141,1615
+codenet,original,42,fit,cpp,timeout,6271,1594
+codenet,original,42,fit,java,accepted,5658,1607
+codenet,original,42,fit,java,compilation_failure,2590,1024
+codenet,original,42,fit,java,incorrect_output,4324,1370
+codenet,original,42,fit,java,memory_failure,640,292
+codenet,original,42,fit,java,runtime_failure,2961,1106
+codenet,original,42,fit,java,timeout,2116,814
+codenet,original,42,fit,python,accepted,5768,1556
+codenet,original,42,fit,python,incorrect_output,3750,1180
+codenet,original,42,fit,python,memory_failure,233,123
+codenet,original,42,fit,python,runtime_failure,3256,1099
+codenet,original,42,fit,python,timeout,2160,773
+codenet,original,42,development,c,accepted,1067,399
+codenet,original,42,development,c,compilation_failure,465,238
+codenet,original,42,development,c,incorrect_output,703,297
+codenet,original,42,development,c,memory_failure,26,20
+codenet,original,42,development,c,runtime_failure,474,241
+codenet,original,42,development,c,timeout,393,197
+codenet,original,42,development,cpp,accepted,3851,507
+codenet,original,42,development,cpp,compilation_failure,1187,406
+codenet,original,42,development,cpp,incorrect_output,2293,441
+codenet,original,42,development,cpp,memory_failure,426,169
+codenet,original,42,development,cpp,runtime_failure,1277,397
+codenet,original,42,development,cpp,timeout,1338,392
+codenet,original,42,development,java,accepted,1098,391
+codenet,original,42,development,java,compilation_failure,479,243
+codenet,original,42,development,java,incorrect_output,843,333
+codenet,original,42,development,java,memory_failure,127,71
+codenet,original,42,development,java,runtime_failure,551,260
+codenet,original,42,development,java,timeout,407,193
+codenet,original,42,development,python,accepted,1109,373
+codenet,original,42,development,python,incorrect_output,657,280
+codenet,original,42,development,python,memory_failure,43,29
+codenet,original,42,development,python,runtime_failure,584,265
+codenet,original,42,development,python,timeout,377,187
+codenet,original,42,test,c,accepted,1393,510
+codenet,original,42,test,c,compilation_failure,622,308
+codenet,original,42,test,c,incorrect_output,1014,419
+codenet,original,42,test,c,memory_failure,53,32
+codenet,original,42,test,c,runtime_failure,609,307
+codenet,original,42,test,c,timeout,479,251
+codenet,original,42,test,cpp,accepted,4323,632
+codenet,original,42,test,cpp,compilation_failure,1572,522
+codenet,original,42,test,cpp,incorrect_output,2851,582
+codenet,original,42,test,cpp,memory_failure,515,213
+codenet,original,42,test,cpp,runtime_failure,1600,498
+codenet,original,42,test,cpp,timeout,1535,504
+codenet,original,42,test,java,accepted,1378,508
+codenet,original,42,test,java,compilation_failure,600,306
+codenet,original,42,test,java,incorrect_output,1083,433
+codenet,original,42,test,java,memory_failure,150,77
+codenet,original,42,test,java,runtime_failure,689,338
+codenet,original,42,test,java,timeout,491,252
+codenet,original,42,test,python,accepted,1468,502
+codenet,original,42,test,python,incorrect_output,912,386
+codenet,original,42,test,python,memory_failure,67,44
+codenet,original,42,test,python,runtime_failure,742,331
+codenet,original,42,test,python,timeout,496,233
+codenet,original,123,fit,c,accepted,5538,1638
+codenet,original,123,fit,c,compilation_failure,2496,970
+codenet,original,123,fit,c,incorrect_output,3852,1304
+codenet,original,123,fit,c,memory_failure,152,87
+codenet,original,123,fit,c,runtime_failure,2555,982
+codenet,original,123,fit,c,timeout,1992,824
+codenet,original,123,fit,cpp,accepted,16048,2023
+codenet,original,123,fit,cpp,compilation_failure,6246,1674
+codenet,original,123,fit,cpp,incorrect_output,11052,1826
+codenet,original,123,fit,cpp,memory_failure,2047,690
+codenet,original,123,fit,cpp,runtime_failure,6199,1607
+codenet,original,123,fit,cpp,timeout,6242,1583
+codenet,original,123,fit,java,accepted,5637,1608
+codenet,original,123,fit,java,compilation_failure,2556,1013
+codenet,original,123,fit,java,incorrect_output,4295,1367
+codenet,original,123,fit,java,memory_failure,651,287
+codenet,original,123,fit,java,runtime_failure,2925,1093
+codenet,original,123,fit,java,timeout,2064,796
+codenet,original,123,fit,python,accepted,5788,1556
+codenet,original,123,fit,python,incorrect_output,3748,1188
+codenet,original,123,fit,python,memory_failure,250,134
+codenet,original,123,fit,python,runtime_failure,3219,1086
+codenet,original,123,fit,python,timeout,2122,761
+codenet,original,123,development,c,accepted,1095,403
+codenet,original,123,development,c,compilation_failure,486,245
+codenet,original,123,development,c,incorrect_output,778,320
+codenet,original,123,development,c,memory_failure,33,23
+codenet,original,123,development,c,runtime_failure,500,243
+codenet,original,123,development,c,timeout,387,186
+codenet,original,123,development,cpp,accepted,3602,507
+codenet,original,123,development,cpp,compilation_failure,1238,416
+codenet,original,123,development,cpp,incorrect_output,2253,454
+codenet,original,123,development,cpp,memory_failure,423,172
+codenet,original,123,development,cpp,runtime_failure,1266,399
+codenet,original,123,development,cpp,timeout,1290,402
+codenet,original,123,development,java,accepted,1133,401
+codenet,original,123,development,java,compilation_failure,507,248
+codenet,original,123,development,java,incorrect_output,873,343
+codenet,original,123,development,java,memory_failure,107,64
+codenet,original,123,development,java,runtime_failure,545,270
+codenet,original,123,development,java,timeout,408,205
+codenet,original,123,development,python,accepted,1132,392
+codenet,original,123,development,python,incorrect_output,711,296
+codenet,original,123,development,python,memory_failure,49,28
+codenet,original,123,development,python,runtime_failure,648,281
+codenet,original,123,development,python,timeout,424,197
+codenet,original,123,test,c,accepted,1354,502
+codenet,original,123,test,c,compilation_failure,596,301
+codenet,original,123,test,c,incorrect_output,984,401
+codenet,original,123,test,c,memory_failure,34,23
+codenet,original,123,test,c,runtime_failure,627,314
+codenet,original,123,test,c,timeout,490,258
+codenet,original,123,test,cpp,accepted,4001,632
+codenet,original,123,test,cpp,compilation_failure,1525,524
+codenet,original,123,test,cpp,incorrect_output,2726,574
+codenet,original,123,test,cpp,memory_failure,520,217
+codenet,original,123,test,cpp,runtime_failure,1553,504
+codenet,original,123,test,cpp,timeout,1612,505
+codenet,original,123,test,java,accepted,1364,497
+codenet,original,123,test,java,compilation_failure,606,312
+codenet,original,123,test,java,incorrect_output,1082,426
+codenet,original,123,test,java,memory_failure,159,89
+codenet,original,123,test,java,runtime_failure,731,341
+codenet,original,123,test,java,timeout,542,258
+codenet,original,123,test,python,accepted,1425,483
+codenet,original,123,test,python,incorrect_output,860,362
+codenet,original,123,test,python,memory_failure,44,34
+codenet,original,123,test,python,runtime_failure,715,328
+codenet,original,123,test,python,timeout,487,235
+codenet,original,2026,fit,c,accepted,5518,1635
+codenet,original,2026,fit,c,compilation_failure,2476,958
+codenet,original,2026,fit,c,incorrect_output,3867,1294
+codenet,original,2026,fit,c,memory_failure,160,90
+codenet,original,2026,fit,c,runtime_failure,2541,977
+codenet,original,2026,fit,c,timeout,1986,812
+codenet,original,2026,fit,cpp,accepted,15974,2021
+codenet,original,2026,fit,cpp,compilation_failure,6169,1659
+codenet,original,2026,fit,cpp,incorrect_output,10730,1811
+codenet,original,2026,fit,cpp,memory_failure,1973,682
+codenet,original,2026,fit,cpp,runtime_failure,6067,1586
+codenet,original,2026,fit,cpp,timeout,6158,1565
+codenet,original,2026,fit,java,accepted,5610,1597
+codenet,original,2026,fit,java,compilation_failure,2547,998
+codenet,original,2026,fit,java,incorrect_output,4357,1364
+codenet,original,2026,fit,java,memory_failure,611,275
+codenet,original,2026,fit,java,runtime_failure,2915,1083
+codenet,original,2026,fit,java,timeout,2087,794
+codenet,original,2026,fit,python,accepted,5791,1556
+codenet,original,2026,fit,python,incorrect_output,3753,1171
+codenet,original,2026,fit,python,memory_failure,240,131
+codenet,original,2026,fit,python,runtime_failure,3229,1084
+codenet,original,2026,fit,python,timeout,2123,751
+codenet,original,2026,development,c,accepted,1090,410
+codenet,original,2026,development,c,compilation_failure,526,262
+codenet,original,2026,development,c,incorrect_output,759,325
+codenet,original,2026,development,c,memory_failure,25,17
+codenet,original,2026,development,c,runtime_failure,522,258
+codenet,original,2026,development,c,timeout,407,205
+codenet,original,2026,development,cpp,accepted,3406,507
+codenet,original,2026,development,cpp,compilation_failure,1231,429
+codenet,original,2026,development,cpp,incorrect_output,2311,467
+codenet,original,2026,development,cpp,memory_failure,388,172
+codenet,original,2026,development,cpp,runtime_failure,1375,426
+codenet,original,2026,development,cpp,timeout,1324,413
+codenet,original,2026,development,java,accepted,1141,415
+codenet,original,2026,development,java,compilation_failure,500,261
+codenet,original,2026,development,java,incorrect_output,851,349
+codenet,original,2026,development,java,memory_failure,132,74
+codenet,original,2026,development,java,runtime_failure,593,288
+codenet,original,2026,development,java,timeout,415,202
+codenet,original,2026,development,python,accepted,1168,403
+codenet,original,2026,development,python,incorrect_output,726,312
+codenet,original,2026,development,python,memory_failure,42,26
+codenet,original,2026,development,python,runtime_failure,613,274
+codenet,original,2026,development,python,timeout,413,203
+codenet,original,2026,test,c,accepted,1379,498
+codenet,original,2026,test,c,compilation_failure,576,296
+codenet,original,2026,test,c,incorrect_output,988,406
+codenet,original,2026,test,c,memory_failure,34,26
+codenet,original,2026,test,c,runtime_failure,619,304
+codenet,original,2026,test,c,timeout,476,251
+codenet,original,2026,test,cpp,accepted,4271,634
+codenet,original,2026,test,cpp,compilation_failure,1609,526
+codenet,original,2026,test,cpp,incorrect_output,2990,576
+codenet,original,2026,test,cpp,memory_failure,629,225
+codenet,original,2026,test,cpp,runtime_failure,1576,498
+codenet,original,2026,test,cpp,timeout,1662,512
+codenet,original,2026,test,java,accepted,1383,494
+codenet,original,2026,test,java,compilation_failure,622,314
+codenet,original,2026,test,java,incorrect_output,1042,423
+codenet,original,2026,test,java,memory_failure,174,91
+codenet,original,2026,test,java,runtime_failure,693,333
+codenet,original,2026,test,java,timeout,512,263
+codenet,original,2026,test,python,accepted,1386,472
+codenet,original,2026,test,python,incorrect_output,840,363
+codenet,original,2026,test,python,memory_failure,61,39
+codenet,original,2026,test,python,runtime_failure,740,337
+codenet,original,2026,test,python,timeout,497,239
+codenet,original,3407,fit,c,accepted,4396,1632
+codenet,original,3407,fit,c,compilation_failure,1905,944
+codenet,original,3407,fit,c,incorrect_output,3040,1274
+codenet,original,3407,fit,c,memory_failure,134,87
+codenet,original,3407,fit,c,runtime_failure,2002,985
+codenet,original,3407,fit,c,timeout,1526,800
+codenet,original,3407,fit,cpp,accepted,13807,2024
+codenet,original,3407,fit,cpp,compilation_failure,4948,1663
+codenet,original,3407,fit,cpp,incorrect_output,9043,1820
+codenet,original,3407,fit,cpp,memory_failure,1667,678
+codenet,original,3407,fit,cpp,runtime_failure,5027,1602
+codenet,original,3407,fit,cpp,timeout,5120,1581
+codenet,original,3407,fit,java,accepted,4387,1589
+codenet,original,3407,fit,java,compilation_failure,1961,998
+codenet,original,3407,fit,java,incorrect_output,3390,1337
+codenet,original,3407,fit,java,memory_failure,478,282
+codenet,original,3407,fit,java,runtime_failure,2241,1068
+codenet,original,3407,fit,java,timeout,1611,792
+codenet,original,3407,fit,python,accepted,4497,1552
+codenet,original,3407,fit,python,incorrect_output,2805,1169
+codenet,original,3407,fit,python,memory_failure,182,127
+codenet,original,3407,fit,python,runtime_failure,2420,1069
+codenet,original,3407,fit,python,timeout,1634,767
+codenet,original,3407,development,c,accepted,1119,395
+codenet,original,3407,development,c,compilation_failure,475,243
+codenet,original,3407,development,c,incorrect_output,784,329
+codenet,original,3407,development,c,memory_failure,30,23
+codenet,original,3407,development,c,runtime_failure,491,241
+codenet,original,3407,development,c,timeout,429,208
+codenet,original,3407,development,cpp,accepted,3222,505
+codenet,original,3407,development,cpp,compilation_failure,1285,426
+codenet,original,3407,development,cpp,incorrect_output,2267,462
+codenet,original,3407,development,cpp,memory_failure,434,186
+codenet,original,3407,development,cpp,runtime_failure,1248,403
+codenet,original,3407,development,cpp,timeout,1294,412
+codenet,original,3407,development,java,accepted,1149,405
+codenet,original,3407,development,java,compilation_failure,517,260
+codenet,original,3407,development,java,incorrect_output,887,360
+codenet,original,3407,development,java,memory_failure,159,79
+codenet,original,3407,development,java,runtime_failure,608,290
+codenet,original,3407,development,java,timeout,417,200
+codenet,original,3407,development,python,accepted,1132,384
+codenet,original,3407,development,python,incorrect_output,722,296
+codenet,original,3407,development,python,memory_failure,44,29
+codenet,original,3407,development,python,runtime_failure,631,275
+codenet,original,3407,development,python,timeout,390,190
+codenet,original,3407,test,c,accepted,2472,516
+codenet,original,3407,test,c,compilation_failure,1198,329
+codenet,original,3407,test,c,incorrect_output,1790,422
+codenet,original,3407,test,c,memory_failure,55,23
+codenet,original,3407,test,c,runtime_failure,1189,313
+codenet,original,3407,test,c,timeout,914,260
+codenet,original,3407,test,cpp,accepted,6622,633
+codenet,original,3407,test,cpp,compilation_failure,2776,525
+codenet,original,3407,test,cpp,incorrect_output,4721,572
+codenet,original,3407,test,cpp,memory_failure,889,215
+codenet,original,3407,test,cpp,runtime_failure,2743,505
+codenet,original,3407,test,cpp,timeout,2730,497
+codenet,original,3407,test,java,accepted,2598,512
+codenet,original,3407,test,java,compilation_failure,1191,315
+codenet,original,3407,test,java,incorrect_output,1973,439
+codenet,original,3407,test,java,memory_failure,280,79
+codenet,original,3407,test,java,runtime_failure,1352,346
+codenet,original,3407,test,java,timeout,986,267
+codenet,original,3407,test,python,accepted,2716,495
+codenet,original,3407,test,python,incorrect_output,1792,381
+codenet,original,3407,test,python,memory_failure,117,40
+codenet,original,3407,test,python,runtime_failure,1531,351
+codenet,original,3407,test,python,timeout,1009,236
+codenet,original,7777,fit,c,accepted,5516,1626
+codenet,original,7777,fit,c,compilation_failure,2471,971
+codenet,original,7777,fit,c,incorrect_output,3875,1285
+codenet,original,7777,fit,c,memory_failure,151,87
+codenet,original,7777,fit,c,runtime_failure,2571,993
+codenet,original,7777,fit,c,timeout,1988,808
+codenet,original,7777,fit,cpp,accepted,15746,2023
+codenet,original,7777,fit,cpp,compilation_failure,6296,1680
+codenet,original,7777,fit,cpp,incorrect_output,11097,1836
+codenet,original,7777,fit,cpp,memory_failure,2096,700
+codenet,original,7777,fit,cpp,runtime_failure,6306,1614
+codenet,original,7777,fit,cpp,timeout,6333,1605
+codenet,original,7777,fit,java,accepted,5628,1593
+codenet,original,7777,fit,java,compilation_failure,2562,1009
+codenet,original,7777,fit,java,incorrect_output,4349,1367
+codenet,original,7777,fit,java,memory_failure,648,282
+codenet,original,7777,fit,java,runtime_failure,2904,1089
+codenet,original,7777,fit,java,timeout,2092,809
+codenet,original,7777,fit,python,accepted,5749,1566
+codenet,original,7777,fit,python,incorrect_output,3738,1178
+codenet,original,7777,fit,python,memory_failure,233,123
+codenet,original,7777,fit,python,runtime_failure,3190,1089
+codenet,original,7777,fit,python,timeout,2121,759
+codenet,original,7777,development,c,accepted,1119,413
+codenet,original,7777,development,c,compilation_failure,511,249
+codenet,original,7777,development,c,incorrect_output,777,335
+codenet,original,7777,development,c,memory_failure,29,20
+codenet,original,7777,development,c,runtime_failure,491,245
+codenet,original,7777,development,c,timeout,401,207
+codenet,original,7777,development,cpp,accepted,3453,505
+codenet,original,7777,development,cpp,compilation_failure,1228,418
+codenet,original,7777,development,cpp,incorrect_output,2233,457
+codenet,original,7777,development,cpp,memory_failure,370,165
+codenet,original,7777,development,cpp,runtime_failure,1223,395
+codenet,original,7777,development,cpp,timeout,1257,393
+codenet,original,7777,development,java,accepted,1159,409
+codenet,original,7777,development,java,compilation_failure,497,249
+codenet,original,7777,development,java,incorrect_output,865,339
+codenet,original,7777,development,java,memory_failure,138,77
+codenet,original,7777,development,java,runtime_failure,560,270
+codenet,original,7777,development,java,timeout,385,188
+codenet,original,7777,development,python,accepted,1146,375
+codenet,original,7777,development,python,incorrect_output,718,295
+codenet,original,7777,development,python,memory_failure,49,30
+codenet,original,7777,development,python,runtime_failure,648,275
+codenet,original,7777,development,python,timeout,392,186
+codenet,original,7777,test,c,accepted,1352,504
+codenet,original,7777,test,c,compilation_failure,596,296
+codenet,original,7777,test,c,incorrect_output,962,405
+codenet,original,7777,test,c,memory_failure,39,26
+codenet,original,7777,test,c,runtime_failure,620,301
+codenet,original,7777,test,c,timeout,480,253
+codenet,original,7777,test,cpp,accepted,4452,634
+codenet,original,7777,test,cpp,compilation_failure,1485,516
+codenet,original,7777,test,cpp,incorrect_output,2701,561
+codenet,original,7777,test,cpp,memory_failure,524,214
+codenet,original,7777,test,cpp,runtime_failure,1489,501
+codenet,original,7777,test,cpp,timeout,1554,492
+codenet,original,7777,test,java,accepted,1347,504
+codenet,original,7777,test,java,compilation_failure,610,315
+codenet,original,7777,test,java,incorrect_output,1036,430
+codenet,original,7777,test,java,memory_failure,131,81
+codenet,original,7777,test,java,runtime_failure,737,345
+codenet,original,7777,test,java,timeout,537,262
+codenet,original,7777,test,python,accepted,1450,490
+codenet,original,7777,test,python,incorrect_output,863,373
+codenet,original,7777,test,python,memory_failure,61,43
+codenet,original,7777,test,python,runtime_failure,744,331
+codenet,original,7777,test,python,timeout,520,248
+codenet,0.80,42,fit,c,accepted,5877,1319
+codenet,0.80,42,fit,c,compilation_failure,2691,777
+codenet,0.80,42,fit,c,incorrect_output,4172,1055
+codenet,0.80,42,fit,c,memory_failure,156,82
+codenet,0.80,42,fit,c,runtime_failure,2770,787
+codenet,0.80,42,fit,c,timeout,2186,669
+codenet,0.80,42,fit,cpp,accepted,16885,1680
+codenet,0.80,42,fit,cpp,compilation_failure,6553,1382
+codenet,0.80,42,fit,cpp,incorrect_output,11734,1516
+codenet,0.80,42,fit,cpp,memory_failure,2129,593
+codenet,0.80,42,fit,cpp,runtime_failure,6559,1315
+codenet,0.80,42,fit,cpp,timeout,6661,1332
+codenet,0.80,42,fit,java,accepted,6061,1302
+codenet,0.80,42,fit,java,compilation_failure,2758,807
+codenet,0.80,42,fit,java,incorrect_output,4633,1117
+codenet,0.80,42,fit,java,memory_failure,689,254
+codenet,0.80,42,fit,java,runtime_failure,3129,886
+codenet,0.80,42,fit,java,timeout,2249,653
+codenet,0.80,42,fit,python,accepted,6245,1254
+codenet,0.80,42,fit,python,incorrect_output,4021,938
+codenet,0.80,42,fit,python,memory_failure,271,115
+codenet,0.80,42,fit,python,runtime_failure,3477,866
+codenet,0.80,42,fit,python,timeout,2316,596
+codenet,0.80,42,development,c,accepted,969,335
+codenet,0.80,42,development,c,compilation_failure,416,208
+codenet,0.80,42,development,c,incorrect_output,666,271
+codenet,0.80,42,development,c,memory_failure,36,21
+codenet,0.80,42,development,c,runtime_failure,418,211
+codenet,0.80,42,development,c,timeout,305,155
+codenet,0.80,42,development,cpp,accepted,2922,419
+codenet,0.80,42,development,cpp,compilation_failure,1093,352
+codenet,0.80,42,development,cpp,incorrect_output,1805,383
+codenet,0.80,42,development,cpp,memory_failure,382,163
+codenet,0.80,42,development,cpp,runtime_failure,1064,337
+codenet,0.80,42,development,cpp,timeout,1083,334
+codenet,0.80,42,development,java,accepted,962,334
+codenet,0.80,42,development,java,compilation_failure,411,216
+codenet,0.80,42,development,java,incorrect_output,749,285
+codenet,0.80,42,development,java,memory_failure,112,57
+codenet,0.80,42,development,java,runtime_failure,506,235
+codenet,0.80,42,development,java,timeout,348,168
+codenet,0.80,42,development,python,accepted,966,321
+codenet,0.80,42,development,python,incorrect_output,605,248
+codenet,0.80,42,development,python,memory_failure,33,24
+codenet,0.80,42,development,python,runtime_failure,527,228
+codenet,0.80,42,development,python,timeout,341,157
+codenet,0.80,42,test,c,accepted,1141,414
+codenet,0.80,42,test,c,compilation_failure,471,225
+codenet,0.80,42,test,c,incorrect_output,776,321
+codenet,0.80,42,test,c,memory_failure,27,20
+codenet,0.80,42,test,c,runtime_failure,494,237
+codenet,0.80,42,test,c,timeout,378,197
+codenet,0.80,42,test,cpp,accepted,3844,526
+codenet,0.80,42,test,cpp,compilation_failure,1363,430
+codenet,0.80,42,test,cpp,incorrect_output,2492,469
+codenet,0.80,42,test,cpp,memory_failure,479,184
+codenet,0.80,42,test,cpp,runtime_failure,1395,431
+codenet,0.80,42,test,cpp,timeout,1400,406
+codenet,0.80,42,test,java,accepted,1111,402
+codenet,0.80,42,test,java,compilation_failure,500,247
+codenet,0.80,42,test,java,incorrect_output,868,342
+codenet,0.80,42,test,java,memory_failure,116,66
+codenet,0.80,42,test,java,runtime_failure,566,261
+codenet,0.80,42,test,java,timeout,417,193
+codenet,0.80,42,test,python,accepted,1134,392
+codenet,0.80,42,test,python,incorrect_output,693,281
+codenet,0.80,42,test,python,memory_failure,39,26
+codenet,0.80,42,test,python,runtime_failure,578,255
+codenet,0.80,42,test,python,timeout,376,182
+codenet,0.80,123,fit,c,accepted,5947,1337
+codenet,0.80,123,fit,c,compilation_failure,2691,765
+codenet,0.80,123,fit,c,incorrect_output,4194,1062
+codenet,0.80,123,fit,c,memory_failure,173,88
+codenet,0.80,123,fit,c,runtime_failure,2777,802
+codenet,0.80,123,fit,c,timeout,2165,659
+codenet,0.80,123,fit,cpp,accepted,16916,1683
+codenet,0.80,123,fit,cpp,compilation_failure,6633,1391
+codenet,0.80,123,fit,cpp,incorrect_output,11667,1525
+codenet,0.80,123,fit,cpp,memory_failure,2138,609
+codenet,0.80,123,fit,cpp,runtime_failure,6646,1334
+codenet,0.80,123,fit,cpp,timeout,6728,1332
+codenet,0.80,123,fit,java,accepted,6034,1308
+codenet,0.80,123,fit,java,compilation_failure,2776,808
+codenet,0.80,123,fit,java,incorrect_output,4652,1125
+codenet,0.80,123,fit,java,memory_failure,670,236
+codenet,0.80,123,fit,java,runtime_failure,3169,889
+codenet,0.80,123,fit,java,timeout,2317,667
+codenet,0.80,123,fit,python,accepted,6249,1259
+codenet,0.80,123,fit,python,incorrect_output,4056,942
+codenet,0.80,123,fit,python,memory_failure,259,106
+codenet,0.80,123,fit,python,runtime_failure,3476,865
+codenet,0.80,123,fit,python,timeout,2297,597
+codenet,0.80,123,development,c,accepted,939,327
+codenet,0.80,123,development,c,compilation_failure,384,200
+codenet,0.80,123,development,c,incorrect_output,667,268
+codenet,0.80,123,development,c,memory_failure,21,15
+codenet,0.80,123,development,c,runtime_failure,410,200
+codenet,0.80,123,development,c,timeout,323,160
+codenet,0.80,123,development,cpp,accepted,2872,419
+codenet,0.80,123,development,cpp,compilation_failure,1088,351
+codenet,0.80,123,development,cpp,incorrect_output,1993,380
+codenet,0.80,123,development,cpp,memory_failure,389,146
+codenet,0.80,123,development,cpp,runtime_failure,1099,341
+codenet,0.80,123,development,cpp,timeout,1108,334
+codenet,0.80,123,development,java,accepted,967,328
+codenet,0.80,123,development,java,compilation_failure,400,212
+codenet,0.80,123,development,java,incorrect_output,729,280
+codenet,0.80,123,development,java,memory_failure,106,59
+codenet,0.80,123,development,java,runtime_failure,462,222
+codenet,0.80,123,development,java,timeout,314,153
+codenet,0.80,123,development,python,accepted,950,314
+codenet,0.80,123,development,python,incorrect_output,578,242
+codenet,0.80,123,development,python,memory_failure,45,31
+codenet,0.80,123,development,python,runtime_failure,497,223
+codenet,0.80,123,development,python,timeout,356,162
+codenet,0.80,123,test,c,accepted,1101,404
+codenet,0.80,123,test,c,compilation_failure,503,245
+codenet,0.80,123,test,c,incorrect_output,753,317
+codenet,0.80,123,test,c,memory_failure,25,20
+codenet,0.80,123,test,c,runtime_failure,495,233
+codenet,0.80,123,test,c,timeout,381,202
+codenet,0.80,123,test,cpp,accepted,3863,523
+codenet,0.80,123,test,cpp,compilation_failure,1288,422
+codenet,0.80,123,test,cpp,incorrect_output,2371,463
+codenet,0.80,123,test,cpp,memory_failure,463,185
+codenet,0.80,123,test,cpp,runtime_failure,1273,408
+codenet,0.80,123,test,cpp,timeout,1308,406
+codenet,0.80,123,test,java,accepted,1133,402
+codenet,0.80,123,test,java,compilation_failure,493,250
+codenet,0.80,123,test,java,incorrect_output,869,339
+codenet,0.80,123,test,java,memory_failure,141,82
+codenet,0.80,123,test,java,runtime_failure,570,271
+codenet,0.80,123,test,java,timeout,383,194
+codenet,0.80,123,test,python,accepted,1146,394
+codenet,0.80,123,test,python,incorrect_output,685,283
+codenet,0.80,123,test,python,memory_failure,39,28
+codenet,0.80,123,test,python,runtime_failure,609,261
+codenet,0.80,123,test,python,timeout,380,176
+codenet,0.80,2026,fit,c,accepted,5983,1339
+codenet,0.80,2026,fit,c,compilation_failure,2699,789
+codenet,0.80,2026,fit,c,incorrect_output,4219,1067
+codenet,0.80,2026,fit,c,memory_failure,150,80
+codenet,0.80,2026,fit,c,runtime_failure,2758,796
+codenet,0.80,2026,fit,c,timeout,2175,669
+codenet,0.80,2026,fit,cpp,accepted,16820,1683
+codenet,0.80,2026,fit,cpp,compilation_failure,6680,1393
+codenet,0.80,2026,fit,cpp,incorrect_output,11794,1534
+codenet,0.80,2026,fit,cpp,memory_failure,2185,608
+codenet,0.80,2026,fit,cpp,runtime_failure,6689,1346
+codenet,0.80,2026,fit,cpp,timeout,6694,1327
+codenet,0.80,2026,fit,java,accepted,6094,1303
+codenet,0.80,2026,fit,java,compilation_failure,2766,820
+codenet,0.80,2026,fit,java,incorrect_output,4680,1121
+codenet,0.80,2026,fit,java,memory_failure,679,236
+codenet,0.80,2026,fit,java,runtime_failure,3137,889
+codenet,0.80,2026,fit,java,timeout,2258,649
+codenet,0.80,2026,fit,python,accepted,6338,1266
+codenet,0.80,2026,fit,python,incorrect_output,4086,947
+codenet,0.80,2026,fit,python,memory_failure,261,106
+codenet,0.80,2026,fit,python,runtime_failure,3501,872
+codenet,0.80,2026,fit,python,timeout,2322,598
+codenet,0.80,2026,development,c,accepted,915,332
+codenet,0.80,2026,development,c,compilation_failure,382,190
+codenet,0.80,2026,development,c,incorrect_output,637,267
+codenet,0.80,2026,development,c,memory_failure,19,14
+codenet,0.80,2026,development,c,runtime_failure,402,194
+codenet,0.80,2026,development,c,timeout,321,155
+codenet,0.80,2026,development,cpp,accepted,3042,420
+codenet,0.80,2026,development,cpp,compilation_failure,1067,345
+codenet,0.80,2026,development,cpp,incorrect_output,1926,374
+codenet,0.80,2026,development,cpp,memory_failure,375,151
+codenet,0.80,2026,development,cpp,runtime_failure,1074,338
+codenet,0.80,2026,development,cpp,timeout,1080,336
+codenet,0.80,2026,development,java,accepted,879,323
+codenet,0.80,2026,development,java,compilation_failure,377,200
+codenet,0.80,2026,development,java,incorrect_output,663,267
+codenet,0.80,2026,development,java,memory_failure,89,54
+codenet,0.80,2026,development,java,runtime_failure,451,216
+codenet,0.80,2026,development,java,timeout,335,167
+codenet,0.80,2026,development,python,accepted,892,314
+codenet,0.80,2026,development,python,incorrect_output,537,232
+codenet,0.80,2026,development,python,memory_failure,44,32
+codenet,0.80,2026,development,python,runtime_failure,469,207
+codenet,0.80,2026,development,python,timeout,314,154
+codenet,0.80,2026,test,c,accepted,1089,397
+codenet,0.80,2026,test,c,compilation_failure,497,231
+codenet,0.80,2026,test,c,incorrect_output,758,313
+codenet,0.80,2026,test,c,memory_failure,50,29
+codenet,0.80,2026,test,c,runtime_failure,522,245
+codenet,0.80,2026,test,c,timeout,373,197
+codenet,0.80,2026,test,cpp,accepted,3789,522
+codenet,0.80,2026,test,cpp,compilation_failure,1262,426
+codenet,0.80,2026,test,cpp,incorrect_output,2311,460
+codenet,0.80,2026,test,cpp,memory_failure,430,181
+codenet,0.80,2026,test,cpp,runtime_failure,1255,399
+codenet,0.80,2026,test,cpp,timeout,1370,409
+codenet,0.80,2026,test,java,accepted,1161,412
+codenet,0.80,2026,test,java,compilation_failure,526,250
+codenet,0.80,2026,test,java,incorrect_output,907,356
+codenet,0.80,2026,test,java,memory_failure,149,87
+codenet,0.80,2026,test,java,runtime_failure,613,277
+codenet,0.80,2026,test,java,timeout,421,198
+codenet,0.80,2026,test,python,accepted,1115,387
+codenet,0.80,2026,test,python,incorrect_output,696,288
+codenet,0.80,2026,test,python,memory_failure,38,27
+codenet,0.80,2026,test,python,runtime_failure,612,270
+codenet,0.80,2026,test,python,timeout,397,183
+codenet,0.80,3407,fit,c,accepted,3684,1323
+codenet,0.80,3407,fit,c,compilation_failure,1544,771
+codenet,0.80,3407,fit,c,incorrect_output,2529,1045
+codenet,0.80,3407,fit,c,memory_failure,114,78
+codenet,0.80,3407,fit,c,runtime_failure,1590,786
+codenet,0.80,3407,fit,c,timeout,1254,650
+codenet,0.80,3407,fit,cpp,accepted,11755,1683
+codenet,0.80,3407,fit,cpp,compilation_failure,4202,1390
+codenet,0.80,3407,fit,cpp,incorrect_output,7600,1517
+codenet,0.80,3407,fit,cpp,memory_failure,1495,603
+codenet,0.80,3407,fit,cpp,runtime_failure,4204,1333
+codenet,0.80,3407,fit,cpp,timeout,4436,1335
+codenet,0.80,3407,fit,java,accepted,3663,1291
+codenet,0.80,3407,fit,java,compilation_failure,1530,788
+codenet,0.80,3407,fit,java,incorrect_output,2776,1105
+codenet,0.80,3407,fit,java,memory_failure,400,234
+codenet,0.80,3407,fit,java,runtime_failure,1832,876
+codenet,0.80,3407,fit,java,timeout,1317,636
+codenet,0.80,3407,fit,python,accepted,3720,1271
+codenet,0.80,3407,fit,python,incorrect_output,2263,943
+codenet,0.80,3407,fit,python,memory_failure,142,95
+codenet,0.80,3407,fit,python,runtime_failure,1949,867
+codenet,0.80,3407,fit,python,timeout,1292,602
+codenet,0.80,3407,development,c,accepted,3090,329
+codenet,0.80,3407,development,c,compilation_failure,1521,201
+codenet,0.80,3407,development,c,incorrect_output,2249,258
+codenet,0.80,3407,development,c,memory_failure,70,23
+codenet,0.80,3407,development,c,runtime_failure,1540,199
+codenet,0.80,3407,development,c,timeout,1179,166
+codenet,0.80,3407,development,cpp,accepted,8352,420
+codenet,0.80,3407,development,cpp,compilation_failure,3449,342
+codenet,0.80,3407,development,cpp,incorrect_output,6021,380
+codenet,0.80,3407,development,cpp,memory_failure,1062,156
+codenet,0.80,3407,development,cpp,runtime_failure,3436,334
+codenet,0.80,3407,development,cpp,timeout,3436,337
+codenet,0.80,3407,development,java,accepted,3247,332
+codenet,0.80,3407,development,java,compilation_failure,1584,210
+codenet,0.80,3407,development,java,incorrect_output,2488,282
+codenet,0.80,3407,development,java,memory_failure,360,63
+codenet,0.80,3407,development,java,runtime_failure,1728,224
+codenet,0.80,3407,development,java,timeout,1222,159
+codenet,0.80,3407,development,python,accepted,3457,315
+codenet,0.80,3407,development,python,incorrect_output,2320,235
+codenet,0.80,3407,development,python,memory_failure,139,25
+codenet,0.80,3407,development,python,runtime_failure,1984,215
+codenet,0.80,3407,development,python,timeout,1348,156
+codenet,0.80,3407,test,c,accepted,1213,416
+codenet,0.80,3407,test,c,compilation_failure,513,238
+codenet,0.80,3407,test,c,incorrect_output,836,344
+codenet,0.80,3407,test,c,memory_failure,35,22
+codenet,0.80,3407,test,c,runtime_failure,552,250
+codenet,0.80,3407,test,c,timeout,436,205
+codenet,0.80,3407,test,cpp,accepted,3544,522
+codenet,0.80,3407,test,cpp,compilation_failure,1358,432
+codenet,0.80,3407,test,cpp,incorrect_output,2410,471
+codenet,0.80,3407,test,cpp,memory_failure,433,181
+codenet,0.80,3407,test,cpp,runtime_failure,1378,416
+codenet,0.80,3407,test,cpp,timeout,1272,400
+codenet,0.80,3407,test,java,accepted,1224,415
+codenet,0.80,3407,test,java,compilation_failure,555,272
+codenet,0.80,3407,test,java,incorrect_output,986,357
+codenet,0.80,3407,test,java,memory_failure,157,80
+codenet,0.80,3407,test,java,runtime_failure,641,282
+codenet,0.80,3407,test,java,timeout,475,219
+codenet,0.80,3407,test,python,accepted,1168,381
+codenet,0.80,3407,test,python,incorrect_output,736,289
+codenet,0.80,3407,test,python,memory_failure,62,45
+codenet,0.80,3407,test,python,runtime_failure,649,267
+codenet,0.80,3407,test,python,timeout,393,177
+codenet,0.80,7777,fit,c,accepted,5948,1337
+codenet,0.80,7777,fit,c,compilation_failure,2691,777
+codenet,0.80,7777,fit,c,incorrect_output,4172,1052
+codenet,0.80,7777,fit,c,memory_failure,161,83
+codenet,0.80,7777,fit,c,runtime_failure,2775,793
+codenet,0.80,7777,fit,c,timeout,2119,640
+codenet,0.80,7777,fit,cpp,accepted,17054,1678
+codenet,0.80,7777,fit,cpp,compilation_failure,6611,1392
+codenet,0.80,7777,fit,cpp,incorrect_output,11486,1511
+codenet,0.80,7777,fit,cpp,memory_failure,2142,601
+codenet,0.80,7777,fit,cpp,runtime_failure,6552,1330
+codenet,0.80,7777,fit,cpp,timeout,6629,1335
+codenet,0.80,7777,fit,java,accepted,6054,1306
+codenet,0.80,7777,fit,java,compilation_failure,2773,819
+codenet,0.80,7777,fit,java,incorrect_output,4612,1118
+codenet,0.80,7777,fit,java,memory_failure,673,236
+codenet,0.80,7777,fit,java,runtime_failure,3139,888
+codenet,0.80,7777,fit,java,timeout,2216,646
+codenet,0.80,7777,fit,python,accepted,6309,1254
+codenet,0.80,7777,fit,python,incorrect_output,4028,925
+codenet,0.80,7777,fit,python,memory_failure,257,104
+codenet,0.80,7777,fit,python,runtime_failure,3447,856
+codenet,0.80,7777,fit,python,timeout,2288,589
+codenet,0.80,7777,development,c,accepted,880,323
+codenet,0.80,7777,development,c,compilation_failure,373,181
+codenet,0.80,7777,development,c,incorrect_output,637,267
+codenet,0.80,7777,development,c,memory_failure,23,15
+codenet,0.80,7777,development,c,runtime_failure,402,200
+codenet,0.80,7777,development,c,timeout,319,165
+codenet,0.80,7777,development,cpp,accepted,2769,420
+codenet,0.80,7777,development,cpp,compilation_failure,1050,338
+codenet,0.80,7777,development,cpp,incorrect_output,2019,385
+codenet,0.80,7777,development,cpp,memory_failure,405,158
+codenet,0.80,7777,development,cpp,runtime_failure,1125,339
+codenet,0.80,7777,development,cpp,timeout,1082,323
+codenet,0.80,7777,development,java,accepted,909,327
+codenet,0.80,7777,development,java,compilation_failure,391,199
+codenet,0.80,7777,development,java,incorrect_output,729,280
+codenet,0.80,7777,development,java,memory_failure,123,70
+codenet,0.80,7777,development,java,runtime_failure,465,218
+codenet,0.80,7777,development,java,timeout,363,160
+codenet,0.80,7777,development,python,accepted,848,307
+codenet,0.80,7777,development,python,incorrect_output,554,241
+codenet,0.80,7777,development,python,memory_failure,39,30
+codenet,0.80,7777,development,python,runtime_failure,497,215
+codenet,0.80,7777,development,python,timeout,332,158
+codenet,0.80,7777,test,c,accepted,1159,408
+codenet,0.80,7777,test,c,compilation_failure,514,252
+codenet,0.80,7777,test,c,incorrect_output,805,328
+codenet,0.80,7777,test,c,memory_failure,35,25
+codenet,0.80,7777,test,c,runtime_failure,505,242
+codenet,0.80,7777,test,c,timeout,431,216
+codenet,0.80,7777,test,cpp,accepted,3828,527
+codenet,0.80,7777,test,cpp,compilation_failure,1348,434
+codenet,0.80,7777,test,cpp,incorrect_output,2526,472
+codenet,0.80,7777,test,cpp,memory_failure,443,181
+codenet,0.80,7777,test,cpp,runtime_failure,1341,414
+codenet,0.80,7777,test,cpp,timeout,1433,414
+codenet,0.80,7777,test,java,accepted,1171,405
+codenet,0.80,7777,test,java,compilation_failure,505,252
+codenet,0.80,7777,test,java,incorrect_output,909,346
+codenet,0.80,7777,test,java,memory_failure,121,71
+codenet,0.80,7777,test,java,runtime_failure,597,276
+codenet,0.80,7777,test,java,timeout,435,208
+codenet,0.80,7777,test,python,accepted,1188,406
+codenet,0.80,7777,test,python,incorrect_output,737,301
+codenet,0.80,7777,test,python,memory_failure,47,31
+codenet,0.80,7777,test,python,runtime_failure,638,278
+codenet,0.80,7777,test,python,timeout,413,188
+codenet,0.90,42,fit,c,accepted,5526,1547
+codenet,0.90,42,fit,c,compilation_failure,2495,935
+codenet,0.90,42,fit,c,incorrect_output,3892,1244
+codenet,0.90,42,fit,c,memory_failure,130,77
+codenet,0.90,42,fit,c,runtime_failure,2597,963
+codenet,0.90,42,fit,c,timeout,1975,771
+codenet,0.90,42,fit,cpp,accepted,16203,1946
+codenet,0.90,42,fit,cpp,compilation_failure,6229,1611
+codenet,0.90,42,fit,cpp,incorrect_output,10999,1753
+codenet,0.90,42,fit,cpp,memory_failure,2023,664
+codenet,0.90,42,fit,cpp,runtime_failure,6239,1540
+codenet,0.90,42,fit,cpp,timeout,6251,1525
+codenet,0.90,42,fit,java,accepted,5699,1530
+codenet,0.90,42,fit,java,compilation_failure,2575,968
+codenet,0.90,42,fit,java,incorrect_output,4416,1331
+codenet,0.90,42,fit,java,memory_failure,648,278
+codenet,0.90,42,fit,java,runtime_failure,2882,1048
+codenet,0.90,42,fit,java,timeout,2096,768
+codenet,0.90,42,fit,python,accepted,5899,1483
+codenet,0.90,42,fit,python,incorrect_output,3768,1126
+codenet,0.90,42,fit,python,memory_failure,240,118
+codenet,0.90,42,fit,python,runtime_failure,3211,1038
+codenet,0.90,42,fit,python,timeout,2130,735
+codenet,0.90,42,development,c,accepted,1073,390
+codenet,0.90,42,development,c,compilation_failure,442,230
+codenet,0.90,42,development,c,incorrect_output,727,311
+codenet,0.90,42,development,c,memory_failure,34,24
+codenet,0.90,42,development,c,runtime_failure,438,221
+codenet,0.90,42,development,c,timeout,381,199
+codenet,0.90,42,development,cpp,accepted,3202,484
+codenet,0.90,42,development,cpp,compilation_failure,1269,405
+codenet,0.90,42,development,cpp,incorrect_output,2112,442
+codenet,0.90,42,development,cpp,memory_failure,478,186
+codenet,0.90,42,development,cpp,runtime_failure,1256,400
+codenet,0.90,42,development,cpp,timeout,1317,396
+codenet,0.90,42,development,java,accepted,1075,386
+codenet,0.90,42,development,java,compilation_failure,445,242
+codenet,0.90,42,development,java,incorrect_output,788,319
+codenet,0.90,42,development,java,memory_failure,118,70
+codenet,0.90,42,development,java,runtime_failure,554,265
+codenet,0.90,42,development,java,timeout,392,198
+codenet,0.90,42,development,python,accepted,1120,377
+codenet,0.90,42,development,python,incorrect_output,681,290
+codenet,0.90,42,development,python,memory_failure,51,38
+codenet,0.90,42,development,python,runtime_failure,611,272
+codenet,0.90,42,development,python,timeout,421,193
+codenet,0.90,42,test,c,accepted,1388,500
+codenet,0.90,42,test,c,compilation_failure,641,300
+codenet,0.90,42,test,c,incorrect_output,995,405
+codenet,0.90,42,test,c,memory_failure,55,32
+codenet,0.90,42,test,c,runtime_failure,647,306
+codenet,0.90,42,test,c,timeout,513,261
+codenet,0.90,42,test,cpp,accepted,4246,609
+codenet,0.90,42,test,cpp,compilation_failure,1511,506
+codenet,0.90,42,test,cpp,incorrect_output,2920,555
+codenet,0.90,42,test,cpp,memory_failure,489,208
+codenet,0.90,42,test,cpp,runtime_failure,1523,487
+codenet,0.90,42,test,cpp,timeout,1576,489
+codenet,0.90,42,test,java,accepted,1360,482
+codenet,0.90,42,test,java,compilation_failure,649,312
+codenet,0.90,42,test,java,incorrect_output,1046,419
+codenet,0.90,42,test,java,memory_failure,151,81
+codenet,0.90,42,test,java,runtime_failure,765,342
+codenet,0.90,42,test,java,timeout,526,258
+codenet,0.90,42,test,python,accepted,1326,465
+codenet,0.90,42,test,python,incorrect_output,870,356
+codenet,0.90,42,test,python,memory_failure,52,37
+codenet,0.90,42,test,python,runtime_failure,760,324
+codenet,0.90,42,test,python,timeout,482,221
+codenet,0.90,123,fit,c,accepted,5517,1555
+codenet,0.90,123,fit,c,compilation_failure,2480,930
+codenet,0.90,123,fit,c,incorrect_output,3927,1263
+codenet,0.90,123,fit,c,memory_failure,148,87
+codenet,0.90,123,fit,c,runtime_failure,2558,959
+codenet,0.90,123,fit,c,timeout,2001,798
+codenet,0.90,123,fit,cpp,accepted,16163,1943
+codenet,0.90,123,fit,cpp,compilation_failure,6232,1614
+codenet,0.90,123,fit,cpp,incorrect_output,11228,1775
+codenet,0.90,123,fit,cpp,memory_failure,2115,696
+codenet,0.90,123,fit,cpp,runtime_failure,6299,1560
+codenet,0.90,123,fit,cpp,timeout,6431,1563
+codenet,0.90,123,fit,java,accepted,5649,1535
+codenet,0.90,123,fit,java,compilation_failure,2568,979
+codenet,0.90,123,fit,java,incorrect_output,4408,1333
+codenet,0.90,123,fit,java,memory_failure,671,287
+codenet,0.90,123,fit,java,runtime_failure,2970,1071
+codenet,0.90,123,fit,java,timeout,2145,809
+codenet,0.90,123,fit,python,accepted,5800,1483
+codenet,0.90,123,fit,python,incorrect_output,3789,1148
+codenet,0.90,123,fit,python,memory_failure,251,126
+codenet,0.90,123,fit,python,runtime_failure,3274,1059
+codenet,0.90,123,fit,python,timeout,2157,744
+codenet,0.90,123,development,c,accepted,1094,395
+codenet,0.90,123,development,c,compilation_failure,492,239
+codenet,0.90,123,development,c,incorrect_output,739,304
+codenet,0.90,123,development,c,memory_failure,34,21
+codenet,0.90,123,development,c,runtime_failure,475,223
+codenet,0.90,123,development,c,timeout,374,192
+codenet,0.90,123,development,cpp,accepted,3390,487
+codenet,0.90,123,development,cpp,compilation_failure,1232,405
+codenet,0.90,123,development,cpp,incorrect_output,2117,432
+codenet,0.90,123,development,cpp,memory_failure,385,157
+codenet,0.90,123,development,cpp,runtime_failure,1202,385
+codenet,0.90,123,development,cpp,timeout,1163,375
+codenet,0.90,123,development,java,accepted,1088,382
+codenet,0.90,123,development,java,compilation_failure,490,240
+codenet,0.90,123,development,java,incorrect_output,799,326
+codenet,0.90,123,development,java,memory_failure,102,62
+codenet,0.90,123,development,java,runtime_failure,524,246
+codenet,0.90,123,development,java,timeout,391,183
+codenet,0.90,123,development,python,accepted,1138,374
+codenet,0.90,123,development,python,incorrect_output,685,280
+codenet,0.90,123,development,python,memory_failure,46,34
+codenet,0.90,123,development,python,runtime_failure,580,251
+codenet,0.90,123,development,python,timeout,418,198
+codenet,0.90,123,test,c,accepted,1376,487
+codenet,0.90,123,test,c,compilation_failure,606,296
+codenet,0.90,123,test,c,incorrect_output,948,393
+codenet,0.90,123,test,c,memory_failure,37,25
+codenet,0.90,123,test,c,runtime_failure,649,308
+codenet,0.90,123,test,c,timeout,494,241
+codenet,0.90,123,test,cpp,accepted,4098,609
+codenet,0.90,123,test,cpp,compilation_failure,1545,503
+codenet,0.90,123,test,cpp,incorrect_output,2686,543
+codenet,0.90,123,test,cpp,memory_failure,490,205
+codenet,0.90,123,test,cpp,runtime_failure,1517,482
+codenet,0.90,123,test,cpp,timeout,1550,472
+codenet,0.90,123,test,java,accepted,1397,481
+codenet,0.90,123,test,java,compilation_failure,611,303
+codenet,0.90,123,test,java,incorrect_output,1043,410
+codenet,0.90,123,test,java,memory_failure,144,80
+codenet,0.90,123,test,java,runtime_failure,707,338
+codenet,0.90,123,test,java,timeout,478,232
+codenet,0.90,123,test,python,accepted,1407,468
+codenet,0.90,123,test,python,incorrect_output,845,344
+codenet,0.90,123,test,python,memory_failure,46,33
+codenet,0.90,123,test,python,runtime_failure,728,324
+codenet,0.90,123,test,python,timeout,458,207
+codenet,0.90,2026,fit,c,accepted,4299,1546
+codenet,0.90,2026,fit,c,compilation_failure,1929,923
+codenet,0.90,2026,fit,c,incorrect_output,3008,1236
+codenet,0.90,2026,fit,c,memory_failure,129,88
+codenet,0.90,2026,fit,c,runtime_failure,1988,942
+codenet,0.90,2026,fit,c,timeout,1558,781
+codenet,0.90,2026,fit,cpp,accepted,13299,1939
+codenet,0.90,2026,fit,cpp,compilation_failure,4931,1610
+codenet,0.90,2026,fit,cpp,incorrect_output,8903,1754
+codenet,0.90,2026,fit,cpp,memory_failure,1708,696
+codenet,0.90,2026,fit,cpp,runtime_failure,4886,1536
+codenet,0.90,2026,fit,cpp,timeout,5069,1546
+codenet,0.90,2026,fit,java,accepted,4332,1500
+codenet,0.90,2026,fit,java,compilation_failure,1968,961
+codenet,0.90,2026,fit,java,incorrect_output,3381,1309
+codenet,0.90,2026,fit,java,memory_failure,475,265
+codenet,0.90,2026,fit,java,runtime_failure,2278,1057
+codenet,0.90,2026,fit,java,timeout,1640,776
+codenet,0.90,2026,fit,python,accepted,4333,1471
+codenet,0.90,2026,fit,python,incorrect_output,2760,1119
+codenet,0.90,2026,fit,python,memory_failure,168,118
+codenet,0.90,2026,fit,python,runtime_failure,2408,1033
+codenet,0.90,2026,fit,python,timeout,1613,742
+codenet,0.90,2026,development,c,accepted,2282,395
+codenet,0.90,2026,development,c,compilation_failure,1048,243
+codenet,0.90,2026,development,c,incorrect_output,1583,308
+codenet,0.90,2026,development,c,memory_failure,60,26
+codenet,0.90,2026,development,c,runtime_failure,1089,248
+codenet,0.90,2026,development,c,timeout,834,204
+codenet,0.90,2026,development,cpp,accepted,6180,489
+codenet,0.90,2026,development,cpp,compilation_failure,2531,403
+codenet,0.90,2026,development,cpp,incorrect_output,4397,442
+codenet,0.90,2026,development,cpp,memory_failure,799,160
+codenet,0.90,2026,development,cpp,runtime_failure,2559,396
+codenet,0.90,2026,development,cpp,timeout,2521,384
+codenet,0.90,2026,development,java,accepted,2375,398
+codenet,0.90,2026,development,java,compilation_failure,1116,256
+codenet,0.90,2026,development,java,incorrect_output,1737,335
+codenet,0.90,2026,development,java,memory_failure,268,77
+codenet,0.90,2026,development,java,runtime_failure,1205,267
+codenet,0.90,2026,development,java,timeout,849,198
+codenet,0.90,2026,development,python,accepted,2653,393
+codenet,0.90,2026,development,python,incorrect_output,1670,297
+codenet,0.90,2026,development,python,memory_failure,118,41
+codenet,0.90,2026,development,python,runtime_failure,1422,276
+codenet,0.90,2026,development,python,timeout,933,189
+codenet,0.90,2026,test,c,accepted,1406,496
+codenet,0.90,2026,test,c,compilation_failure,601,299
+codenet,0.90,2026,test,c,incorrect_output,1023,416
+codenet,0.90,2026,test,c,memory_failure,30,19
+codenet,0.90,2026,test,c,runtime_failure,605,300
+codenet,0.90,2026,test,c,timeout,477,246
+codenet,0.90,2026,test,cpp,accepted,4172,611
+codenet,0.90,2026,test,cpp,compilation_failure,1547,509
+codenet,0.90,2026,test,cpp,incorrect_output,2731,554
+codenet,0.90,2026,test,cpp,memory_failure,483,202
+codenet,0.90,2026,test,cpp,runtime_failure,1573,495
+codenet,0.90,2026,test,cpp,timeout,1554,480
+codenet,0.90,2026,test,java,accepted,1427,500
+codenet,0.90,2026,test,java,compilation_failure,585,305
+codenet,0.90,2026,test,java,incorrect_output,1132,425
+codenet,0.90,2026,test,java,memory_failure,174,87
+codenet,0.90,2026,test,java,runtime_failure,718,331
+codenet,0.90,2026,test,java,timeout,525,250
+codenet,0.90,2026,test,python,accepted,1359,461
+codenet,0.90,2026,test,python,incorrect_output,889,356
+codenet,0.90,2026,test,python,memory_failure,57,34
+codenet,0.90,2026,test,python,runtime_failure,752,325
+codenet,0.90,2026,test,python,timeout,487,218
+codenet,0.90,3407,fit,c,accepted,4345,1551
+codenet,0.90,3407,fit,c,compilation_failure,1930,938
+codenet,0.90,3407,fit,c,incorrect_output,3043,1248
+codenet,0.90,3407,fit,c,memory_failure,122,84
+codenet,0.90,3407,fit,c,runtime_failure,1972,948
+codenet,0.90,3407,fit,c,timeout,1553,789
+codenet,0.90,3407,fit,cpp,accepted,13012,1942
+codenet,0.90,3407,fit,cpp,compilation_failure,4930,1625
+codenet,0.90,3407,fit,cpp,incorrect_output,8959,1766
+codenet,0.90,3407,fit,cpp,memory_failure,1589,675
+codenet,0.90,3407,fit,cpp,runtime_failure,4889,1551
+codenet,0.90,3407,fit,cpp,timeout,5004,1538
+codenet,0.90,3407,fit,java,accepted,4400,1520
+codenet,0.90,3407,fit,java,compilation_failure,1957,980
+codenet,0.90,3407,fit,java,incorrect_output,3412,1327
+codenet,0.90,3407,fit,java,memory_failure,499,280
+codenet,0.90,3407,fit,java,runtime_failure,2267,1067
+codenet,0.90,3407,fit,java,timeout,1603,767
+codenet,0.90,3407,fit,python,accepted,4463,1491
+codenet,0.90,3407,fit,python,incorrect_output,2777,1120
+codenet,0.90,3407,fit,python,memory_failure,164,116
+codenet,0.90,3407,fit,python,runtime_failure,2413,1038
+codenet,0.90,3407,fit,python,timeout,1605,739
+codenet,0.90,3407,development,c,accepted,1089,390
+codenet,0.90,3407,development,c,compilation_failure,507,239
+codenet,0.90,3407,development,c,incorrect_output,793,318
+codenet,0.90,3407,development,c,memory_failure,34,25
+codenet,0.90,3407,development,c,runtime_failure,509,235
+codenet,0.90,3407,development,c,timeout,396,186
+codenet,0.90,3407,development,cpp,accepted,3438,487
+codenet,0.90,3407,development,cpp,compilation_failure,1254,398
+codenet,0.90,3407,development,cpp,incorrect_output,2291,439
+codenet,0.90,3407,development,cpp,memory_failure,482,174
+codenet,0.90,3407,development,cpp,runtime_failure,1306,389
+codenet,0.90,3407,development,cpp,timeout,1310,392
+codenet,0.90,3407,development,java,accepted,1138,387
+codenet,0.90,3407,development,java,compilation_failure,481,231
+codenet,0.90,3407,development,java,incorrect_output,866,318
+codenet,0.90,3407,development,java,memory_failure,139,68
+codenet,0.90,3407,development,java,runtime_failure,558,251
+codenet,0.90,3407,development,java,timeout,430,196
+codenet,0.90,3407,development,python,accepted,1084,362
+codenet,0.90,3407,development,python,incorrect_output,751,288
+codenet,0.90,3407,development,python,memory_failure,52,32
+codenet,0.90,3407,development,python,runtime_failure,646,263
+codenet,0.90,3407,development,python,timeout,416,183
+codenet,0.90,3407,test,c,accepted,2553,496
+codenet,0.90,3407,test,c,compilation_failure,1141,288
+codenet,0.90,3407,test,c,incorrect_output,1778,394
+codenet,0.90,3407,test,c,memory_failure,63,24
+codenet,0.90,3407,test,c,runtime_failure,1201,307
+codenet,0.90,3407,test,c,timeout,920,256
+codenet,0.90,3407,test,cpp,accepted,7201,610
+codenet,0.90,3407,test,cpp,compilation_failure,2825,499
+codenet,0.90,3407,test,cpp,incorrect_output,4781,545
+codenet,0.90,3407,test,cpp,memory_failure,919,209
+codenet,0.90,3407,test,cpp,runtime_failure,2823,487
+codenet,0.90,3407,test,cpp,timeout,2830,480
+codenet,0.90,3407,test,java,accepted,2596,491
+codenet,0.90,3407,test,java,compilation_failure,1231,311
+codenet,0.90,3407,test,java,incorrect_output,1972,424
+codenet,0.90,3407,test,java,memory_failure,279,81
+codenet,0.90,3407,test,java,runtime_failure,1376,337
+codenet,0.90,3407,test,java,timeout,981,261
+codenet,0.90,3407,test,python,accepted,2798,472
+codenet,0.90,3407,test,python,incorrect_output,1791,364
+codenet,0.90,3407,test,python,memory_failure,127,45
+codenet,0.90,3407,test,python,runtime_failure,1523,333
+codenet,0.90,3407,test,python,timeout,1012,227
+codenet,0.90,7777,fit,c,accepted,5503,1557
+codenet,0.90,7777,fit,c,compilation_failure,2555,964
+codenet,0.90,7777,fit,c,incorrect_output,3971,1279
+codenet,0.90,7777,fit,c,memory_failure,163,95
+codenet,0.90,7777,fit,c,runtime_failure,2658,987
+codenet,0.90,7777,fit,c,timeout,2015,805
+codenet,0.90,7777,fit,cpp,accepted,15816,1942
+codenet,0.90,7777,fit,cpp,compilation_failure,6321,1639
+codenet,0.90,7777,fit,cpp,incorrect_output,11121,1769
+codenet,0.90,7777,fit,cpp,memory_failure,2134,688
+codenet,0.90,7777,fit,cpp,runtime_failure,6327,1577
+codenet,0.90,7777,fit,cpp,timeout,6394,1567
+codenet,0.90,7777,fit,java,accepted,5646,1529
+codenet,0.90,7777,fit,java,compilation_failure,2623,994
+codenet,0.90,7777,fit,java,incorrect_output,4392,1352
+codenet,0.90,7777,fit,java,memory_failure,659,286
+codenet,0.90,7777,fit,java,runtime_failure,2979,1087
+codenet,0.90,7777,fit,java,timeout,2089,784
+codenet,0.90,7777,fit,python,accepted,5798,1479
+codenet,0.90,7777,fit,python,incorrect_output,3776,1152
+codenet,0.90,7777,fit,python,memory_failure,238,123
+codenet,0.90,7777,fit,python,runtime_failure,3242,1078
+codenet,0.90,7777,fit,python,timeout,2156,754
+codenet,0.90,7777,development,c,accepted,1074,389
+codenet,0.90,7777,development,c,compilation_failure,436,212
+codenet,0.90,7777,development,c,incorrect_output,721,295
+codenet,0.90,7777,development,c,memory_failure,24,17
+codenet,0.90,7777,development,c,runtime_failure,435,211
+codenet,0.90,7777,development,c,timeout,352,171
+codenet,0.90,7777,development,cpp,accepted,3528,487
+codenet,0.90,7777,development,cpp,compilation_failure,1221,394
+codenet,0.90,7777,development,cpp,incorrect_output,2269,435
+codenet,0.90,7777,development,cpp,memory_failure,359,165
+codenet,0.90,7777,development,cpp,runtime_failure,1244,380
+codenet,0.90,7777,development,cpp,timeout,1230,369
+codenet,0.90,7777,development,java,accepted,1103,386
+codenet,0.90,7777,development,java,compilation_failure,439,220
+codenet,0.90,7777,development,java,incorrect_output,827,319
+codenet,0.90,7777,development,java,memory_failure,115,63
+codenet,0.90,7777,development,java,runtime_failure,529,240
+codenet,0.90,7777,development,java,timeout,392,182
+codenet,0.90,7777,development,python,accepted,1072,360
+codenet,0.90,7777,development,python,incorrect_output,641,263
+codenet,0.90,7777,development,python,memory_failure,33,25
+codenet,0.90,7777,development,python,runtime_failure,551,222
+codenet,0.90,7777,development,python,timeout,363,156
+codenet,0.90,7777,test,c,accepted,1410,491
+codenet,0.90,7777,test,c,compilation_failure,587,289
+codenet,0.90,7777,test,c,incorrect_output,922,386
+codenet,0.90,7777,test,c,memory_failure,32,21
+codenet,0.90,7777,test,c,runtime_failure,589,292
+codenet,0.90,7777,test,c,timeout,502,255
+codenet,0.90,7777,test,cpp,accepted,4307,610
+codenet,0.90,7777,test,cpp,compilation_failure,1467,489
+codenet,0.90,7777,test,cpp,incorrect_output,2641,546
+codenet,0.90,7777,test,cpp,memory_failure,497,205
+codenet,0.90,7777,test,cpp,runtime_failure,1447,470
+codenet,0.90,7777,test,cpp,timeout,1520,474
+codenet,0.90,7777,test,java,accepted,1385,483
+codenet,0.90,7777,test,java,compilation_failure,607,308
+codenet,0.90,7777,test,java,incorrect_output,1031,398
+codenet,0.90,7777,test,java,memory_failure,143,80
+codenet,0.90,7777,test,java,runtime_failure,693,328
+codenet,0.90,7777,test,java,timeout,533,258
+codenet,0.90,7777,test,python,accepted,1475,486
+codenet,0.90,7777,test,python,incorrect_output,902,357
+codenet,0.90,7777,test,python,memory_failure,72,45
+codenet,0.90,7777,test,python,runtime_failure,789,334
+codenet,0.90,7777,test,python,timeout,514,239
+codenet,0.95,42,fit,c,accepted,5579,1602
+codenet,0.95,42,fit,c,compilation_failure,2481,952
+codenet,0.95,42,fit,c,incorrect_output,3873,1277
+codenet,0.95,42,fit,c,memory_failure,148,82
+codenet,0.95,42,fit,c,runtime_failure,2574,966
+codenet,0.95,42,fit,c,timeout,1994,802
+codenet,0.95,42,fit,cpp,accepted,16466,1991
+codenet,0.95,42,fit,cpp,compilation_failure,6229,1657
+codenet,0.95,42,fit,cpp,incorrect_output,11153,1804
+codenet,0.95,42,fit,cpp,memory_failure,2085,702
+codenet,0.95,42,fit,cpp,runtime_failure,6181,1586
+codenet,0.95,42,fit,cpp,timeout,6250,1574
+codenet,0.95,42,fit,java,accepted,5637,1569
+codenet,0.95,42,fit,java,compilation_failure,2566,997
+codenet,0.95,42,fit,java,incorrect_output,4292,1356
+codenet,0.95,42,fit,java,memory_failure,685,298
+codenet,0.95,42,fit,java,runtime_failure,2933,1090
+codenet,0.95,42,fit,java,timeout,2081,796
+codenet,0.95,42,fit,python,accepted,5891,1534
+codenet,0.95,42,fit,python,incorrect_output,3681,1147
+codenet,0.95,42,fit,python,memory_failure,239,120
+codenet,0.95,42,fit,python,runtime_failure,3176,1066
+codenet,0.95,42,fit,python,timeout,2128,758
+codenet,0.95,42,development,c,accepted,1052,401
+codenet,0.95,42,development,c,compilation_failure,481,242
+codenet,0.95,42,development,c,incorrect_output,746,310
+codenet,0.95,42,development,c,memory_failure,36,23
+codenet,0.95,42,development,c,runtime_failure,508,251
+codenet,0.95,42,development,c,timeout,392,202
+codenet,0.95,42,development,cpp,accepted,3207,498
+codenet,0.95,42,development,cpp,compilation_failure,1233,407
+codenet,0.95,42,development,cpp,incorrect_output,2120,443
+codenet,0.95,42,development,cpp,memory_failure,384,167
+codenet,0.95,42,development,cpp,runtime_failure,1232,391
+codenet,0.95,42,development,cpp,timeout,1282,391
+codenet,0.95,42,development,java,accepted,1056,386
+codenet,0.95,42,development,java,compilation_failure,509,258
+codenet,0.95,42,development,java,incorrect_output,852,338
+codenet,0.95,42,development,java,memory_failure,121,73
+codenet,0.95,42,development,java,runtime_failure,578,268
+codenet,0.95,42,development,java,timeout,442,212
+codenet,0.95,42,development,python,accepted,1099,386
+codenet,0.95,42,development,python,incorrect_output,751,300
+codenet,0.95,42,development,python,memory_failure,48,37
+codenet,0.95,42,development,python,runtime_failure,649,278
+codenet,0.95,42,development,python,timeout,440,202
+codenet,0.95,42,test,c,accepted,1356,497
+codenet,0.95,42,test,c,compilation_failure,616,307
+codenet,0.95,42,test,c,incorrect_output,995,417
+codenet,0.95,42,test,c,memory_failure,35,28
+codenet,0.95,42,test,c,runtime_failure,600,305
+codenet,0.95,42,test,c,timeout,483,253
+codenet,0.95,42,test,cpp,accepted,3978,621
+codenet,0.95,42,test,cpp,compilation_failure,1547,520
+codenet,0.95,42,test,cpp,incorrect_output,2758,566
+codenet,0.95,42,test,cpp,memory_failure,521,203
+codenet,0.95,42,test,cpp,runtime_failure,1605,505
+codenet,0.95,42,test,cpp,timeout,1612,498
+codenet,0.95,42,test,java,accepted,1441,504
+codenet,0.95,42,test,java,compilation_failure,594,302
+codenet,0.95,42,test,java,incorrect_output,1106,422
+codenet,0.95,42,test,java,memory_failure,111,65
+codenet,0.95,42,test,java,runtime_failure,690,334
+codenet,0.95,42,test,java,timeout,491,239
+codenet,0.95,42,test,python,accepted,1355,469
+codenet,0.95,42,test,python,incorrect_output,887,374
+codenet,0.95,42,test,python,memory_failure,56,38
+codenet,0.95,42,test,python,runtime_failure,757,332
+codenet,0.95,42,test,python,timeout,465,219
+codenet,0.95,123,fit,c,accepted,5580,1611
+codenet,0.95,123,fit,c,compilation_failure,2512,965
+codenet,0.95,123,fit,c,incorrect_output,3938,1302
+codenet,0.95,123,fit,c,memory_failure,158,90
+codenet,0.95,123,fit,c,runtime_failure,2561,977
+codenet,0.95,123,fit,c,timeout,2005,820
+codenet,0.95,123,fit,cpp,accepted,16003,1989
+codenet,0.95,123,fit,cpp,compilation_failure,6291,1666
+codenet,0.95,123,fit,cpp,incorrect_output,11101,1797
+codenet,0.95,123,fit,cpp,memory_failure,2141,707
+codenet,0.95,123,fit,cpp,runtime_failure,6287,1590
+codenet,0.95,123,fit,cpp,timeout,6362,1583
+codenet,0.95,123,fit,java,accepted,5673,1565
+codenet,0.95,123,fit,java,compilation_failure,2578,1002
+codenet,0.95,123,fit,java,incorrect_output,4343,1369
+codenet,0.95,123,fit,java,memory_failure,683,300
+codenet,0.95,123,fit,java,runtime_failure,2932,1094
+codenet,0.95,123,fit,java,timeout,2086,803
+codenet,0.95,123,fit,python,accepted,5860,1530
+codenet,0.95,123,fit,python,incorrect_output,3732,1175
+codenet,0.95,123,fit,python,memory_failure,259,134
+codenet,0.95,123,fit,python,runtime_failure,3236,1087
+codenet,0.95,123,fit,python,timeout,2123,747
+codenet,0.95,123,development,c,accepted,1116,398
+codenet,0.95,123,development,c,compilation_failure,478,237
+codenet,0.95,123,development,c,incorrect_output,754,308
+codenet,0.95,123,development,c,memory_failure,27,19
+codenet,0.95,123,development,c,runtime_failure,516,249
+codenet,0.95,123,development,c,timeout,388,189
+codenet,0.95,123,development,cpp,accepted,3579,499
+codenet,0.95,123,development,cpp,compilation_failure,1177,400
+codenet,0.95,123,development,cpp,incorrect_output,2315,452
+codenet,0.95,123,development,cpp,memory_failure,370,159
+codenet,0.95,123,development,cpp,runtime_failure,1224,387
+codenet,0.95,123,development,cpp,timeout,1208,384
+codenet,0.95,123,development,java,accepted,1125,403
+codenet,0.95,123,development,java,compilation_failure,494,246
+codenet,0.95,123,development,java,incorrect_output,843,331
+codenet,0.95,123,development,java,memory_failure,117,64
+codenet,0.95,123,development,java,runtime_failure,563,265
+codenet,0.95,123,development,java,timeout,398,192
+codenet,0.95,123,development,python,accepted,1143,385
+codenet,0.95,123,development,python,incorrect_output,701,283
+codenet,0.95,123,development,python,memory_failure,43,28
+codenet,0.95,123,development,python,runtime_failure,612,261
+codenet,0.95,123,development,python,timeout,389,187
+codenet,0.95,123,test,c,accepted,1291,491
+codenet,0.95,123,test,c,compilation_failure,588,299
+codenet,0.95,123,test,c,incorrect_output,922,394
+codenet,0.95,123,test,c,memory_failure,34,24
+codenet,0.95,123,test,c,runtime_failure,605,296
+codenet,0.95,123,test,c,timeout,476,248
+codenet,0.95,123,test,cpp,accepted,4069,622
+codenet,0.95,123,test,cpp,compilation_failure,1541,518
+codenet,0.95,123,test,cpp,incorrect_output,2615,564
+codenet,0.95,123,test,cpp,memory_failure,479,206
+codenet,0.95,123,test,cpp,runtime_failure,1507,505
+codenet,0.95,123,test,cpp,timeout,1574,496
+codenet,0.95,123,test,java,accepted,1336,491
+codenet,0.95,123,test,java,compilation_failure,597,309
+codenet,0.95,123,test,java,incorrect_output,1064,416
+codenet,0.95,123,test,java,memory_failure,117,72
+codenet,0.95,123,test,java,runtime_failure,706,333
+codenet,0.95,123,test,java,timeout,530,252
+codenet,0.95,123,test,python,accepted,1342,474
+codenet,0.95,123,test,python,incorrect_output,886,363
+codenet,0.95,123,test,python,memory_failure,41,33
+codenet,0.95,123,test,python,runtime_failure,734,328
+codenet,0.95,123,test,python,timeout,521,245
+codenet,0.95,2026,fit,c,accepted,4397,1605
+codenet,0.95,2026,fit,c,compilation_failure,2014,980
+codenet,0.95,2026,fit,c,incorrect_output,3165,1310
+codenet,0.95,2026,fit,c,memory_failure,117,76
+codenet,0.95,2026,fit,c,runtime_failure,2023,984
+codenet,0.95,2026,fit,c,timeout,1613,818
+codenet,0.95,2026,fit,cpp,accepted,13555,1990
+codenet,0.95,2026,fit,cpp,compilation_failure,5011,1661
+codenet,0.95,2026,fit,cpp,incorrect_output,9020,1801
+codenet,0.95,2026,fit,cpp,memory_failure,1631,686
+codenet,0.95,2026,fit,cpp,runtime_failure,4990,1594
+codenet,0.95,2026,fit,cpp,timeout,5088,1582
+codenet,0.95,2026,fit,java,accepted,4415,1568
+codenet,0.95,2026,fit,java,compilation_failure,1976,983
+codenet,0.95,2026,fit,java,incorrect_output,3477,1361
+codenet,0.95,2026,fit,java,memory_failure,482,275
+codenet,0.95,2026,fit,java,runtime_failure,2320,1092
+codenet,0.95,2026,fit,java,timeout,1628,792
+codenet,0.95,2026,fit,python,accepted,4416,1524
+codenet,0.95,2026,fit,python,incorrect_output,2886,1175
+codenet,0.95,2026,fit,python,memory_failure,197,131
+codenet,0.95,2026,fit,python,runtime_failure,2466,1068
+codenet,0.95,2026,fit,python,timeout,1603,742
+codenet,0.95,2026,development,c,accepted,2266,404
+codenet,0.95,2026,development,c,compilation_failure,1024,245
+codenet,0.95,2026,development,c,incorrect_output,1546,312
+codenet,0.95,2026,development,c,memory_failure,66,29
+codenet,0.95,2026,development,c,runtime_failure,1067,250
+codenet,0.95,2026,development,c,timeout,787,201
+codenet,0.95,2026,development,cpp,accepted,5984,500
+codenet,0.95,2026,development,cpp,compilation_failure,2504,414
+codenet,0.95,2026,development,cpp,incorrect_output,4239,454
+codenet,0.95,2026,development,cpp,memory_failure,799,159
+codenet,0.95,2026,development,cpp,runtime_failure,2527,401
+codenet,0.95,2026,development,cpp,timeout,2475,394
+codenet,0.95,2026,development,java,accepted,2373,409
+codenet,0.95,2026,development,java,compilation_failure,1099,273
+codenet,0.95,2026,development,java,incorrect_output,1728,345
+codenet,0.95,2026,development,java,memory_failure,261,69
+codenet,0.95,2026,development,java,runtime_failure,1182,274
+codenet,0.95,2026,development,java,timeout,856,208
+codenet,0.95,2026,development,python,accepted,2572,398
+codenet,0.95,2026,development,python,incorrect_output,1618,301
+codenet,0.95,2026,development,python,memory_failure,99,31
+codenet,0.95,2026,development,python,runtime_failure,1383,285
+codenet,0.95,2026,development,python,timeout,930,207
+codenet,0.95,2026,test,c,accepted,1324,491
+codenet,0.95,2026,test,c,compilation_failure,540,276
+codenet,0.95,2026,test,c,incorrect_output,903,382
+codenet,0.95,2026,test,c,memory_failure,36,28
+codenet,0.95,2026,test,c,runtime_failure,592,288
+codenet,0.95,2026,test,c,timeout,469,238
+codenet,0.95,2026,test,cpp,accepted,4112,620
+codenet,0.95,2026,test,cpp,compilation_failure,1494,509
+codenet,0.95,2026,test,cpp,incorrect_output,2772,558
+codenet,0.95,2026,test,cpp,memory_failure,560,227
+codenet,0.95,2026,test,cpp,runtime_failure,1501,487
+codenet,0.95,2026,test,cpp,timeout,1581,487
+codenet,0.95,2026,test,java,accepted,1346,482
+codenet,0.95,2026,test,java,compilation_failure,594,301
+codenet,0.95,2026,test,java,incorrect_output,1045,410
+codenet,0.95,2026,test,java,memory_failure,174,92
+codenet,0.95,2026,test,java,runtime_failure,699,326
+codenet,0.95,2026,test,java,timeout,530,247
+codenet,0.95,2026,test,python,accepted,1357,467
+codenet,0.95,2026,test,python,incorrect_output,815,345
+codenet,0.95,2026,test,python,memory_failure,47,33
+codenet,0.95,2026,test,python,runtime_failure,733,323
+codenet,0.95,2026,test,python,timeout,500,230
+codenet,0.95,3407,fit,c,accepted,4315,1583
+codenet,0.95,3407,fit,c,compilation_failure,1964,958
+codenet,0.95,3407,fit,c,incorrect_output,3070,1263
+codenet,0.95,3407,fit,c,memory_failure,123,82
+codenet,0.95,3407,fit,c,runtime_failure,2011,968
+codenet,0.95,3407,fit,c,timeout,1574,804
+codenet,0.95,3407,fit,cpp,accepted,13376,1988
+codenet,0.95,3407,fit,cpp,compilation_failure,4898,1637
+codenet,0.95,3407,fit,cpp,incorrect_output,8974,1786
+codenet,0.95,3407,fit,cpp,memory_failure,1667,683
+codenet,0.95,3407,fit,cpp,runtime_failure,4920,1573
+codenet,0.95,3407,fit,cpp,timeout,5140,1567
+codenet,0.95,3407,fit,java,accepted,4359,1557
+codenet,0.95,3407,fit,java,compilation_failure,1987,987
+codenet,0.95,3407,fit,java,incorrect_output,3423,1340
+codenet,0.95,3407,fit,java,memory_failure,465,269
+codenet,0.95,3407,fit,java,runtime_failure,2273,1073
+codenet,0.95,3407,fit,java,timeout,1670,803
+codenet,0.95,3407,fit,python,accepted,4407,1524
+codenet,0.95,3407,fit,python,incorrect_output,2840,1158
+codenet,0.95,3407,fit,python,memory_failure,175,117
+codenet,0.95,3407,fit,python,runtime_failure,2463,1067
+codenet,0.95,3407,fit,python,timeout,1642,762
+codenet,0.95,3407,development,c,accepted,1132,407
+codenet,0.95,3407,development,c,compilation_failure,486,252
+codenet,0.95,3407,development,c,incorrect_output,786,338
+codenet,0.95,3407,development,c,memory_failure,32,21
+codenet,0.95,3407,development,c,runtime_failure,513,258
+codenet,0.95,3407,development,c,timeout,400,202
+codenet,0.95,3407,development,cpp,accepted,3273,498
+codenet,0.95,3407,development,cpp,compilation_failure,1256,428
+codenet,0.95,3407,development,cpp,incorrect_output,2164,458
+codenet,0.95,3407,development,cpp,memory_failure,378,166
+codenet,0.95,3407,development,cpp,runtime_failure,1247,405
+codenet,0.95,3407,development,cpp,timeout,1247,402
+codenet,0.95,3407,development,java,accepted,1185,406
+codenet,0.95,3407,development,java,compilation_failure,507,253
+codenet,0.95,3407,development,java,incorrect_output,872,349
+codenet,0.95,3407,development,java,memory_failure,145,72
+codenet,0.95,3407,development,java,runtime_failure,583,280
+codenet,0.95,3407,development,java,timeout,384,190
+codenet,0.95,3407,development,python,accepted,1101,392
+codenet,0.95,3407,development,python,incorrect_output,742,299
+codenet,0.95,3407,development,python,memory_failure,61,41
+codenet,0.95,3407,development,python,runtime_failure,640,280
+codenet,0.95,3407,development,python,timeout,400,183
+codenet,0.95,3407,test,c,accepted,2540,510
+codenet,0.95,3407,test,c,compilation_failure,1128,291
+codenet,0.95,3407,test,c,incorrect_output,1758,403
+codenet,0.95,3407,test,c,memory_failure,64,30
+codenet,0.95,3407,test,c,runtime_failure,1158,296
+codenet,0.95,3407,test,c,timeout,895,251
+codenet,0.95,3407,test,cpp,accepted,7002,624
+codenet,0.95,3407,test,cpp,compilation_failure,2855,519
+codenet,0.95,3407,test,cpp,incorrect_output,4893,569
+codenet,0.95,3407,test,cpp,memory_failure,945,223
+codenet,0.95,3407,test,cpp,runtime_failure,2851,504
+codenet,0.95,3407,test,cpp,timeout,2757,494
+codenet,0.95,3407,test,java,accepted,2590,496
+codenet,0.95,3407,test,java,compilation_failure,1175,317
+codenet,0.95,3407,test,java,incorrect_output,1955,427
+codenet,0.95,3407,test,java,memory_failure,307,95
+codenet,0.95,3407,test,java,runtime_failure,1345,339
+codenet,0.95,3407,test,java,timeout,960,254
+codenet,0.95,3407,test,python,accepted,2837,473
+codenet,0.95,3407,test,python,incorrect_output,1737,364
+codenet,0.95,3407,test,python,memory_failure,107,37
+codenet,0.95,3407,test,python,runtime_failure,1479,329
+codenet,0.95,3407,test,python,timeout,991,234
+codenet,0.95,7777,fit,c,accepted,5452,1604
+codenet,0.95,7777,fit,c,compilation_failure,2497,971
+codenet,0.95,7777,fit,c,incorrect_output,3853,1283
+codenet,0.95,7777,fit,c,memory_failure,143,86
+codenet,0.95,7777,fit,c,runtime_failure,2572,990
+codenet,0.95,7777,fit,c,timeout,1990,806
+codenet,0.95,7777,fit,cpp,accepted,16090,1987
+codenet,0.95,7777,fit,cpp,compilation_failure,6184,1649
+codenet,0.95,7777,fit,cpp,incorrect_output,11030,1802
+codenet,0.95,7777,fit,cpp,memory_failure,2070,678
+codenet,0.95,7777,fit,cpp,runtime_failure,6248,1591
+codenet,0.95,7777,fit,cpp,timeout,6240,1582
+codenet,0.95,7777,fit,java,accepted,5604,1586
+codenet,0.95,7777,fit,java,compilation_failure,2597,1027
+codenet,0.95,7777,fit,java,incorrect_output,4351,1372
+codenet,0.95,7777,fit,java,memory_failure,676,300
+codenet,0.95,7777,fit,java,runtime_failure,2948,1114
+codenet,0.95,7777,fit,java,timeout,2093,814
+codenet,0.95,7777,fit,python,accepted,5811,1542
+codenet,0.95,7777,fit,python,incorrect_output,3694,1174
+codenet,0.95,7777,fit,python,memory_failure,226,119
+codenet,0.95,7777,fit,python,runtime_failure,3206,1091
+codenet,0.95,7777,fit,python,timeout,2107,757
+codenet,0.95,7777,development,c,accepted,1162,409
+codenet,0.95,7777,development,c,compilation_failure,504,242
+codenet,0.95,7777,development,c,incorrect_output,796,323
+codenet,0.95,7777,development,c,memory_failure,32,20
+codenet,0.95,7777,development,c,runtime_failure,507,238
+codenet,0.95,7777,development,c,timeout,397,199
+codenet,0.95,7777,development,cpp,accepted,3340,498
+codenet,0.95,7777,development,cpp,compilation_failure,1280,415
+codenet,0.95,7777,development,cpp,incorrect_output,2208,451
+codenet,0.95,7777,development,cpp,memory_failure,422,189
+codenet,0.95,7777,development,cpp,runtime_failure,1252,396
+codenet,0.95,7777,development,cpp,timeout,1374,396
+codenet,0.95,7777,development,java,accepted,1151,398
+codenet,0.95,7777,development,java,compilation_failure,484,242
+codenet,0.95,7777,development,java,incorrect_output,860,338
+codenet,0.95,7777,development,java,memory_failure,123,66
+codenet,0.95,7777,development,java,runtime_failure,546,249
+codenet,0.95,7777,development,java,timeout,416,191
+codenet,0.95,7777,development,python,accepted,1132,383
+codenet,0.95,7777,development,python,incorrect_output,719,287
+codenet,0.95,7777,development,python,memory_failure,46,34
+codenet,0.95,7777,development,python,runtime_failure,620,259
+codenet,0.95,7777,development,python,timeout,403,183
+codenet,0.95,7777,test,c,accepted,1373,487
+codenet,0.95,7777,test,c,compilation_failure,577,288
+codenet,0.95,7777,test,c,incorrect_output,965,398
+codenet,0.95,7777,test,c,memory_failure,44,27
+codenet,0.95,7777,test,c,runtime_failure,603,294
+codenet,0.95,7777,test,c,timeout,482,252
+codenet,0.95,7777,test,cpp,accepted,4221,625
+codenet,0.95,7777,test,cpp,compilation_failure,1545,520
+codenet,0.95,7777,test,cpp,incorrect_output,2793,560
+codenet,0.95,7777,test,cpp,memory_failure,498,205
+codenet,0.95,7777,test,cpp,runtime_failure,1518,495
+codenet,0.95,7777,test,cpp,timeout,1530,485
+codenet,0.95,7777,test,java,accepted,1379,475
+codenet,0.95,7777,test,java,compilation_failure,588,288
+codenet,0.95,7777,test,java,incorrect_output,1039,406
+codenet,0.95,7777,test,java,memory_failure,118,70
+codenet,0.95,7777,test,java,runtime_failure,707,329
+codenet,0.95,7777,test,java,timeout,505,242
+codenet,0.95,7777,test,python,accepted,1402,464
+codenet,0.95,7777,test,python,incorrect_output,906,360
+codenet,0.95,7777,test,python,memory_failure,71,42
+codenet,0.95,7777,test,python,runtime_failure,756,326
+codenet,0.95,7777,test,python,timeout,523,239

@@ -1,0 +1,8 @@
+{
+  "status": "Failed",
+  "discovered_utc": "2026-12-21T09:25:13.471606+00:00",
+  "reason": "Non-finite frozen decoder embeddings were silently imputed; majority-class classifier endpoints do not measure decoder effectiveness",
+  "scope": "All qwen_decoder classifier and paired-contrast endpoints; retrieval preparation 93228 decoder_pair choices invalid and blocked before generation",
+  "preserved_cache": "cache/embeddings/master_20261221/qwen_decoder_512",
+  "correction": "New numerical pilot and separately versioned cache required; other representation fits and current prompt generation remain usable"
+}

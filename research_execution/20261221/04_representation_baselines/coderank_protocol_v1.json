@@ -1,0 +1,19 @@
+{
+  "study": "Source-only CodeRankEmbed comparator",
+  "analysis": "Exploratory; model pinned before RepairPrint efficacy scores",
+  "model": "nomic-ai/CodeRankEmbed",
+  "revision": "3c4b60807d71f79b43f3c4363786d9493691f8b1",
+  "inputs": "Raw buggy source, no natural-language search prefix, no labels",
+  "pooling": "Official CLS pooling, then L2 normalization",
+  "precision": "float32 inference and normalization",
+  "primary_context": 512,
+  "full_capacity_context": 8192,
+  "pilot": "Two fixed-hash-ranked sources per language; public Python/Java/C++ and CodeNet C (public has no C); repeat one individually to check batching; explicit long-input stress case",
+  "pilot_gate": "Finite 768-dimensional unit vectors, deterministic repetition within 1e-5, no missing/unexpected checkpoint keys, measured device and memory, no unhandled OOM",
+  "initial_batch_size": 8,
+  "minimum_batch_size": 1,
+  "shard_rows": 512,
+  "seed": 3407,
+  "execution": "Existing persistent GPU inbox; dependency-ready marker and acquired lease required; task completion never releases worker",
+  "comparison": "Same fixed grouped partitions and four-C development budget as controlled probes; full capacity kept separately from fixed context comparison"
+}

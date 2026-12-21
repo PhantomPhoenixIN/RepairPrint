@@ -70,7 +70,12 @@ def main():
         full_receipt = ROOT / "results/master_20261221/04_representation_baselines/qwen_decoder_full_receipt.json"
         if "REP02_DECODER_CACHE" in index and full_receipt.exists():
             completed = json.loads(full_receipt.read_text())
-            if completed.get("status") == "Completed" and completed.get("rows") == 256273:
+            invalidation = ROOT / 'results/master_20261221/04_representation_baselines/decoder_v1_validity.json'
+            if invalidation.exists() and json.loads(invalidation.read_text()).get('status') == 'Failed':
+                index['REP02_DECODER_CACHE'].update(status='Failed', exit_status='0',
+                    evidence=str(invalidation.relative_to(ROOT)),
+                    blocker='Execution exited zero but vectors are non-finite; v1 efficacy endpoints invalid. Separate v2 numerical gate and rebuild pending')
+            elif completed.get("status") == "Completed" and completed.get("rows") == 256273:
                 index["REP02_DECODER_CACHE"].update(status="Completed", exit_status="0",
                     evidence=str(full_receipt.relative_to(ROOT)),
                     blocker="Representation cache complete; supervised and transfer comparisons remain pending")

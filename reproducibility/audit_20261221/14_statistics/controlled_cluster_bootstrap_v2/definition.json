@@ -1,0 +1,27 @@
+{
+  "configuration": {
+    "source_sha256": "24dc026f1b26a763eaf2c56ff9824db337a6a2e1670adb5040b22055cce7c882",
+    "draws": 10000,
+    "seed": 3407,
+    "decoder_validity": "All v1 decoder contrasts excluded; use finite-gated v2 predictions only, paired by exact sample/group/label identities",
+    "primary": "normalized45",
+    "references": [
+      "token_tfidf",
+      "char_tfidf",
+      "qwen_decoder"
+    ],
+    "seeds": [
+      42,
+      123,
+      2026,
+      3407,
+      7777
+    ],
+    "resampling": "Paired multinomial resampling of held-out task components within each fixed partition",
+    "multiplicity": "Pointwise 95% intervals plus Bonferroni percentile intervals for three reference comparisons within each fixed setting/partition; no global claim across settings or seeds",
+    "family_size": 3,
+    "analysis": "Exploratory; outcomes partly observed before this analysis specification",
+    "caveat": "Bootstrap coverage is approximate; no p-value or confirmatory claim; settings and overlapping partitions must not be searched for significance"
+  },
+  "frozen_utc": "2026-12-21T09:33:38.404103+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "status": "Completed",
+  "manifests": 40,
+  "configuration": {
+    "seeds": [
+      42,
+      123,
+      2026,
+      3407,
+      7777
+    ],
+    "outer_test_fraction": 0.2,
+    "inner_dev_fraction": 0.2,
+    "inner_seed_offset": 911,
+    "source_sha256": "399b98cd230cc02acc474d82299f9141eddce7901565fdb6058bc6d8d0d98782",
+    "scope": "Exact membership replay; exploratory, not retrospective preregistration"
+  },
+  "limitation": "All-eligible populations only; subset-specific membership requires replay on that subset"
+}

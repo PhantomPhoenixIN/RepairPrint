@@ -26,3 +26,10 @@
 | K22 | Independent Java branch/assignment/try contracts disagree with frozen grammar coverage | Preserve raw disagreements, specify intended semantics, test separately held-out examples | Open; do not redefine contracts to manufacture agreement |
 | K23 | New Java driver initially reused temporary sample filenames across studies | Isolate future caches by run; preserve both selected-source sets and verify hashes | Fixed; both 500-source caches verified against frozen records; outcomes unchanged |
 | K24 | Largest existing CodeNet/LLMBugFix component contains 36,405 records and 529 problems | Report component and split composition; include appropriate grouping sensitivity | Quantified; sensitivity remains open |
+
+
+## Critical — decoder-v1 non-finite embeddings (2026-12-21)
+
+The operational pilot and 256,273-row cache finished without a numerical-value gate. The first 512-row shard contains 512 all-NaN vectors, and the DebugBench classifier matrix is non-finite. Generic median imputation silently turned empty neural columns into zeros, so majority-class qwen_decoder scores are invalid evidence of model effectiveness. Every dependent qwen_decoder classification/paired-statistics endpoint and retrieval preparation 93228 is invalidated. Original caches, receipts, predictions and failed preparation are retained. An exhaustive per-shard audit and five-variant numerical GPU pilot are queued; bfloat16/SDPA v2 extraction is gated on finite/unit vectors and float32 agreement. The exact root cause is unverified pending that pilot. Current prompt generation uses no decoder embedding cache and its valid pilot executions remain separate.
+
+See `results/master_20261221/04_representation_baselines/decoder_v1_validity.json`; future derived exports carry this notice. Original GPU exit status zero is retained as execution history, not scientific validity. Valid non-decoder classifier fits remain usable. No decoder comparison should enter the manuscript until corrected caches and dependent fits pass validation.

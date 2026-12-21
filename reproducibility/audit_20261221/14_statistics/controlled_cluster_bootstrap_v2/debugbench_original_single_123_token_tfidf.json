@@ -1,0 +1,55 @@
+{
+  "status": "Completed",
+  "identity": {
+    "paths": [
+      "results/master_20261221/05_classification/controlled/debugbench/single/123_normalized45.parquet",
+      "results/master_20261221/05_classification/controlled/debugbench/single/123_token_tfidf.parquet"
+    ],
+    "hashes": [
+      "bffa3511040c677ddb788398528fbffe560791d66cf141df185c5ef1f819c8dd",
+      "91b21226433bc59fa729a9d9eb1df35cd157c1be211761469d11e9bc24d62302"
+    ],
+    "configuration": {
+      "source_sha256": "24dc026f1b26a763eaf2c56ff9824db337a6a2e1670adb5040b22055cce7c882",
+      "draws": 10000,
+      "seed": 3407,
+      "decoder_validity": "All v1 decoder contrasts excluded; use finite-gated v2 predictions only, paired by exact sample/group/label identities",
+      "primary": "normalized45",
+      "references": [
+        "token_tfidf",
+        "char_tfidf",
+        "qwen_decoder"
+      ],
+      "seeds": [
+        42,
+        123,
+        2026,
+        3407,
+        7777
+      ],
+      "resampling": "Paired multinomial resampling of held-out task components within each fixed partition",
+      "multiplicity": "Pointwise 95% intervals plus Bonferroni percentile intervals for three reference comparisons within each fixed setting/partition; no global claim across settings or seeds",
+      "family_size": 3,
+      "analysis": "Exploratory; outcomes partly observed before this analysis specification",
+      "caveat": "Bootstrap coverage is approximate; no p-value or confirmatory claim; settings and overlapping partitions must not be searched for significance"
+    }
+  },
+  "result": {
+    "dataset": "debugbench",
+    "grouping": "original",
+    "subset": "single",
+    "seed": 123,
+    "method": "normalized45",
+    "reference": "token_tfidf",
+    "delta_macro_f1": 0.11940237541941434,
+    "lower95": 0.0636868910263679,
+    "upper95": 0.17458628517467,
+    "bonferroni_lower": 0.05122340747509343,
+    "bonferroni_upper": 0.18719999229492357,
+    "test_records": 428,
+    "task_components": 114,
+    "largest_test_component": 12,
+    "draws": 10000,
+    "family_size": 3
+  }
+}

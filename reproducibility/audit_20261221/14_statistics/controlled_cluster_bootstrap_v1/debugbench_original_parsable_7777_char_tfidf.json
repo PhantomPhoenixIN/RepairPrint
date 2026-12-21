@@ -1,0 +1,54 @@
+{
+  "status": "Completed",
+  "identity": {
+    "paths": [
+      "results/master_20261221/05_classification/controlled/debugbench/parsable/7777_normalized45.parquet",
+      "results/master_20261221/05_classification/controlled/debugbench/parsable/7777_char_tfidf.parquet"
+    ],
+    "hashes": [
+      "59101d4f2bd81b03998a58b73ff78cb88d686f9242fe5f2b51a643a29c2eac17",
+      "bd43e50ec403906fdffcad0ec94837d989275fa8874d00f507dd316fe6ae81bf"
+    ],
+    "configuration": {
+      "source_sha256": "1fab66bb0c87bd21fe72ecefd4cbc660716446e45d9cceba4d3ffcb25f0c5dbc",
+      "draws": 10000,
+      "seed": 3407,
+      "primary": "normalized45",
+      "references": [
+        "token_tfidf",
+        "char_tfidf",
+        "qwen_decoder"
+      ],
+      "seeds": [
+        42,
+        123,
+        2026,
+        3407,
+        7777
+      ],
+      "resampling": "Paired multinomial resampling of held-out task components within each fixed partition",
+      "multiplicity": "Pointwise 95% intervals plus Bonferroni percentile intervals for three reference comparisons within each fixed setting/partition; no global claim across settings or seeds",
+      "family_size": 3,
+      "analysis": "Exploratory; outcomes partly observed before this analysis specification",
+      "caveat": "Bootstrap coverage is approximate; no p-value or confirmatory claim; settings and overlapping partitions must not be searched for significance"
+    }
+  },
+  "result": {
+    "dataset": "debugbench",
+    "grouping": "original",
+    "subset": "parsable",
+    "seed": 7777,
+    "method": "normalized45",
+    "reference": "char_tfidf",
+    "delta_macro_f1": 0.021065022210041,
+    "lower95": -0.03381763450497439,
+    "upper95": 0.0667145595611208,
+    "bonferroni_lower": -0.045562935218669776,
+    "bonferroni_upper": 0.07836165722806239,
+    "test_records": 400,
+    "task_components": 112,
+    "largest_test_component": 17,
+    "draws": 10000,
+    "family_size": 3
+  }
+}

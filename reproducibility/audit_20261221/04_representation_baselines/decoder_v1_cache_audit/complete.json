@@ -1,0 +1,15 @@
+{
+  "status": "Completed",
+  "cache_validity": "Failed",
+  "rows": 256273,
+  "valid_rows": 0,
+  "invalid_rows": 256273,
+  "all_nan_rows": 256273,
+  "definition": {
+    "source_sha256": "2b775ddd13006c5e78ce4f97f401bc640d503b9a7eb50cf57adb50a88d33b16c",
+    "cache_receipt_sha256": "ed5741ef9d29f29ba7624eb024acafe707371f02f619f42ac5a36aaeb19d9b1e",
+    "checks": "Every row finite in all 1536 coordinates, nonzero unit L2 norm within 1e-5, shard digest unchanged"
+  },
+  "completed_utc": "2026-12-21T09:30:05.444206+00:00",
+  "scope": "Numerical audit only; invalid caches and all prior receipts preserved"
+}

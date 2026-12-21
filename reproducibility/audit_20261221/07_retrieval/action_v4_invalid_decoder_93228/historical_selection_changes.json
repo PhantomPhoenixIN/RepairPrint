@@ -1,0 +1,28 @@
+{
+  "queries": [
+    "humanevalfix/Python/68",
+    "humanevalfix/Python/86",
+    "humanevalfix/Python/87",
+    "humanevalfix/Python/95",
+    "humanevalfix/Python/124",
+    "humanevalfix/Java/3",
+    "humanevalfix/Java/21",
+    "humanevalfix/Java/46",
+    "humanevalfix/Java/48",
+    "humanevalfix/Java/51",
+    "humanevalfix/Java/52",
+    "humanevalfix/Java/57",
+    "humanevalfix/Java/70",
+    "humanevalfix/Java/86",
+    "humanevalfix/Java/112",
+    "humanevalfix/Java/116",
+    "humanevalfix/Java/122",
+    "humanevalfix/Java/127",
+    "humanevalfix/Java/133",
+    "humanevalfix/Java/134",
+    "humanevalfix/Java/141",
+    "humanevalfix/Java/153",
+    "humanevalfix/Java/162"
+  ],
+  "action": "New source-count arm uses same strengthened candidate pool as all other arms; regenerate when rendered prompt differs"
+}
