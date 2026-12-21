@@ -1,0 +1,57 @@
+{
+  "status": "Completed",
+  "identity": {
+    "paths": [
+      "results/master_20261221/05_classification/controlled_sensitivity/0.90/codenet/all/123_normalized45.parquet",
+      "results/master_20261221/05_classification/controlled_sensitivity_finite/0.90/codenet/all/123_qwen_decoder.parquet"
+    ],
+    "hashes": [
+      "598a2ae358b8cf7579cf3e10b48b7986c320ac5bc92284f40965ced99498e23b",
+      "9212dea78712fd4280d971784f07cb2a764d3338c0877e3b497471b3dbe847d4"
+    ],
+    "configuration": {
+      "source_sha256": "b00e849402f2b3422e56a66a31fdb4d86424a14162fedd16823395e46029830f",
+      "draws": 10000,
+      "seed": 3407,
+      "decoder_validity": "All v1 decoder contrasts excluded; use finite-gated v2 predictions only, paired by exact sample/group/label identities",
+      "primary": "normalized45",
+      "references": [
+        "token_tfidf",
+        "char_tfidf",
+        "qwen_decoder",
+        "coderank512",
+        "coderank8192"
+      ],
+      "seeds": [
+        42,
+        123,
+        2026,
+        3407,
+        7777
+      ],
+      "resampling": "Paired multinomial resampling of held-out task components within each fixed partition",
+      "multiplicity": "Pointwise 95% intervals plus Bonferroni percentile intervals for five reference comparisons within each fixed setting/partition; no global claim across settings or seeds",
+      "family_size": 5,
+      "analysis": "Exploratory; outcomes partly observed before this analysis specification",
+      "caveat": "Bootstrap coverage is approximate; no p-value or confirmatory claim; settings and overlapping partitions must not be searched for significance"
+    }
+  },
+  "result": {
+    "dataset": "codenet",
+    "grouping": "0.90",
+    "subset": "all",
+    "seed": 123,
+    "method": "normalized45",
+    "reference": "qwen_decoder",
+    "delta_macro_f1": -0.12471299095633195,
+    "lower95": -0.1344569714917575,
+    "upper95": -0.11436806097864603,
+    "bonferroni_lower": -0.1373400590934707,
+    "bonferroni_upper": -0.11118622634969869,
+    "test_records": 23860,
+    "task_components": 612,
+    "largest_test_component": 304,
+    "draws": 10000,
+    "family_size": 5
+  }
+}

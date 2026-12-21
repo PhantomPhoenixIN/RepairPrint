@@ -1,0 +1,8 @@
+method,reference,delta,lower95,upper95,task_groups,bootstrap_draws,analysis
+normalized_pair,none,-0.09124999999999998,-0.1525,-0.032499999999999994,160,10000,exploratory
+normalized_pair,random_pair,0.003749999999999999,-0.04,0.04875,160,10000,exploratory
+normalized_pair,token_pair,-0.017499999999999998,-0.06375,0.028750000000000005,160,10000,exploratory
+normalized_pair,character_pair,-0.02,-0.06999999999999999,0.028749999999999998,160,10000,exploratory
+normalized_pair,decoder_pair,0.039999999999999994,-2.7929047963226438e-18,0.08249999999999999,160,10000,exploratory
+normalized_pair,specification_pair,0.0325,-0.014999999999999996,0.07875000000000001,160,10000,exploratory
+normalized_pair,privileged_delta_pair,0.0025000000000000022,-0.04125,0.04625,160,10000,exploratory

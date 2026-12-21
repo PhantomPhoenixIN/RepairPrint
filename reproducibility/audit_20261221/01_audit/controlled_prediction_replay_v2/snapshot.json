@@ -1,10 +1,10 @@
 {
   "status": "Completed",
-  "fits": 497,
-  "metric_values": 3479,
-  "excluded_invalid_decoder_fits": 49,
+  "fits": 521,
+  "metric_values": 3647,
+  "excluded_invalid_decoder_fits": 50,
   "max_absolute_difference": 0.0,
   "implementation_sha256": "151cc3420a4a2918cdb8a6cddfb6b79a12a4d026b8437bdea2d1b111e66a98f2",
-  "completed_utc": "2026-12-21T13:17:45.822736+00:00",
+  "completed_utc": "2026-12-21T13:51:40.212222+00:00",
   "scope": "Available checkpoint arithmetic only; no claim all planned classifier fits completed or all experimental interpretations verified"
 }

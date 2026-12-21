@@ -1,0 +1,119 @@
+{
+  "configuration": {
+    "cohort": "codenet",
+    "subset": "accepted_binary",
+    "methods": [
+      "prior",
+      "surface",
+      "language",
+      "validity",
+      "missingness",
+      "normalized45",
+      "normalized70",
+      "token_tfidf",
+      "char_tfidf",
+      "raw_ast",
+      "qwen_decoder"
+    ],
+    "seeds": [
+      42,
+      123,
+      2026,
+      3407,
+      7777
+    ],
+    "C_trials": [
+      0.01,
+      0.1,
+      1.0,
+      10.0
+    ],
+    "embedding_cache": "qwen_decoder_512_v2",
+    "embedding_receipt_sha256": "03853b8d7bb8509a49e806cb2ec5c6c65ff8a7b4c56f9625fdd55611cee2564a",
+    "learner": "logistic regression max_iter600; equal four-C grouped-development budget",
+    "extractor": "v4.0-java-float-type-correction",
+    "selection": "macro-F1 on grouped inner development; ties favor first trial",
+    "source_sha256": "8ecfaa3255f5dafee8bf2add6c5d4501f23fdae3b964639d74af6dfadf2f5d10",
+    "analysis": "exploratory original grouped partitions; near-duplicate sensitivity remains separate"
+  },
+  "metrics": {
+    "dataset": "codenet",
+    "subset": "accepted_binary",
+    "seed": 123,
+    "method": "normalized70",
+    "n_train": 117562,
+    "n_test": 24037,
+    "dimensions": 70,
+    "selected_C": 1.0,
+    "macro_f1": 0.40785837291583726,
+    "weighted_f1": 0.5327487560732562,
+    "accuracy": 0.6613138078795191,
+    "balanced_accuracy": 0.5026388137232082,
+    "mcc": 0.030072955299425885,
+    "macro_precision": 0.5856807959280435,
+    "macro_recall": 0.5026388137232082,
+    "fit_select_predict_seconds": 5.7894143760204315,
+    "fit_warning_count": 0
+  },
+  "development_trials": [
+    {
+      "C": 0.01,
+      "development_macro_f1": 0.4043707667429139
+    },
+    {
+      "C": 0.1,
+      "development_macro_f1": 0.40450753427557606
+    },
+    {
+      "C": 1.0,
+      "development_macro_f1": 0.40478608568216234
+    },
+    {
+      "C": 10.0,
+      "development_macro_f1": 0.40452786251129097
+    }
+  ],
+  "prediction_sha256": "1573b045dbe77fe0f09d1226e72a9a86f17e2db93abec22c41c386d646508de7",
+  "classes": {
+    "accepted": {
+      "precision": 0.5089820359281437,
+      "recall": 0.01043713163064833,
+      "f1-score": 0.020454818914691374,
+      "support": 8144.0
+    },
+    "failed": {
+      "precision": 0.6623795559279431,
+      "recall": 0.994840495815768,
+      "f1-score": 0.7952619269169832,
+      "support": 15893.0
+    },
+    "accuracy": 0.6613138078795191,
+    "macro avg": {
+      "precision": 0.5856807959280435,
+      "recall": 0.5026388137232082,
+      "f1-score": 0.40785837291583726,
+      "support": 24037.0
+    },
+    "weighted avg": {
+      "precision": 0.610406788823963,
+      "recall": 0.6613138078795191,
+      "f1-score": 0.5327487560732562,
+      "support": 24037.0
+    }
+  },
+  "labels": [
+    "accepted",
+    "failed"
+  ],
+  "confusion_matrix": [
+    [
+      85,
+      8059
+    ],
+    [
+      82,
+      15811
+    ]
+  ],
+  "warnings": []
+}

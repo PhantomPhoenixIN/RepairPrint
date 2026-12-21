@@ -1,0 +1,57 @@
+{
+  "status": "Completed",
+  "identity": {
+    "paths": [
+      "results/master_20261221/05_classification/controlled_sensitivity/0.90/codenet/all/2026_normalized45.parquet",
+      "results/master_20261221/05_classification/controlled_sensitivity/0.90/codenet/all/2026_char_tfidf.parquet"
+    ],
+    "hashes": [
+      "fbe4d7259ea7c1fccea095be79c0194b91e010c9259055e3f46f7cee99c09abc",
+      "504cecd5b08ec5bd8fbc06323f6f1c5f1cbd830ed327b377a7da1d98d3a9231a"
+    ],
+    "configuration": {
+      "source_sha256": "b00e849402f2b3422e56a66a31fdb4d86424a14162fedd16823395e46029830f",
+      "draws": 10000,
+      "seed": 3407,
+      "decoder_validity": "All v1 decoder contrasts excluded; use finite-gated v2 predictions only, paired by exact sample/group/label identities",
+      "primary": "normalized45",
+      "references": [
+        "token_tfidf",
+        "char_tfidf",
+        "qwen_decoder",
+        "coderank512",
+        "coderank8192"
+      ],
+      "seeds": [
+        42,
+        123,
+        2026,
+        3407,
+        7777
+      ],
+      "resampling": "Paired multinomial resampling of held-out task components within each fixed partition",
+      "multiplicity": "Pointwise 95% intervals plus Bonferroni percentile intervals for five reference comparisons within each fixed setting/partition; no global claim across settings or seeds",
+      "family_size": 5,
+      "analysis": "Exploratory; outcomes partly observed before this analysis specification",
+      "caveat": "Bootstrap coverage is approximate; no p-value or confirmatory claim; settings and overlapping partitions must not be searched for significance"
+    }
+  },
+  "result": {
+    "dataset": "codenet",
+    "grouping": "0.90",
+    "subset": "all",
+    "seed": 2026,
+    "method": "normalized45",
+    "reference": "char_tfidf",
+    "delta_macro_f1": -0.13583544114332044,
+    "lower95": -0.14603081603431223,
+    "upper95": -0.12496648348150652,
+    "bonferroni_lower": -0.14947417468878318,
+    "bonferroni_upper": -0.12198495183594649,
+    "test_records": 24307,
+    "task_components": 612,
+    "largest_test_component": 411,
+    "draws": 10000,
+    "family_size": 5
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "status": "Completed",
+  "stage": "full",
+  "queries": 478,
+  "candidates": 19120,
+  "candidate_generation_receipt_sha256": "a83c95d60c9add03c170e0e2a503e14e0e987b21e7e40fc12c87c55606ac6afd",
+  "grades_sha256": "89d6824f80e1833ae3812e36b2e95f708bf129e81542c51973ebffab04bea5a8",
+  "failure_statuses": {
+    "compile_failure": 2232,
+    "passed": 6731,
+    "test_failure": 9875,
+    "timeout": 282
+  },
+  "completed_utc": "2026-12-21T13:32:56.839549+00:00",
+  "pbs_job_id": "93258.hn01",
+  "scope": "Finite-suite candidate outcomes; no full correctness or universal retrieval claim"
+}

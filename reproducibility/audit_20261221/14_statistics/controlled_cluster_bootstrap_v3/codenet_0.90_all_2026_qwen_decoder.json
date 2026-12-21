@@ -1,0 +1,57 @@
+{
+  "status": "Completed",
+  "identity": {
+    "paths": [
+      "results/master_20261221/05_classification/controlled_sensitivity/0.90/codenet/all/2026_normalized45.parquet",
+      "results/master_20261221/05_classification/controlled_sensitivity_finite/0.90/codenet/all/2026_qwen_decoder.parquet"
+    ],
+    "hashes": [
+      "fbe4d7259ea7c1fccea095be79c0194b91e010c9259055e3f46f7cee99c09abc",
+      "789e1bda57a0efc0b9756f6e37072d2f591b111b468b83f197a0cbd760ddcee4"
+    ],
+    "configuration": {
+      "source_sha256": "b00e849402f2b3422e56a66a31fdb4d86424a14162fedd16823395e46029830f",
+      "draws": 10000,
+      "seed": 3407,
+      "decoder_validity": "All v1 decoder contrasts excluded; use finite-gated v2 predictions only, paired by exact sample/group/label identities",
+      "primary": "normalized45",
+      "references": [
+        "token_tfidf",
+        "char_tfidf",
+        "qwen_decoder",
+        "coderank512",
+        "coderank8192"
+      ],
+      "seeds": [
+        42,
+        123,
+        2026,
+        3407,
+        7777
+      ],
+      "resampling": "Paired multinomial resampling of held-out task components within each fixed partition",
+      "multiplicity": "Pointwise 95% intervals plus Bonferroni percentile intervals for five reference comparisons within each fixed setting/partition; no global claim across settings or seeds",
+      "family_size": 5,
+      "analysis": "Exploratory; outcomes partly observed before this analysis specification",
+      "caveat": "Bootstrap coverage is approximate; no p-value or confirmatory claim; settings and overlapping partitions must not be searched for significance"
+    }
+  },
+  "result": {
+    "dataset": "codenet",
+    "grouping": "0.90",
+    "subset": "all",
+    "seed": 2026,
+    "method": "normalized45",
+    "reference": "qwen_decoder",
+    "delta_macro_f1": -0.12692815060856796,
+    "lower95": -0.13649234346667552,
+    "upper95": -0.11701084674955292,
+    "bonferroni_lower": -0.1393201963248116,
+    "bonferroni_upper": -0.11408221632408029,
+    "test_records": 24307,
+    "task_components": 612,
+    "largest_test_component": 411,
+    "draws": 10000,
+    "family_size": 5
+  }
+}
