@@ -1,5 +1,5 @@
 {
-  "created_utc": "2026-12-22T09:41:35.577355+00:00",
+  "created_utc": "2026-12-22T10:17:13.025026+00:00",
   "files": [
     {
       "source": "results/master_20261221/01_audit/all.run.json",
@@ -17,13 +17,13 @@
       "source": "results/master_20261221/01_audit/autonomous_execution/publication_build_status.json",
       "release": "reproducibility/audit_20261221/01_audit/autonomous_execution/publication_build_status.json",
       "bytes": 169,
-      "sha256": "917f835a24e02cb25f38b8fe93e063e7f2ea82fb61f1cabf5d9e8eed2a00d897"
+      "sha256": "edfab86679cd3586869298569ef0a60fc7d6a84a25e437bee3ee04b7344c7d1a"
     },
     {
       "source": "results/master_20261221/01_audit/autonomous_execution/status.json",
       "release": "reproducibility/audit_20261221/01_audit/autonomous_execution/status.json",
       "bytes": 1991,
-      "sha256": "a10387210856cb87a5e4d14f8b0442bd772bbed1d1865d130346aa5e4b62ee1c"
+      "sha256": "d4c4853e6ae6d561cda9e37bd042c03f854cc7e73a37905890c35918b8b072b6"
     },
     {
       "source": "results/master_20261221/01_audit/checks.complete.json",
@@ -65,7 +65,7 @@
       "source": "results/master_20261221/01_audit/controlled_prediction_replay_v2/snapshot.json",
       "release": "reproducibility/audit_20261221/01_audit/controlled_prediction_replay_v2/snapshot.json",
       "bytes": 435,
-      "sha256": "63db2892d6f2b499e35d9fbb5df094ffaf12ec02cb92fc5461cb7200399785fc"
+      "sha256": "c7d6769ce96baf86d1bbb2166d703aa435b44b0013ef43ae5e82e4b5c0fc5480"
     },
     {
       "source": "results/master_20261221/01_audit/controlled_prediction_replay_v2/verified_fits.csv",
@@ -18635,7 +18635,7 @@
       "source": "results/master_20261221/17_manuscript/live_embedding_section.json",
       "release": "reproducibility/audit_20261221/17_manuscript/live_embedding_section.json",
       "bytes": 422,
-      "sha256": "ddf3f8b6f6a5da292d786df7eb882f35eaef43ae157f9aec3895dc29fd9ac97b"
+      "sha256": "a9df5ee8900f17cd9a8253d09a296958d7bb8695b2ebe288de6e3309b30aa3b0"
     },
     {
       "source": "results/master_20261221/18_reproducibility/released_metric_replay.json",
