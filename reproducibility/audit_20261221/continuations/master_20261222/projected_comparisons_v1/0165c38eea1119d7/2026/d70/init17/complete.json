@@ -1,0 +1,199 @@
+{
+  "status": "Completed",
+  "configuration": {
+    "arguments": {
+      "cohort": "codenet",
+      "dimensions": "70",
+      "hold_language": "java",
+      "learner": "logistic",
+      "pilot": false,
+      "representation": "char_tfidf",
+      "seeds": "42,123,2026,3407,7777",
+      "train_fraction": 1.0
+    },
+    "implementation_sha256": "f71435a592474c43f9646f57a69121f412cba28cddd2c864add86ce29a102319",
+    "joblib": "1.6.0",
+    "numpy": "2.2.6",
+    "protocol_sha256": "6e24434a6856f212dce5b66084f15c2f9f41fb4f6d446d56520be44645e6fe9e",
+    "pyarrow": "20.0.0",
+    "scipy": "1.15.3",
+    "sklearn": "1.6.1"
+  },
+  "inputs": {
+    "records_sha256": "4f552009e48644bd09c59de1d220d97ae8c4b1898125d9fd0abac3f27499f025",
+    "representation": "char_tfidf",
+    "cohort": "codenet"
+  },
+  "metrics": {
+    "macro_f1": 0.1268546469595881,
+    "weighted_f1": 0.19430324875268903,
+    "accuracy": 0.30953456845910526,
+    "balanced_accuracy": 0.1800084446012775,
+    "mcc": 0.03480102656938182,
+    "macro_precision": 0.234274771468023,
+    "macro_recall": 0.1800084446012775,
+    "cohort": "codenet",
+    "representation": "char_tfidf",
+    "learner": "logistic",
+    "dimension": 70,
+    "outer_seed": 2026,
+    "initialization_seed": 17,
+    "n_train": 95081,
+    "n_test": 4426,
+    "hold_language": "java",
+    "train_fraction": 1.0,
+    "fit_predict_seconds": 1.060306802392006,
+    "fit_warning_count": 0,
+    "checkpoint_preexisted": false
+  },
+  "selected_parameters": {
+    "C": 0.1
+  },
+  "development_trials": [
+    {
+      "trial": 0,
+      "parameters": {
+        "C": 0.01
+      },
+      "macro_f1": 0.15451914842738232,
+      "warnings": []
+    },
+    {
+      "trial": 1,
+      "parameters": {
+        "C": 0.1
+      },
+      "macro_f1": 0.15727199325712604,
+      "warnings": []
+    },
+    {
+      "trial": 2,
+      "parameters": {
+        "C": 1.0
+      },
+      "macro_f1": 0.15716117558641843,
+      "warnings": []
+    },
+    {
+      "trial": 3,
+      "parameters": {
+        "C": 10.0
+      },
+      "macro_f1": 0.15716117558641843,
+      "warnings": []
+    }
+  ],
+  "prediction_sha256": "eb5a9ae57103a99c0f2bdfe87a7d8cf397f3ac7093e71d7bd5951d59ad797edc",
+  "model_sha256": "6918babd21d18e965261d04d9884defbbf43862918c82571c1a68993badc6705",
+  "model_path": "cache/master_20261222/projected_comparisons_v1/models/6cada5dcd11c5243fedf6d86cd1b2e92bf15adba334d01cfd7dfe44eb0590585/model.joblib",
+  "labels": [
+    "accepted",
+    "compilation_failure",
+    "incorrect_output",
+    "memory_failure",
+    "runtime_failure",
+    "timeout"
+  ],
+  "classes": {
+    "accepted": {
+      "precision": 0.3169734151329243,
+      "recall": 0.8966015907447578,
+      "f1-score": 0.4683663833805477,
+      "support": 1383.0
+    },
+    "compilation_failure": {
+      "precision": 0.375,
+      "recall": 0.03376205787781351,
+      "f1-score": 0.061946902654867256,
+      "support": 622.0
+    },
+    "incorrect_output": {
+      "precision": 0.3241758241758242,
+      "recall": 0.05662188099808062,
+      "f1-score": 0.09640522875816994,
+      "support": 1042.0
+    },
+    "memory_failure": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 174.0
+    },
+    "runtime_failure": {
+      "precision": 0.21428571428571427,
+      "recall": 0.012987012987012988,
+      "f1-score": 0.024489795918367346,
+      "support": 693.0
+    },
+    "timeout": {
+      "precision": 0.1752136752136752,
+      "recall": 0.080078125,
+      "f1-score": 0.10991957104557641,
+      "support": 512.0
+    },
+    "accuracy": 0.30953456845910526,
+    "macro avg": {
+      "precision": 0.234274771468023,
+      "recall": 0.1800084446012775,
+      "f1-score": 0.1268546469595881,
+      "support": 4426.0
+    },
+    "weighted avg": {
+      "precision": 0.2818854142859116,
+      "recall": 0.30953456845910526,
+      "f1-score": 0.19430324875268903,
+      "support": 4426.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      1240,
+      8,
+      51,
+      0,
+      16,
+      68
+    ],
+    [
+      540,
+      21,
+      26,
+      0,
+      4,
+      31
+    ],
+    [
+      918,
+      9,
+      59,
+      0,
+      9,
+      47
+    ],
+    [
+      152,
+      1,
+      6,
+      0,
+      0,
+      15
+    ],
+    [
+      617,
+      10,
+      25,
+      0,
+      9,
+      32
+    ],
+    [
+      445,
+      7,
+      15,
+      0,
+      4,
+      41
+    ]
+  ],
+  "warnings": []
+}
