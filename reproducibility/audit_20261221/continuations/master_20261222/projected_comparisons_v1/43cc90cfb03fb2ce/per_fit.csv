@@ -1,0 +1,2 @@
+macro_f1,weighted_f1,accuracy,balanced_accuracy,mcc,macro_precision,macro_recall,cohort,representation,learner,dimension,outer_seed,initialization_seed,n_train,n_test,hold_language,train_fraction,fit_predict_seconds,fit_warning_count,checkpoint_preexisted
+0.37344404866436753,0.4915759468995098,0.5208333333333334,0.42055013208334163,0.2763459842563356,0.4141568512650962,0.42055013208334163,public,repairprint,hist_gb,70,42,17,3388,768,all,1.0,4.730467468500137,0,False

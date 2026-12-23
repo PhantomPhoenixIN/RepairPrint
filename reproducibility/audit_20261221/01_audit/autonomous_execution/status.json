@@ -1,6 +1,6 @@
 {
   "status": "Running",
-  "updated_utc": "2026-12-23T03:32:45.903955+00:00",
+  "updated_utc": "2026-12-23T03:39:41.145129+00:00",
   "jobs": {
     "93178.hn01": {
       "name": "RepairPrint_worker",
@@ -8,7 +8,7 @@
       "queue": "gpuq",
       "cpus": 4,
       "gpus": 1,
-      "walltime_used": "44:14:36"
+      "walltime_used": "44:22:38"
     },
     "93179.hn01": {
       "name": "RepairPrint_worker",
@@ -24,7 +24,7 @@
       "queue": "cpuq",
       "cpus": 1,
       "gpus": null,
-      "walltime_used": "40:59:40"
+      "walltime_used": "41:07:29"
     },
     "93245.hn01": {
       "name": "RepairPrint_research_supervisor",
@@ -32,7 +32,7 @@
       "queue": "cpuq",
       "cpus": 1,
       "gpus": null,
-      "walltime_used": "41:00:01"
+      "walltime_used": "41:07:00"
     },
     "93275.hn01": {
       "name": "RepairPrint_statistics_refresh",
@@ -49,6 +49,70 @@
       "cpus": 1,
       "gpus": null,
       "walltime_used": null
+    },
+    "93385.hn01": {
+      "name": "RepairPrint_projection_dispatcher",
+      "state": "R",
+      "queue": "cpuq",
+      "cpus": 1,
+      "gpus": null,
+      "walltime_used": "00:03:50"
+    },
+    "93386.hn01": {
+      "name": "RepairPrint_projection_dispatcher",
+      "state": "H",
+      "queue": "cpuq",
+      "cpus": 1,
+      "gpus": null,
+      "walltime_used": null
+    },
+    "93396.hn01": {
+      "name": "RepairPrint_checkpoint",
+      "state": "R",
+      "queue": "cpuq",
+      "cpus": 1,
+      "gpus": null,
+      "walltime_used": "00:01:51"
+    },
+    "93398.hn01": {
+      "name": "RepairPrint_checkpoint",
+      "state": "H",
+      "queue": "cpuq",
+      "cpus": 1,
+      "gpus": null,
+      "walltime_used": null
+    },
+    "93405.hn01": {
+      "name": "RepairPrint_projected",
+      "state": "R",
+      "queue": "cpuq",
+      "cpus": 2,
+      "gpus": null,
+      "walltime_used": "00:00:41"
+    },
+    "93406.hn01": {
+      "name": "RepairPrint_projected",
+      "state": "H",
+      "queue": "cpuq",
+      "cpus": 2,
+      "gpus": null,
+      "walltime_used": null
+    },
+    "93407.hn01": {
+      "name": "RepairPrint_projected",
+      "state": "R",
+      "queue": "cpuq",
+      "cpus": 2,
+      "gpus": null,
+      "walltime_used": "00:00:10"
+    },
+    "93408.hn01": {
+      "name": "RepairPrint_projected",
+      "state": "H",
+      "queue": "cpuq",
+      "cpus": 2,
+      "gpus": null,
+      "walltime_used": null
     }
   },
   "gpu": {
@@ -61,7 +125,7 @@
     "cuda_test": true,
     "torch": "2.5.1+cu118",
     "torch_cuda": "11.8",
-    "heartbeat_utc": "2026-12-23T03:33:33.434337+00:00",
+    "heartbeat_utc": "2026-12-23T03:40:25.730230+00:00",
     "task_id": null
   },
   "failed_gpu_tasks": [],

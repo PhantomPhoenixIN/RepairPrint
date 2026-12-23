@@ -1,0 +1,162 @@
+{
+  "status": "Completed",
+  "configuration": {
+    "arguments": {
+      "cohort": "public",
+      "dimensions": "10,20,30,45,60,70",
+      "hold_language": "all",
+      "learner": "logistic",
+      "pilot": false,
+      "representation": "repairprint",
+      "seeds": "42,123,2026,3407,7777",
+      "train_fraction": 1.0
+    },
+    "implementation_sha256": "f71435a592474c43f9646f57a69121f412cba28cddd2c864add86ce29a102319",
+    "joblib": "1.6.0",
+    "numpy": "2.2.6",
+    "protocol_sha256": "6e24434a6856f212dce5b66084f15c2f9f41fb4f6d446d56520be44645e6fe9e",
+    "pyarrow": "20.0.0",
+    "scipy": "1.15.3",
+    "sklearn": "1.6.1"
+  },
+  "inputs": {
+    "records_sha256": "5ecab0dda744f412a38ee636850e654ce3a3d1957e7ff14bdf5fe3e011f17121",
+    "representation": "repairprint",
+    "cohort": "public",
+    "features_sha256": "086179e0c27a51b0a52d0d2f6854b191881398a3f2329b9f62b7fe77a38c3b95"
+  },
+  "metrics": {
+    "macro_f1": 0.30185858132960186,
+    "weighted_f1": 0.4423110864017875,
+    "accuracy": 0.505175983436853,
+    "balanced_accuracy": 0.324588177354788,
+    "mcc": 0.14062741695666856,
+    "macro_precision": 0.31497158768667033,
+    "macro_recall": 0.324588177354788,
+    "cohort": "public",
+    "representation": "repairprint",
+    "learner": "logistic",
+    "dimension": 20,
+    "outer_seed": 7777,
+    "initialization_seed": 17,
+    "n_train": 3190,
+    "n_test": 966,
+    "hold_language": "all",
+    "train_fraction": 1.0,
+    "fit_predict_seconds": 0.028040766716003418,
+    "fit_warning_count": 0,
+    "checkpoint_preexisted": false
+  },
+  "selected_parameters": {
+    "C": 1.0
+  },
+  "development_trials": [
+    {
+      "trial": 0,
+      "parameters": {
+        "C": 0.01
+      },
+      "macro_f1": 0.2774268251544962,
+      "warnings": []
+    },
+    {
+      "trial": 1,
+      "parameters": {
+        "C": 0.1
+      },
+      "macro_f1": 0.30106626839481615,
+      "warnings": []
+    },
+    {
+      "trial": 2,
+      "parameters": {
+        "C": 1.0
+      },
+      "macro_f1": 0.3129771788934756,
+      "warnings": []
+    },
+    {
+      "trial": 3,
+      "parameters": {
+        "C": 10.0
+      },
+      "macro_f1": 0.3129771788934756,
+      "warnings": []
+    }
+  ],
+  "prediction_sha256": "5f8dcc5a663834b3f053a7e4ebd67afb902fb3a2dd33f870661c104fdabcdc05",
+  "model_sha256": "c0fb6f4af7bf3e806fe27518aa6497270765ca7f7f305d40118fe72b5a6f51a7",
+  "model_path": "cache/master_20261222/projected_comparisons_v1/models/fa00a5dd82faf38f90cde5e0f0563b346a312d852e217753b593757686586de0/model.joblib",
+  "labels": [
+    "logic error",
+    "multiple error",
+    "reference error",
+    "syntax error"
+  ],
+  "classes": {
+    "logic error": {
+      "precision": 0.26373626373626374,
+      "recall": 0.183206106870229,
+      "f1-score": 0.21621621621621623,
+      "support": 131.0
+    },
+    "multiple error": {
+      "precision": 0.5875706214689266,
+      "recall": 0.8077669902912621,
+      "f1-score": 0.6802943581357318,
+      "support": 515.0
+    },
+    "reference error": {
+      "precision": 0.2974683544303797,
+      "recall": 0.30128205128205127,
+      "f1-score": 0.29936305732484075,
+      "support": 156.0
+    },
+    "syntax error": {
+      "precision": 0.1111111111111111,
+      "recall": 0.006097560975609756,
+      "f1-score": 0.011560693641618497,
+      "support": 164.0
+    },
+    "accuracy": 0.505175983436853,
+    "macro avg": {
+      "precision": 0.31497158768667033,
+      "recall": 0.324588177354788,
+      "f1-score": 0.30185858132960186,
+      "support": 966.0
+    },
+    "weighted avg": {
+      "precision": 0.41591677652102405,
+      "recall": 0.505175983436853,
+      "f1-score": 0.4423110864017875,
+      "support": 966.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      24,
+      64,
+      41,
+      2
+    ],
+    [
+      35,
+      416,
+      60,
+      4
+    ],
+    [
+      19,
+      88,
+      47,
+      2
+    ],
+    [
+      13,
+      140,
+      10,
+      1
+    ]
+  ],
+  "warnings": []
+}

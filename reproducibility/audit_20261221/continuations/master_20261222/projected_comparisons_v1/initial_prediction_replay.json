@@ -1,0 +1,257 @@
+{
+  "status": "Completed",
+  "fits": 50,
+  "checked": [
+    {
+      "marker": "results/master_20261222/projected_comparisons_v1/425c92652992df43/42/d70/init17/complete.json",
+      "sha256": "6dcc172a9c64adec99a5597bbf6913e01d10c86f515dd74c6d1dc271596daa7b",
+      "metrics_checked": 7
+    },
+    {
+      "marker": "results/master_20261222/projected_comparisons_v1/43cc90cfb03fb2ce/42/d70/init17/complete.json",
+      "sha256": "3fb7a493c85d56a1939054dafe1167dadddf1ca59e351a11b74b547b21f5ed08",
+      "metrics_checked": 7
+    },
+    {
+      "marker": "results/master_20261222/projected_comparisons_v1/55e5dff801926889/123/d70/init17/complete.json",
+      "sha256": "2dbf03e607837de13afbf38ee3477530647429f8b1fc840c2c26f7128a52976e",
+      "metrics_checked": 7
+    },
+    {
+      "marker": "results/master_20261222/projected_comparisons_v1/55e5dff801926889/2026/d70/init17/complete.json",
+      "sha256": "914c1ccae0f1ed46cee1a7f970cb8b58f6f591220657bf7092bcdae34c00a590",
+      "metrics_checked": 7
+    },
+    {
+      "marker": "results/master_20261222/projected_comparisons_v1/55e5dff801926889/3407/d70/init17/complete.json",
+      "sha256": "cea80766d2e0cd9de4dfd507f93479b6e4c5fbcf26007d86a882752d111c0bfc",
+      "metrics_checked": 7
+    },
+    {
+      "marker": "results/master_20261222/projected_comparisons_v1/55e5dff801926889/42/d70/init17/complete.json",
+      "sha256": "537a4f66acb741d2fa72fbad5843006838c41e6d3f7afe4f2904a9f22b759de6",
+      "metrics_checked": 7
+    },
+    {
+      "marker": "results/master_20261222/projected_comparisons_v1/55e5dff801926889/7777/d70/init17/complete.json",
+      "sha256": "4df231d93f64c9d0e8f74ea96b1f66607a1bad0bd6b860723519861e14a6de46",
+      "metrics_checked": 7
+    },
+    {
+      "marker": "results/master_20261222/projected_comparisons_v1/698e600011b6e06c/123/d70/init17/complete.json",
+      "sha256": "77994b1e8970000176b22c758bec46129ba26b749566cdb2f189f5198e4610ac",
+      "metrics_checked": 7
+    },
+    {
+      "marker": "results/master_20261222/projected_comparisons_v1/698e600011b6e06c/123/d70/init37/complete.json",
+      "sha256": "53d730aa96552a2de9fcf771b2e2e4c32c5edaaa2893157775c098dbd8dd4cf0",
+      "metrics_checked": 7
+    },
+    {
+      "marker": "results/master_20261222/projected_comparisons_v1/698e600011b6e06c/42/d70/init17/complete.json",
+      "sha256": "2d1b591eab32b16e99967c1c20452d86cd54af7e50f2f93847517e5fa1bdd496",
+      "metrics_checked": 7
+    },
+    {
+      "marker": "results/master_20261222/projected_comparisons_v1/698e600011b6e06c/42/d70/init37/complete.json",
+      "sha256": "4c8d93cccfb8843e85d69785384cd48ceb6af3defa9810a69c3a32c1fa7edf04",
+      "metrics_checked": 7
+    },
+    {
+      "marker": "results/master_20261222/projected_comparisons_v1/698e600011b6e06c/42/d70/init73/complete.json",
+      "sha256": "60c8d0a44a9e65729d76bfcebe72b1de1c86e87c7f392e1a8777cde9a364e8a6",
+      "metrics_checked": 7
+    },
+    {
+      "marker": "results/master_20261222/projected_comparisons_v1/9423061d4d12b71c/42/d70/init17/complete.json",
+      "sha256": "aa74b54c824f0d20c0c1ad93d5c6a020ceee14d01e19b7dcc383596e9613cb6e",
+      "metrics_checked": 7
+    },
+    {
+      "marker": "results/master_20261222/projected_comparisons_v1/d8c558ce5b235dc9/42/d70/init17/complete.json",
+      "sha256": "e063e59729627c0e3714c70a060152a2ed0d57f615ae23cd0d0ddb079f8e6b16",
+      "metrics_checked": 7
+    },
+    {
+      "marker": "results/master_20261222/projected_comparisons_v1/d8c558ce5b235dc9/42/d70/init37/complete.json",
+      "sha256": "91bf4c6319f9fd2a61fbc981b6ac208b89f16c8e9b4cae00260d6764099469eb",
+      "metrics_checked": 7
+    },
+    {
+      "marker": "results/master_20261222/projected_comparisons_v1/d8c558ce5b235dc9/42/d70/init73/complete.json",
+      "sha256": "74830748183d4e1ce4ebd7a1308cf543e14207c255d6f8ff95619d2ec5045dc3",
+      "metrics_checked": 7
+    },
+    {
+      "marker": "results/master_20261222/projected_comparisons_v1/f1fe009f3595515f/42/d70/init17/complete.json",
+      "sha256": "ee8caa9a5a771e883ad52b11c3702f2ae8582a955acc4642688bb3cf8c3f6b8f",
+      "metrics_checked": 7
+    },
+    {
+      "marker": "results/master_20261222/projected_comparisons_v1/f7b46bbfd6bdd8f8/42/d70/init17/complete.json",
+      "sha256": "0ede0e568b48273e1ea33c46de15046e1896a1d0bf5a9ef05732b137d79d1e60",
+      "metrics_checked": 7
+    },
+    {
+      "marker": "results/master_20261222/projected_comparisons_v1/f7b46bbfd6bdd8f8/42/d70/init37/complete.json",
+      "sha256": "786dd352bdcc586552e8f1bf7ff62983628d42b8cad6314731ecc5c7b5a3c362",
+      "metrics_checked": 7
+    },
+    {
+      "marker": "results/master_20261222/projected_comparisons_v1/f7b46bbfd6bdd8f8/42/d70/init73/complete.json",
+      "sha256": "17b64f6d080d5bad6be01105dab955a2288d8c208c7d147a9d50532eb691de87",
+      "metrics_checked": 7
+    },
+    {
+      "marker": "results/master_20261222/projected_comparisons_v1/ffb04846896348bb/123/d10/init17/complete.json",
+      "sha256": "4e51eefa45c7551bc71783449952f380e0f93ed974786ceb47a442bc8eba8f7f",
+      "metrics_checked": 7
+    },
+    {
+      "marker": "results/master_20261222/projected_comparisons_v1/ffb04846896348bb/123/d20/init17/complete.json",
+      "sha256": "acd3c1e7f072eb72ac6052673dd51c322940bd5daa4684293102faf0e4fe5f26",
+      "metrics_checked": 7
+    },
+    {
+      "marker": "results/master_20261222/projected_comparisons_v1/ffb04846896348bb/123/d30/init17/complete.json",
+      "sha256": "6dd98a35164cfdee495fe7c9396117bb98a91209da4c7e2577dc77c1b6847e1c",
+      "metrics_checked": 7
+    },
+    {
+      "marker": "results/master_20261222/projected_comparisons_v1/ffb04846896348bb/123/d45/init17/complete.json",
+      "sha256": "d2c29617737b9e19329f3ccc04b819e229225643e765d336138a9265b1cbeca1",
+      "metrics_checked": 7
+    },
+    {
+      "marker": "results/master_20261222/projected_comparisons_v1/ffb04846896348bb/123/d60/init17/complete.json",
+      "sha256": "aae4eed5af470d355704fb9f6ea468760ee1934711d9330b3f4091c27cc18df1",
+      "metrics_checked": 7
+    },
+    {
+      "marker": "results/master_20261222/projected_comparisons_v1/ffb04846896348bb/123/d70/init17/complete.json",
+      "sha256": "6a7bccc5547a003fb6436f1887a2e4bb003d68b90749d1b7ffe6a1c3ae725d2c",
+      "metrics_checked": 7
+    },
+    {
+      "marker": "results/master_20261222/projected_comparisons_v1/ffb04846896348bb/2026/d10/init17/complete.json",
+      "sha256": "5f05977428169c629cec4f5d7d20398ca484e0a259366888a0aa12002a7c0253",
+      "metrics_checked": 7
+    },
+    {
+      "marker": "results/master_20261222/projected_comparisons_v1/ffb04846896348bb/2026/d20/init17/complete.json",
+      "sha256": "e4d3c42f589659a80d0bca67518af999f0f400094582e8d50954181518ad3239",
+      "metrics_checked": 7
+    },
+    {
+      "marker": "results/master_20261222/projected_comparisons_v1/ffb04846896348bb/2026/d30/init17/complete.json",
+      "sha256": "52ae7ee10c1de203475b0466a02f16d5049ac5c747a829e45bdc16c130e09911",
+      "metrics_checked": 7
+    },
+    {
+      "marker": "results/master_20261222/projected_comparisons_v1/ffb04846896348bb/2026/d45/init17/complete.json",
+      "sha256": "e89e9fd19a633e5e339a256552688a0caa4a188becfac1b97bd307e2a2a8edde",
+      "metrics_checked": 7
+    },
+    {
+      "marker": "results/master_20261222/projected_comparisons_v1/ffb04846896348bb/2026/d60/init17/complete.json",
+      "sha256": "05a712f39dfb6673ab22212e89d03edfc965f8d5da02e451b430528f98e98ba9",
+      "metrics_checked": 7
+    },
+    {
+      "marker": "results/master_20261222/projected_comparisons_v1/ffb04846896348bb/2026/d70/init17/complete.json",
+      "sha256": "4955f2cba3efe1dd089b617653147c20b75c41353fc762e6e5d8cd5dd647c33f",
+      "metrics_checked": 7
+    },
+    {
+      "marker": "results/master_20261222/projected_comparisons_v1/ffb04846896348bb/3407/d10/init17/complete.json",
+      "sha256": "866f56a2b73d6dc94097430d22c6345fef34dd73bed15668eb7b7af729c1d7ce",
+      "metrics_checked": 7
+    },
+    {
+      "marker": "results/master_20261222/projected_comparisons_v1/ffb04846896348bb/3407/d20/init17/complete.json",
+      "sha256": "7f9c4c5164270118735c62b705bd6f651b8b6eb26ae76b9dd7db04523de37de8",
+      "metrics_checked": 7
+    },
+    {
+      "marker": "results/master_20261222/projected_comparisons_v1/ffb04846896348bb/3407/d30/init17/complete.json",
+      "sha256": "9c51f67d9a98f4e4524b740f72f21e6f652514eb80c45006181cea2d3875c276",
+      "metrics_checked": 7
+    },
+    {
+      "marker": "results/master_20261222/projected_comparisons_v1/ffb04846896348bb/3407/d45/init17/complete.json",
+      "sha256": "71eee52e5862ac6fcfb22c9ab0fef5271d29b0776dbef7ba41b4945297037ea9",
+      "metrics_checked": 7
+    },
+    {
+      "marker": "results/master_20261222/projected_comparisons_v1/ffb04846896348bb/3407/d60/init17/complete.json",
+      "sha256": "f0dcacf5a149ff27b7abd724c48a82aebcec0b6b5ed5076026335579217b5140",
+      "metrics_checked": 7
+    },
+    {
+      "marker": "results/master_20261222/projected_comparisons_v1/ffb04846896348bb/3407/d70/init17/complete.json",
+      "sha256": "ab23dce5d98d353c66a0e2420c19665190534e02b3593d371936dce6b6ed4c3b",
+      "metrics_checked": 7
+    },
+    {
+      "marker": "results/master_20261222/projected_comparisons_v1/ffb04846896348bb/42/d10/init17/complete.json",
+      "sha256": "f0a5c291123ef77e43954f9e39ba77bfb2065e299ae907f2d92334246d23b336",
+      "metrics_checked": 7
+    },
+    {
+      "marker": "results/master_20261222/projected_comparisons_v1/ffb04846896348bb/42/d20/init17/complete.json",
+      "sha256": "c07b2c3331d0b50c83f574b212a328805515cbce8103dc58ff990fe080864d62",
+      "metrics_checked": 7
+    },
+    {
+      "marker": "results/master_20261222/projected_comparisons_v1/ffb04846896348bb/42/d30/init17/complete.json",
+      "sha256": "6739409a0e4e7eb699b32c587381d78672e14acc447368826f96ce54227f5129",
+      "metrics_checked": 7
+    },
+    {
+      "marker": "results/master_20261222/projected_comparisons_v1/ffb04846896348bb/42/d45/init17/complete.json",
+      "sha256": "acc94c6e10a7f407a3a24d07ef5cd1c2cafb8029db8d77f9cc4ecbeb47f41321",
+      "metrics_checked": 7
+    },
+    {
+      "marker": "results/master_20261222/projected_comparisons_v1/ffb04846896348bb/42/d60/init17/complete.json",
+      "sha256": "2ab100c787166565a8911b80aa38297787e0294c482678cad8211af542b27590",
+      "metrics_checked": 7
+    },
+    {
+      "marker": "results/master_20261222/projected_comparisons_v1/ffb04846896348bb/42/d70/init17/complete.json",
+      "sha256": "0f288bd2aff2f89ca4cf3be93ee315331b09e561687c9dd2ec6da18b07075f8c",
+      "metrics_checked": 7
+    },
+    {
+      "marker": "results/master_20261222/projected_comparisons_v1/ffb04846896348bb/7777/d10/init17/complete.json",
+      "sha256": "29a1d57595e8f9b101500aa9f0eacb9bac33dc42717d4d09519279acc993dc53",
+      "metrics_checked": 7
+    },
+    {
+      "marker": "results/master_20261222/projected_comparisons_v1/ffb04846896348bb/7777/d20/init17/complete.json",
+      "sha256": "2b1e6345a6dcf35b1240ca4682200f2e5f678b48c898483a025bc327159345b2",
+      "metrics_checked": 7
+    },
+    {
+      "marker": "results/master_20261222/projected_comparisons_v1/ffb04846896348bb/7777/d30/init17/complete.json",
+      "sha256": "ae29ba222a44b25055bef11f857fa4d8402b3ae5a2868eb5d6374adef8e8a8a7",
+      "metrics_checked": 7
+    },
+    {
+      "marker": "results/master_20261222/projected_comparisons_v1/ffb04846896348bb/7777/d45/init17/complete.json",
+      "sha256": "9f03fee42514947c8c17b0f04eedfbe488925515e6edc5673c2c0be53b4531f1",
+      "metrics_checked": 7
+    },
+    {
+      "marker": "results/master_20261222/projected_comparisons_v1/ffb04846896348bb/7777/d60/init17/complete.json",
+      "sha256": "f965c09672fcc0c1ca0b782544df07f9bce03626fd11b06bad78498dee65f23b",
+      "metrics_checked": 7
+    },
+    {
+      "marker": "results/master_20261222/projected_comparisons_v1/ffb04846896348bb/7777/d70/init17/complete.json",
+      "sha256": "9c92c2a4f77ba95a2e2dce6a7c7b26b849262fa3e479d856ffb91af11e734440",
+      "metrics_checked": 7
+    }
+  ],
+  "scope": "Arithmetic replay of available pilot/full fits at continuation snapshot; unfinished matrix excluded"
+}

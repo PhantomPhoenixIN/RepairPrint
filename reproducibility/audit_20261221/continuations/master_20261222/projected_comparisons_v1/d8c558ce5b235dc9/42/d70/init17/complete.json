@@ -1,0 +1,177 @@
+{
+  "status": "Completed",
+  "configuration": {
+    "arguments": {
+      "cohort": "public",
+      "dimensions": "70",
+      "hold_language": "all",
+      "learner": "mlp",
+      "pilot": true,
+      "representation": "repairprint",
+      "seeds": "42",
+      "train_fraction": 1.0
+    },
+    "implementation_sha256": "f71435a592474c43f9646f57a69121f412cba28cddd2c864add86ce29a102319",
+    "joblib": "1.6.0",
+    "numpy": "2.2.6",
+    "protocol_sha256": "6e24434a6856f212dce5b66084f15c2f9f41fb4f6d446d56520be44645e6fe9e",
+    "pyarrow": "20.0.0",
+    "scipy": "1.15.3",
+    "sklearn": "1.6.1"
+  },
+  "inputs": {
+    "records_sha256": "5ecab0dda744f412a38ee636850e654ce3a3d1957e7ff14bdf5fe3e011f17121",
+    "representation": "repairprint",
+    "cohort": "public",
+    "features_sha256": "086179e0c27a51b0a52d0d2f6854b191881398a3f2329b9f62b7fe77a38c3b95"
+  },
+  "metrics": {
+    "macro_f1": 0.3840887027514377,
+    "weighted_f1": 0.5017375806433039,
+    "accuracy": 0.53515625,
+    "balanced_accuracy": 0.4163978489284366,
+    "mcc": 0.27477450013689175,
+    "macro_precision": 0.4148903091169949,
+    "macro_recall": 0.4163978489284366,
+    "cohort": "public",
+    "representation": "repairprint",
+    "learner": "mlp",
+    "dimension": 70,
+    "outer_seed": 42,
+    "initialization_seed": 17,
+    "n_train": 3388,
+    "n_test": 768,
+    "hold_language": "all",
+    "train_fraction": 1.0,
+    "fit_predict_seconds": 1.5666024386882782,
+    "fit_warning_count": 0,
+    "checkpoint_preexisted": false
+  },
+  "selected_parameters": {
+    "hidden_layer_sizes": [
+      64
+    ],
+    "alpha": 0.01
+  },
+  "development_trials": [
+    {
+      "trial": 0,
+      "parameters": {
+        "hidden_layer_sizes": [
+          32
+        ],
+        "alpha": 0.0001
+      },
+      "macro_f1": 0.38517531382902237,
+      "warnings": []
+    },
+    {
+      "trial": 1,
+      "parameters": {
+        "hidden_layer_sizes": [
+          32
+        ],
+        "alpha": 0.01
+      },
+      "macro_f1": 0.3834060061856115,
+      "warnings": []
+    },
+    {
+      "trial": 2,
+      "parameters": {
+        "hidden_layer_sizes": [
+          64
+        ],
+        "alpha": 0.0001
+      },
+      "macro_f1": 0.3878977272727273,
+      "warnings": []
+    },
+    {
+      "trial": 3,
+      "parameters": {
+        "hidden_layer_sizes": [
+          64
+        ],
+        "alpha": 0.01
+      },
+      "macro_f1": 0.39753446351695565,
+      "warnings": []
+    }
+  ],
+  "prediction_sha256": "a5e689f46c5205e1eb7a055dec91b3e15a10761a5077fca7458012c669b15302",
+  "model_sha256": "6d2e859d79d54b8a6bac82037bcb0c48a5ff82254f614567e1d9d4f9acb5c254",
+  "model_path": "cache/master_20261222/projected_comparisons_v1/models/2e4f4976f64709f17577b2b62f358d91da9db904904db863d51995054a33799c/model.joblib",
+  "labels": [
+    "logic error",
+    "multiple error",
+    "reference error",
+    "syntax error"
+  ],
+  "classes": {
+    "logic error": {
+      "precision": 0.28823529411764703,
+      "recall": 0.49,
+      "f1-score": 0.362962962962963,
+      "support": 100.0
+    },
+    "multiple error": {
+      "precision": 0.6851441241685144,
+      "recall": 0.7763819095477387,
+      "f1-score": 0.7279151943462897,
+      "support": 398.0
+    },
+    "reference error": {
+      "precision": 0.368,
+      "recall": 0.3484848484848485,
+      "f1-score": 0.35797665369649806,
+      "support": 132.0
+    },
+    "syntax error": {
+      "precision": 0.3181818181818182,
+      "recall": 0.050724637681159424,
+      "f1-score": 0.0875,
+      "support": 138.0
+    },
+    "accuracy": 0.53515625,
+    "macro avg": {
+      "precision": 0.4148903091169949,
+      "recall": 0.4163978489284366,
+      "f1-score": 0.3840887027514377,
+      "support": 768.0
+    },
+    "weighted avg": {
+      "precision": 0.5130156012238598,
+      "recall": 0.53515625,
+      "f1-score": 0.5017375806433039,
+      "support": 768.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      49,
+      14,
+      36,
+      1
+    ],
+    [
+      47,
+      309,
+      32,
+      10
+    ],
+    [
+      57,
+      25,
+      46,
+      4
+    ],
+    [
+      17,
+      103,
+      11,
+      7
+    ]
+  ],
+  "warnings": []
+}

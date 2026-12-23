@@ -1,0 +1,162 @@
+{
+  "status": "Completed",
+  "configuration": {
+    "arguments": {
+      "cohort": "public",
+      "dimensions": "10,20,30,45,60,70",
+      "hold_language": "all",
+      "learner": "logistic",
+      "pilot": false,
+      "representation": "repairprint",
+      "seeds": "42,123,2026,3407,7777",
+      "train_fraction": 1.0
+    },
+    "implementation_sha256": "f71435a592474c43f9646f57a69121f412cba28cddd2c864add86ce29a102319",
+    "joblib": "1.6.0",
+    "numpy": "2.2.6",
+    "protocol_sha256": "6e24434a6856f212dce5b66084f15c2f9f41fb4f6d446d56520be44645e6fe9e",
+    "pyarrow": "20.0.0",
+    "scipy": "1.15.3",
+    "sklearn": "1.6.1"
+  },
+  "inputs": {
+    "records_sha256": "5ecab0dda744f412a38ee636850e654ce3a3d1957e7ff14bdf5fe3e011f17121",
+    "representation": "repairprint",
+    "cohort": "public",
+    "features_sha256": "086179e0c27a51b0a52d0d2f6854b191881398a3f2329b9f62b7fe77a38c3b95"
+  },
+  "metrics": {
+    "macro_f1": 0.35126100610766264,
+    "weighted_f1": 0.46274500451054684,
+    "accuracy": 0.5119798234552333,
+    "balanced_accuracy": 0.3730583392984968,
+    "mcc": 0.22255408818562558,
+    "macro_precision": 0.3620552716514193,
+    "macro_recall": 0.3730583392984968,
+    "cohort": "public",
+    "representation": "repairprint",
+    "learner": "logistic",
+    "dimension": 70,
+    "outer_seed": 3407,
+    "initialization_seed": 17,
+    "n_train": 3363,
+    "n_test": 793,
+    "hold_language": "all",
+    "train_fraction": 1.0,
+    "fit_predict_seconds": 0.07377713173627853,
+    "fit_warning_count": 0,
+    "checkpoint_preexisted": false
+  },
+  "selected_parameters": {
+    "C": 1.0
+  },
+  "development_trials": [
+    {
+      "trial": 0,
+      "parameters": {
+        "C": 0.01
+      },
+      "macro_f1": 0.32788674452107247,
+      "warnings": []
+    },
+    {
+      "trial": 1,
+      "parameters": {
+        "C": 0.1
+      },
+      "macro_f1": 0.3509438870190618,
+      "warnings": []
+    },
+    {
+      "trial": 2,
+      "parameters": {
+        "C": 1.0
+      },
+      "macro_f1": 0.35316635746037045,
+      "warnings": []
+    },
+    {
+      "trial": 3,
+      "parameters": {
+        "C": 10.0
+      },
+      "macro_f1": 0.34887921809121464,
+      "warnings": []
+    }
+  ],
+  "prediction_sha256": "b120c16bd9b809eaea4e5226cc40355748a68ab8cbe64407aa5f7dff974e9494",
+  "model_sha256": "597f38f70d4f17cf7ff42f153a7e78dbf54b4ec4f1e334d7727f32fc11ebcac8",
+  "model_path": "cache/master_20261222/projected_comparisons_v1/models/5eeca1b989c3d8551ecc96474d10188c289799bf01504bd53a9983b15260e1e6/model.joblib",
+  "labels": [
+    "logic error",
+    "multiple error",
+    "reference error",
+    "syntax error"
+  ],
+  "classes": {
+    "logic error": {
+      "precision": 0.3389830508474576,
+      "recall": 0.3333333333333333,
+      "f1-score": 0.33613445378151263,
+      "support": 120.0
+    },
+    "multiple error": {
+      "precision": 0.6233009708737864,
+      "recall": 0.8106060606060606,
+      "f1-score": 0.7047200878155873,
+      "support": 396.0
+    },
+    "reference error": {
+      "precision": 0.3007518796992481,
+      "recall": 0.31496062992125984,
+      "f1-score": 0.3076923076923077,
+      "support": 127.0
+    },
+    "syntax error": {
+      "precision": 0.18518518518518517,
+      "recall": 0.03333333333333333,
+      "f1-score": 0.05649717514124294,
+      "support": 150.0
+    },
+    "accuracy": 0.5119798234552333,
+    "macro avg": {
+      "precision": 0.3620552716514193,
+      "recall": 0.3730583392984968,
+      "f1-score": 0.35126100610766264,
+      "support": 793.0
+    },
+    "weighted avg": {
+      "precision": 0.44574831912647744,
+      "recall": 0.5119798234552333,
+      "f1-score": 0.46274500451054684,
+      "support": 793.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      40,
+      31,
+      46,
+      3
+    ],
+    [
+      26,
+      321,
+      34,
+      15
+    ],
+    [
+      38,
+      45,
+      40,
+      4
+    ],
+    [
+      14,
+      118,
+      13,
+      5
+    ]
+  ],
+  "warnings": []
+}
