@@ -1,0 +1,199 @@
+{
+  "status": "Completed",
+  "configuration": {
+    "arguments": {
+      "cohort": "codenet",
+      "dimensions": "10,20,30,45,60,70",
+      "hold_language": "all",
+      "learner": "logistic",
+      "pilot": false,
+      "representation": "char_tfidf",
+      "seeds": "42,123,2026,3407,7777",
+      "train_fraction": 1.0
+    },
+    "implementation_sha256": "f71435a592474c43f9646f57a69121f412cba28cddd2c864add86ce29a102319",
+    "joblib": "1.6.0",
+    "numpy": "2.2.6",
+    "protocol_sha256": "6e24434a6856f212dce5b66084f15c2f9f41fb4f6d446d56520be44645e6fe9e",
+    "pyarrow": "20.0.0",
+    "scipy": "1.15.3",
+    "sklearn": "1.6.1"
+  },
+  "inputs": {
+    "records_sha256": "4f552009e48644bd09c59de1d220d97ae8c4b1898125d9fd0abac3f27499f025",
+    "representation": "char_tfidf",
+    "cohort": "codenet"
+  },
+  "metrics": {
+    "macro_f1": 0.1479199882306462,
+    "weighted_f1": 0.24851037958184857,
+    "accuracy": 0.3538267997727457,
+    "balanced_accuracy": 0.1881458916969511,
+    "mcc": 0.06206912822093878,
+    "macro_precision": 0.257209982965032,
+    "macro_recall": 0.1881458916969511,
+    "cohort": "codenet",
+    "representation": "char_tfidf",
+    "learner": "logistic",
+    "dimension": 60,
+    "outer_seed": 42,
+    "initialization_seed": 17,
+    "n_train": 116957,
+    "n_test": 24642,
+    "hold_language": "all",
+    "train_fraction": 1.0,
+    "fit_predict_seconds": 1.3062959611415863,
+    "fit_warning_count": 0,
+    "checkpoint_preexisted": false
+  },
+  "selected_parameters": {
+    "C": 10.0
+  },
+  "development_trials": [
+    {
+      "trial": 0,
+      "parameters": {
+        "C": 0.01
+      },
+      "macro_f1": 0.1474264014087175,
+      "warnings": []
+    },
+    {
+      "trial": 1,
+      "parameters": {
+        "C": 0.1
+      },
+      "macro_f1": 0.14912429231442417,
+      "warnings": []
+    },
+    {
+      "trial": 2,
+      "parameters": {
+        "C": 1.0
+      },
+      "macro_f1": 0.14929068874663826,
+      "warnings": []
+    },
+    {
+      "trial": 3,
+      "parameters": {
+        "C": 10.0
+      },
+      "macro_f1": 0.14941495220659387,
+      "warnings": []
+    }
+  ],
+  "prediction_sha256": "8c6fa022ed1af0718f07286bab72f76867d55cb6b105d0fdf908f0fbc1b792a4",
+  "model_sha256": "f164bdf887cd3899dc24711d2a4b5fe1f1ae1a0f92417c1e67bfe3d4c0b077e8",
+  "model_path": "cache/master_20261222/projected_comparisons_v1/models/c0e66e43266ec9b7dffad02f0e2996e68107ffbfbfa481f413c02f355f1c2be7/model.joblib",
+  "labels": [
+    "accepted",
+    "compilation_failure",
+    "incorrect_output",
+    "memory_failure",
+    "runtime_failure",
+    "timeout"
+  ],
+  "classes": {
+    "accepted": {
+      "precision": 0.36542019670854026,
+      "recall": 0.8765475356225181,
+      "f1-score": 0.5158075601374571,
+      "support": 8562.0
+    },
+    "compilation_failure": {
+      "precision": 0.30198019801980197,
+      "recall": 0.043664996420901936,
+      "f1-score": 0.07629768605378362,
+      "support": 2794.0
+    },
+    "incorrect_output": {
+      "precision": 0.30447284345047926,
+      "recall": 0.16262798634812287,
+      "f1-score": 0.21201334816462736,
+      "support": 5860.0
+    },
+    "memory_failure": {
+      "precision": 0.06896551724137931,
+      "recall": 0.0025477707006369425,
+      "f1-score": 0.004914004914004914,
+      "support": 785.0
+    },
+    "runtime_failure": {
+      "precision": 0.24666666666666667,
+      "recall": 0.010164835164835165,
+      "f1-score": 0.019525065963060684,
+      "support": 3640.0
+    },
+    "timeout": {
+      "precision": 0.2557544757033248,
+      "recall": 0.03332222592469177,
+      "f1-score": 0.0589622641509434,
+      "support": 3001.0
+    },
+    "accuracy": 0.3538267997727457,
+    "macro avg": {
+      "precision": 0.257209982965032,
+      "recall": 0.1881458916969511,
+      "f1-score": 0.1479199882306462,
+      "support": 24642.0
+    },
+    "weighted avg": {
+      "precision": 0.30339238046394307,
+      "recall": 0.3538267997727457,
+      "f1-score": 0.24851037958184857,
+      "support": 24642.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      7505,
+      105,
+      805,
+      14,
+      40,
+      93
+    ],
+    [
+      2229,
+      122,
+      386,
+      0,
+      11,
+      46
+    ],
+    [
+      4707,
+      70,
+      953,
+      6,
+      39,
+      85
+    ],
+    [
+      677,
+      7,
+      90,
+      2,
+      1,
+      8
+    ],
+    [
+      3003,
+      69,
+      471,
+      1,
+      37,
+      59
+    ],
+    [
+      2417,
+      31,
+      425,
+      6,
+      22,
+      100
+    ]
+  ],
+  "warnings": []
+}
