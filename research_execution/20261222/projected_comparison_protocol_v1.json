@@ -1,0 +1,27 @@
+{
+  "study": "Fixed learner and projected dimension controls with native-target language exclusion",
+  "analysis": "Exploratory on previously examined public/CodeNet populations; not preregistered",
+  "extractor": "v4.0-java-float-type-correction",
+  "representations": ["repairprint", "token_tfidf", "char_tfidf", "raw_ast", "qwen"],
+  "learners": ["logistic", "linear_svm", "forest", "hist_gb", "mlp"],
+  "outer_seeds": [42, 123, 2026, 3407, 7777],
+  "development": "20% task-grouped inner split of outer training population, seed outer+911; four explicit configurations per learner; selection macro-F1 on development, ties first; no test selection",
+  "initialization": "Development uses seed17 for all settings. Final forest/MLP fits use17,37,73; deterministic learners use17. Report split and initialization variation separately",
+  "dimension_grid": [10, 20, 30, 45, 60, 70],
+  "projection": "Fit unsupervised randomized rank70 SVD using training only; evaluate fixed component prefixes and training-only latent standardization. Dense count/Qwen inputs use training median and standard scaling; lexical inputs use conventional training-only TF-IDF; raw AST uses training-only dictionary counts. Pad only when rank budget exceeds available columns and record effective rank",
+  "interpretation": "RepairPrint-SVD is a separately named control; original interpretable70/selected45 baselines remain unchanged. Equal dimensions do not imply equal information capacity. Existing full-capacity logistic controls remain separate",
+  "matrix": "Logistic regression for all six projected dimensions; other four learners at70 dimensions, both native cohorts. Additional leave-one-language logistic70 controls, train other languages in outer training tasks and test target language only in outer held-out tasks",
+  "data_budget": "Optional nested hash-ranked task-group training fractions0.1,0.25,0.5,1.0; all fitting including vocabulary/projection restricted to selected training groups. Dimension/learner matrix primary fraction1.0",
+  "configurations": {
+    "logistic": [{"C":0.01},{"C":0.1},{"C":1.0},{"C":10.0}],
+    "linear_svm": [{"C":0.01},{"C":0.1},{"C":1.0},{"C":10.0}],
+    "forest": [{"min_samples_leaf":1,"max_features":"sqrt"},{"min_samples_leaf":5,"max_features":"sqrt"},{"min_samples_leaf":10,"max_features":0.5},{"min_samples_leaf":20,"max_features":1.0}],
+    "hist_gb": [{"max_leaf_nodes":15,"learning_rate":0.05},{"max_leaf_nodes":31,"learning_rate":0.05},{"max_leaf_nodes":15,"learning_rate":0.1},{"max_leaf_nodes":31,"learning_rate":0.1}],
+    "mlp": [{"hidden_layer_sizes":[32],"alpha":0.0001},{"hidden_layer_sizes":[32],"alpha":0.01},{"hidden_layer_sizes":[64],"alpha":0.0001},{"hidden_layer_sizes":[64],"alpha":0.01}]
+  },
+  "training_limits": "Logistic max_iter1000; LinearSVC dualFalse max_iter5000; forest200 trees checkpoint every25; HGB200 boosting iterations checkpoint every20, no internal rowwise validation; MLP100 partial-fit epochs with Adam and full RNG/optimizer object checkpoints, no early stopping",
+  "pilot": "Public RepairPrint, seed42, dimension70, all five learners; validate fit/prediction counts and resume before full matrix dispatch. Pilot is reused, not independent replication",
+  "resources": "Two CPU cores and24GB per task; maximum four matrix workers subject to global RepairPrint16-CPU admission;96-hour afterany chains; per-fit/per-epoch checkpoints",
+  "stopping": "Complete pre-enumerated cells; preserve failures and exclusions; no score-based stopping. Missing language populations excluded explicitly",
+  "statistics": "Native macro/weighted F1, accuracy/balanced accuracy, precision/recall, MCC, class reports and confusion matrices. Hierarchical partition/init reporting; no t-test treating overlapping partitions or initialization repeats as independent datasets"
+}

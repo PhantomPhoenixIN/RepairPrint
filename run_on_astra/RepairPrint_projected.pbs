@@ -1,0 +1,16 @@
+#!/bin/bash
+#PBS -N RepairPrint_projected
+#PBS -q cpuq
+#PBS -l select=1:ncpus=2:mem=24gb
+#PBS -l walltime=96:00:00
+#PBS -l place=free
+set -euo pipefail
+project_root=/home/swaminathanj/research_artifacts/RepairPrint
+cd "$project_root"
+export PYTHONPATH="$project_root/src" OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 NUMEXPR_NUM_THREADS=2 PYTHONUNBUFFERED=1
+next_job="$(qsub -v "RP_MATRIX_TASK=$RP_MATRIX_TASK" -W "depend=afterany:${PBS_JOBID}" -o "$project_root/logs/master_20261221/matrix_${PBS_JOBID}.out" -e "$project_root/logs/master_20261221/matrix_${PBS_JOBID}.err" "$project_root/run_on_astra/RepairPrint_projected.pbs")"
+interrupted=0
+trap 'interrupted=1; exit 143' TERM INT
+finish() { task_exit=$?; if [ "$interrupted" -eq 1 ] || [ "$task_exit" -eq 143 ]; then :; else qdel "$next_job" || true; fi; exit "$task_exit"; }
+trap finish EXIT
+"$project_root/.venv/bin/python" "$project_root/scripts/RepairPrint_projected_task.py" "$RP_MATRIX_TASK"

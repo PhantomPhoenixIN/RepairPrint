@@ -24,8 +24,9 @@ def main():
     if modified:
         raise RuntimeError(f"Pre-change file preservation check failed: {modified}")
     exported, skipped = [], []
-    base = ROOT / "results/master_20261221"
-    for path in sorted(base.rglob("*")):
+    bases = [ROOT / 'results/master_20261221', ROOT / 'results/master_20261222']
+    paths = [(base, path) for base in bases for path in sorted(base.rglob('*'))]
+    for base, path in paths:
         if not path.is_file() or path.suffix not in {".json", ".csv", ".tsv", ".txt", ".parquet", ".npy"}:
             continue
         # Individual author/timestamp distributions stay local until source licensing
@@ -33,7 +34,8 @@ def main():
         if path.name == "population_distributions.csv" or path.stat().st_size > 20_000_000:
             skipped.append(dict(path=str(path.relative_to(ROOT)), reason="local detailed population metadata or size requires separate release review"))
             continue
-        target = OUT / path.relative_to(base)
+        release_base = OUT if base.name == 'master_20261221' else OUT / 'continuations' / base.name
+        target = release_base / path.relative_to(base)
         target.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(path, target)
         checksum = digest(path)
@@ -74,7 +76,7 @@ def main():
             if invalidation.exists() and json.loads(invalidation.read_text()).get('status') == 'Failed':
                 index['REP02_DECODER_CACHE'].update(status='Failed', exit_status='0',
                     evidence=str(invalidation.relative_to(ROOT)),
-                    blocker='Execution exited zero but vectors are non-finite; v1 efficacy endpoints invalid. Separate v2 numerical gate and rebuild pending')
+                    blocker='Execution exited zero but vectors are non-finite; v1 efficacy endpoints invalid. Corrected v2 cache and endpoints tracked separately')
             elif completed.get("status") == "Completed" and completed.get("rows") == 256273:
                 index["REP02_DECODER_CACHE"].update(status="Completed", exit_status="0",
                     evidence=str(full_receipt.relative_to(ROOT)),
@@ -82,6 +84,13 @@ def main():
         for ident in ("EXT03", "EFF01"):
             index[ident]["status"] = "Planned"
             index[ident]["blocker"] = "Narrow substudy complete; broader required family remains unexecuted"
+        projected = ROOT / 'results/master_20261222/projected_comparisons_v1/matrix.complete.json'
+        if 'CLS04_PROJECTED_V1' in index and projected.exists():
+            receipt = json.loads(projected.read_text())
+            if receipt.get('status') == 'Completed' and receipt.get('complete') == receipt.get('total') == 90:
+                index['CLS04_PROJECTED_V1'].update(status='Completed', exit_status='0',
+                    evidence=str(projected.relative_to(ROOT)),
+                    blocker='Prepared projected matrix complete; optional data-budget controls and broader parent acceptance remain open')
         for ident, family, objective, evidence in children:
             receipt = ROOT / evidence
             if not receipt.exists() or json.loads(receipt.read_text()).get("status") != "Completed":
