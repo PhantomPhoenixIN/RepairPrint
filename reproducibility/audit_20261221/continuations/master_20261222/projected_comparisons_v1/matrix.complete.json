@@ -1,0 +1,10 @@
+{
+  "status": "Completed",
+  "phase": "Full matrix",
+  "complete": 90,
+  "total": 90,
+  "failures": [],
+  "pbs_job_id": "93385.hn01",
+  "updated_utc": "2026-12-23T14:14:10.442770+00:00",
+  "scope": "Projected controls only; whole-project acceptance remains open; GPU retained"
+}
