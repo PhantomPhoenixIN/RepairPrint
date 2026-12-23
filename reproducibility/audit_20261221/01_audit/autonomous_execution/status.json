@@ -1,6 +1,6 @@
 {
   "status": "Running",
-  "updated_utc": "2026-12-23T11:42:19.484433+00:00",
+  "updated_utc": "2026-12-23T12:17:11.559650+00:00",
   "jobs": {
     "93178.hn01": {
       "name": "RepairPrint_worker",
@@ -8,7 +8,7 @@
       "queue": "gpuq",
       "cpus": 4,
       "gpus": 1,
-      "walltime_used": "52:24:13"
+      "walltime_used": "53:00:21"
     },
     "93179.hn01": {
       "name": "RepairPrint_worker",
@@ -24,7 +24,7 @@
       "queue": "cpuq",
       "cpus": 1,
       "gpus": null,
-      "walltime_used": "49:08:39"
+      "walltime_used": "49:43:39"
     },
     "93245.hn01": {
       "name": "RepairPrint_research_supervisor",
@@ -32,7 +32,7 @@
       "queue": "cpuq",
       "cpus": 1,
       "gpus": null,
-      "walltime_used": "49:08:51"
+      "walltime_used": "49:44:33"
     },
     "93275.hn01": {
       "name": "RepairPrint_statistics_refresh",
@@ -56,7 +56,7 @@
       "queue": "cpuq",
       "cpus": 1,
       "gpus": null,
-      "walltime_used": "08:05:41"
+      "walltime_used": "08:41:23"
     },
     "93386.hn01": {
       "name": "RepairPrint_projection_dispatcher",
@@ -66,29 +66,13 @@
       "gpus": null,
       "walltime_used": null
     },
-    "93578.hn01": {
-      "name": "RepairPrint_projected",
-      "state": "R",
-      "queue": "cpuq",
-      "cpus": 2,
-      "gpus": null,
-      "walltime_used": "03:27:33"
-    },
-    "93579.hn01": {
-      "name": "RepairPrint_projected",
-      "state": "H",
-      "queue": "cpuq",
-      "cpus": 2,
-      "gpus": null,
-      "walltime_used": null
-    },
     "93599.hn01": {
       "name": "RepairPrint_projected",
       "state": "R",
       "queue": "cpuq",
       "cpus": 2,
       "gpus": null,
-      "walltime_used": "02:59:15"
+      "walltime_used": "03:34:57"
     },
     "93600.hn01": {
       "name": "RepairPrint_projected",
@@ -109,7 +93,7 @@
     "cuda_test": true,
     "torch": "2.5.1+cu118",
     "torch_cuda": "11.8",
-    "heartbeat_utc": "2026-12-23T11:43:06.557776+00:00",
+    "heartbeat_utc": "2026-12-23T12:17:58.368098+00:00",
     "task_id": null
   },
   "failed_gpu_tasks": [],
