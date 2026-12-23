@@ -1,5 +1,5 @@
 {
-  "created_utc": "2026-12-23T13:30:38.946097+00:00",
+  "created_utc": "2026-12-23T14:05:20.320193+00:00",
   "files": [
     {
       "source": "results/master_20261221/01_audit/all.run.json",
@@ -17,13 +17,13 @@
       "source": "results/master_20261221/01_audit/autonomous_execution/publication_build_status.json",
       "release": "reproducibility/audit_20261221/01_audit/autonomous_execution/publication_build_status.json",
       "bytes": 169,
-      "sha256": "97c3838bc67333d2bb5b47df1bb6346323f6246591d2ff267f29514871ca0c61"
+      "sha256": "dafa716cb780ec4bef259fe31b7432e936fb6960081f76d0e4ca879657a0736f"
     },
     {
       "source": "results/master_20261221/01_audit/autonomous_execution/status.json",
       "release": "reproducibility/audit_20261221/01_audit/autonomous_execution/status.json",
       "bytes": 2723,
-      "sha256": "0bc150392ea2cef1cd4bd336f3b733e411701e5953bc6e4dbe2fa29345b9fd67"
+      "sha256": "376b062224abff5f75e899bc82d95162acaf6607892a85afdba7c250e364a6d4"
     },
     {
       "source": "results/master_20261221/01_audit/checks.complete.json",
@@ -65,7 +65,7 @@
       "source": "results/master_20261221/01_audit/controlled_prediction_replay_v2/snapshot.json",
       "release": "reproducibility/audit_20261221/01_audit/controlled_prediction_replay_v2/snapshot.json",
       "bytes": 435,
-      "sha256": "65d5d533eecd67db89a296a7c14a30e448e8ebe5116135b3ee183fbe56cd27c0"
+      "sha256": "55e2b888e5429d7bb0ce541f581c017ef42abbf50dfc524b00a0b744a5cbffb5"
     },
     {
       "source": "results/master_20261221/01_audit/controlled_prediction_replay_v2/verified_fits.csv",
@@ -18635,7 +18635,7 @@
       "source": "results/master_20261221/17_manuscript/live_embedding_section.json",
       "release": "reproducibility/audit_20261221/17_manuscript/live_embedding_section.json",
       "bytes": 422,
-      "sha256": "0e01b9b8a392ddd2b2dd4821311a12f31599c4668b06ac30c0ea9872688a0955"
+      "sha256": "8697a992fda59fd80dec04914f4cc60eb36393a625a35e60192f1986b787f0a8"
     },
     {
       "source": "results/master_20261221/18_reproducibility/released_metric_replay.json",
@@ -23460,6 +23460,30 @@
       "release": "reproducibility/audit_20261221/continuations/master_20261222/projected_comparisons_v1/671546f5137d9e1f/42/d70/init73/predictions.parquet",
       "bytes": 183954,
       "sha256": "c85dca3bc85c5aa1019c7b8f1e0522ef6671157d1727af89c4c26f200256cd91"
+    },
+    {
+      "source": "results/master_20261222/projected_comparisons_v1/671546f5137d9e1f/7777/d70/init17/complete.json",
+      "release": "reproducibility/audit_20261221/continuations/master_20261222/projected_comparisons_v1/671546f5137d9e1f/7777/d70/init17/complete.json",
+      "bytes": 4694,
+      "sha256": "c884fdac3d2e541917c6980f2d1fd1f8bf4705c7d0d6430231e633d66630af64"
+    },
+    {
+      "source": "results/master_20261222/projected_comparisons_v1/671546f5137d9e1f/7777/d70/init17/predictions.parquet",
+      "release": "reproducibility/audit_20261221/continuations/master_20261222/projected_comparisons_v1/671546f5137d9e1f/7777/d70/init17/predictions.parquet",
+      "bytes": 181327,
+      "sha256": "e5daf81cfcf0dd4cd967180e9f79337c2b07e4acda450e10420963cbae1ebef4"
+    },
+    {
+      "source": "results/master_20261222/projected_comparisons_v1/671546f5137d9e1f/7777/d70/init37/complete.json",
+      "release": "reproducibility/audit_20261221/continuations/master_20261222/projected_comparisons_v1/671546f5137d9e1f/7777/d70/init37/complete.json",
+      "bytes": 4687,
+      "sha256": "d9df603c840daa303e28c8d674ed51e6ca84dc892149f633ea8490bb66137172"
+    },
+    {
+      "source": "results/master_20261222/projected_comparisons_v1/671546f5137d9e1f/7777/d70/init37/predictions.parquet",
+      "release": "reproducibility/audit_20261221/continuations/master_20261222/projected_comparisons_v1/671546f5137d9e1f/7777/d70/init37/predictions.parquet",
+      "bytes": 181317,
+      "sha256": "23fb9a1680a6fe58cc506fef13fd543421f8ee11599eaf264e2fd62dbf825e9f"
     },
     {
       "source": "results/master_20261222/projected_comparisons_v1/671546f5137d9e1f/configuration.json",
