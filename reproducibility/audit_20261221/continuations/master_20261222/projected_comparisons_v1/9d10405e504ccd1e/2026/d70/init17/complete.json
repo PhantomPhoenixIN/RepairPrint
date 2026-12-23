@@ -1,0 +1,200 @@
+{
+  "status": "Completed",
+  "configuration": {
+    "arguments": {
+      "cohort": "codenet",
+      "dimensions": "70",
+      "hold_language": "java",
+      "learner": "logistic",
+      "pilot": false,
+      "representation": "raw_ast",
+      "seeds": "42,123,2026,3407,7777",
+      "train_fraction": 1.0
+    },
+    "implementation_sha256": "f71435a592474c43f9646f57a69121f412cba28cddd2c864add86ce29a102319",
+    "joblib": "1.6.0",
+    "numpy": "2.2.6",
+    "protocol_sha256": "6e24434a6856f212dce5b66084f15c2f9f41fb4f6d446d56520be44645e6fe9e",
+    "pyarrow": "20.0.0",
+    "scipy": "1.15.3",
+    "sklearn": "1.6.1"
+  },
+  "inputs": {
+    "records_sha256": "4f552009e48644bd09c59de1d220d97ae8c4b1898125d9fd0abac3f27499f025",
+    "representation": "raw_ast",
+    "cohort": "codenet",
+    "features_sha256": "0e2bd6ffb8a4fd54d9faff78572b4491f8b9b75807341374b10b21e563dc5429"
+  },
+  "metrics": {
+    "macro_f1": 0.10497497868571722,
+    "weighted_f1": 0.16676545144849528,
+    "accuracy": 0.298463624039765,
+    "balanced_accuracy": 0.1709009918454388,
+    "mcc": 0.008286310980889536,
+    "macro_precision": 0.31006164169787764,
+    "macro_recall": 0.1709009918454388,
+    "cohort": "codenet",
+    "representation": "raw_ast",
+    "learner": "logistic",
+    "dimension": 70,
+    "outer_seed": 2026,
+    "initialization_seed": 17,
+    "n_train": 95081,
+    "n_test": 4426,
+    "hold_language": "java",
+    "train_fraction": 1.0,
+    "fit_predict_seconds": 2.2830577716231346,
+    "fit_warning_count": 0,
+    "checkpoint_preexisted": false
+  },
+  "selected_parameters": {
+    "C": 1.0
+  },
+  "development_trials": [
+    {
+      "trial": 0,
+      "parameters": {
+        "C": 0.01
+      },
+      "macro_f1": 0.11777549360058498,
+      "warnings": []
+    },
+    {
+      "trial": 1,
+      "parameters": {
+        "C": 0.1
+      },
+      "macro_f1": 0.12054820545921535,
+      "warnings": []
+    },
+    {
+      "trial": 2,
+      "parameters": {
+        "C": 1.0
+      },
+      "macro_f1": 0.12104226881565182,
+      "warnings": []
+    },
+    {
+      "trial": 3,
+      "parameters": {
+        "C": 10.0
+      },
+      "macro_f1": 0.12074422434718561,
+      "warnings": []
+    }
+  ],
+  "prediction_sha256": "1bc3646fbfd5445412b98852494f64dc3e7550b69ad6008a02f52545eb089ea4",
+  "model_sha256": "9865bcbc78c042604dc7e683a0ec03c17b8140b3325cfb8dee953c197996facb",
+  "model_path": "cache/master_20261222/projected_comparisons_v1/models/645c48b7a4832b6c19b4661c4abe8a2b77778a78a6af353ec9eeeeaf522e42c4/model.joblib",
+  "labels": [
+    "accepted",
+    "compilation_failure",
+    "incorrect_output",
+    "memory_failure",
+    "runtime_failure",
+    "timeout"
+  ],
+  "classes": {
+    "accepted": {
+      "precision": 0.31101190476190477,
+      "recall": 0.9067245119305857,
+      "f1-score": 0.4631578947368421,
+      "support": 1383.0
+    },
+    "compilation_failure": {
+      "precision": 1.0,
+      "recall": 0.028938906752411574,
+      "f1-score": 0.05625,
+      "support": 622.0
+    },
+    "incorrect_output": {
+      "precision": 0.42857142857142855,
+      "recall": 0.005758157389635317,
+      "f1-score": 0.011363636363636364,
+      "support": 1042.0
+    },
+    "memory_failure": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 174.0
+    },
+    "runtime_failure": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 693.0
+    },
+    "timeout": {
+      "precision": 0.12078651685393259,
+      "recall": 0.083984375,
+      "f1-score": 0.09907834101382489,
+      "support": 512.0
+    },
+    "accuracy": 0.298463624039765,
+    "macro avg": {
+      "precision": 0.31006164169787764,
+      "recall": 0.1709009918454388,
+      "f1-score": 0.10497497868571722,
+      "support": 4426.0
+    },
+    "weighted avg": {
+      "precision": 0.35258553761553457,
+      "recall": 0.298463624039765,
+      "f1-score": 0.16676545144849528,
+      "support": 4426.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      1254,
+      0,
+      5,
+      0,
+      0,
+      124
+    ],
+    [
+      569,
+      18,
+      3,
+      0,
+      6,
+      26
+    ],
+    [
+      933,
+      0,
+      6,
+      0,
+      0,
+      103
+    ],
+    [
+      160,
+      0,
+      0,
+      0,
+      0,
+      14
+    ],
+    [
+      647,
+      0,
+      0,
+      0,
+      0,
+      46
+    ],
+    [
+      469,
+      0,
+      0,
+      0,
+      0,
+      43
+    ]
+  ],
+  "warnings": []
+}

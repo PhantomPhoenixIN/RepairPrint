@@ -1,0 +1,39 @@
+{
+  "status": "Completed",
+  "configuration": {
+    "arguments": {
+      "cohort": "codenet",
+      "dimensions": "70",
+      "hold_language": "all",
+      "learner": "mlp",
+      "pilot": false,
+      "representation": "raw_ast",
+      "seeds": "42,123,2026,3407,7777",
+      "train_fraction": 1.0
+    },
+    "implementation_sha256": "f71435a592474c43f9646f57a69121f412cba28cddd2c864add86ce29a102319",
+    "joblib": "1.6.0",
+    "numpy": "2.2.6",
+    "protocol_sha256": "6e24434a6856f212dce5b66084f15c2f9f41fb4f6d446d56520be44645e6fe9e",
+    "pyarrow": "20.0.0",
+    "scipy": "1.15.3",
+    "sklearn": "1.6.1"
+  },
+  "inputs": {
+    "records_sha256": "4f552009e48644bd09c59de1d220d97ae8c4b1898125d9fd0abac3f27499f025",
+    "representation": "raw_ast",
+    "cohort": "codenet",
+    "features_sha256": "0e2bd6ffb8a4fd54d9faff78572b4491f8b9b75807341374b10b21e563dc5429"
+  },
+  "fits": 15,
+  "rows": 141599,
+  "start_utc": "2026-12-23T08:15:10.183138+00:00",
+  "end_utc": "2026-12-23T08:32:45.015624+00:00",
+  "attempt_wall_seconds": 1054.8325081542134,
+  "cpu_seconds": 1818.414197,
+  "peak_host_rss_kib": 1329772,
+  "gpu_hours": 0,
+  "generated_tokens": 0,
+  "pbs_job_id": "93582.hn01",
+  "scope": "Projected control only; original full-capacity representations unchanged. Cached/initialization fits are not independent datasets"
+}
