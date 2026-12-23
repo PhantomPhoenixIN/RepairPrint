@@ -1,0 +1,18 @@
+{
+  "status": "Completed",
+  "identity": {
+    "protocol_sha256": "b93cca7e0c646fd24ca7f9df81aa2b04d21e9f6cffa7680b97d14420e021bade",
+    "implementation_sha256": "48f0752e5aa750e7273efa4df75061e160e887090ba64264fced8642d7bc62b6",
+    "renderer_sha256": "4b39902edc439b07a2ae9d9c4b05a3eb45b0f3645cc7a57f146d8fc7f937041e",
+    "baseline_receipt_sha256": "a83c95d60c9add03c170e0e2a503e14e0e987b21e7e40fc12c87c55606ac6afd",
+    "queries_sha256": "e4e9f1008da63277bd19e063a567c5f4daa68a7c9105bbb04f3a0f6eeeddf70f"
+  },
+  "queries": 478,
+  "excluded": 0,
+  "pilot_queries": 9,
+  "queries_sha256": "6dbd730a791eef45a5afd27bdf03696515629fe96eb047f87ebff9407ca27307",
+  "pilot_sha256": "0e34770ac65001b6bb935a97e58c89a5ab00e31b6da0f2c1c5b5902a002b9fa4",
+  "created_utc": "2026-12-22T03:34:33.001997+00:00",
+  "pbs_job_id": "93323.hn01",
+  "scope": "Prompt construction only; no new generation outcomes inspected"
+}

@@ -1,0 +1,19 @@
+{
+  "arguments": {
+    "cohort": "public",
+    "dimensions": "70",
+    "hold_language": "all",
+    "learner": "linear_svm",
+    "pilot": true,
+    "representation": "repairprint",
+    "seeds": "42",
+    "train_fraction": 1.0
+  },
+  "implementation_sha256": "f71435a592474c43f9646f57a69121f412cba28cddd2c864add86ce29a102319",
+  "joblib": "1.6.0",
+  "numpy": "2.2.6",
+  "protocol_sha256": "6e24434a6856f212dce5b66084f15c2f9f41fb4f6d446d56520be44645e6fe9e",
+  "pyarrow": "20.0.0",
+  "scipy": "1.15.3",
+  "sklearn": "1.6.1"
+}

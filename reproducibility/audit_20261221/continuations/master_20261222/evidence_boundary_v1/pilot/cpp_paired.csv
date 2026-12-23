@@ -1,0 +1,7 @@
+method,reference,delta,lower95,upper95,bonferroni_lower,bonferroni_upper,family_size,task_groups,bootstrap_draws,analysis
+query_spec_none,query_source_none,0.26666666666666666,0.0,0.8000000000000002,0.0,0.8000000000000002,6,3,10000,exploratory
+query_spec_none,query_source_neutral_none,0.26666666666666666,0.0,0.8000000000000002,0.0,0.8000000000000002,6,3,10000,exploratory
+query_spec_pair,query_source_pair,0.39999999999999997,0.0,0.6,0.0,0.6,6,3,10000,exploratory
+query_spec_pair,query_source_neutral_pair,0.3333333333333333,0.0,0.6,0.0,0.6,6,3,10000,exploratory
+query_source_pair,query_source_none,-0.19999999999999998,-0.6,0.0,-0.6,0.0,6,3,10000,exploratory
+query_spec_pair,query_spec_none,-0.0666666666666667,-0.20000000000000007,0.0,-0.20000000000000007,0.0,6,3,10000,exploratory

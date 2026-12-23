@@ -1,0 +1,20 @@
+{
+  "status": "Completed",
+  "checks": [
+    {
+      "stage": "pilot",
+      "queries": 9,
+      "candidates": 270,
+      "grades_sha256": "4422b61cfe47e002249d92cd5f745be70da84dcec84b54d9682b8135ec6e2f89",
+      "passed": true
+    },
+    {
+      "stage": "full",
+      "queries": 478,
+      "candidates": 14340,
+      "grades_sha256": "84e1a03b9c97f00c6f06131b7308f7d9c1dad472aedcb62e38972e3d57f3161a",
+      "passed": true
+    }
+  ],
+  "scope": "Independent pass@1/3/5 arithmetic, graded identities, budgets and receipt digests; sandbox outcomes not rerun"
+}
