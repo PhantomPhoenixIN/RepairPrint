@@ -1,0 +1,214 @@
+{
+  "status": "Completed",
+  "configuration": {
+    "arguments": {
+      "cohort": "codenet",
+      "dimensions": "70",
+      "hold_language": "all",
+      "learner": "mlp",
+      "pilot": false,
+      "representation": "char_tfidf",
+      "seeds": "42,123,2026,3407,7777",
+      "train_fraction": 1.0
+    },
+    "implementation_sha256": "f71435a592474c43f9646f57a69121f412cba28cddd2c864add86ce29a102319",
+    "joblib": "1.6.0",
+    "numpy": "2.2.6",
+    "protocol_sha256": "6e24434a6856f212dce5b66084f15c2f9f41fb4f6d446d56520be44645e6fe9e",
+    "pyarrow": "20.0.0",
+    "scipy": "1.15.3",
+    "sklearn": "1.6.1"
+  },
+  "inputs": {
+    "records_sha256": "4f552009e48644bd09c59de1d220d97ae8c4b1898125d9fd0abac3f27499f025",
+    "representation": "char_tfidf",
+    "cohort": "codenet"
+  },
+  "metrics": {
+    "macro_f1": 0.2042078095313191,
+    "weighted_f1": 0.2800214488287601,
+    "accuracy": 0.34372009818196947,
+    "balanced_accuracy": 0.2169549746508156,
+    "mcc": 0.09001195978676611,
+    "macro_precision": 0.25897009969777374,
+    "macro_recall": 0.2169549746508156,
+    "cohort": "codenet",
+    "representation": "char_tfidf",
+    "learner": "mlp",
+    "dimension": 70,
+    "outer_seed": 123,
+    "initialization_seed": 73,
+    "n_train": 117562,
+    "n_test": 24037,
+    "hold_language": "all",
+    "train_fraction": 1.0,
+    "fit_predict_seconds": 34.790670305490494,
+    "fit_warning_count": 0,
+    "checkpoint_preexisted": false
+  },
+  "selected_parameters": {
+    "hidden_layer_sizes": [
+      64
+    ],
+    "alpha": 0.0001
+  },
+  "development_trials": [
+    {
+      "trial": 0,
+      "parameters": {
+        "hidden_layer_sizes": [
+          32
+        ],
+        "alpha": 0.0001
+      },
+      "macro_f1": 0.19915419993599612,
+      "warnings": []
+    },
+    {
+      "trial": 1,
+      "parameters": {
+        "hidden_layer_sizes": [
+          32
+        ],
+        "alpha": 0.01
+      },
+      "macro_f1": 0.1996069502176119,
+      "warnings": []
+    },
+    {
+      "trial": 2,
+      "parameters": {
+        "hidden_layer_sizes": [
+          64
+        ],
+        "alpha": 0.0001
+      },
+      "macro_f1": 0.21312299691201078,
+      "warnings": []
+    },
+    {
+      "trial": 3,
+      "parameters": {
+        "hidden_layer_sizes": [
+          64
+        ],
+        "alpha": 0.01
+      },
+      "macro_f1": 0.21099441447392034,
+      "warnings": []
+    }
+  ],
+  "prediction_sha256": "80c91d42db6ff606c795fee584308cc380b11743fb7e3231341eab9f23551f22",
+  "model_sha256": "edb646b31487aaabc490e4bd695c21cd3f96b3b1fcc7bcba4beb71ff705937e2",
+  "model_path": "cache/master_20261222/projected_comparisons_v1/models/bcb10ff989ef61d6369b242f1dfe43185ed97e9ebc7651d839785f1a20f2f5b1/model.joblib",
+  "labels": [
+    "accepted",
+    "compilation_failure",
+    "incorrect_output",
+    "memory_failure",
+    "runtime_failure",
+    "timeout"
+  ],
+  "classes": {
+    "accepted": {
+      "precision": 0.3811239193083574,
+      "recall": 0.7794695481335953,
+      "f1-score": 0.5119354838709678,
+      "support": 8144.0
+    },
+    "compilation_failure": {
+      "precision": 0.25056264066016504,
+      "recall": 0.12247891455812247,
+      "f1-score": 0.16453201970443349,
+      "support": 2727.0
+    },
+    "incorrect_output": {
+      "precision": 0.282004277421326,
+      "recall": 0.16330502476999292,
+      "f1-score": 0.20683473389355742,
+      "support": 5652.0
+    },
+    "memory_failure": {
+      "precision": 0.1574468085106383,
+      "recall": 0.0488771466314399,
+      "f1-score": 0.07459677419354839,
+      "support": 757.0
+    },
+    "runtime_failure": {
+      "precision": 0.22420262664165103,
+      "recall": 0.06591285162713734,
+      "f1-score": 0.10187553282182438,
+      "support": 3626.0
+    },
+    "timeout": {
+      "precision": 0.25848032564450474,
+      "recall": 0.12168636218460556,
+      "f1-score": 0.16547231270358306,
+      "support": 3131.0
+    },
+    "accuracy": 0.34372009818196947,
+    "macro avg": {
+      "precision": 0.25897009969777374,
+      "recall": 0.2169549746508156,
+      "f1-score": 0.2042078095313191,
+      "support": 24037.0
+    },
+    "weighted avg": {
+      "precision": 0.2963137477119021,
+      "recall": 0.34372009818196947,
+      "f1-score": 0.2800214488287601,
+      "support": 24037.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      6348,
+      290,
+      848,
+      43,
+      290,
+      325
+    ],
+    [
+      1726,
+      334,
+      332,
+      37,
+      124,
+      174
+    ],
+    [
+      3860,
+      278,
+      923,
+      45,
+      252,
+      294
+    ],
+    [
+      486,
+      34,
+      129,
+      37,
+      19,
+      52
+    ],
+    [
+      2308,
+      246,
+      544,
+      41,
+      239,
+      248
+    ],
+    [
+      1928,
+      151,
+      497,
+      32,
+      142,
+      381
+    ]
+  ],
+  "warnings": []
+}
