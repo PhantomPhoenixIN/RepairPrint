@@ -1,5 +1,5 @@
 {
-  "created_utc": "2026-12-23T12:20:51.031888+00:00",
+  "created_utc": "2026-12-23T12:55:44.999411+00:00",
   "files": [
     {
       "source": "results/master_20261221/01_audit/all.run.json",
@@ -17,13 +17,13 @@
       "source": "results/master_20261221/01_audit/autonomous_execution/publication_build_status.json",
       "release": "reproducibility/audit_20261221/01_audit/autonomous_execution/publication_build_status.json",
       "bytes": 169,
-      "sha256": "048b059543bd19b187c8076a1acf8cecefd050e84fd1e857fbc7d80626868d0f"
+      "sha256": "ed3bb43a4c3899bdbd1ed49f56c313e0af85cae932f1fdacad5b497076983004"
     },
     {
       "source": "results/master_20261221/01_audit/autonomous_execution/status.json",
       "release": "reproducibility/audit_20261221/01_audit/autonomous_execution/status.json",
       "bytes": 2723,
-      "sha256": "b1b59e985d479309d1b493ab6356e6345e9a23f039b6c99f3dc6eb3642c855de"
+      "sha256": "9957e735d650bd6baaa1a4760df55906b26f368de1c6186f57f8d68799e95c6f"
     },
     {
       "source": "results/master_20261221/01_audit/checks.complete.json",
@@ -65,7 +65,7 @@
       "source": "results/master_20261221/01_audit/controlled_prediction_replay_v2/snapshot.json",
       "release": "reproducibility/audit_20261221/01_audit/controlled_prediction_replay_v2/snapshot.json",
       "bytes": 435,
-      "sha256": "bca958e1156864d3b7fa0d4ab8d87c1cb31afe5f22c5e89d1077d424315a09ec"
+      "sha256": "bee8acbb55c10f6ebcf1ed7aa415838daa62ac91eff93062fa742945b8fb1f24"
     },
     {
       "source": "results/master_20261221/01_audit/controlled_prediction_replay_v2/verified_fits.csv",
@@ -18635,7 +18635,7 @@
       "source": "results/master_20261221/17_manuscript/live_embedding_section.json",
       "release": "reproducibility/audit_20261221/17_manuscript/live_embedding_section.json",
       "bytes": 422,
-      "sha256": "c2416c18860a964525426f1386fc74c7294f496fe7fff8b7e625d68b501e9e10"
+      "sha256": "83e3e85af08fd56b9f41826e92865b38c4f45022fb9cfc333e5c27c89dcdffe6"
     },
     {
       "source": "results/master_20261221/18_reproducibility/released_metric_replay.json",
@@ -23388,6 +23388,30 @@
       "release": "reproducibility/audit_20261221/continuations/master_20261222/projected_comparisons_v1/671546f5137d9e1f/2026/d70/init73/predictions.parquet",
       "bytes": 185272,
       "sha256": "1d022ec30c591c71614548bce97cefd9e06ea9cc2c38c065752196602e67e057"
+    },
+    {
+      "source": "results/master_20261222/projected_comparisons_v1/671546f5137d9e1f/3407/d70/init17/complete.json",
+      "release": "reproducibility/audit_20261221/continuations/master_20261222/projected_comparisons_v1/671546f5137d9e1f/3407/d70/init17/complete.json",
+      "bytes": 4707,
+      "sha256": "9309137c445ddda8c2aa2d7e31c3a4c99a69cae2d1f9ae13410ed741ee7a2640"
+    },
+    {
+      "source": "results/master_20261222/projected_comparisons_v1/671546f5137d9e1f/3407/d70/init17/predictions.parquet",
+      "release": "reproducibility/audit_20261221/continuations/master_20261222/projected_comparisons_v1/671546f5137d9e1f/3407/d70/init17/predictions.parquet",
+      "bytes": 329705,
+      "sha256": "642f8ea70aebc84807d61c5a01cb6f0fd852f073fa734351530f1c4e29285fb9"
+    },
+    {
+      "source": "results/master_20261222/projected_comparisons_v1/671546f5137d9e1f/3407/d70/init37/complete.json",
+      "release": "reproducibility/audit_20261221/continuations/master_20261222/projected_comparisons_v1/671546f5137d9e1f/3407/d70/init37/complete.json",
+      "bytes": 4701,
+      "sha256": "f87045ba69cb0a7fc5b525ca1b6682d78d9f227735b10e656f76485aa1922704"
+    },
+    {
+      "source": "results/master_20261222/projected_comparisons_v1/671546f5137d9e1f/3407/d70/init37/predictions.parquet",
+      "release": "reproducibility/audit_20261221/continuations/master_20261222/projected_comparisons_v1/671546f5137d9e1f/3407/d70/init37/predictions.parquet",
+      "bytes": 329851,
+      "sha256": "bee6b450f7d8db532497b1e1812582d000bb029c505957d917e0c44efc4c4346"
     },
     {
       "source": "results/master_20261222/projected_comparisons_v1/671546f5137d9e1f/42/d70/init17/complete.json",
