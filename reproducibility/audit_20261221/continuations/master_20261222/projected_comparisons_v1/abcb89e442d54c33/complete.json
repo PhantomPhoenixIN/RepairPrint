@@ -1,0 +1,39 @@
+{
+  "status": "Completed",
+  "configuration": {
+    "arguments": {
+      "cohort": "public",
+      "dimensions": "70",
+      "hold_language": "cpp",
+      "learner": "logistic",
+      "pilot": false,
+      "representation": "qwen",
+      "seeds": "42,123,2026,3407,7777",
+      "train_fraction": 1.0
+    },
+    "implementation_sha256": "f71435a592474c43f9646f57a69121f412cba28cddd2c864add86ce29a102319",
+    "joblib": "1.6.0",
+    "numpy": "2.2.6",
+    "protocol_sha256": "6e24434a6856f212dce5b66084f15c2f9f41fb4f6d446d56520be44645e6fe9e",
+    "pyarrow": "20.0.0",
+    "scipy": "1.15.3",
+    "sklearn": "1.6.1"
+  },
+  "inputs": {
+    "records_sha256": "5ecab0dda744f412a38ee636850e654ce3a3d1957e7ff14bdf5fe3e011f17121",
+    "representation": "qwen",
+    "cohort": "public",
+    "embedding_sha256": "69b3212b265e81d29ae21187475a6853b72b8407f17fde9e74bcd5dca2667047"
+  },
+  "fits": 5,
+  "rows": 4156,
+  "start_utc": "2026-12-23T04:00:23.010702+00:00",
+  "end_utc": "2026-12-23T04:00:26.730967+00:00",
+  "attempt_wall_seconds": 3.7202832624316216,
+  "cpu_seconds": 7.938733,
+  "peak_host_rss_kib": 314088,
+  "gpu_hours": 0,
+  "generated_tokens": 0,
+  "pbs_job_id": "93490.hn01",
+  "scope": "Projected control only; original full-capacity representations unchanged. Cached/initialization fits are not independent datasets"
+}

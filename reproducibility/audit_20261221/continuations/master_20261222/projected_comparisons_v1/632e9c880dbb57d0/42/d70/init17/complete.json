@@ -1,0 +1,162 @@
+{
+  "status": "Completed",
+  "configuration": {
+    "arguments": {
+      "cohort": "public",
+      "dimensions": "70",
+      "hold_language": "java",
+      "learner": "logistic",
+      "pilot": false,
+      "representation": "qwen",
+      "seeds": "42,123,2026,3407,7777",
+      "train_fraction": 1.0
+    },
+    "implementation_sha256": "f71435a592474c43f9646f57a69121f412cba28cddd2c864add86ce29a102319",
+    "joblib": "1.6.0",
+    "numpy": "2.2.6",
+    "protocol_sha256": "6e24434a6856f212dce5b66084f15c2f9f41fb4f6d446d56520be44645e6fe9e",
+    "pyarrow": "20.0.0",
+    "scipy": "1.15.3",
+    "sklearn": "1.6.1"
+  },
+  "inputs": {
+    "records_sha256": "5ecab0dda744f412a38ee636850e654ce3a3d1957e7ff14bdf5fe3e011f17121",
+    "representation": "qwen",
+    "cohort": "public",
+    "embedding_sha256": "69b3212b265e81d29ae21187475a6853b72b8407f17fde9e74bcd5dca2667047"
+  },
+  "metrics": {
+    "macro_f1": 0.38032864985098475,
+    "weighted_f1": 0.511895747856299,
+    "accuracy": 0.5354330708661418,
+    "balanced_accuracy": 0.3870758530685001,
+    "mcc": 0.24864985996958047,
+    "macro_precision": 0.4185383244206774,
+    "macro_recall": 0.3870758530685001,
+    "cohort": "public",
+    "representation": "qwen",
+    "learner": "logistic",
+    "dimension": 70,
+    "outer_seed": 42,
+    "initialization_seed": 17,
+    "n_train": 2259,
+    "n_test": 254,
+    "hold_language": "java",
+    "train_fraction": 1.0,
+    "fit_predict_seconds": 0.023648113012313843,
+    "fit_warning_count": 0,
+    "checkpoint_preexisted": false
+  },
+  "selected_parameters": {
+    "C": 10.0
+  },
+  "development_trials": [
+    {
+      "trial": 0,
+      "parameters": {
+        "C": 0.01
+      },
+      "macro_f1": 0.32505533234207173,
+      "warnings": []
+    },
+    {
+      "trial": 1,
+      "parameters": {
+        "C": 0.1
+      },
+      "macro_f1": 0.3458126469895461,
+      "warnings": []
+    },
+    {
+      "trial": 2,
+      "parameters": {
+        "C": 1.0
+      },
+      "macro_f1": 0.35488552347421015,
+      "warnings": []
+    },
+    {
+      "trial": 3,
+      "parameters": {
+        "C": 10.0
+      },
+      "macro_f1": 0.35710655424144855,
+      "warnings": []
+    }
+  ],
+  "prediction_sha256": "644347297af1cc91b0b995c7baa67986fe94df76238f54edd16a26023844e38b",
+  "model_sha256": "634c2ed1e88295a7cf73d6e833b171554ba8afafaaea4d1f7da91c66f6d470c7",
+  "model_path": "cache/master_20261222/projected_comparisons_v1/models/f27618fb76b1f7be6de543210aee93c25df9a17aa85a94792e063c45db8c02a9/model.joblib",
+  "labels": [
+    "logic error",
+    "multiple error",
+    "reference error",
+    "syntax error"
+  ],
+  "classes": {
+    "logic error": {
+      "precision": 0.4,
+      "recall": 0.1875,
+      "f1-score": 0.2553191489361702,
+      "support": 32.0
+    },
+    "multiple error": {
+      "precision": 0.6862745098039216,
+      "recall": 0.7720588235294118,
+      "f1-score": 0.726643598615917,
+      "support": 136.0
+    },
+    "reference error": {
+      "precision": 0.3,
+      "recall": 0.13636363636363635,
+      "f1-score": 0.1875,
+      "support": 44.0
+    },
+    "syntax error": {
+      "precision": 0.2878787878787879,
+      "recall": 0.4523809523809524,
+      "f1-score": 0.35185185185185186,
+      "support": 42.0
+    },
+    "accuracy": 0.5354330708661418,
+    "macro avg": {
+      "precision": 0.4185383244206774,
+      "recall": 0.3870758530685001,
+      "f1-score": 0.38032864985098475,
+      "support": 254.0
+    },
+    "weighted avg": {
+      "precision": 0.5174182772607969,
+      "recall": 0.5354330708661418,
+      "f1-score": 0.511895747856299,
+      "support": 254.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      6,
+      7,
+      7,
+      12
+    ],
+    [
+      3,
+      105,
+      5,
+      23
+    ],
+    [
+      4,
+      22,
+      6,
+      12
+    ],
+    [
+      2,
+      19,
+      2,
+      19
+    ]
+  ],
+  "warnings": []
+}

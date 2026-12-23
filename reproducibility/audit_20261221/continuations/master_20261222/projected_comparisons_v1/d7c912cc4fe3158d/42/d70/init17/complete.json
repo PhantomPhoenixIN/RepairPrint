@@ -1,0 +1,200 @@
+{
+  "status": "Completed",
+  "configuration": {
+    "arguments": {
+      "cohort": "codenet",
+      "dimensions": "70",
+      "hold_language": "java",
+      "learner": "logistic",
+      "pilot": false,
+      "representation": "repairprint",
+      "seeds": "42,123,2026,3407,7777",
+      "train_fraction": 1.0
+    },
+    "implementation_sha256": "f71435a592474c43f9646f57a69121f412cba28cddd2c864add86ce29a102319",
+    "joblib": "1.6.0",
+    "numpy": "2.2.6",
+    "protocol_sha256": "6e24434a6856f212dce5b66084f15c2f9f41fb4f6d446d56520be44645e6fe9e",
+    "pyarrow": "20.0.0",
+    "scipy": "1.15.3",
+    "sklearn": "1.6.1"
+  },
+  "inputs": {
+    "records_sha256": "4f552009e48644bd09c59de1d220d97ae8c4b1898125d9fd0abac3f27499f025",
+    "representation": "repairprint",
+    "cohort": "codenet",
+    "features_sha256": "0e2bd6ffb8a4fd54d9faff78572b4491f8b9b75807341374b10b21e563dc5429"
+  },
+  "metrics": {
+    "macro_f1": 0.11659628714127972,
+    "weighted_f1": 0.17529172690753836,
+    "accuracy": 0.24869050330220907,
+    "balanced_accuracy": 0.16550395591590453,
+    "mcc": -0.0024632053684536842,
+    "macro_precision": 0.1517177583231452,
+    "macro_recall": 0.16550395591590453,
+    "cohort": "codenet",
+    "representation": "repairprint",
+    "learner": "logistic",
+    "dimension": 70,
+    "outer_seed": 42,
+    "initialization_seed": 17,
+    "n_train": 95163,
+    "n_test": 4391,
+    "hold_language": "java",
+    "train_fraction": 1.0,
+    "fit_predict_seconds": 1.1676055863499641,
+    "fit_warning_count": 0,
+    "checkpoint_preexisted": false
+  },
+  "selected_parameters": {
+    "C": 1.0
+  },
+  "development_trials": [
+    {
+      "trial": 0,
+      "parameters": {
+        "C": 0.01
+      },
+      "macro_f1": 0.13999799107484473,
+      "warnings": []
+    },
+    {
+      "trial": 1,
+      "parameters": {
+        "C": 0.1
+      },
+      "macro_f1": 0.14139375711248273,
+      "warnings": []
+    },
+    {
+      "trial": 2,
+      "parameters": {
+        "C": 1.0
+      },
+      "macro_f1": 0.1414080299693399,
+      "warnings": []
+    },
+    {
+      "trial": 3,
+      "parameters": {
+        "C": 10.0
+      },
+      "macro_f1": 0.14127484723660252,
+      "warnings": []
+    }
+  ],
+  "prediction_sha256": "823cdeef072d659c4012c2cd8e244443d223e536b8dd8c6641b0fef358c8a289",
+  "model_sha256": "11659f9c41c8be7b5f6dee3726d249a276f2031860ba7bc97f7e9639ce1f8d6a",
+  "model_path": "cache/master_20261222/projected_comparisons_v1/models/281c84db7009ceae096cbf859b085c5e77dbdc48b8dc67bd404af742fba1fd19/model.joblib",
+  "labels": [
+    "accepted",
+    "compilation_failure",
+    "incorrect_output",
+    "memory_failure",
+    "runtime_failure",
+    "timeout"
+  ],
+  "classes": {
+    "accepted": {
+      "precision": 0.30954115076474875,
+      "recall": 0.6168359941944848,
+      "f1-score": 0.4122211445198836,
+      "support": 1378.0
+    },
+    "compilation_failure": {
+      "precision": 0.1321403991741225,
+      "recall": 0.32,
+      "f1-score": 0.18704335119337553,
+      "support": 600.0
+    },
+    "incorrect_output": {
+      "precision": 0.328,
+      "recall": 0.03785780240073869,
+      "f1-score": 0.06788079470198675,
+      "support": 1083.0
+    },
+    "memory_failure": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 150.0
+    },
+    "runtime_failure": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 689.0
+    },
+    "timeout": {
+      "precision": 0.140625,
+      "recall": 0.018329938900203666,
+      "f1-score": 0.032432432432432434,
+      "support": 491.0
+    },
+    "accuracy": 0.24869050330220907,
+    "macro avg": {
+      "precision": 0.1517177583231452,
+      "recall": 0.16550395591590453,
+      "f1-score": 0.11659628714127972,
+      "support": 4391.0
+    },
+    "weighted avg": {
+      "precision": 0.2118202733450916,
+      "recall": 0.24869050330220907,
+      "f1-score": 0.17529172690753836,
+      "support": 4391.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      850,
+      479,
+      28,
+      0,
+      1,
+      20
+    ],
+    [
+      391,
+      192,
+      12,
+      0,
+      2,
+      3
+    ],
+    [
+      629,
+      395,
+      41,
+      0,
+      0,
+      18
+    ],
+    [
+      96,
+      41,
+      6,
+      0,
+      0,
+      7
+    ],
+    [
+      463,
+      196,
+      23,
+      0,
+      0,
+      7
+    ],
+    [
+      317,
+      150,
+      15,
+      0,
+      0,
+      9
+    ]
+  ],
+  "warnings": []
+}
