@@ -1,6 +1,6 @@
 {
   "status": "Running",
-  "updated_utc": "2026-12-25T15:36:03.036819+00:00",
+  "updated_utc": "2026-12-25T16:11:47.023763+00:00",
   "jobs": {
     "93275.hn01": {
       "name": "RepairPrint_statistics_refresh",
@@ -8,7 +8,7 @@
       "queue": "cpuq",
       "cpus": 1,
       "gpus": null,
-      "walltime_used": "07:00:55"
+      "walltime_used": "07:36:58"
     },
     "93276.hn01": {
       "name": "RepairPrint_research_supervisor",
@@ -16,7 +16,7 @@
       "queue": "cpuq",
       "cpus": 1,
       "gpus": null,
-      "walltime_used": "07:03:12"
+      "walltime_used": "07:39:15"
     },
     "93640.hn01": {
       "name": "RepairPrint_handoff",
@@ -24,7 +24,7 @@
       "queue": "gpuq",
       "cpus": 4,
       "gpus": 1,
-      "walltime_used": "01:34:36"
+      "walltime_used": "02:10:40"
     },
     "93644.hn01": {
       "name": "RepairPrint_research_supervisor",
@@ -61,13 +61,13 @@
     "cuda_test": true,
     "torch": "2.5.1+cu118",
     "torch_cuda": "11.8",
-    "heartbeat_utc": "2026-12-25T15:36:47.573015+00:00",
+    "heartbeat_utc": "2026-12-25T16:12:30.008462+00:00",
     "task_id": null,
     "reason": "near_walltime"
   },
   "failed_gpu_tasks": [],
   "handoff": {
-    "phase": "Completed handoff",
+    "phase": "Deferred at global allocation ceiling",
     "pending": null,
     "interval_seconds": 7200
   },
