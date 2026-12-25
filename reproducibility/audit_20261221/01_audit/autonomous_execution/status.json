@@ -1,6 +1,6 @@
 {
   "status": "Running",
-  "updated_utc": "2026-12-25T01:34:42.912709+00:00",
+  "updated_utc": "2026-12-25T02:10:30.308856+00:00",
   "jobs": {
     "93178.hn01": {
       "name": "RepairPrint_worker",
@@ -8,7 +8,7 @@
       "queue": "gpuq",
       "cpus": 4,
       "gpus": 1,
-      "walltime_used": "90:17:50"
+      "walltime_used": "90:52:01"
     },
     "93179.hn01": {
       "name": "RepairPrint_worker",
@@ -24,7 +24,7 @@
       "queue": "cpuq",
       "cpus": 1,
       "gpus": null,
-      "walltime_used": "87:01:29"
+      "walltime_used": "87:37:34"
     },
     "93245.hn01": {
       "name": "RepairPrint_research_supervisor",
@@ -32,7 +32,7 @@
       "queue": "cpuq",
       "cpus": 1,
       "gpus": null,
-      "walltime_used": "87:01:20"
+      "walltime_used": "87:38:03"
     },
     "93275.hn01": {
       "name": "RepairPrint_statistics_refresh",
@@ -49,6 +49,14 @@
       "cpus": 1,
       "gpus": null,
       "walltime_used": null
+    },
+    "93640.hn01": {
+      "name": "RepairPrint_handoff",
+      "state": "Q",
+      "queue": "gpuq",
+      "cpus": 4,
+      "gpus": 1,
+      "walltime_used": null
     }
   },
   "gpu": {
@@ -61,13 +69,31 @@
     "cuda_test": true,
     "torch": "2.5.1+cu118",
     "torch_cuda": "11.8",
-    "heartbeat_utc": "2026-12-25T01:35:28.406402+00:00",
+    "heartbeat_utc": "2026-12-25T02:11:17.211912+00:00",
     "task_id": null
   },
   "failed_gpu_tasks": [],
   "handoff": {
-    "phase": "Deferred at global allocation ceiling",
-    "pending": null,
+    "phase": "Waiting for allocated healthy replacement",
+    "pending": {
+      "id": "087ffae5acee4a4f9bb5c91febeb8fe7",
+      "old_job": "93178.hn01",
+      "new_job": "93640.hn01",
+      "old_snapshot": {
+        "job_id": "93178.hn01",
+        "successor": "93179.hn01",
+        "phase": "idle",
+        "host": "gpu03",
+        "started_utc": "2026-12-21T07:17:32.686228+00:00",
+        "device_uuid": "GPU-40383ce7-d106-d09c-f809-8c319dd9a6fb",
+        "cuda_test": true,
+        "torch": "2.5.1+cu118",
+        "torch_cuda": "11.8",
+        "heartbeat_utc": "2026-12-25T02:06:08.802492+00:00",
+        "task_id": null
+      },
+      "phase": "queued"
+    },
     "interval_seconds": 7200
   },
   "manual_dependencies": [
