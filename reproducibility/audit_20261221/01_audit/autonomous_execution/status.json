@@ -1,6 +1,6 @@
 {
   "status": "Running",
-  "updated_utc": "2026-12-25T08:08:47.032122+00:00",
+  "updated_utc": "2026-12-25T09:03:04.521368+00:00",
   "jobs": {
     "93179.hn01": {
       "name": "RepairPrint_worker",
@@ -8,39 +8,23 @@
       "queue": "gpuq",
       "cpus": 4,
       "gpus": 1,
-      "walltime_used": "02:32:52"
-    },
-    "93244.hn01": {
-      "name": "RepairPrint_statistics_refresh",
-      "state": "R",
-      "queue": "cpuq",
-      "cpus": 1,
-      "gpus": null,
-      "walltime_used": "93:36:12"
-    },
-    "93245.hn01": {
-      "name": "RepairPrint_research_supervisor",
-      "state": "R",
-      "queue": "cpuq",
-      "cpus": 1,
-      "gpus": null,
-      "walltime_used": "93:35:38"
+      "walltime_used": "03:27:00"
     },
     "93275.hn01": {
       "name": "RepairPrint_statistics_refresh",
-      "state": "H",
+      "state": "R",
       "queue": "cpuq",
       "cpus": 1,
       "gpus": null,
-      "walltime_used": null
+      "walltime_used": "00:28:21"
     },
     "93276.hn01": {
       "name": "RepairPrint_research_supervisor",
-      "state": "H",
+      "state": "R",
       "queue": "cpuq",
       "cpus": 1,
       "gpus": null,
-      "walltime_used": null
+      "walltime_used": "00:30:38"
     },
     "93640.hn01": {
       "name": "RepairPrint_handoff",
@@ -57,6 +41,22 @@
       "cpus": 4,
       "gpus": 1,
       "walltime_used": null
+    },
+    "93644.hn01": {
+      "name": "RepairPrint_research_supervisor",
+      "state": "H",
+      "queue": "cpuq",
+      "cpus": 1,
+      "gpus": null,
+      "walltime_used": null
+    },
+    "93645.hn01": {
+      "name": "RepairPrint_statistics_refresh",
+      "state": "H",
+      "queue": "cpuq",
+      "cpus": 1,
+      "gpus": null,
+      "walltime_used": null
     }
   },
   "gpu": {
@@ -69,7 +69,7 @@
     "cuda_test": true,
     "torch": "2.5.1+cu118",
     "torch_cuda": "11.8",
-    "heartbeat_utc": "2026-12-25T08:09:36.368226+00:00",
+    "heartbeat_utc": "2026-12-25T09:03:51.993539+00:00",
     "task_id": null,
     "reason": "near_walltime"
   },
