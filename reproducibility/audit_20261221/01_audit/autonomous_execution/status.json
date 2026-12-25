@@ -1,22 +1,14 @@
 {
   "status": "Running",
-  "updated_utc": "2026-12-25T05:10:10.055284+00:00",
+  "updated_utc": "2026-12-25T05:46:01.060096+00:00",
   "jobs": {
-    "93178.hn01": {
+    "93179.hn01": {
       "name": "RepairPrint_worker",
       "state": "R",
       "queue": "gpuq",
       "cpus": 4,
       "gpus": 1,
-      "walltime_used": "93:52:34"
-    },
-    "93179.hn01": {
-      "name": "RepairPrint_worker",
-      "state": "H",
-      "queue": "gpuq",
-      "cpus": 4,
-      "gpus": 1,
-      "walltime_used": null
+      "walltime_used": "00:10:05"
     },
     "93244.hn01": {
       "name": "RepairPrint_statistics_refresh",
@@ -24,7 +16,7 @@
       "queue": "cpuq",
       "cpus": 1,
       "gpus": null,
-      "walltime_used": "90:37:51"
+      "walltime_used": "91:13:56"
     },
     "93245.hn01": {
       "name": "RepairPrint_research_supervisor",
@@ -32,7 +24,7 @@
       "queue": "cpuq",
       "cpus": 1,
       "gpus": null,
-      "walltime_used": "90:36:46"
+      "walltime_used": "91:13:08"
     },
     "93275.hn01": {
       "name": "RepairPrint_statistics_refresh",
@@ -57,20 +49,29 @@
       "cpus": 4,
       "gpus": 1,
       "walltime_used": null
+    },
+    "93643.hn01": {
+      "name": "RepairPrint_worker",
+      "state": "H",
+      "queue": "gpuq",
+      "cpus": 4,
+      "gpus": 1,
+      "walltime_used": null
     }
   },
   "gpu": {
-    "job_id": "93178.hn01",
-    "successor": "93179.hn01",
+    "job_id": "93179.hn01",
+    "successor": "93643.hn01",
     "phase": "idle",
     "host": "gpu03",
-    "started_utc": "2026-12-21T07:17:32.686228+00:00",
+    "started_utc": "2026-12-25T05:36:11.821196+00:00",
     "device_uuid": "GPU-40383ce7-d106-d09c-f809-8c319dd9a6fb",
     "cuda_test": true,
     "torch": "2.5.1+cu118",
     "torch_cuda": "11.8",
-    "heartbeat_utc": "2026-12-25T05:10:56.457653+00:00",
-    "task_id": null
+    "heartbeat_utc": "2026-12-25T05:46:50.099984+00:00",
+    "task_id": null,
+    "reason": "near_walltime"
   },
   "failed_gpu_tasks": [],
   "handoff": {
