@@ -1,6 +1,6 @@
 {
   "status": "Running",
-  "updated_utc": "2026-12-27T18:36:22.767930+00:00",
+  "updated_utc": "2026-12-27T19:11:04.947429+00:00",
   "jobs": {
     "93275.hn01": {
       "name": "RepairPrint_statistics_refresh",
@@ -8,7 +8,7 @@
       "queue": "cpuq",
       "cpus": 1,
       "gpus": null,
-      "walltime_used": "58:01:06"
+      "walltime_used": "58:35:15"
     },
     "93276.hn01": {
       "name": "RepairPrint_research_supervisor",
@@ -16,7 +16,7 @@
       "queue": "cpuq",
       "cpus": 1,
       "gpus": null,
-      "walltime_used": "58:03:23"
+      "walltime_used": "58:37:32"
     },
     "93640.hn01": {
       "name": "RepairPrint_handoff",
@@ -24,7 +24,7 @@
       "queue": "gpuq",
       "cpus": 4,
       "gpus": 1,
-      "walltime_used": "52:34:02"
+      "walltime_used": "53:10:11"
     },
     "93644.hn01": {
       "name": "RepairPrint_research_supervisor",
@@ -61,7 +61,7 @@
     "cuda_test": true,
     "torch": "2.5.1+cu118",
     "torch_cuda": "11.8",
-    "heartbeat_utc": "2026-12-27T18:37:07.057447+00:00",
+    "heartbeat_utc": "2026-12-27T19:11:51.714916+00:00",
     "task_id": null,
     "reason": "near_walltime"
   },
