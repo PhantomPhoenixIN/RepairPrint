@@ -1,22 +1,14 @@
 {
   "status": "Running",
-  "updated_utc": "2026-12-29T11:44:01.111482+00:00",
+  "updated_utc": "2026-12-29T12:18:42.248715+00:00",
   "jobs": {
-    "93640.hn01": {
-      "name": "RepairPrint_handoff",
-      "state": "R",
-      "queue": "gpuq",
-      "cpus": 4,
-      "gpus": 1,
-      "walltime_used": "93:41:22"
-    },
     "93644.hn01": {
       "name": "RepairPrint_research_supervisor",
       "state": "R",
       "queue": "cpuq",
       "cpus": 1,
       "gpus": null,
-      "walltime_used": "05:11:43"
+      "walltime_used": "05:46:29"
     },
     "93645.hn01": {
       "name": "RepairPrint_statistics_refresh",
@@ -24,11 +16,11 @@
       "queue": "cpuq",
       "cpus": 1,
       "gpus": null,
-      "walltime_used": "05:08:50"
+      "walltime_used": "05:43:36"
     },
     "93646.hn01": {
       "name": "RepairPrint_worker",
-      "state": "H",
+      "state": "Q",
       "queue": "gpuq",
       "cpus": 4,
       "gpus": 1,
@@ -54,14 +46,14 @@
   "gpu": {
     "job_id": "93640.hn01",
     "successor": "93646.hn01",
-    "phase": "idle",
+    "phase": "renewing",
     "host": "gpu02",
     "started_utc": "2026-12-25T14:01:29.959595+00:00",
     "device_uuid": "GPU-6b8ba685-3eed-c762-1adf-ac6d425ef9f8",
     "cuda_test": true,
     "torch": "2.5.1+cu118",
     "torch_cuda": "11.8",
-    "heartbeat_utc": "2026-12-29T11:44:46.725914+00:00",
+    "heartbeat_utc": "2026-12-29T12:02:23.774691+00:00",
     "task_id": null,
     "reason": "near_walltime"
   },
